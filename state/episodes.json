@@ -5579,6 +5579,30 @@
       "updated": "2026-11-25T23:50:05+00:00",
       "slug": "research-2026-11-25-migrating-api-to-rust",
       "episode": 120
+    },
+    "https://www.anthropic.com/research/wellbeing-ai-use": {
+      "first_seen": "2026-12-02T22:09:05+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-02T22:09:05+00:00",
+      "slug": "research-2026-12-02-wellbeing-ai-use",
+      "episode": 121
+    },
+    "https://www.anthropic.com/research/finding-logic-bugs": {
+      "first_seen": "2026-12-02T22:44:28+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-02T22:44:28+00:00",
+      "slug": "research-2026-12-02-finding-logic-bugs",
+      "episode": 122
+    },
+    "https://www.anthropic.com/research/server-firmware-vulnerability": {
+      "first_seen": "2026-12-02T23:03:05+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-02T23:03:05+00:00",
+      "slug": "research-2026-11-30-server-firmware-vulnerability",
+      "episode": 123
     }
   },
   "episodes": [
@@ -12628,8 +12652,261 @@
       "episode": 120,
       "created": "2026-11-25T23:50:05+00:00",
       "hero": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
+    },
+    {
+      "slug": "research-2026-11-30-server-firmware-vulnerability",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "source": "research",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "subtitle": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+      "date": "2026-11-30T00:00:00+00:00",
+      "authors": [
+        "Alex Matrosov"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "CVE-2026-97631",
+          "href": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+        },
+        {
+          "text": "thousands of findings",
+          "href": "https://red.anthropic.com/2026/cvd"
+        },
+        {
+          "text": "Akrites",
+          "href": "https://akrites.org/"
+        }
+      ],
+      "word_count": 1784,
+      "duration": 1039.99229,
+      "bytes": 9044055,
+      "episode": 123,
+      "created": "2026-12-02T23:03:05+00:00",
+      "hero": "https://assets.claude.com/375c71c81c81be5df3899a85f4caec562ccdfe6e.jpg"
+    },
+    {
+      "slug": "research-2026-12-02-wellbeing-ai-use",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "research",
+      "title": "Wellbeing and AI use : A study of 2,000 Claude users",
+      "subtitle": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "date": "2026-12-02T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "compulsive",
+          "href": "https://link.springer.com/article/10.1007/S10802-020-00715-7"
+        },
+        {
+          "text": "pressured",
+          "href": "https://royalsocietypublishing.org/rsos/article/9/7/220411/96718/Time-spent-playing-video-games-is-unlikely-to"
+        },
+        {
+          "text": "age",
+          "href": "https://www.nature.com/articles/s41562-024-01948-y"
+        },
+        {
+          "text": "gender, and platform",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488834/"
+        },
+        {
+          "text": "self-determination theory",
+          "href": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf"
+        },
+        {
+          "text": "across cultures",
+          "href": "https://link.springer.com/article/10.1007/s11031-014-9450-1"
+        },
+        {
+          "text": "technology",
+          "href": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00797/full"
+        },
+        {
+          "text": "81,000-person interview study",
+          "href": "https://www.anthropic.com/features/81k-interviews"
+        },
+        {
+          "text": "Anthropic Interviewer",
+          "href": "https://www.anthropic.com/about-anthropic-interviewer"
+        },
+        {
+          "text": "privacy notice",
+          "href": "https://privacy.claude.com/en/articles/14170919-anthropic-interviewer-sessions-completed-after-march-23-2026"
+        },
+        {
+          "text": "A1",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21"
+        },
+        {
+          "text": "A2",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23"
+        },
+        {
+          "text": "Section 1",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#how-are-claude-users-doing"
+        },
+        {
+          "text": "Section 2",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#intentionality-of-ai-use-was-associated-with-wellbeing-and-age"
+        },
+        {
+          "text": "Section 3",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#skill-changes-augmentation-or-resignation-how-peoples-views-of-ai-tracked-their-wellbeing"
+        },
+        {
+          "text": "Section 4",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#how-people-used-claude-tended-to-say-more-about-wellbeing-than-how-much-they-used-it"
+        },
+        {
+          "text": "Section 5",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#limitations"
+        },
+        {
+          "text": "Conclusion",
+          "href": "https://www.anthropic.com/research/wellbeing-ai-use#conclusion-and-whats-next"
+        },
+        {
+          "text": "A4",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25"
+        },
+        {
+          "text": "A10",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39"
+        },
+        {
+          "text": "A4.2a",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27"
+        },
+        {
+          "text": "A5",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28"
+        },
+        {
+          "text": "linking",
+          "href": "https://www.nature.com/articles/s41598-026-40374-0"
+        },
+        {
+          "text": "habitual",
+          "href": "https://doi.org/10.1016/j.chb.2014.12.039"
+        },
+        {
+          "text": "problematic",
+          "href": "https://doi.org/10.1016/j.chb.2021.106848"
+        },
+        {
+          "text": "higher wellbeing",
+          "href": "https://www.nber.org/system/files/working_papers/w33490/w33490.pdf"
+        },
+        {
+          "text": "A6",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31"
+        },
+        {
+          "text": "A8",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36"
+        },
+        {
+          "text": "A12",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43"
+        },
+        {
+          "text": "digital technology broadly",
+          "href": "https://doi.org/10.1038/s41562-018-0506-1"
+        },
+        {
+          "text": "social media",
+          "href": "https://doi.org/10.1007/s10802-020-00715-7"
+        },
+        {
+          "text": "video games",
+          "href": "https://doi.org/10.1098/rsos.220411"
+        },
+        {
+          "text": "A9",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37"
+        },
+        {
+          "text": "A11",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41"
+        },
+        {
+          "text": "automating",
+          "href": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report"
+        },
+        {
+          "text": "A5.3",
+          "href": "https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30"
+        },
+        {
+          "text": "give external researchers privacy-protective access to Claude usage data",
+          "href": "https://www.anthropic.com/research/enabling-independent-research"
+        }
+      ],
+      "word_count": 4716,
+      "duration": 2401.154853,
+      "bytes": 19907185,
+      "episode": 121,
+      "created": "2026-12-02T22:09:05+00:00",
+      "hero": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg"
+    },
+    {
+      "slug": "research-2026-12-02-finding-logic-bugs",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "research",
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "subtitle": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.",
+      "date": "2026-12-02T00:00:00+00:00",
+      "authors": [
+        "Marius Fleischer",
+        "Alex Matrosov",
+        "Nicholas Carlini",
+        "Milad Nasr"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "Caliptra",
+          "href": "https://github.com/chipsalliance/caliptra"
+        },
+        {
+          "text": "Fuzzing",
+          "href": "https://en.wikipedia.org/wiki/Fuzzing"
+        },
+        {
+          "text": "symbolic execution",
+          "href": "https://en.wikipedia.org/wiki/Symbolic_execution"
+        },
+        {
+          "text": "CVE-2026-11835",
+          "href": "https://www.cve.org/CVERecord?id=CVE-2026-11835"
+        },
+        {
+          "text": "patch",
+          "href": "https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c"
+        },
+        {
+          "text": "reported",
+          "href": "https://github.com/rust-lang/rust/issues/160525"
+        },
+        {
+          "text": "e51179a4e0",
+          "href": "https://kernel.googlesource.com/pub/scm/linux/kernel/git/gregkh/staging/+/e51179a4e09846f8fd0f26a05068520de2b301bf%5E%21/"
+        },
+        {
+          "text": "CVE-2026-98041",
+          "href": "https://nvd.nist.gov/vuln/detail/cve-2026-98041"
+        }
+      ],
+      "word_count": 4272,
+      "duration": 1961.114807,
+      "bytes": 16537686,
+      "episode": 122,
+      "created": "2026-12-02T22:44:28+00:00",
+      "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 121,
+  "next_episode": 124,
   "baseline_date": "2026-08-14"
 }

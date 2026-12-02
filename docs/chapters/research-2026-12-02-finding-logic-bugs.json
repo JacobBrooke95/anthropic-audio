@@ -1,0 +1,77 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 107.98,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 241.92,
+   "title": "Detecting historical logic bugs"
+  },
+  {
+   "startTime": 244.89,
+   "title": "Methods"
+  },
+  {
+   "startTime": 479.69,
+   "title": "Techniques we tested"
+  },
+  {
+   "startTime": 481.7,
+   "title": "L L M oracles for fuzzing"
+  },
+  {
+   "startTime": 526.08,
+   "title": "L L M-driven symbolic execution"
+  },
+  {
+   "startTime": 574.67,
+   "title": "Agentic code review"
+  },
+  {
+   "startTime": 604.39,
+   "title": "Informal correctness proofs"
+  },
+  {
+   "startTime": 647.36,
+   "title": "Results"
+  },
+  {
+   "startTime": 1184.63,
+   "title": "Discovering 0-days"
+  },
+  {
+   "startTime": 1205.58,
+   "title": "Logic bug in Caliptra"
+  },
+  {
+   "startTime": 1311.3,
+   "title": "Logic bug in macOS"
+  },
+  {
+   "startTime": 1440.42,
+   "title": "Logic bugs in the Rust compiler"
+  },
+  {
+   "startTime": 1567.08,
+   "title": "Logic bugs in eBPF"
+  },
+  {
+   "startTime": 1785.52,
+   "title": "Conclusion"
+  },
+  {
+   "startTime": 1860.25,
+   "title": "Appendix"
+  },
+  {
+   "startTime": 1939.13,
+   "title": "Outro"
+  }
+ ]
+}

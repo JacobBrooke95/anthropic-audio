@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Wed, 25 Nov 2026 23:50:05 +0000</lastBuildDate>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:03:06 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,216 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
+      <itunes:title>Research: Wellbeing and AI use : A study of 2,000 Claude users</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-wellbeing-ai-use/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
+
+Source: https://www.anthropic.com/research/wellbeing-ai-use
+Published December 2, 2026 · Anthropic Research
+
+Links referenced in the post:
+• compulsive: https://link.springer.com/article/10.1007/S10802-020-00715-7
+• pressured: https://royalsocietypublishing.org/rsos/article/9/7/220411/96718/Time-spent-playing-video-games-is-unlikely-to
+• age: https://www.nature.com/articles/s41562-024-01948-y
+• gender, and platform: https://pmc.ncbi.nlm.nih.gov/articles/PMC12488834/
+• self-determination theory: https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf
+• across cultures: https://link.springer.com/article/10.1007/s11031-014-9450-1
+• technology: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00797/full
+• 81,000-person interview study: https://www.anthropic.com/features/81k-interviews
+• Anthropic Interviewer: https://www.anthropic.com/about-anthropic-interviewer
+• privacy notice: https://privacy.claude.com/en/articles/14170919-anthropic-interviewer-sessions-completed-after-march-23-2026
+• A1: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21
+• A2: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23
+• Section 1: https://www.anthropic.com/research/wellbeing-ai-use#how-are-claude-users-doing
+• Section 2: https://www.anthropic.com/research/wellbeing-ai-use#intentionality-of-ai-use-was-associated-with-wellbeing-and-age
+• Section 3: https://www.anthropic.com/research/wellbeing-ai-use#skill-changes-augmentation-or-resignation-how-peoples-views-of-ai-tracked-their-wellbeing
+• Section 4: https://www.anthropic.com/research/wellbeing-ai-use#how-people-used-claude-tended-to-say-more-about-wellbeing-than-how-much-they-used-it
+• Section 5: https://www.anthropic.com/research/wellbeing-ai-use#limitations
+• Conclusion: https://www.anthropic.com/research/wellbeing-ai-use#conclusion-and-whats-next
+• A4: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25
+• A10: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39
+• A4.2a: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27
+• A5: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28
+• linking: https://www.nature.com/articles/s41598-026-40374-0
+• habitual: https://doi.org/10.1016/j.chb.2014.12.039
+• problematic: https://doi.org/10.1016/j.chb.2021.106848
+• higher wellbeing: https://www.nber.org/system/files/working_papers/w33490/w33490.pdf
+• A6: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31
+• A8: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36
+• A12: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43
+• digital technology broadly: https://doi.org/10.1038/s41562-018-0506-1
+• social media: https://doi.org/10.1007/s10802-020-00715-7
+• video games: https://doi.org/10.1098/rsos.220411
+• A9: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37
+• A11: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41
+• automating: https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
+• A5.3: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30
+• give external researchers privacy-protective access to Claude usage data: https://www.anthropic.com/research/enabling-independent-research
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-wellbeing-ai-use/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/wellbeing-ai-use">https://www.anthropic.com/research/wellbeing-ai-use</a><br/><strong>Published:</strong> December 2, 2026 · Anthropic Research<br/><strong>Length:</strong> 4,716 words · 40 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://link.springer.com/article/10.1007/S10802-020-00715-7">compulsive</a></li><li><a href="https://royalsocietypublishing.org/rsos/article/9/7/220411/96718/Time-spent-playing-video-games-is-unlikely-to">pressured</a></li><li><a href="https://www.nature.com/articles/s41562-024-01948-y">age</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12488834/">gender, and platform</a></li><li><a href="https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf">self-determination theory</a></li><li><a href="https://link.springer.com/article/10.1007/s11031-014-9450-1">across cultures</a></li><li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00797/full">technology</a></li><li><a href="https://www.anthropic.com/features/81k-interviews">81,000-person interview study</a></li><li><a href="https://www.anthropic.com/about-anthropic-interviewer">Anthropic Interviewer</a></li><li><a href="https://privacy.claude.com/en/articles/14170919-anthropic-interviewer-sessions-completed-after-march-23-2026">privacy notice</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21">A1</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23">A2</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#how-are-claude-users-doing">Section 1</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#intentionality-of-ai-use-was-associated-with-wellbeing-and-age">Section 2</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#skill-changes-augmentation-or-resignation-how-peoples-views-of-ai-tracked-their-wellbeing">Section 3</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#how-people-used-claude-tended-to-say-more-about-wellbeing-than-how-much-they-used-it">Section 4</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#limitations">Section 5</a></li><li><a href="https://www.anthropic.com/research/wellbeing-ai-use#conclusion-and-whats-next">Conclusion</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25">A4</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39">A10</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27">A4.2a</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28">A5</a></li><li><a href="https://www.nature.com/articles/s41598-026-40374-0">linking</a></li><li><a href="https://doi.org/10.1016/j.chb.2014.12.039">habitual</a></li><li><a href="https://doi.org/10.1016/j.chb.2021.106848">problematic</a></li><li><a href="https://www.nber.org/system/files/working_papers/w33490/w33490.pdf">higher wellbeing</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31">A6</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36">A8</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43">A12</a></li><li><a href="https://doi.org/10.1038/s41562-018-0506-1">digital technology broadly</a></li><li><a href="https://doi.org/10.1007/s10802-020-00715-7">social media</a></li><li><a href="https://doi.org/10.1098/rsos.220411">video games</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37">A9</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41">A11</a></li><li><a href="https://www.anthropic.com/research/anthropic-economic-index-january-2026-report">automating</a></li><li><a href="https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30">A5.3</a></li><li><a href="https://www.anthropic.com/research/enabling-independent-research">give external researchers privacy-protective access to Claude usage data</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-wellbeing-ai-use/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-02-wellbeing-ai-use.mp3" length="19907185" type="audio/mpeg"/>
+      <itunes:duration>2401</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-02-wellbeing-ai-use.jpg?v=3ae9f78d"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-wellbeing-ai-use.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-02-wellbeing-ai-use.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</itunes:subtitle>
+      <itunes:summary>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
+
+Source: https://www.anthropic.com/research/wellbeing-ai-use
+Published December 2, 2026 · Anthropic Research
+
+Links referenced in the post:
+• compulsive: https://link.springer.com/article/10.1007/S10802-020-00715-7
+• pressured: https://royalsocietypublishing.org/rsos/article/9/7/220411/96718/Time-spent-playing-video-games-is-unlikely-to
+• age: https://www.nature.com/articles/s41562-024-01948-y
+• gender, and platform: https://pmc.ncbi.nlm.nih.gov/articles/PMC12488834/
+• self-determination theory: https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf
+• across cultures: https://link.springer.com/article/10.1007/s11031-014-9450-1
+• technology: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00797/full
+• 81,000-person interview study: https://www.anthropic.com/features/81k-interviews
+• Anthropic Interviewer: https://www.anthropic.com/about-anthropic-interviewer
+• privacy notice: https://privacy.claude.com/en/articles/14170919-anthropic-interviewer-sessions-completed-after-march-23-2026
+• A1: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=21
+• A2: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=23
+• Section 1: https://www.anthropic.com/research/wellbeing-ai-use#how-are-claude-users-doing
+• Section 2: https://www.anthropic.com/research/wellbeing-ai-use#intentionality-of-ai-use-was-associated-with-wellbeing-and-age
+• Section 3: https://www.anthropic.com/research/wellbeing-ai-use#skill-changes-augmentation-or-resignation-how-peoples-views-of-ai-tracked-their-wellbeing
+• Section 4: https://www.anthropic.com/research/wellbeing-ai-use#how-people-used-claude-tended-to-say-more-about-wellbeing-than-how-much-they-used-it
+• Section 5: https://www.anthropic.com/research/wellbeing-ai-use#limitations
+• Conclusion: https://www.anthropic.com/research/wellbeing-ai-use#conclusion-and-whats-next
+• A4: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=25
+• A10: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=39
+• A4.2a: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=27
+• A5: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=28
+• linking: https://www.nature.com/articles/s41598-026-40374-0
+• habitual: https://doi.org/10.1016/j.chb.2014.12.039
+• problematic: https://doi.org/10.1016/j.chb.2021.106848
+• higher wellbeing: https://www.nber.org/system/files/working_papers/w33490/w33490.pdf
+• A6: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=31
+• A8: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=36
+• A12: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=43
+• digital technology broadly: https://doi.org/10.1038/s41562-018-0506-1
+• social media: https://doi.org/10.1007/s10802-020-00715-7
+• video games: https://doi.org/10.1098/rsos.220411
+• A9: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=37
+• A11: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=41
+• automating: https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
+• A5.3: https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf#page=30
+• give external researchers privacy-protective access to Claude usage data: https://www.anthropic.com/research/enabling-independent-research
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-wellbeing-ai-use/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>121</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-wellbeing-ai-use.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-wellbeing-ai-use.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Finding logic bugs without general-purpose bug oracles</title>
+      <itunes:title>Research: Finding logic bugs without general-purpose bug oracles</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-finding-logic-bugs/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/finding-logic-bugs</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.
+
+Source: https://www.anthropic.com/research/finding-logic-bugs
+Published December 2, 2026 · Anthropic Research · by Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr
+
+Links referenced in the post:
+• Caliptra: https://github.com/chipsalliance/caliptra
+• Fuzzing: https://en.wikipedia.org/wiki/Fuzzing
+• symbolic execution: https://en.wikipedia.org/wiki/Symbolic_execution
+• CVE-2026-11835: https://www.cve.org/CVERecord?id=CVE-2026-11835
+• patch: https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c
+• reported: https://github.com/rust-lang/rust/issues/160525
+• e51179a4e0: https://kernel.googlesource.com/pub/scm/linux/kernel/git/gregkh/staging/+/e51179a4e09846f8fd0f26a05068520de2b301bf%5E%21/
+• CVE-2026-98041: https://nvd.nist.gov/vuln/detail/cve-2026-98041
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-finding-logic-bugs/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/finding-logic-bugs">https://www.anthropic.com/research/finding-logic-bugs</a><br/><strong>Published:</strong> December 2, 2026 · Anthropic Research<br/><strong>Authors:</strong> Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr<br/><strong>Length:</strong> 4,272 words · 32 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/chipsalliance/caliptra">Caliptra</a></li><li><a href="https://en.wikipedia.org/wiki/Fuzzing">Fuzzing</a></li><li><a href="https://en.wikipedia.org/wiki/Symbolic_execution">symbolic execution</a></li><li><a href="https://www.cve.org/CVERecord?id=CVE-2026-11835">CVE-2026-11835</a></li><li><a href="https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c">patch</a></li><li><a href="https://github.com/rust-lang/rust/issues/160525">reported</a></li><li><a href="https://kernel.googlesource.com/pub/scm/linux/kernel/git/gregkh/staging/+/e51179a4e09846f8fd0f26a05068520de2b301bf%5E%21/">e51179a4e0</a></li><li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-98041">CVE-2026-98041</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-finding-logic-bugs/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-02-finding-logic-bugs.mp3" length="16537686" type="audio/mpeg"/>
+      <itunes:duration>1961</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-02-finding-logic-bugs.jpg?v=3f916d70"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-finding-logic-bugs.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-02-finding-logic-bugs.json" type="application/json+chapters"/>
+      <itunes:author>Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr</itunes:author>
+      <itunes:subtitle>Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.</itunes:subtitle>
+      <itunes:summary>Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.
+
+Source: https://www.anthropic.com/research/finding-logic-bugs
+Published December 2, 2026 · Anthropic Research · by Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr
+
+Links referenced in the post:
+• Caliptra: https://github.com/chipsalliance/caliptra
+• Fuzzing: https://en.wikipedia.org/wiki/Fuzzing
+• symbolic execution: https://en.wikipedia.org/wiki/Symbolic_execution
+• CVE-2026-11835: https://www.cve.org/CVERecord?id=CVE-2026-11835
+• patch: https://github.com/chipsalliance/caliptra-sw/commit/0d04a926d90334d57a1c61975fd57caaac35719c
+• reported: https://github.com/rust-lang/rust/issues/160525
+• e51179a4e0: https://kernel.googlesource.com/pub/scm/linux/kernel/git/gregkh/staging/+/e51179a4e09846f8fd0f26a05068520de2b301bf%5E%21/
+• CVE-2026-98041: https://nvd.nist.gov/vuln/detail/cve-2026-98041
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-02-finding-logic-bugs/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>122</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-finding-logic-bugs.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-finding-logic-bugs.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Finding and fixing an 18-year-old vulnerability in server firmware</title>
+      <itunes:title>Research: Finding and fixing an 18-year-old vulnerability in server firmware</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-30-server-firmware-vulnerability/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/server-firmware-vulnerability</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.
+
+Source: https://www.anthropic.com/research/server-firmware-vulnerability
+Published November 30, 2026 · Anthropic Research · by Alex Matrosov
+
+Links referenced in the post:
+• CVE-2026-97631: https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m
+• thousands of findings: https://red.anthropic.com/2026/cvd
+• Akrites: https://akrites.org/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-30-server-firmware-vulnerability/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/server-firmware-vulnerability">https://www.anthropic.com/research/server-firmware-vulnerability</a><br/><strong>Published:</strong> November 30, 2026 · Anthropic Research<br/><strong>Authors:</strong> Alex Matrosov<br/><strong>Length:</strong> 1,784 words · 17 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m">CVE-2026-97631</a></li><li><a href="https://red.anthropic.com/2026/cvd">thousands of findings</a></li><li><a href="https://akrites.org/">Akrites</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-30-server-firmware-vulnerability/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-11-30-server-firmware-vulnerability.mp3" length="9044055" type="audio/mpeg"/>
+      <itunes:duration>1040</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-11-30-server-firmware-vulnerability.jpg?v=693a1e0f"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-30-server-firmware-vulnerability.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-11-30-server-firmware-vulnerability.json" type="application/json+chapters"/>
+      <itunes:author>Alex Matrosov</itunes:author>
+      <itunes:subtitle>Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could t</itunes:subtitle>
+      <itunes:summary>Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.
+
+Source: https://www.anthropic.com/research/server-firmware-vulnerability
+Published November 30, 2026 · Anthropic Research · by Alex Matrosov
+
+Links referenced in the post:
+• CVE-2026-97631: https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m
+• thousands of findings: https://red.anthropic.com/2026/cvd
+• Akrites: https://akrites.org/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-30-server-firmware-vulnerability/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>123</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-30-server-firmware-vulnerability.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-30-server-firmware-vulnerability.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: Migrating our Messages API to Rust</title>
       <itunes:title>Research: Migrating our Messages API to Rust</itunes:title>
