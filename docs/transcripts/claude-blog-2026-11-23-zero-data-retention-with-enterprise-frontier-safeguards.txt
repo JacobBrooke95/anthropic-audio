@@ -1,0 +1,11 @@
+Zero data retention with Enterprise Frontier Safeguards is now in beta.
+
+Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.
+
+From Claude Blog, published November 23, 2026.
+
+Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.
+
+Since we announced EFS in September, we've been developing it further with over 100 of our customers, including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility (like healthcare, financial services, and law). Leading enterprises like Bridgewater, Salesforce, and Stripe have been evaluating EFS in private beta.
+
+That was Zero data retention with Enterprise Frontier Safeguards is now in beta, from Claude Blog, published November 23, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

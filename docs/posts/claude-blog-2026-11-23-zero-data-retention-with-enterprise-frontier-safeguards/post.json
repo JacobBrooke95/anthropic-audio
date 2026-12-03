@@ -1,0 +1,31 @@
+{
+ "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards",
+ "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+ "subtitle": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
+ "date": "2026-11-23T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.",
+   "html": "Over the past few months, we&#x27;ve been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises&#x27; data."
+  },
+  {
+   "type": "paragraph",
+   "text": "Since we announced EFS in September , we've been developing it further with over 100 of our customers—including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility (like healthcare, financial services, and law). Leading enterprises like Bridgewater, Salesforce, and Stripe have been evaluating EFS in private beta.",
+   "html": "Since we <a href=\"https://www.anthropic.com/news/enterprise-frontier-safeguards\">announced EFS in September</a>, we&#x27;ve been developing it further with over 100 of our customers—including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility (like healthcare, financial services, and law). Leading enterprises like Bridgewater, Salesforce, and Stripe have been evaluating EFS in private beta."
+  }
+ ],
+ "links": [
+  {
+   "text": "announced EFS in September",
+   "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+  }
+ ],
+ "word_count": 95,
+ "fetched_at": "2026-12-03T00:52:10+00:00"
+}

@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.741
+This is Anthropic, Read Aloud. Today: Zero data retention with Enterprise Frontier Safeguards is now in beta.
+
+2
+00:00:11.041 --> 00:00:15.779
+Zero data retention with Enterprise Frontier Safeguards is now in beta.
+
+3
+00:00:16.229 --> 00:00:26.196
+Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.
+
+4
+00:00:26.646 --> 00:00:30.955
+From Claude Blog, published November 23, 2026.
+
+5
+00:00:31.955 --> 00:00:51.719
+Over the past few months, we've been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.
+
+6
+00:00:52.169 --> 00:01:15.037
+Since we announced EFS in September, we've been developing it further with over 100 of our customers, including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility (like healthcare, financial services, and law). Leading enterprises like Bridgewater, Salesforce, and Stripe have been evaluating EFS in private beta.
+
+7
+00:01:16.037 --> 00:01:35.150
+That was Zero data retention with Enterprise Frontier Safeguards is now in beta, from Claude Blog, published November 23, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

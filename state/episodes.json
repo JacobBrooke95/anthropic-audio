@@ -5603,6 +5603,14 @@
       "updated": "2026-12-02T23:03:05+00:00",
       "slug": "research-2026-11-30-server-firmware-vulnerability",
       "episode": 123
+    },
+    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards": {
+      "first_seen": "2026-12-03T00:55:39+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T00:55:39+00:00",
+      "slug": "claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards",
+      "episode": 124
     }
   },
   "episodes": [
@@ -12592,6 +12600,28 @@
       "hero": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "source": "claude-blog",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "subtitle": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
+      "date": "2026-11-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "announced EFS in September",
+          "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 95,
+      "duration": 99.134694,
+      "bytes": 1588971,
+      "episode": 124,
+      "created": "2026-12-03T00:55:39+00:00",
+      "hero": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-25-migrating-api-to-rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "source": "research",
@@ -12907,6 +12937,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 124,
+  "next_episode": 125,
   "baseline_date": "2026-08-14"
 }

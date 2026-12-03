@@ -10,7 +10,7 @@
     <webfeeds:icon>https://jacobbrooke95.github.io/anthropic-audio/icon.png</webfeeds:icon>
     <webfeeds:cover image="https://jacobbrooke95.github.io/anthropic-audio/cover.jpg"/>
     <webfeeds:accentColor>b5532e</webfeeds:accentColor>
-    <lastBuildDate>Wed, 02 Dec 2026 23:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:55:39 +0000</lastBuildDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <item>
       <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
@@ -419,6 +419,17 @@ rust:        190 bytes        ← fingerprint</code></pre>
 <p>None of this is a guarantee against AI-induced job loss, and it will not replace a strong policy response in the event of substantial technological disruption. But the wide variation in how employers are deploying the same technology suggests they have some say in how AI changes work.</p>
 <h2>Appendix and references</h2>
 <p>For technical details on the study, see the Appendix in our <strong><a href="https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf">report PDF</a>.</strong> The PDF also contains a full list of the sources used in this research.</p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Blog: Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
+      <link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Anthropic</dc:creator>
+      <category>Claude Blog</category>
+      <description>Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention. — Claude Blog. Audio edition: https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards.mp3</description>
+      <content:encoded><![CDATA[<p><em>Claude Blog · November 23, 2026</em><br/>Original: <a href="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards">https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards.mp3">Listen (1 min)</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards/">Episode page</a></p><p><strong>Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.</strong></p><p>Over the past few months, we&#x27;ve been developing Enterprise Frontier Safeguards (EFS) for our business customers. EFS provides state-of-the-art detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises&#x27; data.</p>
+<p>Since we <a href="https://www.anthropic.com/news/enterprise-frontier-safeguards">announced EFS in September</a>, we&#x27;ve been developing it further with over 100 of our customers—including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility (like healthcare, financial services, and law). Leading enterprises like Bridgewater, Salesforce, and Stripe have been evaluating EFS in private beta.</p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
     </item>
     <item>
       <title>News: Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
