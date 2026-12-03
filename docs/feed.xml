@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:34:15 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -895,6 +895,64 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>137</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-claude-meetings.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-claude-meetings.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Operate Claude Managed Agents inside your security perimeter</title>
+      <itunes:title>Claude Blog: Operate Claude Managed Agents inside your security perimeter</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-self-hosted-claude-managed-agents/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/self-hosted-claude-managed-agents</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.
+
+Source: https://claude.com/resources/articles/self-hosted-claude-managed-agents
+Published November 12, 2026 · Claude Blog
+
+Links referenced in the post:
+• Self-hosted Claude Managed Agents: https://platform.claude.com/docs/en/managed-agents/self-hosted
+• Managed Agents: https://claude.com/platform/claude-managed-agents
+• first launched Managed Agents: https://claude.com/resources/articles/claude-managed-agents
+• self-hosted sandboxes: https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes
+• zero data retention (ZDR): https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope
+• agent security starts with architecture: https://claude.com/resources/articles/zero-trust-for-ai-agents
+• Separating them: https://www.anthropic.com/engineering/managed-agents
+• a proxy outside the sandbox adds the credential to the request: https://platform.claude.com/docs/en/managed-agents/vaults
+• a list of allowed hosts: https://platform.claude.com/docs/en/managed-agents/secure-deployment
+• OpenTelemetry: https://platform.claude.com/docs/en/manage-claude/opentelemetry
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-self-hosted-claude-managed-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/self-hosted-claude-managed-agents">https://claude.com/resources/articles/self-hosted-claude-managed-agents</a><br/><strong>Published:</strong> November 12, 2026 · Claude Blog<br/><strong>Length:</strong> 651 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted">Self-hosted Claude Managed Agents</a></li><li><a href="https://claude.com/platform/claude-managed-agents">Managed Agents</a></li><li><a href="https://claude.com/resources/articles/claude-managed-agents">first launched Managed Agents</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes">self-hosted sandboxes</a></li><li><a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope">zero data retention (ZDR)</a></li><li><a href="https://claude.com/resources/articles/zero-trust-for-ai-agents">agent security starts with architecture</a></li><li><a href="https://www.anthropic.com/engineering/managed-agents">Separating them</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/vaults">a proxy outside the sandbox adds the credential to the request</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/secure-deployment">a list of allowed hosts</a></li><li><a href="https://platform.claude.com/docs/en/manage-claude/opentelemetry">OpenTelemetry</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-self-hosted-claude-managed-agents/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-12-self-hosted-claude-managed-agents.mp3" length="3281278" type="audio/mpeg"/>
+      <itunes:duration>310</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-12-self-hosted-claude-managed-agents.jpg?v=fc6f0e5e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-self-hosted-claude-managed-agents.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-12-self-hosted-claude-managed-agents.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.</itunes:subtitle>
+      <itunes:summary>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.
+
+Source: https://claude.com/resources/articles/self-hosted-claude-managed-agents
+Published November 12, 2026 · Claude Blog
+
+Links referenced in the post:
+• Self-hosted Claude Managed Agents: https://platform.claude.com/docs/en/managed-agents/self-hosted
+• Managed Agents: https://claude.com/platform/claude-managed-agents
+• first launched Managed Agents: https://claude.com/resources/articles/claude-managed-agents
+• self-hosted sandboxes: https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes
+• zero data retention (ZDR): https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope
+• agent security starts with architecture: https://claude.com/resources/articles/zero-trust-for-ai-agents
+• Separating them: https://www.anthropic.com/engineering/managed-agents
+• a proxy outside the sandbox adds the credential to the request: https://platform.claude.com/docs/en/managed-agents/vaults
+• a list of allowed hosts: https://platform.claude.com/docs/en/managed-agents/secure-deployment
+• OpenTelemetry: https://platform.claude.com/docs/en/manage-claude/opentelemetry
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-self-hosted-claude-managed-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>138</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-self-hosted-claude-managed-agents.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-self-hosted-claude-managed-agents.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic launches roadshow for proposed initial public offering</title>

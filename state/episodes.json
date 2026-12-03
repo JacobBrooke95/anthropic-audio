@@ -5715,6 +5715,14 @@
       "updated": "2026-12-03T03:30:30+00:00",
       "slug": "claude-blog-2026-11-12-claude-meetings",
       "episode": 137
+    },
+    "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
+      "first_seen": "2026-12-03T03:34:14+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:34:14+00:00",
+      "slug": "claude-blog-2026-11-12-self-hosted-claude-managed-agents",
+      "episode": 138
     }
   },
   "episodes": [
@@ -12918,6 +12926,64 @@
       "hero": "https://claude.com/resources/articles/claude-meetings/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-12-self-hosted-claude-managed-agents",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "source": "claude-blog",
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "subtitle": "Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.",
+      "date": "2026-11-12T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Self-hosted Claude Managed Agents",
+          "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+        },
+        {
+          "text": "Managed Agents",
+          "href": "https://claude.com/platform/claude-managed-agents"
+        },
+        {
+          "text": "first launched Managed Agents",
+          "href": "https://claude.com/resources/articles/claude-managed-agents"
+        },
+        {
+          "text": "self-hosted sandboxes",
+          "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes"
+        },
+        {
+          "text": "zero data retention (ZDR)",
+          "href": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope"
+        },
+        {
+          "text": "agent security starts with architecture",
+          "href": "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+        },
+        {
+          "text": "Separating them",
+          "href": "https://www.anthropic.com/engineering/managed-agents"
+        },
+        {
+          "text": "a proxy outside the sandbox adds the credential to the request",
+          "href": "https://platform.claude.com/docs/en/managed-agents/vaults"
+        },
+        {
+          "text": "a list of allowed hosts",
+          "href": "https://platform.claude.com/docs/en/managed-agents/secure-deployment"
+        },
+        {
+          "text": "OpenTelemetry",
+          "href": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
+        }
+      ],
+      "word_count": 651,
+      "duration": 310.334694,
+      "bytes": 3281278,
+      "episode": 138,
+      "created": "2026-12-03T03:34:14+00:00",
+      "hero": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-13-building-strong-safety-evaluations",
       "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "source": "research",
@@ -13683,6 +13749,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 138,
+  "next_episode": 139,
   "baseline_date": "2026-08-14"
 }

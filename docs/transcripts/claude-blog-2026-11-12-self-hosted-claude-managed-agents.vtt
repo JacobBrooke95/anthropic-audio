@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.615
+This is Anthropic, Read Aloud. Today: Operate Claude Managed Agents inside your security perimeter.
+
+2
+00:00:09.915 --> 00:00:13.658
+Operate Claude Managed Agents inside your security perimeter.
+
+3
+00:00:14.108 --> 00:00:24.384
+Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.
+
+4
+00:00:24.834 --> 00:00:28.945
+From Claude Blog, published November 12, 2026.
+
+5
+00:00:29.945 --> 00:00:43.168
+Self-hosted Claude Managed Agents is now available in private beta. Developers can build agents that work directly in their company's code and internal systems, and run those agents in their own environment.
+
+6
+00:00:43.618 --> 00:01:00.827
+Self-hosting is a new way to run Managed Agents, a suite of composable A P Is for building and deploying autonomous agents. Managed Agents provides the agent harness, sandboxes, credential handling, and session history to get long-running agents into production.
+
+7
+00:01:01.627 --> 00:01:04.742
+Run your agent control plane in your own environment.
+
+8
+00:01:05.192 --> 00:01:18.498
+We first launched Managed Agents as a hosted service on the Claude Platform, where Anthropic runs the infrastructure for you. For teams who needed their code to stay in their own environment, we added self-hosted sandboxes.
+
+9
+00:01:18.948 --> 00:01:41.220
+Since then, agents have become more capable and are taking on more critical work, like fixing broken builds, testing releases, triaging alerts, and working through your bug backlog. They run unattended on your code and need access to your internal systems. For agents with that level of access, some teams want the whole service in their own environment, not just the sandbox.
+
+10
+00:01:41.340 --> 00:01:44.257
+Until now, that meant building the platform themselves.
+
+11
+00:01:44.707 --> 00:02:02.286
+With self-hosted Managed Agents, every part of the service runs in your own cloud or on-premise, including the harness, sandboxes, credentials, and session history. You operate the Managed Agents server, its database, and the workers where agents run their shell and file tools.
+
+12
+00:02:02.406 --> 00:02:19.852
+Model requests go where you choose, whether that's Anthropic directly, your cloud provider (Amazon Bedrock, Google's Agent Platform, or Microsoft Foundry), or your own gateway. Your developers still build agents with the same core A P Is as the hosted Managed Agents service.
+
+13
+00:02:20.302 --> 00:02:34.611
+Session history is stored in your own database. If your organization has zero data retention (ZDR) in place with Anthropic, it applies to the requests sent to Claude in the same way as any other Messages A P I call.
+
+14
+00:02:35.061 --> 00:02:39.179
+Figure 1: Diagram 1: self-hosted Claude Managed Agents.
+
+15
+00:02:39.979 --> 00:02:41.773
+Designed for agent security.
+
+16
+00:02:42.223 --> 00:02:59.073
+When an agent runs unattended inside your code and systems, you can't rely on a person checking every step, so the limits have to be built into the system itself. That's why agent security starts with architecture, and why we designed Managed Agents around four principles.
+
+17
+00:02:59.193 --> 00:03:06.126
+These principles apply whether Anthropic hosts everything, you host just the sandbox, or you host the whole service.
+
+18
+00:03:06.576 --> 00:03:08.165
+The brain and the hands are split
+
+19
+00:03:08.615 --> 00:03:23.378
+The harness (the brain) calls Claude, and the sandbox (the hands) is where the agent's code runs. They are kept separate by design. The agent's code runs in the sandbox, while the agent loop, session history, and vault secrets stay outside it.
+
+20
+00:03:23.498 --> 00:03:36.259
+Separating them also means an agent doesn't depend on one sandbox surviving its whole run, sandboxes start only when a tool needs them, and session history lives outside the sandbox as an event log.
+
+21
+00:03:36.709 --> 00:03:38.543
+Credentials stay out of the sandbox
+
+22
+00:03:38.993 --> 00:03:56.044
+Vaults are designed to keep credentials out of the sandbox. For M C P tools and supported A P I calls, a proxy outside the sandbox adds the credential to the request. With self-hosted Managed Agents, you can also store credentials in your own secrets manager.
+
+23
+00:03:56.494 --> 00:03:58.257
+Network access can be limited
+
+24
+00:03:58.707 --> 00:04:15.757
+You can limit each environment to a list of allowed hosts, and requests to any other host are blocked. For an agent that fixes broken builds, that list might be just your git host and your package registry. When you host the sandbox yourself, you set the same limits in your own firewall.
+
+25
+00:04:16.207 --> 00:04:17.983
+Every session leaves a full record
+
+26
+00:04:18.433 --> 00:04:35.201
+Managed Agents keeps a record of every step an agent took, including the tool calls it made and what came back. The record exports over OpenTelemetry, so you can send it to the monitoring tools you already use and review agent activity alongside the rest of your systems.
+
+27
+00:04:36.001 --> 00:04:36.888
+Get started.
+
+28
+00:04:37.338 --> 00:04:47.648
+Self-hosted Claude Managed Agents is now available in private beta. Contact your Anthropic account team to request access, or read the docs to learn more.
+
+29
+00:04:48.648 --> 00:05:06.333
+That was Operate Claude Managed Agents inside your security perimeter, from Claude Blog, published November 12, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

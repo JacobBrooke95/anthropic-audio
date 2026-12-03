@@ -10,7 +10,7 @@
     <webfeeds:icon>https://jacobbrooke95.github.io/anthropic-audio/icon.png</webfeeds:icon>
     <webfeeds:cover image="https://jacobbrooke95.github.io/anthropic-audio/cover.jpg"/>
     <webfeeds:accentColor>b5532e</webfeeds:accentColor>
-    <lastBuildDate>Thu, 03 Dec 2026 03:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:34:15 +0000</lastBuildDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <item>
       <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
@@ -799,6 +799,35 @@ rust:        190 bytes        ← fingerprint</code></pre>
 <p>Claude joins when someone adds it or has auto-join on. Support is currently available for Google Meet, with other platforms coming soon. On Team plans, inviting Claude to your meetings is available by default, and an admin can turn it off. On Enterprise plans, an admin turns it on for all or part of the organization. While it’s in beta, it isn’t available to some organizations, including those with zero data retention (ZDR), HIPAA-ready configuration, or customer-managed encryption keys (CMEK).</p>
 <p>During the beta, Claude’s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan’s usage. The docs, <a href="https://claude.com/resources/articles/sheets-whiteboards-data">whiteboards, (opens in new tab)</a> and other artifacts Claude makes in a call are free through February 10, 2027.</p>
 <p>Setup steps are in the <a href="https://support.claude.com/en/articles/18325154">Help Center</a>.</p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Blog: Operate Claude Managed Agents inside your security perimeter</title>
+      <link>https://claude.com/resources/articles/self-hosted-claude-managed-agents</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/self-hosted-claude-managed-agents</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Anthropic</dc:creator>
+      <category>Claude Blog</category>
+      <description>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. — Claude Blog. Audio edition: https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-12-self-hosted-claude-managed-agents.mp3</description>
+      <content:encoded><![CDATA[<p><em>Claude Blog · November 12, 2026</em><br/>Original: <a href="https://claude.com/resources/articles/self-hosted-claude-managed-agents">https://claude.com/resources/articles/self-hosted-claude-managed-agents</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-12-self-hosted-claude-managed-agents.mp3">Listen (5 min)</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-self-hosted-claude-managed-agents/">Episode page</a></p><p><strong>Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.</strong></p><p><a href="https://platform.claude.com/docs/en/managed-agents/self-hosted">Self-hosted Claude Managed Agents</a> is now available in private beta. Developers can build agents that work directly in their company&#x27;s code and internal systems, and run those agents in their own environment.</p>
+<p>Self-hosting is a new way to run <a href="https://claude.com/platform/claude-managed-agents">Managed Agents</a>, a suite of composable APIs for building and deploying autonomous agents. Managed Agents provides the agent harness, sandboxes, credential handling, and session history to get long-running agents into production.</p>
+<h2>Run your agent control plane in your own environment</h2>
+<p>We <a href="https://claude.com/resources/articles/claude-managed-agents">first launched Managed Agents</a> as a hosted service on the Claude Platform, where Anthropic runs the infrastructure for you. For teams who needed their code to stay in their own environment, we added <a href="https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes">self-hosted sandboxes</a>.</p>
+<p>Since then, agents have become more capable and are taking on more critical work, like fixing broken builds, testing releases, triaging alerts, and working through your bug backlog. They run unattended on your code and need access to your internal systems. For agents with that level of access, some teams want the whole service in their own environment, not just the sandbox. Until now, that meant building the platform themselves.</p>
+<p>With self-hosted Managed Agents, every part of the service runs in your own cloud or on-premise, including the harness, sandboxes, credentials, and session history. You operate the Managed Agents server, its database, and the workers where agents run their shell and file tools. Model requests go where you choose, whether that&#x27;s Anthropic directly, your cloud provider (Amazon Bedrock, Google&#x27;s Agent Platform, or Microsoft Foundry), or your own gateway. Your developers still build agents with the same core APIs as the hosted Managed Agents service.</p>
+<p>Session history is stored in your own database. If your organization has <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#zero-data-retention-zdr-scope">zero data retention (ZDR)</a> in place with Anthropic, it applies to the requests sent to Claude in the same way as any other Messages API call.</p>
+<figure><img src="https://assets.claude.com/7607c90e3d3d6e3bf9f7d1af0d39afb006be1413.svg" alt="Diagram 1: self-hosted Claude Managed Agents" loading="lazy"></figure>
+<h2>Designed for agent security</h2>
+<p>When an agent runs unattended inside your code and systems, you can&#x27;t rely on a person checking every step, so the limits have to be built into the system itself. That&#x27;s why <a href="https://claude.com/resources/articles/zero-trust-for-ai-agents">agent security starts with architecture</a>, and why we designed Managed Agents around four principles. These principles apply whether Anthropic hosts everything, you host just the sandbox, or you host the whole service.</p>
+<p><strong>The brain and the hands are split</strong></p>
+<p>The harness (the brain) calls Claude, and the sandbox (the hands) is where the agent&#x27;s code runs. They are kept separate by design. The agent&#x27;s code runs in the sandbox, while the agent loop, session history, and vault secrets stay outside it. <a href="https://www.anthropic.com/engineering/managed-agents">Separating them</a> also means an agent doesn&#x27;t depend on one sandbox surviving its whole run, sandboxes start only when a tool needs them, and session history lives outside the sandbox as an event log.</p>
+<p><strong>Credentials stay out of the sandbox</strong></p>
+<p>Vaults are designed to keep credentials out of the sandbox. For MCP tools and supported API calls, <a href="https://platform.claude.com/docs/en/managed-agents/vaults">a proxy outside the sandbox adds the credential to the request</a>. With self-hosted Managed Agents, you can also store credentials in your own secrets manager.</p>
+<p><strong>Network access can be limited</strong></p>
+<p>You can limit each environment to <a href="https://platform.claude.com/docs/en/managed-agents/secure-deployment">a list of allowed hosts</a>, and requests to any other host are blocked. For an agent that fixes broken builds, that list might be just your git host and your package registry. When you host the sandbox yourself, you set the same limits in your own firewall.</p>
+<p><strong>Every session leaves a full record</strong></p>
+<p>Managed Agents keeps a record of every step an agent took, including the tool calls it made and what came back. The record exports over <a href="https://platform.claude.com/docs/en/manage-claude/opentelemetry">OpenTelemetry</a>, so you can send it to the monitoring tools you already use and review agent activity alongside the rest of your systems.</p>
+<h2>Get started</h2>
+<p>Self-hosted Claude Managed Agents is now available in private beta. Contact your Anthropic account team to request access, or read the <a href="https://platform.claude.com/docs/en/managed-agents/self-hosted">docs</a> to learn more.</p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
     </item>
     <item>
       <title>News: Anthropic launches roadshow for proposed initial public offering</title>
