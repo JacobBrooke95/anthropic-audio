@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:57:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:01:10 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -1241,6 +1241,58 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>129</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-claude-enterprise-security-updates.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-claude-enterprise-security-updates.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing Personal Finance in Claude</title>
+      <itunes:title>Claude Blog: Introducing Personal Finance in Claude</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-introducing-personal-finance-in-claude/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/introducing-personal-finance-in-claude</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Ask Claude about your money and get straight answers from the accounts you connect.
+
+Source: https://claude.com/resources/articles/introducing-personal-finance-in-claude
+Published November 5, 2026 · Claude Blog
+
+Links referenced in the post:
+• the rest of Claude: https://www.anthropic.com/news/claude-is-a-space-to-think
+• a dashboard of the numbers you choose: https://claude.com/resources/articles/dashboards-and-motion
+• Plaid: https://plaid.com/
+• privacy settings: https://claude.ai/settings/privacy
+• Privacy Center.: https://privacy.claude.com/en/collections/10663362-consumers
+• Help Center. (opens in new tab): https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude
+• wealth managers: https://claude.com/resources/articles/claude-for-financial-advisors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-introducing-personal-finance-in-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Ask Claude about your money and get straight answers from the accounts you connect.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude">https://claude.com/resources/articles/introducing-personal-finance-in-claude</a><br/><strong>Published:</strong> November 5, 2026 · Claude Blog<br/><strong>Length:</strong> 641 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/news/claude-is-a-space-to-think">the rest of Claude</a></li><li><a href="https://claude.com/resources/articles/dashboards-and-motion">a dashboard of the numbers you choose</a></li><li><a href="https://plaid.com/">Plaid</a></li><li><a href="https://claude.ai/settings/privacy">privacy settings</a></li><li><a href="https://privacy.claude.com/en/collections/10663362-consumers">Privacy Center.</a></li><li><a href="https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude">Help Center. (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-for-financial-advisors">wealth managers</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-introducing-personal-finance-in-claude/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-05-introducing-personal-finance-in-claude.mp3" length="2923464" type="audio/mpeg"/>
+      <itunes:duration>271</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-05-introducing-personal-finance-in-claude.jpg?v=d202774e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-introducing-personal-finance-in-claude.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-05-introducing-personal-finance-in-claude.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Ask Claude about your money and get straight answers from the accounts you connect.</itunes:subtitle>
+      <itunes:summary>Ask Claude about your money and get straight answers from the accounts you connect.
+
+Source: https://claude.com/resources/articles/introducing-personal-finance-in-claude
+Published November 5, 2026 · Claude Blog
+
+Links referenced in the post:
+• the rest of Claude: https://www.anthropic.com/news/claude-is-a-space-to-think
+• a dashboard of the numbers you choose: https://claude.com/resources/articles/dashboards-and-motion
+• Plaid: https://plaid.com/
+• privacy settings: https://claude.ai/settings/privacy
+• Privacy Center.: https://privacy.claude.com/en/collections/10663362-consumers
+• Help Center. (opens in new tab): https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude
+• wealth managers: https://claude.com/resources/articles/claude-for-financial-advisors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-introducing-personal-finance-in-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>130</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-introducing-personal-finance-in-claude.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-introducing-personal-finance-in-claude.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Investigating vault particles with Claude</title>

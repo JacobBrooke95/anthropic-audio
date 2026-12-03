@@ -5651,6 +5651,14 @@
       "updated": "2026-12-03T02:57:31+00:00",
       "slug": "claude-blog-2026-11-05-claude-enterprise-security-updates",
       "episode": 129
+    },
+    "https://claude.com/resources/articles/introducing-personal-finance-in-claude": {
+      "first_seen": "2026-12-03T03:01:09+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:01:09+00:00",
+      "slug": "claude-blog-2026-11-05-introducing-personal-finance-in-claude",
+      "episode": 130
     }
   },
   "episodes": [
@@ -12151,6 +12159,52 @@
       "hero": "https://claude.com/resources/articles/claude-enterprise-security-updates/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-05-introducing-personal-finance-in-claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "claude-blog",
+      "title": "Introducing Personal Finance in Claude",
+      "subtitle": "Ask Claude about your money and get straight answers from the accounts you connect.",
+      "date": "2026-11-05T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "the rest of Claude",
+          "href": "https://www.anthropic.com/news/claude-is-a-space-to-think"
+        },
+        {
+          "text": "a dashboard of the numbers you choose",
+          "href": "https://claude.com/resources/articles/dashboards-and-motion"
+        },
+        {
+          "text": "Plaid",
+          "href": "https://plaid.com/"
+        },
+        {
+          "text": "privacy settings",
+          "href": "https://claude.ai/settings/privacy"
+        },
+        {
+          "text": "Privacy Center.",
+          "href": "https://privacy.claude.com/en/collections/10663362-consumers"
+        },
+        {
+          "text": "Help Center. (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude"
+        },
+        {
+          "text": "wealth managers",
+          "href": "https://claude.com/resources/articles/claude-for-financial-advisors"
+        }
+      ],
+      "word_count": 641,
+      "duration": 270.785306,
+      "bytes": 2923464,
+      "episode": 130,
+      "created": "2026-12-03T03:01:09+00:00",
+      "hero": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-06-project-eve-claude-plays-mmorpgs",
       "url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
       "source": "research",
@@ -13299,6 +13353,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 130,
+  "next_episode": 131,
   "baseline_date": "2026-08-14"
 }
