@@ -5683,6 +5683,14 @@
       "updated": "2026-12-03T03:15:34+00:00",
       "slug": "claude-blog-2026-11-10-interactive-connectors-full-tool",
       "episode": 133
+    },
+    "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors": {
+      "first_seen": "2026-12-03T03:18:41+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:18:41+00:00",
+      "slug": "claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac",
+      "episode": 134
     }
   },
   "episodes": [
@@ -12676,6 +12684,56 @@
       "hero": "https://claude.com/resources/articles/interactive-connectors-full-tool/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac",
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "source": "claude-blog",
+      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+      "subtitle": "Anthropic introduces Claude Sheets and Claude Whiteboards, and an upgrade to interactive connectors.",
+      "date": "2026-11-10T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Model Context Protocol (opens in new tab)",
+          "href": "https://www.anthropic.com/news/model-context-protocol"
+        },
+        {
+          "text": "Claude Marketplace",
+          "href": "https://claude.com/resources/articles/claude-marketplace"
+        },
+        {
+          "text": "Interactive connectors (opens in new tab)",
+          "href": "https://claude.com/resources/articles/interactive-connectors-full-tool"
+        },
+        {
+          "text": "Salesforce",
+          "href": "https://claude.com/resources/articles/salesforce-in-claude"
+        },
+        {
+          "text": "documents, slide decks, and designs (opens in new tab)",
+          "href": "https://www.youtube.com/watch?v=To5nrYqvR44"
+        },
+        {
+          "text": "Claude Motion (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion"
+        },
+        {
+          "text": "New artifact types (opens in new tab)",
+          "href": "https://claude.com/resources/articles/sheets-whiteboards-data"
+        },
+        {
+          "text": "in a meeting",
+          "href": "https://claude.com/resources/articles/claude-meetings"
+        }
+      ],
+      "word_count": 592,
+      "duration": 277.942857,
+      "bytes": 3018426,
+      "episode": 134,
+      "created": "2026-12-03T03:18:41+00:00",
+      "hero": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors/opengraph-image/og"
+    },
+    {
       "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
       "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
       "source": "claude-blog",
@@ -13483,6 +13541,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 134,
+  "next_episode": 135,
   "baseline_date": "2026-08-14"
 }
