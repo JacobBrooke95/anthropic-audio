@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:39:34 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -413,6 +413,108 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>124</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: The enterprise guide to securing coding agents</title>
+      <itunes:title>Claude Blog: The enterprise guide to securing coding agents</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.
+
+Source: https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Salesforce: https://www.salesforce.com/news/stories/how-engineering-became-agentic/
+• AI-Native SDLC Playbook: https://claude.com/resources/articles/the-ai-native-sdlc-playbook
+• Jason Clinton: https://claude.com/resources/articles/ciso-guide-to-agentic-ai
+• Learn more: https://www.anthropic.com/news/enterprise-frontier-safeguards
+• Anthropic Trust Center: https://trust.anthropic.com
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• least privilege: https://csrc.nist.gov/glossary/term/least_privilege
+• Check tool calls against policy outside the model: https://code.claude.com/docs/en/permissions
+• export OpenTelemetry data: https://code.claude.com/docs/en/monitoring-usage
+• You can do this with Claude Code’s GitHub Action, which runs as its own GitHub App.: https://code.claude.com/docs/en/github-actions
+• skill and plugin scanning: https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning
+• self-hosted environments: https://code.claude.com/docs/en/self-hosted-environments
+• Top 10 for LLM Applications: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+• good judgment backed by a list of firm rules: https://www.anthropic.com/constitution
+• In Claude Code testing: https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card
+• Gray Swan’s Shade: https://www.grayswan.ai/solutions/platform/shade
+• auto mode classifier: https://code.claude.com/docs/en/auto-mode-config
+• 72 indirect prompt injection scenarios ten times each against the versions of each agent publicly available as of July 17, 2026: https://claude.com/resources/articles/auto-mode-default-in-claude-code
+• default starting mode: https://code.claude.com/docs/en/permission-modes#which-mode-a-session-starts-in
+• Subagents: https://code.claude.com/docs/en/sub-agents#permission-modes
+• hook: https://code.claude.com/docs/en/hooks
+• managed settings: https://code.claude.com/docs/en/managed-settings
+• only visit centrally approved sites: https://code.claude.com/docs/en/sandboxing#network-isolation
+• credential masking: https://code.claude.com/docs/en/sandboxing#mask-credentials
+• strict sandbox mode: https://code.claude.com/docs/en/sandboxing#the-unsandboxed-retry-escape-hatch
+• alpha Windows support: https://github.com/anthropics/sandbox-runtime
+• Claude Code cloud sessions: https://claude.dev/blog/claude-code-in-the-cloud/
+• pre-installed tools and allowed domains: https://code.claude.com/docs/en/cloud-environments#default-allowed-domains
+• Watch: Patrick Collison on Claude Code at Stripe: https://www.youtube.com/watch?v=S_lzYIvtEaQ
+• network secrets: https://code.claude.com/docs/en/cloud-environments#add-network-secrets
+• Claude Code applies only the highest-ranked source and ignores the others: https://code.claude.com/docs/en/managed-settings#how-claude-code-combines-managed-sources
+• managedSourcesBehavior: https://code.claude.com/docs/en/settings-reference#managedsourcesbehavior
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents">https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</a><br/><strong>Published:</strong> November 23, 2026 · Claude Blog<br/><strong>Length:</strong> 4,296 words · 42 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.salesforce.com/news/stories/how-engineering-became-agentic/">Salesforce</a></li><li><a href="https://claude.com/resources/articles/the-ai-native-sdlc-playbook">AI-Native SDLC Playbook</a></li><li><a href="https://claude.com/resources/articles/ciso-guide-to-agentic-ai">Jason Clinton</a></li><li><a href="https://www.anthropic.com/news/enterprise-frontier-safeguards">Learn more</a></li><li><a href="https://trust.anthropic.com">Anthropic Trust Center</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program</a></li><li><a href="https://csrc.nist.gov/glossary/term/least_privilege">least privilege</a></li><li><a href="https://code.claude.com/docs/en/permissions">Check tool calls against policy outside the model</a></li><li><a href="https://code.claude.com/docs/en/monitoring-usage">export OpenTelemetry data</a></li><li><a href="https://code.claude.com/docs/en/github-actions">You can do this with Claude Code’s GitHub Action, which runs as its own GitHub App.</a></li><li><a href="https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning">skill and plugin scanning</a></li><li><a href="https://code.claude.com/docs/en/self-hosted-environments">self-hosted environments</a></li><li><a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/">Top 10 for LLM Applications</a></li><li><a href="https://www.anthropic.com/constitution">good judgment backed by a list of firm rules</a></li><li><a href="https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card">In Claude Code testing</a></li><li><a href="https://www.grayswan.ai/solutions/platform/shade">Gray Swan’s Shade</a></li><li><a href="https://code.claude.com/docs/en/auto-mode-config">auto mode classifier</a></li><li><a href="https://claude.com/resources/articles/auto-mode-default-in-claude-code">72 indirect prompt injection scenarios ten times each against the versions of each agent publicly available as of July 17, 2026</a></li><li><a href="https://code.claude.com/docs/en/permission-modes#which-mode-a-session-starts-in">default starting mode</a></li><li><a href="https://code.claude.com/docs/en/sub-agents#permission-modes">Subagents</a></li><li><a href="https://code.claude.com/docs/en/hooks">hook</a></li><li><a href="https://code.claude.com/docs/en/managed-settings">managed settings</a></li><li><a href="https://code.claude.com/docs/en/sandboxing#network-isolation">only visit centrally approved sites</a></li><li><a href="https://code.claude.com/docs/en/sandboxing#mask-credentials">credential masking</a></li><li><a href="https://code.claude.com/docs/en/sandboxing#the-unsandboxed-retry-escape-hatch">strict sandbox mode</a></li><li><a href="https://github.com/anthropics/sandbox-runtime">alpha Windows support</a></li><li><a href="https://claude.dev/blog/claude-code-in-the-cloud/">Claude Code cloud sessions</a></li><li><a href="https://code.claude.com/docs/en/cloud-environments#default-allowed-domains">pre-installed tools and allowed domains</a></li><li><a href="https://www.youtube.com/watch?v=S_lzYIvtEaQ">Watch: Patrick Collison on Claude Code at Stripe</a></li><li><a href="https://code.claude.com/docs/en/cloud-environments#add-network-secrets">network secrets</a></li><li><a href="https://code.claude.com/docs/en/managed-settings#how-claude-code-combines-managed-sources">Claude Code applies only the highest-ranked source and ignores the others</a></li><li><a href="https://code.claude.com/docs/en/settings-reference#managedsourcesbehavior">managedSourcesBehavior</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.mp3" length="20991084" type="audio/mpeg"/>
+      <itunes:duration>2525</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.jpg?v=3b2784b6"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.</itunes:subtitle>
+      <itunes:summary>How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.
+
+Source: https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Salesforce: https://www.salesforce.com/news/stories/how-engineering-became-agentic/
+• AI-Native SDLC Playbook: https://claude.com/resources/articles/the-ai-native-sdlc-playbook
+• Jason Clinton: https://claude.com/resources/articles/ciso-guide-to-agentic-ai
+• Learn more: https://www.anthropic.com/news/enterprise-frontier-safeguards
+• Anthropic Trust Center: https://trust.anthropic.com
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• least privilege: https://csrc.nist.gov/glossary/term/least_privilege
+• Check tool calls against policy outside the model: https://code.claude.com/docs/en/permissions
+• export OpenTelemetry data: https://code.claude.com/docs/en/monitoring-usage
+• You can do this with Claude Code’s GitHub Action, which runs as its own GitHub App.: https://code.claude.com/docs/en/github-actions
+• skill and plugin scanning: https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning
+• self-hosted environments: https://code.claude.com/docs/en/self-hosted-environments
+• Top 10 for LLM Applications: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+• good judgment backed by a list of firm rules: https://www.anthropic.com/constitution
+• In Claude Code testing: https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card
+• Gray Swan’s Shade: https://www.grayswan.ai/solutions/platform/shade
+• auto mode classifier: https://code.claude.com/docs/en/auto-mode-config
+• 72 indirect prompt injection scenarios ten times each against the versions of each agent publicly available as of July 17, 2026: https://claude.com/resources/articles/auto-mode-default-in-claude-code
+• default starting mode: https://code.claude.com/docs/en/permission-modes#which-mode-a-session-starts-in
+• Subagents: https://code.claude.com/docs/en/sub-agents#permission-modes
+• hook: https://code.claude.com/docs/en/hooks
+• managed settings: https://code.claude.com/docs/en/managed-settings
+• only visit centrally approved sites: https://code.claude.com/docs/en/sandboxing#network-isolation
+• credential masking: https://code.claude.com/docs/en/sandboxing#mask-credentials
+• strict sandbox mode: https://code.claude.com/docs/en/sandboxing#the-unsandboxed-retry-escape-hatch
+• alpha Windows support: https://github.com/anthropics/sandbox-runtime
+• Claude Code cloud sessions: https://claude.dev/blog/claude-code-in-the-cloud/
+• pre-installed tools and allowed domains: https://code.claude.com/docs/en/cloud-environments#default-allowed-domains
+• Watch: Patrick Collison on Claude Code at Stripe: https://www.youtube.com/watch?v=S_lzYIvtEaQ
+• network secrets: https://code.claude.com/docs/en/cloud-environments#add-network-secrets
+• Claude Code applies only the highest-ranked source and ignores the others: https://code.claude.com/docs/en/managed-settings#how-claude-code-combines-managed-sources
+• managedSourcesBehavior: https://code.claude.com/docs/en/settings-reference#managedsourcesbehavior
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>142</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>

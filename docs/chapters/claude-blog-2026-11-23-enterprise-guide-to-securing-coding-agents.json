@@ -1,0 +1,145 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 28.48,
+   "title": "Shipping fast and secure"
+  },
+  {
+   "startTime": 124.73,
+   "title": "How this guide fits with the A I-Native SDLC Playbook"
+  },
+  {
+   "startTime": 168.85,
+   "title": "01 Setting the bar for agent security"
+  },
+  {
+   "startTime": 182.83,
+   "title": "Six questions for every coding agent"
+  },
+  {
+   "startTime": 317.07,
+   "title": "Applying sass requirements to your A I provider"
+  },
+  {
+   "startTime": 403.66,
+   "title": "Getting cleared for security work"
+  },
+  {
+   "startTime": 425.19,
+   "title": "02 Identifying A I-specific risks"
+  },
+  {
+   "startTime": 547.74,
+   "title": "Risk 1: Leaked credentials and privilege abuse"
+  },
+  {
+   "startTime": 681.42,
+   "title": "Risk 2: Unvetted dependencies and extensions"
+  },
+  {
+   "startTime": 796.5,
+   "title": "Risk 3: Data exfiltration"
+  },
+  {
+   "startTime": 871.98,
+   "title": "Risk 4: Prompt injection"
+  },
+  {
+   "startTime": 962.86,
+   "title": "03 The judgment layer"
+  },
+  {
+   "startTime": 972.41,
+   "title": "Defending in layers"
+  },
+  {
+   "startTime": 1036.4,
+   "title": "Understanding alignment training"
+  },
+  {
+   "startTime": 1091.28,
+   "title": "How Claude holds up under indirect prompt injection"
+  },
+  {
+   "startTime": 1135.94,
+   "title": "Prompt injection probes"
+  },
+  {
+   "startTime": 1163.26,
+   "title": "What the probes catch"
+  },
+  {
+   "startTime": 1196.46,
+   "title": "The auto mode classifier"
+  },
+  {
+   "startTime": 1275.98,
+   "title": "Auto mode under attack"
+  },
+  {
+   "startTime": 1388.56,
+   "title": "Approving high-stakes actions"
+  },
+  {
+   "startTime": 1422.31,
+   "title": "04 Enforcing fixed boundaries"
+  },
+  {
+   "startTime": 1464.65,
+   "title": "Setting permission rules"
+  },
+  {
+   "startTime": 1543.31,
+   "title": "Bash command analysis"
+  },
+  {
+   "startTime": 1605.53,
+   "title": "Gating actions with hooks"
+  },
+  {
+   "startTime": 1695.44,
+   "title": "Containing agent actions with sandboxing"
+  },
+  {
+   "startTime": 1731.37,
+   "title": "Local"
+  },
+  {
+   "startTime": 1761.58,
+   "title": "Local sandbox"
+  },
+  {
+   "startTime": 1875.64,
+   "title": "Cloud sessions"
+  },
+  {
+   "startTime": 1983.59,
+   "title": "How Stripe contains its coding agents"
+  },
+  {
+   "startTime": 2035.46,
+   "title": "05 Enforcing policy"
+  },
+  {
+   "startTime": 2078.14,
+   "title": "Central settings at a glance"
+  },
+  {
+   "startTime": 2294.15,
+   "title": "Which settings apply"
+  },
+  {
+   "startTime": 2365.9,
+   "title": "06 Getting started"
+  },
+  {
+   "startTime": 2504.27,
+   "title": "Outro"
+  }
+ ]
+}
