@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 01:26:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:04:12 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -665,6 +665,86 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>114</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-13-building-strong-safety-evaluations.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-13-building-strong-safety-evaluations.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Building always-on agents</title>
+      <itunes:title>Claude Blog: Building always-on agents</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-building-always-on-agents/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/building-always-on-agents</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
+
+Source: https://claude.com/resources/articles/building-always-on-agents
+Published November 13, 2026 · Claude Blog
+
+Links referenced in the post:
+• core loop: https://www.anthropic.com/research/building-effective-agents
+• one long-horizon coding benchmark: https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence
+• build them from the ground up: https://claude.dev/blog/building-effective-agent-automations/
+• auto memory: https://code.claude.com/docs/en/memory
+• memory tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool
+• post on agent memory: https://www.anthropic.com/research/components-of-agent-memory
+• prompt caching: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+• compact the older messages: https://platform.claude.com/docs/en/build-with-claude/compaction
+• holds the user’s access: https://claude.com/resources/articles/agent-identity-access-model
+• recommended pattern: https://code.claude.com/docs/en/agent-sdk/secure-deployment#credential-management
+• auto mode: https://www.anthropic.com/research/claude-code-auto-mode
+• classifiers to review higher-risk actions: https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-3
+• a hook can defer a tool call: https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later
+• MCP Apps: https://modelcontextprotocol.io/extensions/apps/overview
+• building evals: https://claude.dev/blog/automating-eval-design-and-hillclimbing/
+• whether a store is read-only: https://platform.claude.com/docs/en/managed-agents/memory#attach-a-memory-store-to-a-session
+• Dreaming: https://platform.claude.com/docs/en/managed-agents/dreams
+• decouples the brain from the hands: https://www.anthropic.com/research/managed-agents
+• vault: https://platform.claude.com/docs/en/managed-agents/vaults
+• permission policies: https://platform.claude.com/docs/en/managed-agents/permission-policies
+• scheduled deployments: https://platform.claude.com/docs/en/managed-agents/scheduled-deployments
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-building-always-on-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/building-always-on-agents">https://claude.com/resources/articles/building-always-on-agents</a><br/><strong>Published:</strong> November 13, 2026 · Claude Blog<br/><strong>Length:</strong> 2,570 words · 19 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/building-effective-agents">core loop</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence">one long-horizon coding benchmark</a></li><li><a href="https://claude.dev/blog/building-effective-agent-automations/">build them from the ground up</a></li><li><a href="https://code.claude.com/docs/en/memory">auto memory</a></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool">memory tool</a></li><li><a href="https://www.anthropic.com/research/components-of-agent-memory">post on agent memory</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching">prompt caching</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/compaction">compact the older messages</a></li><li><a href="https://claude.com/resources/articles/agent-identity-access-model">holds the user’s access</a></li><li><a href="https://code.claude.com/docs/en/agent-sdk/secure-deployment#credential-management">recommended pattern</a></li><li><a href="https://www.anthropic.com/research/claude-code-auto-mode">auto mode</a></li><li><a href="https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-3">classifiers to review higher-risk actions</a></li><li><a href="https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later">a hook can defer a tool call</a></li><li><a href="https://modelcontextprotocol.io/extensions/apps/overview">MCP Apps</a></li><li><a href="https://claude.dev/blog/automating-eval-design-and-hillclimbing/">building evals</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/memory#attach-a-memory-store-to-a-session">whether a store is read-only</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/dreams">Dreaming</a></li><li><a href="https://www.anthropic.com/research/managed-agents">decouples the brain from the hands</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/vaults">vault</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/permission-policies">permission policies</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/scheduled-deployments">scheduled deployments</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-building-always-on-agents/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-13-building-always-on-agents.mp3" length="9857277" type="audio/mpeg"/>
+      <itunes:duration>1140</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-13-building-always-on-agents.jpg?v=5b4f1a3e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-building-always-on-agents.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-13-building-always-on-agents.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.</itunes:subtitle>
+      <itunes:summary>Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
+
+Source: https://claude.com/resources/articles/building-always-on-agents
+Published November 13, 2026 · Claude Blog
+
+Links referenced in the post:
+• core loop: https://www.anthropic.com/research/building-effective-agents
+• one long-horizon coding benchmark: https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence
+• build them from the ground up: https://claude.dev/blog/building-effective-agent-automations/
+• auto memory: https://code.claude.com/docs/en/memory
+• memory tool: https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool
+• post on agent memory: https://www.anthropic.com/research/components-of-agent-memory
+• prompt caching: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+• compact the older messages: https://platform.claude.com/docs/en/build-with-claude/compaction
+• holds the user’s access: https://claude.com/resources/articles/agent-identity-access-model
+• recommended pattern: https://code.claude.com/docs/en/agent-sdk/secure-deployment#credential-management
+• auto mode: https://www.anthropic.com/research/claude-code-auto-mode
+• classifiers to review higher-risk actions: https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-3
+• a hook can defer a tool call: https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later
+• MCP Apps: https://modelcontextprotocol.io/extensions/apps/overview
+• building evals: https://claude.dev/blog/automating-eval-design-and-hillclimbing/
+• whether a store is read-only: https://platform.claude.com/docs/en/managed-agents/memory#attach-a-memory-store-to-a-session
+• Dreaming: https://platform.claude.com/docs/en/managed-agents/dreams
+• decouples the brain from the hands: https://www.anthropic.com/research/managed-agents
+• vault: https://platform.claude.com/docs/en/managed-agents/vaults
+• permission policies: https://platform.claude.com/docs/en/managed-agents/permission-policies
+• scheduled deployments: https://platform.claude.com/docs/en/managed-agents/scheduled-deployments
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-building-always-on-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>126</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-building-always-on-agents.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-building-always-on-agents.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: J. Crew brings its signature approach to styling to life with Claude</title>

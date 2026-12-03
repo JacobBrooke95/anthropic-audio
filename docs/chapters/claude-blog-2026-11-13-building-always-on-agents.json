@@ -1,0 +1,57 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 104.88,
+   "title": "The cycle behind the always-on agent"
+  },
+  {
+   "startTime": 159.27,
+   "title": "The core primitives"
+  },
+  {
+   "startTime": 206.4,
+   "title": "Event inbox"
+  },
+  {
+   "startTime": 384.51,
+   "title": "Timers"
+  },
+  {
+   "startTime": 475.01,
+   "title": "Memory"
+  },
+  {
+   "startTime": 637.59,
+   "title": "Inside the context window"
+  },
+  {
+   "startTime": 697.26,
+   "title": "Permissions"
+  },
+  {
+   "startTime": 804.11,
+   "title": "Outbox"
+  },
+  {
+   "startTime": 920.59,
+   "title": "How everything fits together"
+  },
+  {
+   "startTime": 991.32,
+   "title": "Always-on agents with Claude Managed Agents"
+  },
+  {
+   "startTime": 1111.89,
+   "title": "Acknowledgements"
+  },
+  {
+   "startTime": 1120.81,
+   "title": "Outro"
+  }
+ ]
+}

@@ -5619,6 +5619,14 @@
       "updated": "2026-12-03T01:26:54+00:00",
       "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
       "episode": 125
+    },
+    "https://claude.com/resources/articles/building-always-on-agents": {
+      "first_seen": "2026-12-03T02:04:12+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T02:04:12+00:00",
+      "slug": "claude-blog-2026-11-13-building-always-on-agents",
+      "episode": 126
     }
   },
   "episodes": [
@@ -12426,6 +12434,108 @@
       "hero": "https://assets.claude.com/04a298be2efa241bd5a4a810b97c62bb8ef257dc.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-13-building-always-on-agents",
+      "url": "https://claude.com/resources/articles/building-always-on-agents",
+      "source": "claude-blog",
+      "title": "Building always-on agents",
+      "subtitle": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
+      "date": "2026-11-13T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "core loop",
+          "href": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "text": "one long-horizon coding benchmark",
+          "href": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence"
+        },
+        {
+          "text": "build them from the ground up",
+          "href": "https://claude.dev/blog/building-effective-agent-automations/"
+        },
+        {
+          "text": "auto memory",
+          "href": "https://code.claude.com/docs/en/memory"
+        },
+        {
+          "text": "memory tool",
+          "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool"
+        },
+        {
+          "text": "post on agent memory",
+          "href": "https://www.anthropic.com/research/components-of-agent-memory"
+        },
+        {
+          "text": "prompt caching",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+        },
+        {
+          "text": "compact the older messages",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/compaction"
+        },
+        {
+          "text": "holds the user’s access",
+          "href": "https://claude.com/resources/articles/agent-identity-access-model"
+        },
+        {
+          "text": "recommended pattern",
+          "href": "https://code.claude.com/docs/en/agent-sdk/secure-deployment#credential-management"
+        },
+        {
+          "text": "auto mode",
+          "href": "https://www.anthropic.com/research/claude-code-auto-mode"
+        },
+        {
+          "text": "classifiers to review higher-risk actions",
+          "href": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents#chapter-3"
+        },
+        {
+          "text": "a hook can defer a tool call",
+          "href": "https://code.claude.com/docs/en/hooks#defer-a-tool-call-for-later"
+        },
+        {
+          "text": "MCP Apps",
+          "href": "https://modelcontextprotocol.io/extensions/apps/overview"
+        },
+        {
+          "text": "building evals",
+          "href": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+        },
+        {
+          "text": "whether a store is read-only",
+          "href": "https://platform.claude.com/docs/en/managed-agents/memory#attach-a-memory-store-to-a-session"
+        },
+        {
+          "text": "Dreaming",
+          "href": "https://platform.claude.com/docs/en/managed-agents/dreams"
+        },
+        {
+          "text": "decouples the brain from the hands",
+          "href": "https://www.anthropic.com/research/managed-agents"
+        },
+        {
+          "text": "vault",
+          "href": "https://platform.claude.com/docs/en/managed-agents/vaults"
+        },
+        {
+          "text": "permission policies",
+          "href": "https://platform.claude.com/docs/en/managed-agents/permission-policies"
+        },
+        {
+          "text": "scheduled deployments",
+          "href": "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments"
+        }
+      ],
+      "word_count": 2570,
+      "duration": 1140.427755,
+      "bytes": 9857277,
+      "episode": 126,
+      "created": "2026-12-03T02:04:12+00:00",
+      "hero": "https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-16-coordinated-vulnerability-disclosure-timelines",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
       "source": "research",
@@ -12987,6 +13097,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 126,
+  "next_episode": 127,
   "baseline_date": "2026-08-14"
 }

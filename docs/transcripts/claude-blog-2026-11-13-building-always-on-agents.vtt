@@ -1,0 +1,413 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.020
+This is Anthropic, Read Aloud. Today: Building always-on agents.
+
+2
+00:00:07.320 --> 00:00:08.970
+Building always-on agents.
+
+3
+00:00:09.420 --> 00:00:19.191
+Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
+
+4
+00:00:19.641 --> 00:00:23.844
+From Claude Blog, published November 13, 2026.
+
+5
+00:00:24.844 --> 00:00:28.918
+Over the past few months, we’ve seen a resurgence of always-on agents.
+
+6
+00:00:29.368 --> 00:00:51.653
+Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision. Underneath, they run on the same core loop as other agents. The difference is the surrounding architecture, which is built from primitives that control when the agents wake up, what carries over between runs, and how their work reaches the user.
+
+7
+00:00:52.103 --> 00:01:12.668
+The resurgence is largely due to recent model advancements, which have made always-on agents more practical to run. First, the latest models have better judgment: they’re more reliable at understanding user intent and knowing when to check in. Second, intelligence is becoming cheaper, with long-horizon tasks benefiting the most.
+
+8
+00:01:12.788 --> 00:01:25.311
+For example, on one long-horizon coding benchmark, Opus 5.5 cost 78 percent less per solved task than Opus 5, compared with 40 percent less on typical workloads.
+
+9
+00:01:25.761 --> 00:01:38.146
+Customers have started to ask us how to integrate this type of experience into their own products. Some companies want to make their existing agents more proactive, while others are looking to build them from the ground up.
+
+10
+00:01:38.596 --> 00:01:44.077
+This post breaks down the primitives behind always-on agents and walks through how they fit together.
+
+11
+00:01:44.877 --> 00:01:47.261
+The cycle behind the always-on agent.
+
+12
+00:01:47.711 --> 00:01:54.465
+An always-on agent is not actually “always on.” This is just a description of the user experience.
+
+13
+00:01:54.915 --> 00:02:13.646
+In reality, the agent spends most of its time asleep, waking up periodically to do work. Each stretch of work is called a run: the agent receives an event, completes its task, and then saves information about what happened. A run works inside a session, which is the transcript of messages and tool calls.
+
+14
+00:02:13.766 --> 00:02:19.124
+Once the run is finished, the agent goes back to sleep, and the cycle repeats indefinitely.
+
+15
+00:02:19.574 --> 00:02:38.472
+Figure 1: Animated diagram of an always-on agent’s timeline: long stretches asleep with no tokens spent, broken by brief runs. Each run has four steps: an event arrives, a session starts, the agent loop runs, and the run writes back to stored state that carries over between runs.
+
+16
+00:02:39.272 --> 00:02:40.431
+The core primitives.
+
+17
+00:02:40.881 --> 00:02:49.838
+The surrounding architecture of an always-on agent has five core primitives: an event inbox, timers, memory, permissions, and an outbox.
+
+18
+00:02:50.288 --> 00:02:51.224
+Ways to build
+
+19
+00:02:51.674 --> 00:03:04.368
+You can custom build these using the Messages A P I or Agent S D K, or use Claude Managed Agents (beta) to run the loop and access hosted components for scheduling, memory, and permissions.
+
+20
+00:03:04.818 --> 00:03:23.283
+The first option provides you the most flexibility, but also the most ownership, over the agent infrastructure. The second option can accelerate your build, but you may still need to build some pieces yourself. The article below assumes a custom build. We walk through the Claude Managed Agents approach at the end.
+
+21
+00:03:23.733 --> 00:03:25.599
+Let’s take a look at each component.
+
+22
+00:03:26.399 --> 00:03:27.424
+Event inbox.
+
+23
+00:03:27.874 --> 00:03:39.881
+Most A I agents only run when the user sends a message. In contrast, always-on agents can be triggered by many types of events, including webhooks, scheduled tasks, and background jobs.
+
+24
+00:03:40.331 --> 00:03:54.432
+One tempting approach is to have each event source call the agent directly, but that has a few failure modes. For example, two events arriving at the same time can start competing runs, and a crash can lose an event entirely.
+
+25
+00:03:54.882 --> 00:04:02.854
+This is where the event inbox comes in. Instead of calling the agent, every source sends an event to an inbox, where a worker picks it up.
+
+26
+00:04:03.304 --> 00:04:05.586
+The simplest version has three components:
+
+27
+00:04:06.036 --> 00:04:09.263
+A durable list of events, usually a database table.
+
+28
+00:04:09.503 --> 00:04:14.568
+A handler, usually an H T T P endpoint, that writes events to the list; and.
+
+29
+00:04:14.808 --> 00:04:18.371
+A worker, usually a background service, that reads from the list.
+
+30
+00:04:18.821 --> 00:04:38.351
+The inbox should track the status of each event, and events can be deduplicated based on unique identifiers from the source. A relational database works well for the inbox, with every event appended as a new row. We recommend starting with one inbox per user, but you can split this further if you need more parallelism.
+
+31
+00:04:38.801 --> 00:04:57.042
+Figure 2: Diagram of the event inbox. A handler (an H T T P endpoint) writes each event to the inbox, a database table that tracks status and drops duplicates, and wakes the worker. The worker reads what’s pending, starts the run, waits for it to finish, and marks the events done.
+
+32
+00:04:57.492 --> 00:05:14.056
+When a new event comes in, the handler writes the event to the inbox and wakes the worker. The worker reads whatever is pending and starts a run. Events that continue earlier work, such as a reply from the user, resume an existing session, while everything else starts a new session.
+
+33
+00:05:14.506 --> 00:05:27.258
+From there, the worker passes the events to the agent loop, waits for the run to finish, and marks the corresponding events as done. The implementation details can get tricky, so here are a few best practices:
+
+34
+00:05:27.708 --> 00:05:43.217
+The handler should acknowledge events quickly. Some sources, such as webhook providers, treat slow responses as failures. The handler can still run lightweight checks, but any deeper verification, such as checking for prompt injection, should be done during the run.
+
+35
+00:05:43.457 --> 00:05:55.960
+The inbox should be the source of truth. When the worker is woken up, it should pull the latest events from the inbox first. That way, if the worker dies mid-run, a new one can pick up the same event and retry.
+
+36
+00:05:56.200 --> 00:06:11.751
+An inbox should only have one active worker at a time. This prevents two runs from duplicating work or overwriting each other. When a new event shows up mid-run, you can either push it to the next run, fold it into the current run, or interrupt and restart.
+
+37
+00:06:11.991 --> 00:06:23.713
+The worker should batch pending events together. For example, if the user sends several messages in a row, the worker can merge them into a single run, so the agent only needs to reply once.
+
+38
+00:06:24.513 --> 00:06:25.181
+Timers.
+
+39
+00:06:25.631 --> 00:06:47.506
+Together with the event inbox, timers let always-on agents be proactive. Timers generally fall into one of two categories: follow-ups or schedules. A follow-up is a deadline that the agent sets for itself, such as checking in on a reply. A schedule, on the other hand, is a recurring task that happens on a known cadence, such as a daily newsletter.
+
+40
+00:06:47.956 --> 00:07:04.228
+Timers live in their own durable store, usually another database table, separate from the inbox. The inbox should only hold events that are ready to be worked on. A follow-up and a schedule can share a similar schema, but a schedule needs to track its recurrence as well.
+
+41
+00:07:04.678 --> 00:07:20.244
+Figure 3: Diagram of timers. A run sets a timer in a database table, either a follow-up set by the agent or a schedule set by the user. A scheduler finds what’s due and adds an event to the event inbox, which starts the next run.
+
+42
+00:07:20.694 --> 00:07:32.591
+A timer doesn’t initiate a run on its own. Instead, a scheduler, usually a background service, polls the store at a fixed interval and fires anything that’s due. On each pass, the scheduler:
+
+43
+00:07:33.041 --> 00:07:35.868
+1. Scans the store and finds timers that are due.
+
+44
+00:07:36.108 --> 00:07:45.130
+2. Updates each timer based on its category.A follow-up should be marked as done.A schedule should get its due time updated to the next occurrence.
+
+45
+00:07:45.370 --> 00:07:48.450
+3. Adds an event to the inbox and wakes the worker.
+
+46
+00:07:48.900 --> 00:07:54.210
+For the scheduler, you can either build your own service or use a durable execution engine.
+
+47
+00:07:55.010 --> 00:07:55.663
+Memory.
+
+48
+00:07:56.113 --> 00:08:02.218
+Always-on agents work across many disjointed runs and rely on memory to maintain continuity.
+
+49
+00:08:02.668 --> 00:08:24.688
+Similar to the event inbox and timers, memory should have its own store. In our products, such as Claude Code’s auto memory and the Messages A P I’s memory tool, this is implemented as a directory of files. For an always-on agent, the directories should map to durable storage, usually a database or an object store. This way memories outlive the worker.
+
+50
+00:08:25.138 --> 00:08:40.655
+As a rule of thumb, memory should only hold what the agent can’t look up again. If something already lives in another system, such as an issue tracker, you should save a pointer instead. Here is a breakdown of the types of memory an always-on agent should store:
+
+51
+00:08:41.105 --> 00:08:56.358
+User instructions: Any instructions from the user about agent behavior should be saved in their own file and loaded at the start of every run. The user won’t always be around to steer the agent, so the instructions have to carry over between runs.
+
+52
+00:08:56.598 --> 00:09:18.507
+User notes: The agent should save what it’s learned about the user, such as their role, their preferences, or any corrections they’ve given. You can start with one file and move to several small files as the notes grow. In the latter case, only an index is loaded at the start of each run, but the agent can pull the individual files into context when it needs more details.
+
+53
+00:09:18.747 --> 00:09:33.220
+Past messages: The agent should keep track of what it’s already told the user so nothing is repeated. It can either store this in a separate file that’s loaded at the start of each run, or have the worker load the agent’s last few messages with the user.
+
+54
+00:09:33.460 --> 00:09:54.729
+Task progress: For each ongoing task, the agent should keep a progress file that covers what’s been done and what’s left. Any new run can then read that file and pick up where the previous run left off. Similar to user notes, only an index is loaded at the start of each run, but the agent can pull the individual files into context when it needs more details.
+
+55
+00:09:55.179 --> 00:09:57.867
+The diagram below shows one example setup.
+
+56
+00:09:58.317 --> 00:10:16.532
+Figure 4: Diagram of an example memory setup as a directory of files. instructions.md, index.md, and reported.md are loaded at the start of every run, while the notes/ and progress/ folders are read when needed. The agent writes to memory during the run.
+
+57
+00:10:16.982 --> 00:10:36.788
+All of the above describes memory that’s saved during a run. You can also add dreaming, which reviews past sessions to curate memories. Dreaming can replace outdated entries and find patterns that only show up across many runs. If you’re interested in learning more, our post on agent memory covers this in more detail.
+
+58
+00:10:37.588 --> 00:10:39.176
+Inside the context window.
+
+59
+00:10:39.626 --> 00:10:54.239
+Before doing any work, the agent loads the system prompt, tool definitions, and memory files. This initial context “overhead” is included in every run, so we recommend keeping it lean and using prompt caching to lower costs.
+
+60
+00:10:54.689 --> 00:11:06.374
+A new session starts only with this context overhead and the events that triggered the run. An existing session, on the other hand, brings back the messages and tool calls from its earlier runs.
+
+61
+00:11:06.824 --> 00:11:19.058
+If a session becomes too long, you can either compact the older messages or start a new session. Both approaches lose detail, so anything that needs to persist should be saved to memory along the way.
+
+62
+00:11:19.508 --> 00:11:36.457
+Figure 5: Animated chart of context used over time. A fixed band for the system prompt, tools, and memory is present on every run. An existing session brings back its whole transcript and grows until compaction turns the older transcript into a summary.
+
+63
+00:11:37.257 --> 00:11:38.029
+Permissions.
+
+64
+00:11:38.479 --> 00:11:53.961
+Permissions are where always-on agents carry the most risk. A run holds the user’s access and, by design, operates unattended. For each tool call, the agent needs to decide whether to proceed on its own, block it, or wait for approval.
+
+65
+00:11:54.411 --> 00:11:58.176
+The components for permissions are the same ones other agents use:
+
+66
+00:11:58.626 --> 00:12:20.184
+Credential store: Always-on agents often need sensitive user credentials like passwords or access tokens to be useful. The recommended pattern is a proxy outside the agent’s environment that adds credentials to outgoing requests. The agent sends requests without credentials, and the proxy injects the real credentials before forwarding.
+
+67
+00:12:20.424 --> 00:12:43.219
+Auto mode: An always-on agent should be able to work without constant user input. We’ve already tackled a version of this problem with auto mode in Claude Code. Auto mode uses classifiers to review higher-risk actions and block the ones they identify as dangerous so Claude can find a safer approach. User review, however, is still necessary for the most important decisions.
+
+68
+00:12:43.459 --> 00:13:02.533
+Deferred tool calls: In Claude Code, a hook can defer a tool call and wait for additional input from the user. The same pattern applies to always-on agents, which may need clarification or approval before taking certain actions. When a call is deferred, the run ends and the session is saved mid-call.
+
+69
+00:13:02.653 --> 00:13:23.315
+The request is shown to the user (for example, through an interactive card built with M C P Apps ), and their answer comes back as an event in the inbox. That event starts a new run, which resumes the saved session with the user’s input. While the deferred call waits for a response, the worker can pick up other events, so the agent isn’t blocked.
+
+70
+00:13:24.115 --> 00:13:24.884
+Outbox.
+
+71
+00:13:25.334 --> 00:13:35.911
+With most A I agents, the response is streamed to the user as it’s generated, so they can follow along as Claude reasons through the problem, calls tools, and writes its answer.
+
+72
+00:13:36.361 --> 00:13:46.489
+Always-on agents, on the other hand, do most of their work in the background. The user gets the outcome and a few details, rather than the entire step-by-step breakdown.
+
+73
+00:13:46.939 --> 00:14:06.686
+Figure 6: Diagram of the outbox. A run ends with nothing to say, a send tool call, or a deferred tool call that asks the user. Messages go to the outbox, a database table, and a dispatcher delivers them to the user. A deferred request can go through the outbox or be shown in your own interface.
+
+74
+00:14:07.136 --> 00:14:09.177
+A run can end in one of three ways:
+
+75
+00:14:09.627 --> 00:14:11.925
+The agent sends a message to the outbox.
+
+76
+00:14:12.165 --> 00:14:15.147
+The agent decides that nothing needs to be sent, or.
+
+77
+00:14:15.387 --> 00:14:20.424
+The agent uses a deferred tool call to request permission or additional input.
+
+78
+00:14:20.874 --> 00:14:34.439
+Most always-on agents can get by with a “send” tool that delivers the message directly to the user. You only need a formal outbox when you want to pace your agent’s messages or allow your agent to recover from errors.
+
+79
+00:14:34.889 --> 00:14:57.688
+The outbox is a separate table of outgoing messages, analogous to the event inbox. There’s also a dispatcher, usually a background service, that’s analogous to the worker. The dispatcher reads the pending messages, decides what to deliver, and sends those to the user. A request from a deferred tool call can either go through the outbox or be shown directly in the interface.
+
+80
+00:14:58.138 --> 00:15:19.786
+Beyond delivery, it’s important to tune how many messages the agent sends. An agent that sends too many becomes noisy, while an agent that doesn’t send enough misses things that the user needs to know. We recommend building evals to find the right balance. In practice, it’s better for the agent to start quiet and then earn more of the user’s attention over time.
+
+81
+00:15:20.586 --> 00:15:22.142
+How everything fits together.
+
+82
+00:15:22.592 --> 00:15:26.014
+Here is how the five primitives fit together for a custom build:
+
+83
+00:15:26.464 --> 00:15:42.476
+Figure 7: Animated diagram of how the five primitives fit together. Timers and the event inbox start a run, the run works with memory and permissions inside a session, and the outbox delivers messages to the user, whose answer comes back as an event.
+
+84
+00:15:42.926 --> 00:16:03.917
+Every run starts with an event from the inbox, whether it’s a user message, a webhook, or a timer. When the worker picks up an event, it kicks off a run and wakes the agent in a new or existing session. The agent reads its memory to get a baseline, works within its permissions to take actions, and then updates its memory with anything it has learned.
+
+85
+00:16:04.037 --> 00:16:10.573
+Once the run is finished, the agent pushes a row to the outbox, and the dispatcher delivers the message to the user.
+
+86
+00:16:11.023 --> 00:16:28.994
+Together, these form a cycle. A run can set a timer that wakes the agent again later, and when the user replies to a message, their answer comes back as an event in the inbox. Each run is brief, but the cycle keeps going indefinitely, and that’s what makes the agent feel like it’s always on.
+
+87
+00:16:29.444 --> 00:16:30.524
+Managed option
+
+88
+00:16:31.324 --> 00:16:34.140
+Always-on agents with Claude Managed Agents.
+
+89
+00:16:34.590 --> 00:16:43.477
+Claude Managed Agents helps resolve some of the most challenging aspects of always-on agents such as memory, reliability, and security.
+
+90
+00:16:43.927 --> 00:16:44.568
+Memory
+
+91
+00:16:45.018 --> 00:17:00.037
+If you are building with Claude Managed Agents, the memory store infrastructure is built and hosted by Anthropic (or on your own environment if you self-host). You create the store, seed the instructional files, and attach it to your agent’s sessions.
+
+92
+00:17:00.487 --> 00:17:15.787
+Claude Managed Agents can keep memory in sync across every run and version all changes. You can also choose whether a store is read-only, which is important when the agent handles external content. Dreaming is also supported in research preview.
+
+93
+00:17:16.237 --> 00:17:16.977
+Stateful
+
+94
+00:17:17.427 --> 00:17:32.702
+Claude Managed Agents decouples the brain from the hands, meaning the harness, the sandbox, and the session log are separate. If a sandbox fails, the harness can provision another. If the harness fails, a new one can resume from the last event in the log.
+
+95
+00:17:33.152 --> 00:17:33.925
+Security
+
+96
+00:17:34.375 --> 00:17:50.327
+The permissions and security infrastructure is where building with Claude Managed Agents saves the most time and complexity. The credential store is handled by the vault while permission policies can check for dangerous actions and allow you to defer tool calls.
+
+97
+00:17:50.777 --> 00:17:52.204
+Timers and client host
+
+98
+00:17:52.654 --> 00:18:05.983
+You can use scheduled deployments for a schedule timer, which starts a session directly without going through the inbox. You still build follow-up timers, the inbox, and, if you need one, the outbox, as described above.
+
+99
+00:18:06.433 --> 00:18:10.865
+To get started, see how to build a scheduled agent with Claude Managed Agents.
+
+100
+00:18:11.315 --> 00:18:31.091
+Figure 8: Animated diagram of an always-on agent built with Claude Managed Agents. Schedules, memory, permissions, and the session and run are built in; follow-up timers, the event inbox, and the outbox are parts you build. A scheduled deployment starts a session directly, without going through the inbox.
+
+101
+00:18:31.891 --> 00:18:32.867
+Acknowledgements.
+
+102
+00:18:33.317 --> 00:18:39.807
+Written by William Hu. Special thanks to Rodrigo Olivares and Michael Segner for their contributions.
+
+103
+00:18:40.807 --> 00:18:56.434
+That was Building always-on agents, from Claude Blog, published November 13, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
