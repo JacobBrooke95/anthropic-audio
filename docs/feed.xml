@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:34:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:43:16 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -953,6 +953,64 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>138</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-self-hosted-claude-managed-agents.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-self-hosted-claude-managed-agents.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Using Claude Opus 5.5 as your daily driver for knowledge work</title>
+      <itunes:title>Claude Blog: Using Claude Opus 5.5 as your daily driver for knowledge work</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Here's Opus 5.5 compares with Anthropic's other models for daily work.
+
+Source: https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work
+Published November 12, 2026 · Claude Blog
+
+Links referenced in the post:
+• can then offset much of its higher price per token: https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence
+• model comparison: https://platform.claude.com/docs/en/models/opus-5-5/overview
+• Haiku 5.5: https://www.anthropic.com/claude-haiku-5-5
+• Sonnet 5.5: https://www.anthropic.com/claude-sonnet-5-5
+• higher-effort settings: https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code
+• Opus 5.5: https://www.anthropic.com/claude-opus-5-5
+• Fable 5.2: https://www.anthropic.com/claude-fable-and-mythos-5-2
+• move to Fable 5.2: https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns
+• how it draws on your usage: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
+• watch the Opus 5.5 for Work session on demand: https://claude.com/resources/webinars/opus-5-5-for-work
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Here&#x27;s Opus 5.5 compares with Anthropic&#x27;s other models for daily work.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work">https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work</a><br/><strong>Published:</strong> November 12, 2026 · Claude Blog<br/><strong>Length:</strong> 1,875 words · 13 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence">can then offset much of its higher price per token</a></li><li><a href="https://platform.claude.com/docs/en/models/opus-5-5/overview">model comparison</a></li><li><a href="https://www.anthropic.com/claude-haiku-5-5">Haiku 5.5</a></li><li><a href="https://www.anthropic.com/claude-sonnet-5-5">Sonnet 5.5</a></li><li><a href="https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code">higher-effort settings</a></li><li><a href="https://www.anthropic.com/claude-opus-5-5">Opus 5.5</a></li><li><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Fable 5.2</a></li><li><a href="https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns">move to Fable 5.2</a></li><li><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">how it draws on your usage</a></li><li><a href="https://claude.com/resources/webinars/opus-5-5-for-work">watch the Opus 5.5 for Work session on demand</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.mp3" length="7457550" type="audio/mpeg"/>
+      <itunes:duration>834</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.jpg?v=04ead77a"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Here's Opus 5.5 compares with Anthropic's other models for daily work.</itunes:subtitle>
+      <itunes:summary>Here's Opus 5.5 compares with Anthropic's other models for daily work.
+
+Source: https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work
+Published November 12, 2026 · Claude Blog
+
+Links referenced in the post:
+• can then offset much of its higher price per token: https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence
+• model comparison: https://platform.claude.com/docs/en/models/opus-5-5/overview
+• Haiku 5.5: https://www.anthropic.com/claude-haiku-5-5
+• Sonnet 5.5: https://www.anthropic.com/claude-sonnet-5-5
+• higher-effort settings: https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code
+• Opus 5.5: https://www.anthropic.com/claude-opus-5-5
+• Fable 5.2: https://www.anthropic.com/claude-fable-and-mythos-5-2
+• move to Fable 5.2: https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns
+• how it draws on your usage: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
+• watch the Opus 5.5 for Work session on demand: https://claude.com/resources/webinars/opus-5-5-for-work
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>139</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic launches roadshow for proposed initial public offering</title>

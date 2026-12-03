@@ -1,0 +1,325 @@
+{
+ "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor",
+ "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+ "subtitle": "Here's Opus 5.5 compares with Anthropic's other models for daily work.",
+ "date": "2026-11-12T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Opus 5.5 is now the default model in Claude on Pro, Max, Ultra, and Team plans. We recommend it as your daily driver for knowledge work, meaning the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks.",
+   "html": "Claude Opus 5.5 is now the default model in Claude on Pro, Max, Ultra, and Team plans. We recommend it as your daily driver for knowledge work, meaning the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks."
+  },
+  {
+   "type": "paragraph",
+   "text": "If you or your team have been using Sonnet for daily work and saving Opus for heavy analysis or complex projects, it’s worth reconsidering because a more capable model can finish a task by doing less work, which can then offset much of its higher price per token .",
+   "html": "If you or your team have been using Sonnet for daily work and saving Opus for heavy analysis or complex projects, it’s worth reconsidering because a more capable model can finish a task by doing less work, which <a href=\"https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence\">can then offset much of its higher price per token</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "Here's how the current models compare:",
+   "html": "Here&#x27;s how the current models compare:"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Model",
+     "Use it for",
+     "Price per million tokens (input / output)*",
+     "Relative speed"
+    ],
+    [
+     "Claude Haiku 5.5",
+     "Quick lookups and high-volume work where speed matters most",
+     "$0.10 / $0.50",
+     "Fastest"
+    ],
+    [
+     "Claude Sonnet 5.5",
+     "Quick, well-scoped tasks, and polished documents, slides, and spreadsheets from a clear brief",
+     "$2 / $10",
+     "Fast"
+    ],
+    [
+     "Claude Opus 5.5",
+     "Most knowledge work: research, analysis, and finished docs, decks, and spreadsheets that need judgment",
+     "$4 / $20",
+     "Moderate"
+    ],
+    [
+     "Claude Fable 5.2",
+     "The most ambitious, open-ended technical work, in fields like coding, finance, and the sciences",
+     "$8 / $40",
+     "Moderate"
+    ]
+   ],
+   "caption": "",
+   "html": "<table><tr><td>Model</td><td>Use it for</td><td>Price per million tokens (input / output)*</td><td>Relative speed</td></tr><tr><td>Claude Haiku 5.5</td><td>Quick lookups and high-volume work where speed matters most</td><td>$0.10 / $0.50</td><td>Fastest</td></tr><tr><td>Claude Sonnet 5.5</td><td>Quick, well-scoped tasks, and polished documents, slides, and spreadsheets from a clear brief</td><td>$2 / $10</td><td>Fast</td></tr><tr><td>Claude Opus 5.5</td><td>Most knowledge work: research, analysis, and finished docs, decks, and spreadsheets that need judgment</td><td>$4 / $20</td><td>Moderate</td></tr><tr><td>Claude Fable 5.2</td><td>The most ambitious, open-ended technical work, in fields like coding, finance, and the sciences</td><td>$8 / $40</td><td>Moderate</td></tr></table>"
+  },
+  {
+   "type": "paragraph",
+   "text": "*Prices are for usage billed by the token ( model comparison ). Haiku 5.5's prices apply to prompts up to 100k tokens, and longer prompts cost $0.50 / $2.50. On Pro, Max, Ultra, and Team plans, higher-priced models use your limits faster. Pro plans and standard seats on Team and seat-based Enterprise plans don’t include Fable 5.2 in their limits outside limited-time launch offers, so it runs on usage credits.",
+   "html": "<em>*Prices are for usage billed by the token (<a href=\"https://platform.claude.com/docs/en/models/opus-5-5/overview\">model comparison</a>). Haiku 5.5&#x27;s prices apply to prompts up to 100k tokens, and longer prompts cost $0.50 / $2.50. On Pro, Max, Ultra, and Team plans, higher-priced models use your limits faster. Pro plans and standard seats on Team and seat-based Enterprise plans don’t include Fable 5.2 in their limits outside limited-time launch offers, so it runs on usage credits.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 5.5 is our fastest and least expensive model, built for quick lookups and high-volume work like writing summaries and sorting data. This is our first Haiku model with effort controls, so you can ask for a more careful pass before switching to a larger model. It’s best suited to short, narrowly scoped tasks. For longer analysis, switch to Opus 5.5.",
+   "html": "<a href=\"https://www.anthropic.com/claude-haiku-5-5\"><strong>Haiku 5.5</strong></a> is our fastest and least expensive model, built for quick lookups and high-volume work like writing summaries and sorting data. This is our first Haiku model with effort controls, so you can ask for a more careful pass before switching to a larger model. It’s best suited to short, narrowly scoped tasks. For longer analysis, switch to Opus 5.5."
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 is faster and cheaper than Opus 5.5 for well-scoped tasks that have a clear brief. This could be asking Claude to turn finished notes into a polished document, or to build a deck using a slide template. At higher-effort settings , however, cost per task with Sonnet 5.5 gets close to Opus 5.5, so if you find yourself pushing Sonnet to Extra high or Max effort, consider switching to Opus 5.5.",
+   "html": "<a href=\"https://www.anthropic.com/claude-sonnet-5-5\"><strong>Sonnet 5.5</strong></a> is faster and cheaper than Opus 5.5 for well-scoped tasks that have a clear brief. This could be asking Claude to turn finished notes into a polished document, or to build a deck using a slide template. At <a href=\"https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code\">higher-effort settings</a>, however, cost per task with Sonnet 5.5 gets close to Opus 5.5, so if you find yourself pushing Sonnet to Extra high or Max effort, consider switching to Opus 5.5."
+  },
+  {
+   "type": "paragraph",
+   "text": "Opus 5.5 is built for complex work that needs careful judgment, like research, financial analysis, and producing finished docs, decks, and spreadsheets. We share details on why we recommend Opus 5.5 for daily knowledge work later.",
+   "html": "<strong><a href=\"https://www.anthropic.com/claude-opus-5-5\">Opus 5.5</a> </strong>is built for complex work that needs careful judgment, like research, financial analysis, and producing finished docs, decks, and spreadsheets. We share details on why we recommend Opus 5.5 for daily knowledge work later."
+  },
+  {
+   "type": "paragraph",
+   "text": "Fable 5.2 is best for your most demanding reasoning and long-running work, like deep multi-step research or coding that you can hand off to a large team of subagents that run for hours. For most knowledge work, start with Opus 5.5 and move to Fable 5.2 when a project’s scope and complexity calls for it. Fable 5.2 is available on all paid plans, though how it draws on your usage depends on your plan.",
+   "html": "<a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\"><strong>Fable 5.2</strong></a> is best for your most demanding reasoning and long-running work, like deep multi-step research or coding that you can hand off to a large team of subagents that run for hours. For most knowledge work, start with Opus 5.5 and <a href=\"https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns\">move to Fable 5.2</a> when a project’s scope and complexity calls for it. Fable 5.2 is available on all paid plans, though <a href=\"https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan\">how it draws on your usage</a> depends on your plan."
+  },
+  {
+   "type": "paragraph",
+   "text": "Whichever model you're on, if Claude didn’t do as well as you expected, try a higher effort first before moving up a model. If it had the context, clearly tried, and still got it wrong, move up a model.",
+   "html": "Whichever model you&#x27;re on, if Claude didn’t do as well as you expected, try a higher effort first before moving up a model. If it had the context, clearly tried, and still got it wrong, move up a model."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Opus 5.5 does its best work on documents, research, finance, and charts",
+   "html": "<strong>Opus 5.5 does its best work on documents, research, finance, and charts</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Opus 5.5 follows instructions precisely and stays in scope, so the spreadsheets, slides, and documents it produces often need little editing. It's careful with figures and sources, too. In one internal research test, Opus 5.5 wrote reports on a company's quarterly performance using only a saved snapshot of the web, in which the company’s earnings release was hard to locate. An automated grader checked every figure and quote against the pages in that snapshot, under a condition that the report would fail if even a single figure or quote was invented. Across effort settings, 16 of its 18 reports passed.",
+   "html": "Opus 5.5 follows instructions precisely and stays in scope, so the spreadsheets, slides, and documents it produces often need little editing. It&#x27;s careful with figures and sources, too. In one internal research test, Opus 5.5 wrote reports on a company&#x27;s quarterly performance using only a saved snapshot of the web, in which the company’s earnings release was hard to locate. An automated grader checked every figure and quote against the pages in that snapshot, under a condition that the report would fail if even a single figure or quote was invented. Across effort settings, 16 of its 18 reports passed."
+  },
+  {
+   "type": "paragraph",
+   "text": "Its writing is clearer than that of earlier models, too. Opus 5.5 puts the most important information first, uses less jargon, and follows the writing rules you give it, and on longer tasks it says plainly what it did, what it found, and what it needs from you. That also makes its work easier to check, which we count as a safety benefit as well as a practical one.",
+   "html": "Its writing is clearer than that of earlier models, too. Opus 5.5 puts the most important information first, uses less jargon, and follows the writing rules you give it, and on longer tasks it says plainly what it did, what it found, and what it needs from you. That also makes its work easier to check, which we count as a safety benefit as well as a practical one."
+  },
+  {
+   "type": "paragraph",
+   "text": "John Ruelas, a staff software engineer at Ramp, said : “It writes like a good colleague, and follows our writing rules. A design spec came out usable with very minimal edits, and when it rewrote one of our prompts I preferred its version to my own.”",
+   "html": "John Ruelas, a staff software engineer at Ramp, <a href=\"https://www.anthropic.com/claude-opus-5-5\">said</a>: “It writes like a good colleague, and follows our writing rules. A design spec came out usable with very minimal edits, and when it rewrote one of our prompts I preferred its version to my own.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "Financial analysis is another strength. Opus 5.5 reads dense filings, financial models, and charts accurately and keeps track of context across a whole project or deal. In another internal test, it analyzed a proposed merger between two fictional HR software companies, building a financial model in Excel and then turning it into an executive presentation on whether the deal made sense at its price. It finished in 63 minutes, compared with 93 for Opus 5 on the same task, at half the cost, with a more thorough model, and an easier-to-read presentation.",
+   "html": "Financial analysis is another strength. Opus 5.5 reads dense filings, financial models, and charts accurately and keeps track of context across a whole project or deal. In another internal test, it analyzed a proposed merger between two fictional HR software companies, building a financial model in Excel and then turning it into an executive presentation on whether the deal made sense at its price. It finished in 63 minutes, compared with 93 for Opus 5 on the same task, at half the cost, with a more thorough model, and an easier-to-read presentation."
+  },
+  {
+   "type": "paragraph",
+   "text": "Frank Corrao, who leads central equity quant research engineering at investment firm Walleye Capital, said that at higher effort settings, Opus 5.5 “detected that the minute indexing in our own instructions was off by one and corrected for it, noting that this would cost it points with the grader. It was right, and no model we’ve tested had caught and acted on that before.”",
+   "html": "Frank Corrao, who leads central equity quant research engineering at investment firm Walleye Capital, <a href=\"https://www.anthropic.com/claude-opus-5-5\">said</a> that at higher effort settings, Opus 5.5 “detected that the minute indexing in our own instructions was off by one and corrected for it, noting that this would cost it points with the grader. It was right, and no model we’ve tested had caught and acted on that before.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "Opus 5.5 is our best Opus model for vision. It reads dense documents, charts, screenshots, and diagrams accurately, which makes it reliable for pulling data out of documents. Even at its lowest effort setting, it read values off dense charts more accurately than Opus 5 did at its highest.",
+   "html": "Opus 5.5 is our best Opus model for vision. It reads dense documents, charts, screenshots, and diagrams accurately, which makes it reliable for pulling data out of documents. Even at its lowest effort setting, it read values off dense charts more accurately than Opus 5 did at its highest."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting more out of Opus 5.5",
+   "html": "<strong>Getting more out of Opus 5.5</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Each new model is a reason to retest what you hand to Claude and to drop prompting habits built for older models.",
+   "html": "Each new model is a reason to retest what you hand to Claude and to drop prompting habits built for older models."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Try these tasks first",
+   "html": "<strong>Try these tasks first</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Ask for a finished file. If you want a spreadsheet or a document, ask for the spreadsheet or document rather than an outline to build from. More often than not, Opus 5.5 can get from your request to the finished file in one pass.",
+     "html": "<strong>Ask for a finished file.</strong> If you want a spreadsheet or a document, ask for the spreadsheet or document rather than an outline to build from. More often than not, Opus 5.5 can get from your request to the finished file in one pass."
+    },
+    {
+     "text": "Have it check long documents. Give it a long plan, report, or deck and ask it to find mistakes and inconsistencies. Opus 5.5 catches details that are easy to miss in long documents, such as a chart in a deck that doesn’t match its source data.",
+     "html": "<strong>Have it check long documents.</strong> Give it a long plan, report, or deck and ask it to find mistakes and inconsistencies. Opus 5.5 catches details that are easy to miss in long documents, such as a chart in a deck that doesn’t match its source data."
+    },
+    {
+     "text": "Hand it a research question. Ask a question without a set answer and have it pull sources together, work through long documents, and write up what it finds as a memo, report, or deck.",
+     "html": "<strong>Hand it a research question.</strong> Ask a question without a set answer and have it pull sources together, work through long documents, and write up what it finds as a memo, report, or deck."
+    },
+    {
+     "text": "Try visual work. Its vision gains carry over to design, so try it for prototyping an interface, building a website, or illustrating a concept.",
+     "html": "<strong>Try visual work.</strong> Its vision gains carry over to design, so try it for prototyping an interface, building a website, or illustrating a concept."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/43af7ca2d9f20a0722825b0c207cd80af4d3fdab.png",
+   "alt": "illustration of tasks for claude opus 5.5",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Change these prompting habits",
+   "html": "<strong>Change these prompting habits</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Connect Claude to your work files and systems. This is one of the most useful steps for getting output that fits your work, because when Claude can reach your files and systems through connectors, it can go get what a task needs instead of working only from what you paste in. On Team and Enterprise plans, an owner has to turn a connector on before members can use it.",
+     "html": "<strong>Connect Claude to your work files and systems.</strong> This is one of the most useful steps for getting output that fits your work, because when Claude can reach your files and systems through connectors, it can go get what a task needs instead of working only from what you paste in. On Team and Enterprise plans, an owner has to turn a connector on before members can use it."
+    },
+    {
+     "text": "Say what done looks like in your first message. Instead of prompting Claude with instructions one at a time, describe your goal, the finished output, and when you want it to stop and ask. Opus 5.5 carries long, multipart work through to the end better than Opus 5 did.",
+     "html": "<strong>Say what done looks like in your first message.</strong> Instead of prompting Claude with instructions one at a time, describe your goal, the finished output, and when you want it to stop and ask. Opus 5.5 carries long, multipart work through to the end better than Opus 5 did."
+    },
+    {
+     "text": "Delete “think hard” and “think carefully.” Thinking is always on for Opus 5.5, and it decides how much to think based on your request and the effort level. In our testing, removing those lines made replies start sooner, with no clear drop in quality.",
+     "html": "<strong>Delete “think hard” and “think carefully.”</strong> Thinking is always on for Opus 5.5, and it decides how much to think based on your request and the effort level. In our testing, removing those lines made replies start sooner, with no clear drop in quality."
+    },
+    {
+     "text": "Start at Medium effort. Medium is the default for Opus 5.5, and on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High. Higher settings think longer and cost more without always producing better work, so move up to High when Medium stalls. To change the setting, click the model name next to the send button and choose Effort.",
+     "html": "<strong>Start at Medium effort.</strong> Medium is the default for Opus 5.5, and on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High. Higher settings think longer and cost more without always producing better work, so move up to High when Medium stalls. To change the setting, click the model name next to the send button and choose Effort."
+    },
+    {
+     "text": "Attach the chart instead of retyping it. Share the chart, screenshot, or diagram itself rather than copying its numbers into the prompt. Workarounds built for earlier models, like transcribing a chart's values, may no longer be needed.",
+     "html": "<strong>Attach the chart instead of retyping it.</strong> Share the chart, screenshot, or diagram itself rather than copying its numbers into the prompt. Workarounds built for earlier models, like transcribing a chart&#x27;s values, may no longer be needed."
+    },
+    {
+     "text": "Name the styles you don't want. For design work, a general instruction like “avoid a generic look” tends to swap one default style for another. Naming specific patterns to avoid, such as a cream background or pill-shaped buttons, works better.",
+     "html": "<strong>Name the styles you don&#x27;t want.</strong> For design work, a general instruction like “avoid a generic look” tends to swap one default style for another. Naming specific patterns to avoid, such as a cream background or pill-shaped buttons, works better."
+    },
+    {
+     "text": "Give it your house style. Paste your brand or writing guidelines into the request, or point Claude to your best existing decks, for example in a Google Drive folder it can reach through a connector, and ask it to match them. Expect a few rounds before it's exactly right.",
+     "html": "<strong>Give it your house style.</strong> Paste your brand or writing guidelines into the request, or point Claude to your best existing decks, for example in a Google Drive folder it can reach through a connector, and ask it to match them. Expect a few rounds before it&#x27;s exactly right."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/d61fa79e1e1a38bd6ad4547ddb66c993ef569705.png",
+   "alt": "illustration of prompting habits for claude opus 5.5",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "The effort finding held for early testers, too. Zimu Li, Member of Technical Staff at Factory, said , “Claude Opus 5.5 is the first model we’d default to at medium effort. In our testing it matched Opus 5 on high effort, while using 20 to 25% fewer output tokens.”",
+   "html": "The effort finding held for early testers, too. Zimu Li, Member of Technical Staff at Factory, <a href=\"https://www.anthropic.com/claude-opus-5-5\">said</a>, “Claude Opus 5.5 is the first model we’d default to at medium effort. In our testing it matched Opus 5 on high effort, while using 20 to 25% fewer output tokens.”"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Testing Opus 5.5 on a demo project",
+   "html": "<strong>Testing Opus 5.5 on a demo project</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Here's what all this looks like on one project we worked through in a demo. At a hypothetical retail company, revenue growth had slowed over the past year, leadership had four theories about why, and an analyst had a folder of material: spreadsheets of sales by store, PDFs from the latest leadership off-site, and other files. With Opus 5.5 at Medium effort, the prompt read, roughly:",
+   "html": "Here&#x27;s what all this looks like on one project we worked through in a demo. At a hypothetical retail company, revenue growth had slowed over the past year, leadership had four theories about why, and an analyst had a folder of material: spreadsheets of sales by store, PDFs from the latest leadership off-site, and other files. With Opus 5.5 at Medium effort, the prompt read, roughly:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Growth slowed a lot this year. Leadership has a couple of theories about why; they're in [my manager's] note. Everything I have is in the uploaded folder. Please test each of the four theories against the data and tell me which ones hold up.",
+   "html": "<code>Growth slowed a lot this year. Leadership has a couple of theories about why; they&#x27;re in [my manager&#x27;s] note. Everything I have is in the uploaded folder. Please test each of the four theories against the data and tell me which ones hold up.</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The prompt doesn't tell Claude to think hard, and it doesn't say which file to check for which theory. It states the goal and what the final output looks like, and leaves the approach to Claude.",
+   "html": "The prompt doesn&#x27;t tell Claude to think hard, and it doesn&#x27;t say which file to check for which theory. It states the goal and what the final output looks like, and leaves the approach to Claude."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude found that the data didn't support any of the four theories, though one couldn't be fully ruled out. It then proposed an explanation that nobody had raised: new stores had opened too close to existing ones and were drawing sales away from them. The pattern was a little unclear with the stores listed by city, and clear once they were filtered by proximity to a new store. Claude backed the finding with a regression of the sales impact against that distance.",
+   "html": "Claude found that the data didn&#x27;t support any of the four theories, though one couldn&#x27;t be fully ruled out. It then proposed an explanation that nobody had raised: new stores had opened too close to existing ones and were drawing sales away from them. The pattern was a little unclear with the stores listed by city, and clear once they were filtered by proximity to a new store. Claude backed the finding with a regression of the sales impact against that distance."
+  },
+  {
+   "type": "paragraph",
+   "text": "Next, Claude turned the analysis into a document that holds charts and interactive elements alongside text, including a slider showing how sales change with the distance between a new store and an existing one. A teammate reviewed the doc at the same time.",
+   "html": "Next, Claude turned the analysis into a document that holds charts and interactive elements alongside text, including a slider showing how sales change with the distance between a new store and an existing one. A teammate reviewed the doc at the same time."
+  },
+  {
+   "type": "paragraph",
+   "text": "The manager then asked Claude to turn the doc into board slides that opened with the answer. For teammates who don't use Claude, docs export to Word, PDF, or Google Docs, and decks export to PowerPoint, PDF, or Google Slides.",
+   "html": "The manager then asked Claude to turn the doc into board slides that opened with the answer. For teammates who don&#x27;t use Claude, docs export to Word, PDF, or Google Docs, and decks export to PowerPoint, PDF, or Google Slides."
+  },
+  {
+   "type": "paragraph",
+   "text": "To see the whole project, including the Q&A, watch the Opus 5.5 for Work session on demand .",
+   "html": "To see the whole project, including the Q&amp;A, <a href=\"https://claude.com/resources/webinars/opus-5-5-for-work\">watch the Opus 5.5 for Work session on demand</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Try Opus 5.5 on your own work",
+   "html": "<strong>Try Opus 5.5 on your own work</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pick something you'd normally split across several requests, like a research memo, a variance analysis, or a deck built from an existing doc. Give Opus 5.5 the files and a description of the finished result in one message, leave it at Medium effort, and compare the result with what you're used to getting from other models.",
+   "html": "Pick something you&#x27;d normally split across several requests, like a research memo, a variance analysis, or a deck built from an existing doc. Give Opus 5.5 the files and a description of the finished result in one message, leave it at Medium effort, and compare the result with what you&#x27;re used to getting from other models."
+  }
+ ],
+ "links": [
+  {
+   "text": "can then offset much of its higher price per token",
+   "href": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence"
+  },
+  {
+   "text": "model comparison",
+   "href": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
+  },
+  {
+   "text": "Haiku 5.5",
+   "href": "https://www.anthropic.com/claude-haiku-5-5"
+  },
+  {
+   "text": "Sonnet 5.5",
+   "href": "https://www.anthropic.com/claude-sonnet-5-5"
+  },
+  {
+   "text": "higher-effort settings",
+   "href": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code"
+  },
+  {
+   "text": "Opus 5.5",
+   "href": "https://www.anthropic.com/claude-opus-5-5"
+  },
+  {
+   "text": "Fable 5.2",
+   "href": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+   "text": "move to Fable 5.2",
+   "href": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns"
+  },
+  {
+   "text": "how it draws on your usage",
+   "href": "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"
+  },
+  {
+   "text": "watch the Opus 5.5 for Work session on demand",
+   "href": "https://claude.com/resources/webinars/opus-5-5-for-work"
+  }
+ ],
+ "word_count": 1875,
+ "fetched_at": "2026-12-03T03:34:19+00:00"
+}

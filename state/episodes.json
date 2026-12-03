@@ -5723,6 +5723,14 @@
       "updated": "2026-12-03T03:34:14+00:00",
       "slug": "claude-blog-2026-11-12-self-hosted-claude-managed-agents",
       "episode": 138
+    },
+    "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work": {
+      "first_seen": "2026-12-03T03:43:15+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:43:15+00:00",
+      "slug": "claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor",
+      "episode": 139
     }
   },
   "episodes": [
@@ -12984,6 +12992,64 @@
       "hero": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor",
+      "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "source": "claude-blog",
+      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+      "subtitle": "Here's Opus 5.5 compares with Anthropic's other models for daily work.",
+      "date": "2026-11-12T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "can then offset much of its higher price per token",
+          "href": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence"
+        },
+        {
+          "text": "model comparison",
+          "href": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
+        },
+        {
+          "text": "Haiku 5.5",
+          "href": "https://www.anthropic.com/claude-haiku-5-5"
+        },
+        {
+          "text": "Sonnet 5.5",
+          "href": "https://www.anthropic.com/claude-sonnet-5-5"
+        },
+        {
+          "text": "higher-effort settings",
+          "href": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code"
+        },
+        {
+          "text": "Opus 5.5",
+          "href": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "text": "Fable 5.2",
+          "href": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "text": "move to Fable 5.2",
+          "href": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns"
+        },
+        {
+          "text": "how it draws on your usage",
+          "href": "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"
+        },
+        {
+          "text": "watch the Opus 5.5 for Work session on demand",
+          "href": "https://claude.com/resources/webinars/opus-5-5-for-work"
+        }
+      ],
+      "word_count": 1875,
+      "duration": 833.567347,
+      "bytes": 7457550,
+      "episode": 139,
+      "created": "2026-12-03T03:43:15+00:00",
+      "hero": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-13-building-strong-safety-evaluations",
       "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "source": "research",
@@ -13749,6 +13815,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 139,
+  "next_episode": 140,
   "baseline_date": "2026-08-14"
 }
