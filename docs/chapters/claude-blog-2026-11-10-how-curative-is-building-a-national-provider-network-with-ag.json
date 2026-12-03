@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 193.8,
+   "title": "Gwen: the provider contracts agent"
+  },
+  {
+   "startTime": 490.08,
+   "title": "What Curative learned from building agents that negotiate with people"
+  },
+  {
+   "startTime": 641.33,
+   "title": "Where Curative is going next"
+  },
+  {
+   "startTime": 728.48,
+   "title": "Outro"
+  }
+ ]
+}

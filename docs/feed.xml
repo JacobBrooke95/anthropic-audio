@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:12:10 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -829,6 +829,48 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>113</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-11-10-roadshow-launch.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-11-10-roadshow-launch.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: How Curative is building a national provider network with agents on Claude</title>
+      <itunes:title>Claude Blog: How Curative is building a national provider network with agents on Claude</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.
+
+Source: https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Curative: https://curative.com/
+• Claude Platform: https://platform.claude.com
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude">https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude</a><br/><strong>Published:</strong> November 10, 2026 · Claude Blog<br/><strong>Length:</strong> 1,511 words · 12 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://curative.com/">Curative</a></li><li><a href="https://platform.claude.com">Claude Platform</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.mp3" length="6784312" type="audio/mpeg"/>
+      <itunes:duration>751</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.jpg?v=ec171337"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.</itunes:subtitle>
+      <itunes:summary>How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.
+
+Source: https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Curative: https://curative.com/
+• Claude Platform: https://platform.claude.com
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>132</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Testing Claude on real-world electronics design</title>

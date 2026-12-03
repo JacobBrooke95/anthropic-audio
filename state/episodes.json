@@ -5667,6 +5667,14 @@
       "updated": "2026-12-03T03:03:55+00:00",
       "slug": "claude-blog-2026-11-09-jpmorganchase-expands-claude-code",
       "episode": 131
+    },
+    "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude": {
+      "first_seen": "2026-12-03T03:12:09+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:12:09+00:00",
+      "slug": "claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag",
+      "episode": 132
     }
   },
   "episodes": [
@@ -12588,6 +12596,32 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag",
+      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "source": "claude-blog",
+      "title": "How Curative is building a national provider network with agents on Claude",
+      "subtitle": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.",
+      "date": "2026-11-10T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Curative",
+          "href": "https://curative.com/"
+        },
+        {
+          "text": "Claude Platform",
+          "href": "https://platform.claude.com"
+        }
+      ],
+      "word_count": 1511,
+      "duration": 750.654694,
+      "bytes": 6784312,
+      "episode": 132,
+      "created": "2026-12-03T03:12:09+00:00",
+      "hero": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude/opengraph-image/og"
+    },
+    {
       "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
       "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
       "source": "claude-blog",
@@ -13395,6 +13429,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 132,
+  "next_episode": 133,
   "baseline_date": "2026-08-14"
 }

@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.509
+This is Anthropic, Read Aloud. Today: How Curative is building a national provider network with agents on Claude.
+
+2
+00:00:10.809 --> 00:00:15.280
+How Curative is building a national provider network with agents on Claude.
+
+3
+00:00:15.730 --> 00:00:19.613
+From Claude Blog, published November 10, 2026.
+
+4
+00:00:20.613 --> 00:00:38.191
+In our series, How startups build with Claude, we highlight how startups are transforming their industries with A I. In this article, we share how Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.
+
+5
+00:00:38.641 --> 00:00:39.954
+Table with 6 rows.
+
+6
+00:00:40.194 --> 00:00:41.497
+Header: The quick pitch.
+
+7
+00:00:41.737 --> 00:00:43.622
+The quick pitch: Name; Curative.
+
+8
+00:00:43.862 --> 00:00:49.602
+The quick pitch: Founded; 2020; launched its health plan in 2022.
+
+9
+00:00:49.842 --> 00:00:56.987
+The quick pitch: Founders; Fred Turner (C E O), Isaac Turner (C T O), Tami Wilson-Ciranna (President).
+
+10
+00:00:57.227 --> 00:01:01.673
+The quick pitch: Stack; Claude Platform, Claude Code, bespoke claims system.
+
+11
+00:01:01.913 --> 00:01:26.745
+The quick pitch: Growth; 150 million dollars Series B at a 1.275 billion dollars valuation. 165000+ members and 1200+ employers (Dec 2025). 23000 provider contracts signed with Gwen. 2000 to 2400 new contracts a week, up from 2100 in all of 2025..
+
+12
+00:01:27.195 --> 00:01:48.429
+Curative sells health insurance to employers, with 0 dollarscopays and 0 dollarsdeductibles for in-network care once members complete a Baseline Visit. Curative didn’t start out in insurance. It started as a lab startup and ended up processing 10 percent of all U S COVID-19 tests according to their internal estimates.
+
+13
+00:01:48.549 --> 00:01:52.450
+As a result, they started working with nearly every insurer in the country.
+
+14
+00:01:52.900 --> 00:02:07.988
+Its British founders, used to a system where patients don’t pay for care, saw inefficiencies and set out to build a payer focused on prevention. They realized they had significantly underestimated how hard building a national network would be.
+
+15
+00:02:08.438 --> 00:02:29.201
+“Sometimes naivety is good in startups, because you don’t know that it’s impossible. And then along the way you figure out a way to make it not impossible,” said Curative C E O Fred Turner. “Last year we signed 2100 contracts, twice as many as we did the year before, but at 2000 a year, we realized it would still be a 30-year build.
+
+16
+00:02:29.321 --> 00:02:35.276
+There is a reason there are only a handful of national networks and they were all built about 30 years ago.”
+
+17
+00:02:35.726 --> 00:02:41.370
+Curative needed to accelerate contract signings, but hiring alone couldn’t close a gap that size.
+
+18
+00:02:41.820 --> 00:02:57.235
+Their solution: Gwen, an agent that works one provider deal from initial outreach to signature, surrounded by smaller agents that review its rates, check its messages, answer its questions, and escalate to humans for non-standard pricing.
+
+19
+00:02:57.685 --> 00:03:09.717
+Figure 1: Diagram of Gwen, Curative’s provider deal agent on Claude Opus, showing what it reads, the actions it takes, and the Haiku judge, Sonnet rate reviewer, and person who check its work.
+
+20
+00:03:10.167 --> 00:03:12.995
+Here is how they built it and what broke along the way.
+
+21
+00:03:13.795 --> 00:03:15.943
+Gwen: the provider contracts agent.
+
+22
+00:03:16.393 --> 00:03:26.405
+Gwen works both inbound and outbound leads. Each run of Gwen handles a single provider, mostly on Claude Opus, so nothing from other deals influences it.
+
+23
+00:03:26.855 --> 00:03:46.119
+For example, if a practice fills in the form on Curative’s website, Gwen will research the practice and reply with proposed rates based on a purchased claims data set and price-transparency files payers are now required to publish. Gwen will show providers these market rate data to help with negotiations.
+
+24
+00:03:46.569 --> 00:03:56.078
+The rate reviewer runs on Sonnet. When Gwen wants to exceed its standard rate template, it writes out why, and the reviewer decides whether the rate makes sense.
+
+25
+00:03:56.528 --> 00:04:11.397
+“For a long time there was a big approval queue where Gwen had to get rates approved if she wanted to go a certain amount above the template, but we relaxed over time. Having a second agent review rates worked better than just giving Gwen more authority,” said Fred.
+
+26
+00:04:11.847 --> 00:04:18.995
+The Sonnet rate reviewer clears about two-thirds of Gwen’s requests and then anything non-standard goes to Fred for approval.
+
+27
+00:04:19.445 --> 00:04:28.719
+“The requests I see are from a big medical group or someone with a weird request that would come to me even if this wasn’t an agent-led motion,” said Fred.
+
+28
+00:04:29.169 --> 00:04:37.934
+Outbound deals take more persistence, because practices are busy. Some providers’ replies come after the fourteenth email and the ninth fax.
+
+29
+00:04:38.384 --> 00:04:56.944
+Figure 2: Image used with permission from Curative. Image description: Line chart of the running total of provider contracts closed by Gwen, from March to October 2026, rising past 23000, with fax added on July 24, 2026.
+
+30
+00:04:57.394 --> 00:05:13.173
+A judge, which runs on Haiku, reads every communication before it’s sent. Curative added it after Gwen copied providers on internal notes about how high it could go. A blocked message comes back with the reason, so Gwen can rewrite it and try again.
+
+31
+00:05:13.623 --> 00:05:28.084
+Each contract takes about 20 million tokens to complete, roughly a tenth of the original cost. These efficiencies enable one of Curative’s core strategies: signing smaller providers that have often been overlooked by larger networks.
+
+32
+00:05:28.534 --> 00:05:41.883
+“The agent will happily give you the same level of attention whether you are a large hospital system or if you’re a solo provider,” Fred explained. “From that agent’s perspective, this provider is its only focus.”
+
+33
+00:05:42.333 --> 00:05:52.658
+During negotiations, Gwen checks practice redlines against Curative’s policy document, then writes Python to merge both sides’ changes into a final document.
+
+34
+00:05:53.108 --> 00:06:07.574
+From form to signature, the process can be as quick as an hour. Once the contract is signed, a separate credentialing agent checks the provider’s licenses, and agents load the provider’s data and contract so claims can price against it.
+
+35
+00:06:08.024 --> 00:06:28.103
+Curative’s contracting team has grown from 45 to about 55 people since Gwen launched, each about 2.5 times as productive. They hand Gwen cold outreach and paperwork and take over warm leads by phone. Curative pays its contracting team on Gwen’s deals too, so people and agents share one target.
+
+36
+00:06:28.553 --> 00:06:33.516
+“People’s work becomes more about the relationship and less about paperwork,” said Fred.
+
+37
+00:06:33.966 --> 00:06:47.226
+Fred also believes faster contracting helps small practices stay independent. “If you start a medical practice and it takes three months to get in network and credentialed, you’re just not getting paid for three months,” he said.
+
+38
+00:06:47.676 --> 00:07:06.431
+Gwen is not Curative’s only agent. Brad, another Opus-based agent, helps sell Curative’s plan to employers, mainly through brokers. Brad follows up with brokers on each quote and helps underwriters move faster by pulling employee data out of the spreadsheets underwriters used to scrub by hand.
+
+39
+00:07:06.881 --> 00:07:27.124
+Using human-agent teams, Curative can now answer emailed or faxed claims disputes in under 30 minutes, with a letter specific to that claim. “Claims dispute responses used to take about 90 days and now take under 30 minutes by email or fax,” said Fred. “Most payers use a set of templates that are mail-merged together.
+
+40
+00:07:27.244 --> 00:07:41.292
+That leaves a provider deeply unsatisfied, because usually the template doesn’t actually explain what’s going on. Now providers get a customized letter that explains the specifics of the individual claim, what’s happening, and why.”
+
+41
+00:07:41.742 --> 00:07:56.282
+All of their agents sit on bespoke claims, prior authorization, and finance systems that 13 engineers rebuilt this year with Claude Code. The team had once sized building a claims system alone at 100 engineer-years.
+
+42
+00:07:56.732 --> 00:08:09.279
+“We’re not trying to plug [these agents] into a claim system,” Fred said. “The claim system is Python running in A W S, and it has an M C P and it has an A P I, and Claude wrote it, so it understands it.”
+
+43
+00:08:10.079 --> 00:08:13.931
+What Curative learned from building agents that negotiate with people.
+
+44
+00:08:14.381 --> 00:08:19.129
+Here’s what the Curative team learned about how to build agents that negotiate with people.
+
+45
+00:08:19.579 --> 00:08:38.105
+Start with one general tool. “We started off with, ‘Oh, we’ll have tools,’ and that doesn’t work that well, because redlining is quite complex,” Fred said. “What we found works best is that the model just has one tool, which is run Python, and it does all the redlining with a docx library. It works beautifully.”.
+
+46
+00:08:38.345 --> 00:08:55.348
+Meet people on their channel. A fax tool more than doubled Gwen’s win rate. Many providers now handwrite on a printed fax and fax it back. “It’s meeting people where they are,” said Curative C T O Isaac Turner. “Yes, they have email, but really they’re comfortable in fax.”.
+
+47
+00:08:55.588 --> 00:09:14.733
+Keep each run isolated. One Gwen run sees one provider and keeps no memory across deals. Brad, Curative’s sales agent, does keep memories, which works but needs care. “You can end up making notes that are wrong and then get into these doom loops, where it has a bad memory that can never be cleared,” Fred noted.
+
+48
+00:09:14.973 --> 00:09:34.746
+Improve the system from outside the run. Every few days, Fred gives Claude Code the same prompt: sample the last 10000 runs, flag anything weird, and open a P R to fix it. “The improvement loops come from running Claude Code over lots of historic conversations and asking how could this have gotten better,” he said.
+
+49
+00:09:34.986 --> 00:09:57.799
+Experiment away from PHI first. For a long time Gwen was barred from protected health information (PHI), so early mistakes were in lower-risk settings. Where agents touch PHI now, back-end controls limit what enters a conversation, and agent activity is logged for audit. “We learned how to do it there and then transferred it over into PHI land,” said Fred.
+
+50
+00:09:57.919 --> 00:10:19.968
+Signing Business Associate Agreements (BAAs), the contracts HIPAA requires before a vendor can handle PHI, has gotten easier too. “Anthropic especially has been very good about getting HIPAA-compliant versions of the latest services out very quickly,” said Isaac. “We’ve been able to onboard these new technologies very quickly despite it being regulated.”.
+
+51
+00:10:20.208 --> 00:10:40.530
+Watch what the agent starts doing on its own and make sure it matches your risk profile. When providers asked for a flyer to share internally, Gwen made one with its Python tool, with no policy telling it to. When a front desk turned away a member at an in-network practice, Gwen asked the office to train its staff, then checked that the member got in.
+
+52
+00:10:41.330 --> 00:10:42.976
+Where Curative is going next.
+
+53
+00:10:43.426 --> 00:10:52.300
+Next, Curative plans to bring agents to care navigation, extending the reach of the 130 people who guide and coach its members.
+
+54
+00:10:52.750 --> 00:11:10.933
+Fred expects agents on the provider side too. A large share of claims disputes already appear to be written by agents, and he hopes providers will use agents to negotiate contracts. “There’s a clearing price, and the faster you find the clearing price, everybody can get on with providing care,” he said.
+
+55
+00:11:11.383 --> 00:11:12.715
+Table with 4 rows.
+
+56
+00:11:12.955 --> 00:11:15.571
+Header: Best practices from the Curative team.
+
+57
+00:11:15.811 --> 00:11:35.706
+Best practices from the Curative team: How much authority should an agent start with?; Less than you think it can handle. Gwen began with a human approval queue for any rate above the template. Curative loosened the limits in steps and for more deterministic decisions, then added the rate reviewer, with Fred still approving what it doesn’t clear..
+
+58
+00:11:35.946 --> 00:11:52.549
+Best practices from the Curative team: What happens when the agent gets it wrong?; Plan for it, and compare it with the alternative. “The bar isn’t perfect,” Isaac said. “The bar is, if you had a thousand people signing contracts, how many mistakes would they make that you regret?”.
+
+59
+00:11:52.789 --> 00:12:04.778
+Best practices from the Curative team: How do you audit hundreds of thousands of messages?; Log everything, put a judge agent on every outbound message, and have Claude Code sample the runs..
+
+60
+00:12:05.228 --> 00:12:07.485
+Start building with the Claude Platform today.
+
+61
+00:12:08.485 --> 00:12:26.673
+That was How Curative is building a national provider network with agents on Claude, from Claude Blog, published November 10, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
