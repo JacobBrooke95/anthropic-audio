@@ -78,8 +78,14 @@ jobs:
         env:
           TTS_WORKERS: "4"
           URLS: ${{ inputs.urls }}
-          MAXN: ${{ inputs.max || '3' }}
+          MAXN: ${{ inputs.max }}
         run: |
+          # Normal cap is 3 a run. Raised to 10 while the Oct–Dec Claude blog backlog clears
+          # (missed during the /blog -> /resources/articles move); drops back to 3 by itself after Dec 18, 2026.
+          if [ -z "$MAXN" ]; then
+            if [ "$(date -u +%Y%m%d)" -le 20261218 ]; then MAXN=10; else MAXN=3; fi
+          fi
+          echo "max new episodes this run: $MAXN"
           if [ -n "$URLS" ]; then
             uv run python -m pipeline add $URLS
           else
