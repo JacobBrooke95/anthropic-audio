@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:01:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:03:55 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -873,6 +873,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>112</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-09-claude-electronics-design.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-09-claude-electronics-design.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: JPMorganChase expands Claude Code to more employees across the firm</title>
+      <itunes:title>Claude Blog: JPMorganChase expands Claude Code to more employees across the firm</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-09-jpmorganchase-expands-claude-code/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/jpmorganchase-expands-claude-code</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <description>JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.
+
+Source: https://claude.com/resources/articles/jpmorganchase-expands-claude-code
+Published November 9, 2026 · Claude Blog
+
+Links referenced in the post:
+• modernizing other legacy systems: https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects
+• Claude Code (opens in new tab): https://claude.com/product/claude-code
+• Project Glasswing (opens in new tab): https://www.anthropic.com/glasswing
+• Claude for Financial Advisors (opens in new tab): https://claude.com/resources/articles/claude-for-financial-advisors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-09-jpmorganchase-expands-claude-code/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/jpmorganchase-expands-claude-code">https://claude.com/resources/articles/jpmorganchase-expands-claude-code</a><br/><strong>Published:</strong> November 9, 2026 · Claude Blog<br/><strong>Length:</strong> 427 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects">modernizing other legacy systems</a></li><li><a href="https://claude.com/product/claude-code">Claude Code (opens in new tab)</a></li><li><a href="https://www.anthropic.com/glasswing">Project Glasswing (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-for-financial-advisors">Claude for Financial Advisors (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-09-jpmorganchase-expands-claude-code/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.mp3" length="2617554" type="audio/mpeg"/>
+      <itunes:duration>229</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.jpg?v=eb2ca350"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.</itunes:subtitle>
+      <itunes:summary>JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.
+
+Source: https://claude.com/resources/articles/jpmorganchase-expands-claude-code
+Published November 9, 2026 · Claude Blog
+
+Links referenced in the post:
+• modernizing other legacy systems: https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects
+• Claude Code (opens in new tab): https://claude.com/product/claude-code
+• Project Glasswing (opens in new tab): https://www.anthropic.com/glasswing
+• Claude for Financial Advisors (opens in new tab): https://claude.com/resources/articles/claude-for-financial-advisors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-09-jpmorganchase-expands-claude-code/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>131</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-09-jpmorganchase-expands-claude-code.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Project EVE : Claude plays MMORPGs</title>

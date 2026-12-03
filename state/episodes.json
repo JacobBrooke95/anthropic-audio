@@ -5659,6 +5659,14 @@
       "updated": "2026-12-03T03:01:09+00:00",
       "slug": "claude-blog-2026-11-05-introducing-personal-finance-in-claude",
       "episode": 130
+    },
+    "https://claude.com/resources/articles/jpmorganchase-expands-claude-code": {
+      "first_seen": "2026-12-03T03:03:55+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:03:55+00:00",
+      "slug": "claude-blog-2026-11-09-jpmorganchase-expands-claude-code",
+      "episode": 131
     }
   },
   "episodes": [
@@ -12529,6 +12537,40 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b953cc611ebe78f0b84e996dd54a614efd38b3f4-2000x1125.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-09-jpmorganchase-expands-claude-code",
+      "url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+      "source": "claude-blog",
+      "title": "JPMorganChase expands Claude Code to more employees across the firm",
+      "subtitle": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
+      "date": "2026-11-09T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "modernizing other legacy systems",
+          "href": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects"
+        },
+        {
+          "text": "Claude Code (opens in new tab)",
+          "href": "https://claude.com/product/claude-code"
+        },
+        {
+          "text": "Project Glasswing (opens in new tab)",
+          "href": "https://www.anthropic.com/glasswing"
+        },
+        {
+          "text": "Claude for Financial Advisors (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-for-financial-advisors"
+        }
+      ],
+      "word_count": 427,
+      "duration": 229.302857,
+      "bytes": 2617554,
+      "episode": 131,
+      "created": "2026-12-03T03:03:55+00:00",
+      "hero": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-11-10-roadshow-launch",
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "source": "news",
@@ -13353,6 +13395,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 131,
+  "next_episode": 132,
   "baseline_date": "2026-08-14"
 }
