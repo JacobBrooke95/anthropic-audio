@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.921
+This is Anthropic, Read Aloud. Today: Introducing Claude for Manufacturing.
+
+2
+00:00:08.221 --> 00:00:10.412
+Introducing Claude for Manufacturing.
+
+3
+00:00:10.862 --> 00:00:19.369
+Claude for Manufacturing drafts quotes, quality reports, and supplier requests from your plant’s own records, for your team to review and approve.
+
+4
+00:00:19.819 --> 00:00:23.929
+From Claude Blog, published November 12, 2026.
+
+5
+00:00:24.929 --> 00:00:45.202
+Today we’re launching Claude for Manufacturing (opens in new tab), a plugin (opens in new tab) that includes skills (opens in new tab) for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote.
+
+6
+00:00:45.322 --> 00:01:03.685
+The plugin works from a manufacturer’s own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Claude for Manufacturing is built so the person responsible can review and approve the work before it reaches a customer or supplier.
+
+7
+00:01:04.135 --> 00:01:27.218
+Manufacturing teams can spend much of the day gathering information. In a 2025 Manufacturing Leadership Council survey, 79 percent of manufacturers said they enter data (opens in new tab) manually. With Claude carrying each process to the point of review, an estimator can focus on the price, a quality engineer on the fix, and a technician on what to check first.
+
+8
+00:01:28.018 --> 00:01:29.840
+Skills built for manufacturers.
+
+9
+00:01:30.290 --> 00:01:48.412
+The plugin’s 17 skills cover sales, quality, operations, supply chain, design, and setup. Some handle a single task, while others run several in order, so Claude can carry a job through several steps until a person needs to review it. The skills can run processes that include:
+
+10
+00:01:48.862 --> 00:01:58.973
+Quoting a new job: An estimator can ask Claude to read a customer’s request, list what’s missing, compare costs on similar jobs, and draft the quote for release.
+
+11
+00:01:59.213 --> 00:02:11.705
+Investigating a failed inspection: A quality engineer can have Claude document the failure, check past reports for the same problem, rank the likely causes, and draft the corrective action report.
+
+12
+00:02:11.945 --> 00:02:24.373
+Diagnosing a breakdown: A technician can have Claude read the sensor exports, repair notes, photos, and manual, then rank the likely causes for the technician to check and decide on next steps.
+
+13
+00:02:24.613 --> 00:02:31.533
+Sourcing from another supplier: A buyer can have Claude prepare the request for quotes, then compare the bids that come back.
+
+14
+00:02:31.773 --> 00:02:43.084
+Comparing designs with Autodesk Fusion: An engineer can have Claude generate variations from an existing model, score them against the engineer’s targets, and draft a decision memo.
+
+15
+00:02:43.324 --> 00:02:55.474
+Reporting on production: A plant manager can have Claude compile production data into one report showing output against target, equipment downtime, and what the downtime and missed output cost.
+
+16
+00:02:55.924 --> 00:03:05.312
+These skills are a starting point. Organizations can build on them to fit their specific operations, and we plan to add new manufacturing skills over time.
+
+17
+00:03:06.112 --> 00:03:08.196
+Connectors to manufacturing systems.
+
+18
+00:03:08.646 --> 00:03:17.603
+Claude for Manufacturing works with the software at the core of manufacturing operations, and that software stays central to how teams run the business:
+
+19
+00:03:18.053 --> 00:03:26.876
+Autodesk Fusion: Engineers can compare more design options before choosing one, because Claude generates variations from their existing model.
+
+20
+00:03:27.116 --> 00:03:33.625
+Infor: Buyers and planners can check purchase orders and stock before they act, because Claude looks them up in Infor.
+
+21
+00:03:33.865 --> 00:03:45.870
+Microsoft 365: Quality engineers can bring procedures, supplier emails, and exported reports into one job, because Claude finds them in shared folders and inboxes.
+
+22
+00:03:46.110 --> 00:03:57.173
+Oracle NetSuite: Estimators can price new work against actual orders, inventory, production steps, and job costs, because Claude pulls those records when it drafts a quote.
+
+23
+00:03:57.623 --> 00:04:12.660
+Manufacturers can also use the plugin with systems that have no connector. They save regular exports from those systems to Microsoft 365, and Claude works from the files to draft a quote or compile a production report.
+
+24
+00:04:13.460 --> 00:04:15.555
+Making changes in Infor with Claude.
+
+25
+00:04:16.005 --> 00:04:32.309
+Infor, which makes core software for manufacturers, is also releasing its own plugin (opens in new tab). With the Infor connector in Claude for Manufacturing, teams can look up records. With Infor’s plugin, they can also make changes in Infor from Claude.
+
+26
+00:04:32.759 --> 00:04:52.574
+For example, if a steel shipment slips by two weeks, a buyer can ask Claude which customer orders are affected and how much steel other sites have. Once the buyer approves, Claude can release a purchase order to another supplier and reschedule the affected production in Infor. Claude’s access follows the buyer’s Infor permissions.
+
+27
+00:04:53.374 --> 00:04:55.472
+Manufacturing teams stay in control.
+
+28
+00:04:55.922 --> 00:05:12.220
+Skills are built to end with a user’s review, so an estimator checks and releases a quote, and a quality engineer verifies a fix for the corrective action report. To support that review, Claude can link figures and claims back to the underlying data and documents.
+
+29
+00:05:12.670 --> 00:05:29.010
+Claude for Manufacturing doesn’t operate equipment. For that, Anthropic is developing the Model Hardware Standard (opens in new tab), a research preview that gives programmable equipment a standard way to describe its measurements, settings, and safety limits.
+
+30
+00:05:29.810 --> 00:05:30.990
+How to get started.
+
+31
+00:05:31.440 --> 00:05:44.570
+On Team or Enterprise plans, install the plugin (opens in new tab) and tell Claude, “Set us up.” Claude asks which systems the team uses, tests the connectors, and reports which skills can’t fully run yet.
+
+32
+00:05:45.020 --> 00:06:00.671
+To see the plugin at work, register for our technical webinar (opens in new tab) on November 17 at 11:00 a.m. ET. To talk through a company’s manufacturing systems, contact our sales team (opens in new tab).
+
+33
+00:06:01.671 --> 00:06:17.773
+That was Introducing Claude for Manufacturing, from Claude Blog, published November 12, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

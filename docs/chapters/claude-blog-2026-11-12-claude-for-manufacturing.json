@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 88.02,
+   "title": "Skills built for manufacturers"
+  },
+  {
+   "startTime": 186.11,
+   "title": "Connectors to manufacturing systems"
+  },
+  {
+   "startTime": 253.46,
+   "title": "Making changes in Infor with Claude"
+  },
+  {
+   "startTime": 293.37,
+   "title": "Manufacturing teams stay in control"
+  },
+  {
+   "startTime": 329.81,
+   "title": "How to get started"
+  },
+  {
+   "startTime": 361.67,
+   "title": "Outro"
+  }
+ ]
+}
