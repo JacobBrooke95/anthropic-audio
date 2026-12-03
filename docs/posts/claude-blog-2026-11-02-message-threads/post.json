@@ -1,0 +1,90 @@
+{
+ "url": "https://claude.com/resources/articles/message-threads",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-02-message-threads",
+ "title": "Make long-running agents faster with message threads",
+ "subtitle": "New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.",
+ "date": "2026-11-02T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/message-threads/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Message threads is now available in public beta on the Claude Platform. With message threads, agents no longer need to resend the full conversation history on every turn, reducing latency for long-running sessions.",
+   "html": "Message threads is now available in public beta on the Claude Platform. With message threads, agents no longer need to resend the full conversation history on every turn, reducing latency for long-running sessions."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "How message threads works",
+   "html": "How message threads works"
+  },
+  {
+   "type": "paragraph",
+   "text": "A coding agent might make hundreds of requests in one session, and each request resends every earlier message and tool result. Once a conversation reaches hundreds of thousands of tokens, resending all of it adds time before Claude starts responding. With message threads, agents send only what’s new since the last turn, which reduces time to first token (TTFT).",
+   "html": "A coding agent might make hundreds of requests in one session, and each request resends every earlier message and tool result. Once a conversation reaches hundreds of thousands of tokens, resending all of it adds time before Claude starts responding. With message threads, agents send only what’s new since the last turn, which reduces time to first token (TTFT)."
+  },
+  {
+   "type": "paragraph",
+   "text": "With message threads on by default for most Claude Code users, requests with 500k to 1M tokens see median TTFT drop by about 35%.",
+   "html": "With message threads on by default for most Claude Code users, requests with 500k to 1M tokens see median TTFT drop by about 35%."
+  },
+  {
+   "type": "paragraph",
+   "text": "To use message threads, add the thread parameter to Messages API requests. The first request includes the full conversation and starts a thread. Each request after that includes only the new messages and the ID of the previous response. Between turns, we hold each thread in memory, where it’s encrypted and not written to disk. A thread expires 5 minutes after its last request and your client then resends the full conversation to start a new one. While each request is smaller with message threads, Claude still reads the full conversation on every turn, so token usage stays the same.",
+   "html": "To use message threads, add the <code>thread</code> parameter to Messages API requests. The first request includes the full conversation and starts a thread. Each request after that includes only the new messages and the ID of the previous response. Between turns, we hold each thread in memory, where it’s encrypted and not written to disk. A thread expires 5 minutes after its last request and your client then resends the full conversation to start a new one. While each request is smaller with message threads, Claude still reads the full conversation on every turn, so token usage stays the same."
+  },
+  {
+   "type": "paragraph",
+   "text": "Message threads is best for active sessions where latency matters, including:",
+   "html": "Message threads is best for active sessions where latency matters, including:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Long-running coding agents , where each tool result or file edit adds to the conversation.",
+     "html": "<strong>Long-running coding agents</strong>,<strong> </strong>where each tool result or file edit adds to the conversation."
+    },
+    {
+     "text": "Computer use agents , where screenshots stay with the thread instead of being re-uploaded on every turn.",
+     "html": "<strong>Computer use agents</strong>,<strong> </strong>where screenshots stay with the thread instead of being re-uploaded on every turn."
+    },
+    {
+     "text": "Document and image-heavy workflows , where requests are made smaller.",
+     "html": "<strong>Document and image-heavy workflows</strong>, where requests are made smaller."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "The more context an agent carries, the more message threads can reduce time to first token.",
+   "html": "The more context an agent carries, the more message threads can reduce time to first token."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Message threads is available now in public beta on the native Claude Platform, and on Claude Platform on AWS, Claude in Microsoft Foundry, and on Claude Models on Google Cloud (Anthropic managed) . Standard Claude token rates and existing rate limits apply. See the documentation to get started.",
+   "html": "Message threads is available now in public beta on the native Claude Platform, and on Claude Platform on AWS, Claude in Microsoft Foundry, and on <a href=\"https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed\">Claude Models on Google Cloud (Anthropic managed)</a>. Standard Claude token rates and existing rate limits apply. See the <a href=\"https://platform.claude.com/docs/en/build-with-claude/message-threads\">documentation</a> to get started."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Models on Google Cloud (Anthropic managed)",
+   "href": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+  },
+  {
+   "text": "documentation",
+   "href": "https://platform.claude.com/docs/en/build-with-claude/message-threads"
+  }
+ ],
+ "word_count": 339,
+ "fetched_at": "2026-12-03T02:45:29+00:00"
+}

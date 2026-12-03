@@ -5627,6 +5627,14 @@
       "updated": "2026-12-03T02:04:12+00:00",
       "slug": "claude-blog-2026-11-13-building-always-on-agents",
       "episode": 126
+    },
+    "https://claude.com/resources/articles/message-threads": {
+      "first_seen": "2026-12-03T02:47:32+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T02:47:32+00:00",
+      "slug": "claude-blog-2026-11-02-message-threads",
+      "episode": 127
     }
   },
   "episodes": [
@@ -11731,6 +11739,32 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2eba335a28661a8253187053fa36add230af728b-2000x1125.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-02-message-threads",
+      "url": "https://claude.com/resources/articles/message-threads",
+      "source": "claude-blog",
+      "title": "Make long-running agents faster with message threads",
+      "subtitle": "New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.",
+      "date": "2026-11-02T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Models on Google Cloud (Anthropic managed)",
+          "href": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed"
+        },
+        {
+          "text": "documentation",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/message-threads"
+        }
+      ],
+      "word_count": 339,
+      "duration": 183.745306,
+      "bytes": 2245481,
+      "episode": 127,
+      "created": "2026-12-03T02:47:32+00:00",
+      "hero": "https://claude.com/resources/articles/message-threads/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-04-investigating-vault-particles-with-claude",
       "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
       "source": "research",
@@ -13097,6 +13131,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 127,
+  "next_episode": 128,
   "baseline_date": "2026-08-14"
 }

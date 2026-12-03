@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make long-running agents faster with message threads — Anthropic, Read Aloud</title>
+<meta name="description" content="New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.">
+<meta property="og:title" content="Make long-running agents faster with message threads — Anthropic, Read Aloud">
+<meta property="og:description" content="New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.">
+<meta property="og:image" content="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-02-message-threads.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (podcast)" href="https://jacobbrooke95.github.io/anthropic-audio/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (full-text posts)" href="https://jacobbrooke95.github.io/anthropic-audio/posts.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" sizes="64x64" href="../../favicon.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head><body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+<a class="brand" href="../../"><img src="../../cover.jpg" alt="">Anthropic, Read Aloud</a>
+<a class="back" href="../../">← All episodes</a>
+</div></nav>
+<main class="wrap">
+<article>
+<header class="ep-head">
+<img class="ep-art" src="../../art/claude-blog-2026-11-02-message-threads.jpg" alt="Episode artwork for “Make long-running agents faster with message threads”">
+<div class="ep-info">
+<div class="row"><span class="badge claude-blog">Claude Blog</span><span class="meta">Episode 127 · November 2, 2026 · 339 words</span></div>
+<h1 class="ep-title">Make long-running agents faster with message threads</h1>
+<p class="ep-sub">New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.</p>
+<div class="player" id="player" data-slug="claude-blog-2026-11-02-message-threads" data-dur="183.7">
+<p class="plabel"><span>Listen to this episode</span><span class="dur">3:04</span></p>
+<audio controls preload="none" src="../../audio/claude-blog-2026-11-02-message-threads.mp3"></audio>
+<div class="pui" hidden>
+<div class="p-main">
+<button type="button" class="p-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+<div class="p-right">
+<div class="p-bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="184" aria-valuenow="0" aria-valuetext="0:00">
+<div class="p-buf"></div><div class="p-fill"></div><div class="p-knob"></div>
+</div>
+<div class="p-times"><span class="p-cur">0:00</span><span class="p-chap"></span><span class="p-dur">3:04</span></div>
+</div>
+</div>
+<div class="p-ctl">
+<button type="button" data-skip="-30" title="Back 30 seconds" aria-label="Back 30 seconds">−30s</button>
+<button type="button" data-skip="-15" title="Back 15 seconds" aria-label="Back 15 seconds">−15s</button>
+<button type="button" class="p-rate" title="Playback speed" aria-label="Playback speed">1×</button>
+<button type="button" data-skip="15" title="Forward 15 seconds" aria-label="Forward 15 seconds">+15s</button>
+<button type="button" data-skip="30" title="Forward 30 seconds" aria-label="Forward 30 seconds">+30s</button>
+</div>
+<p class="p-resume" hidden>Resumed at <span class="p-resume-t"></span> — <button type="button" class="p-restart">start over</button></p>
+</div>
+</div>
+<nav class="chapters" id="chapters" hidden aria-label="Chapters" data-src="../../chapters/claude-blog-2026-11-02-message-threads.json"></nav>
+<div class="actions">
+<a class="chip" href="../../audio/claude-blog-2026-11-02-message-threads.mp3" download>Download MP3</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-11-02-message-threads.vtt">Transcript (VTT)</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-11-02-message-threads.txt">Transcript (text)</a>
+<a class="chip" href="../../posts/claude-blog-2026-11-02-message-threads/post.md">Markdown</a>
+<a class="chip" href="../../posts/claude-blog-2026-11-02-message-threads/post.json">JSON</a>
+<a class="chip" href="https://claude.com/resources/articles/message-threads">Original post ↗</a>
+</div>
+</div>
+</header>
+<details class="panel notes">
+<summary>Show notes &amp; every link in the post</summary>
+<div class="inner"><p>New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/message-threads">https://claude.com/resources/articles/message-threads</a><br/><strong>Published:</strong> November 2, 2026 · Claude Blog<br/><strong>Length:</strong> 339 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed">Claude Models on Google Cloud (Anthropic managed)</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/message-threads">documentation</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-02-message-threads/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p></div>
+</details>
+<details class="panel" id="transcript" data-vtt="../../transcripts/claude-blog-2026-11-02-message-threads.vtt" data-txt="../../transcripts/claude-blog-2026-11-02-message-threads.txt">
+<summary>Transcript</summary>
+<div class="inner"><p class="meta">Click any line to jump the audio there. Also available as <a href="../../transcripts/claude-blog-2026-11-02-message-threads.vtt">WebVTT (timed)</a> or <a href="../../transcripts/claude-blog-2026-11-02-message-threads.txt">plain text</a>.</p>
+<div class="tr-body"><pre class="tr-out"></pre></div>
+<noscript><p class="meta">JavaScript is off — read the transcript via the links above.</p></noscript></div>
+</details>
+<details class="panel" open>
+<summary>Full text of the post</summary>
+<div class="inner"><article class="post">
+<p class="meta">Copied from <a href="https://claude.com/resources/articles/message-threads">https://claude.com/resources/articles/message-threads</a> on 2026-12-03 for the audio edition. © Anthropic, PBC.</p>
+<p>Message threads is now available in public beta on the Claude Platform. With message threads, agents no longer need to resend the full conversation history on every turn, reducing latency for long-running sessions.</p>
+<h3>How message threads works</h3>
+<p>A coding agent might make hundreds of requests in one session, and each request resends every earlier message and tool result. Once a conversation reaches hundreds of thousands of tokens, resending all of it adds time before Claude starts responding. With message threads, agents send only what’s new since the last turn, which reduces time to first token (TTFT).</p>
+<p>With message threads on by default for most Claude Code users, requests with 500k to 1M tokens see median TTFT drop by about 35%.</p>
+<p>To use message threads, add the <code>thread</code> parameter to Messages API requests. The first request includes the full conversation and starts a thread. Each request after that includes only the new messages and the ID of the previous response. Between turns, we hold each thread in memory, where it’s encrypted and not written to disk. A thread expires 5 minutes after its last request and your client then resends the full conversation to start a new one. While each request is smaller with message threads, Claude still reads the full conversation on every turn, so token usage stays the same.</p>
+<p>Message threads is best for active sessions where latency matters, including:</p>
+<ul><li><strong>Long-running coding agents</strong>,<strong> </strong>where each tool result or file edit adds to the conversation.</li><li><strong>Computer use agents</strong>,<strong> </strong>where screenshots stay with the thread instead of being re-uploaded on every turn.</li><li><strong>Document and image-heavy workflows</strong>, where requests are made smaller.</li></ul>
+<p>The more context an agent carries, the more message threads can reduce time to first token.</p>
+<h3>Getting started</h3>
+<p>Message threads is available now in public beta on the native Claude Platform, and on Claude Platform on AWS, Claude in Microsoft Foundry, and on <a href="https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed">Claude Models on Google Cloud (Anthropic managed)</a>. Standard Claude token rates and existing rate limits apply. See the <a href="https://platform.claude.com/docs/en/build-with-claude/message-threads">documentation</a> to get started.</p>
+</article></div>
+</details>
+</article>
+<script src="../../player.js" defer></script></main>
+<footer><div class="wrap">Unofficial. Post content © Anthropic, PBC — copied here for the audio edition with links back to the originals. Audio generated automatically with Kokoro TTS. Not affiliated with or endorsed by Anthropic. <a href="https://github.com/JacobBrooke95/anthropic-audio">Source &amp; pipeline on GitHub</a>.</div></footer>
+</body></html>
