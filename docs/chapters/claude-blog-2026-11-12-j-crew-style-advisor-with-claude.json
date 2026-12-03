@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 92.75,
+   "title": "How it's built"
+  },
+  {
+   "startTime": 140.23,
+   "title": "How customers use Style Advisor"
+  },
+  {
+   "startTime": 180.23,
+   "title": "What's next"
+  },
+  {
+   "startTime": 268.63,
+   "title": "Outro"
+  }
+ ]
+}

@@ -5611,6 +5611,14 @@
       "updated": "2026-12-03T00:55:39+00:00",
       "slug": "claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards",
       "episode": 124
+    },
+    "https://claude.com/resources/articles/j-crew-style-advisor-with-claude": {
+      "first_seen": "2026-12-03T01:26:54+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T01:26:54+00:00",
+      "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
+      "episode": 125
     }
   },
   "episodes": [
@@ -12274,6 +12282,48 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
+      "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "source": "claude-blog",
+      "title": "J. Crew brings its signature approach to styling to life with Claude",
+      "subtitle": "J.Crew’s new Style Advisor uses Claude to help customers shop JCrew.com by complete outfit, drawing on looks created by J.Crew’s own stylists.",
+      "date": "2026-11-12T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "JCrew.com (opens in new tab)",
+          "href": "https://www.jcrew.com/"
+        },
+        {
+          "text": "Claude Code (opens in new tab)",
+          "href": "https://claude.com/product/claude-code"
+        },
+        {
+          "text": "Claude Fable (opens in new tab)",
+          "href": "https://www.anthropic.com/claude/fable"
+        },
+        {
+          "text": "Claude Opus (opens in new tab)",
+          "href": "https://www.anthropic.com/claude/opus"
+        },
+        {
+          "text": "Claude Sonnet (opens in new tab)",
+          "href": "https://www.anthropic.com/claude/sonnet"
+        },
+        {
+          "text": "Claude Haiku (opens in new tab)",
+          "href": "https://www.anthropic.com/claude/haiku"
+        }
+      ],
+      "word_count": 598,
+      "duration": 290.873469,
+      "bytes": 3113249,
+      "episode": 125,
+      "created": "2026-12-03T01:26:53+00:00",
+      "hero": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-13-building-strong-safety-evaluations",
       "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "source": "research",
@@ -12937,6 +12987,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 125,
+  "next_episode": 126,
   "baseline_date": "2026-08-14"
 }
