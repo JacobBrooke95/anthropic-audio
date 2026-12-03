@@ -57,14 +57,21 @@ SOURCES = {
         "prefix": "https://www.anthropic.com/news/",
         "listing": "https://www.anthropic.com/news",
         "site": "anthropic",
+        # Big launches (e.g. anthropic.com/claude-fable-and-mythos-5-2) live at the site root,
+        # not under /news/; they are found as article links on the news listing page.
+        "root_posts": "https://www.anthropic.com/",
     },
     "claude-blog": {
         "label": "Claude Blog",
         "name": "Claude Blog",
         "home": "https://claude.com/blog",
         "sitemap": "https://claude.com/sitemap.xml",
-        "prefix": "https://claude.com/blog/",
-        "listing": "https://claude.com/blog",
+        # claude.com/blog moved to /resources/articles in Oct 2026 (old post URLs 308-redirect).
+        "prefix": "https://claude.com/resources/articles/",
+        "listing": "https://claude.com/resources/articles",
+        # Episodes published before the move keep their /blog/ URL as GUID; a post seen under
+        # either prefix counts as seen under both.
+        "legacy_prefixes": ["https://claude.com/blog/"],
         "site": "claude",
     },
 }

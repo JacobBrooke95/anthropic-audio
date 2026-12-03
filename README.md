@@ -44,6 +44,13 @@ become episodes; older URLs are marked `skipped` once and never fetched again.
 claude.com bulk-touches sitemap `lastmod`, so every candidate is fetched and its real publish date
 checked before any TTS is spent.
 
+In October 2026 the Claude blog moved from `claude.com/blog/<slug>` to
+`claude.com/resources/articles/<slug>` (old URLs redirect). Discovery now watches the new path;
+episodes made before the move keep their `/blog/` URL as GUID, and a post seen under either path
+counts as seen under both (`legacy_prefixes` in `pipeline/config.py`). Big launches on anthropic.com
+sometimes live at the site root (e.g. `anthropic.com/claude-fable-and-mythos-5-2`) rather than under
+`/news/`; those are picked up from the news listing page (`root_posts`).
+
 ## Run locally
 
 ```bash

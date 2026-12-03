@@ -14,7 +14,7 @@ from pathlib import Path
 from .config import DOCS, SOURCES, MAX_PER_RUN, MAX_RETRIES, PODCAST, TTS
 from .util import log, parse_iso, iso_now
 from .state import State
-from .discover import discover
+from .discover import discover, aliases
 from .extract import extract, Post
 from .speech import build_script, transcript_text, slate_line
 from .tts import synthesize, tag_mp3, write_vtt
@@ -28,8 +28,20 @@ logging.getLogger("phonemizer").setLevel(logging.ERROR)
 
 def source_for(url: str) -> str | None:
     for k, s in SOURCES.items():
-        if url.startswith(s["prefix"]):
+        if any(url.startswith(p) for p in (s["prefix"], *s.get("legacy_prefixes", []))):
             return k
+    for k, s in SOURCES.items():   # root-level launch posts, e.g. anthropic.com/<slug>
+        root = s.get("root_posts")
+        if root and url.startswith(root) and url[len(root):] and "/" not in url[len(root):]:
+            return k
+    return None
+
+
+def seen_status(st: "State", url: str) -> str | None:
+    """Status of a post under its current URL or any legacy URL for it."""
+    for u in aliases(url):
+        if st.status(u):
+            return st.status(u)
     return None
 
 
@@ -121,7 +133,7 @@ def cmd_run(args):
         st.baseline_date = args.since or (datetime.now(timezone.utc) - timedelta(days=args.backfill_days)).date().isoformat()
         log.info("first run — baseline date set to %s", st.baseline_date)
     baseline = args.since or st.baseline_date
-    new = [(u, m) for u, m in found.items() if st.status(u) not in ("published", "skipped")
+    new = [(u, m) for u, m in found.items() if seen_status(st, u) not in ("published", "skipped")
            and (st.seen.get(u) or {}).get("attempts", 0) < MAX_RETRIES]
     # newest first by sitemap lastmod, unknown last
     new.sort(key=lambda x: x[1].get("lastmod") or "", reverse=True)

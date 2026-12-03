@@ -19,6 +19,31 @@ def _is_post(url: str, prefix: str) -> bool:
     return bool(rest) and "/" not in rest and "?" not in rest and "#" not in rest and not rest.startswith("page")
 
 
+def aliases(url: str) -> list[str]:
+    """The URL plus the same post under any legacy prefix of its source (e.g. claude.com/blog/x
+    for claude.com/resources/articles/x), so a moved post is not mistaken for a new one."""
+    out = [url]
+    for src in SOURCES.values():
+        prefixes = [src["prefix"], *src.get("legacy_prefixes", [])]
+        for p in prefixes:
+            if url.startswith(p):
+                rest = url[len(p):]
+                out += [q + rest for q in prefixes if q != p]
+    return out
+
+
+def _root_posts(html: str, root: str) -> set[str]:
+    """Article slugs the listing links at the site root (href="/<slug>"), confirmed as articles
+    by the page's RSC payload (a slug object near a publishedOn field)."""
+    text = html.replace('\\"', '"')
+    hrefs = set(re.findall(r'href="/([a-z0-9][a-z0-9-]*)"', text))
+    out = set()
+    for m in re.finditer(r'"slug":\{"_type":"slug","current":"([a-z0-9][a-z0-9-]*)"\}', text):
+        if m.group(1) in hrefs and '"publishedOn"' in text[max(0, m.start() - 1500):m.end() + 1500]:
+            out.add(root + m.group(1))
+    return out
+
+
 def discover() -> dict[str, dict]:
     """Return {url: {"source": key, "lastmod": iso|None, "via": "sitemap"|"listing"}}."""
     found: dict[str, dict] = {}
@@ -47,6 +72,9 @@ def discover() -> dict[str, dict]:
                 url = _clean(urljoin(src["listing"], a["href"]))
                 if _is_post(url, src["prefix"]):
                     found.setdefault(url, {"source": key, "lastmod": None, "via": "listing"})
+            if src.get("root_posts"):
+                for url in _root_posts(html, src["root_posts"]):
+                    found.setdefault(url, {"source": key, "lastmod": None, "via": "listing-root"})
         except Exception as e:
             log.warning("listing %s failed: %s", src["listing"], e)
     log.info("discover: %d candidate urls", len(found))
