@@ -5707,6 +5707,14 @@
       "updated": "2026-12-03T03:26:35+00:00",
       "slug": "claude-blog-2026-11-12-claude-for-manufacturing",
       "episode": 136
+    },
+    "https://claude.com/resources/articles/claude-meetings": {
+      "first_seen": "2026-12-03T03:30:30+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:30:30+00:00",
+      "slug": "claude-blog-2026-11-12-claude-meetings",
+      "episode": 137
     }
   },
   "episodes": [
@@ -12880,6 +12888,36 @@
       "hero": "https://claude.com/resources/articles/claude-for-manufacturing/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-12-claude-meetings",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "source": "claude-blog",
+      "title": "Introducing Claude Meetings",
+      "subtitle": "Add Claude to your video calls to take notes, answer questions, and build docs and whiteboards while your team talks.",
+      "date": "2026-11-12T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "whiteboards (opens in new tab)",
+          "href": "https://claude.com/resources/articles/sheets-whiteboards-data"
+        },
+        {
+          "text": "claude.ai (opens in new tab)",
+          "href": "http://claude.ai"
+        },
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en/articles/18325154"
+        }
+      ],
+      "word_count": 686,
+      "duration": 303.882449,
+      "bytes": 3171590,
+      "episode": 137,
+      "created": "2026-12-03T03:30:30+00:00",
+      "hero": "https://claude.com/resources/articles/claude-meetings/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-13-building-strong-safety-evaluations",
       "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "source": "research",
@@ -13645,6 +13683,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 137,
+  "next_episode": 138,
   "baseline_date": "2026-08-14"
 }

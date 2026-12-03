@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:05.965
+This is Anthropic, Read Aloud. Today: Introducing Claude Meetings.
+
+2
+00:00:07.265 --> 00:00:08.846
+Introducing Claude Meetings.
+
+3
+00:00:09.296 --> 00:00:15.837
+Add Claude to your video calls to take notes, answer questions, and build docs and whiteboards while your team talks.
+
+4
+00:00:16.287 --> 00:00:20.398
+From Claude Blog, published November 12, 2026.
+
+5
+00:00:21.398 --> 00:00:30.986
+Claude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta.
+
+6
+00:00:31.436 --> 00:00:41.774
+Your team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission.
+
+7
+00:00:42.224 --> 00:00:45.945
+Figure 1: screenshot off a meeting with Claude as a participant.
+
+8
+00:00:46.395 --> 00:00:59.771
+Claude also works with you live to build docs, whiteboards (opens in new tab), or other artifacts, while teammates on the invite refine them. Claude writes the notes and action items, so no one on the call has to.
+
+9
+00:01:00.221 --> 00:01:08.934
+Claude Meetings is starting to roll out in beta on Team and Enterprise plans. Support for other video conferencing platforms is coming soon.
+
+10
+00:01:09.734 --> 00:01:10.695
+What it looks like.
+
+11
+00:01:11.145 --> 00:01:24.586
+Say your team is planning a customer event, and Claude is on the call. You say, “Claude, start a doc for this plan.” Claude writes up what the team has said so far, and teammates on the invite can edit the plan while you keep talking.
+
+12
+00:01:25.036 --> 00:01:43.980
+When you start discussing the budget, someone asks Claude what last year’s event cost. Claude asks for their approval to look it up, posts it in the meeting chat, and compares it to the current plan. When you start discussing timelines, someone asks Claude to put it on a whiteboard, and the team works on the schedule alongside the doc.
+
+13
+00:01:44.430 --> 00:01:47.891
+Figure 2: Screenshot showing a meeting with customer plan.
+
+14
+00:01:48.341 --> 00:02:00.863
+Before the meeting ends, someone asks Claude to share a recap with the team. After the call, any notes, action items, plan, and whiteboard are on the meeting’s page in claude.ai (opens in new tab).
+
+15
+00:02:01.313 --> 00:02:05.169
+Figure 3: Screenshot showing a meetings document in progress.
+
+16
+00:02:05.619 --> 00:02:13.263
+Later, you can go back to meetings you were part of and ask Claude about them, or add Claude to the next one from your calendar in claude.ai.
+
+17
+00:02:13.713 --> 00:02:25.499
+We’re working with partners like Gong, Attention, Granola, Fireflies.ai, Otter, and Plaud, so you’ll soon be able to send a meeting’s transcript to the tools your team already uses.
+
+18
+00:02:26.299 --> 00:02:27.759
+Security and privacy.
+
+19
+00:02:28.209 --> 00:02:45.265
+Claude adds a separate page for each meeting in claude.ai (opens in new tab) with the notes, transcript, and anything it built. People from your organization on the invite can see it and edit what Claude made, and it can be shared with others in your organization from the page.
+
+20
+00:02:45.715 --> 00:03:00.628
+On Team plans, Claude can join calls with outside guests by default, and an admin can turn this off. On Enterprise plans, Claude stays out of those calls, and leaves if someone from outside joins partway through, until an admin allows it.
+
+21
+00:03:00.748 --> 00:03:09.174
+On those calls, Claude posts its notice in the call’s chat but doesn’t reply there, and what guests say is included in the notes and transcript.
+
+22
+00:03:09.624 --> 00:03:27.593
+Claude uses each person’s connected tools with that person’s permission. It asks the first time, and a yes applies going forward. For now, when someone asks out loud, Claude asks each time to confirm who’s speaking. An answer posted in the call’s chat is visible to everyone on the call.
+
+23
+00:03:28.043 --> 00:03:37.527
+When Claude joins, it appears as a participant and posts a notice in the call’s chat. It saves a transcript, summary, and screen descriptions, not audio.
+
+24
+00:03:37.977 --> 00:03:44.429
+Before you add Claude or turn on auto-join, make sure everyone on your calls is OK with being transcribed.
+
+25
+00:03:45.229 --> 00:03:46.241
+Getting started.
+
+26
+00:03:46.691 --> 00:04:07.102
+Claude joins when someone adds it or has auto-join on. Support is currently available for Google Meet, with other platforms coming soon. On Team plans, inviting Claude to your meetings is available by default, and an admin can turn it off. On Enterprise plans, an admin turns it on for all or part of the organization.
+
+27
+00:04:07.222 --> 00:04:19.614
+While it’s in beta, it isn’t available to some organizations, including those with zero data retention (ZDR), HIPAA-ready configuration, or customer-managed encryption keys (CMEK).
+
+28
+00:04:20.064 --> 00:04:41.106
+During the beta, Claude’s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan’s usage. The docs, whiteboards, (opens in new tab) and other artifacts Claude makes in a call are free through February 10, 2027.
+
+29
+00:04:41.556 --> 00:04:43.357
+Setup steps are in the Help Center.
+
+30
+00:04:44.357 --> 00:04:59.904
+That was Introducing Claude Meetings, from Claude Blog, published November 12, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
