@@ -1,0 +1,209 @@
+{
+ "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-04-new-agents-and-products-claude-marketplace",
+ "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+ "subtitle": "Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.",
+ "date": "2026-11-04T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "We’ve added new agents and products to Claude Marketplace , where teams find partner tools and services to help them get more from Claude. The additions cover security, developer infrastructure, creative, and productivity.",
+   "html": "We’ve added new agents and products to <a href=\"https://claude.com/marketplace\">Claude Marketplace</a>, where teams find partner tools and services to help them get more from Claude. The additions cover security, developer infrastructure, creative, and productivity."
+  },
+  {
+   "type": "paragraph",
+   "text": "Eligible enterprise customers can apply a portion of their committed Anthropic spend toward these solutions. This lets them use one commitment across Claude and partner products, whether they’re buying something new or expanding with a platform they already use.",
+   "html": "Eligible enterprise customers can <a href=\"https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace\">apply a portion of their committed Anthropic spend</a> toward these solutions. This lets them use one commitment across Claude and partner products, whether they’re buying something new or expanding with a platform they already use."
+  },
+  {
+   "type": "paragraph",
+   "text": "There are now over 25 partner agents and products on the marketplace. Here are the latest additions and what teams can do with them.",
+   "html": "There are now over 25 partner agents and products on the marketplace. Here are the latest additions and what teams can do with them."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Products and agents for securing code and systems",
+   "html": "<strong>Products and agents for securing code and systems</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Chainguard : Chainguard Harness builds applications from source in an isolated microVM and probes the live app for exploitable vulnerabilities. It helps teams fix what Claude finds, with custom remediation recommendations for reproducible vulnerabilities.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/chainguard\">Chainguard</a>:</strong> Chainguard Harness builds applications from source in an isolated microVM and probes the live app for exploitable vulnerabilities. It helps teams fix what Claude finds, with custom remediation recommendations for reproducible vulnerabilities."
+  },
+  {
+   "type": "paragraph",
+   "text": "Checkmarx : Checkmarx One pairs rules-based analysis with AI reasoning to find vulnerabilities in code. It helps teams prioritize findings and fix them before code ships.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/checkmarx\">Checkmarx</a>:</strong> Checkmarx One pairs rules-based analysis with AI reasoning to find vulnerabilities in code. It helps teams prioritize findings and fix them before code ships."
+  },
+  {
+   "type": "paragraph",
+   "text": "Cyera : Cyera Agent Guardian inventories Claude deployments, governs permissions before Claude runs, and enforces policy on prompts, files, and tool calls. It helps teams test those controls through red teaming.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/cyera\">Cyera</a>:</strong> Cyera Agent Guardian inventories Claude deployments, governs permissions before Claude runs, and enforces policy on prompts, files, and tool calls. It helps teams test those controls through red teaming."
+  },
+  {
+   "type": "paragraph",
+   "text": "Rubrik : Rubrik Code Guardian uses frontier AI models from Anthropic to review a secure copy of GitHub or Azure DevOps repositories for multi-step attack paths. It helps security and engineering teams rank issues by severity and turn confirmed critical ones into tracked tickets.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/rubrik\">Rubrik</a>:</strong> Rubrik Code Guardian uses frontier AI models from Anthropic to review a secure copy of GitHub or Azure DevOps repositories for multi-step attack paths. It helps security and engineering teams rank issues by severity and turn confirmed critical ones into tracked tickets."
+  },
+  {
+   "type": "paragraph",
+   "text": "Tanium : Tanium Cloud gives teams real-time visibility and control across their endpoints. It helps IT and security teams find and fix vulnerabilities, misconfigurations, and missing patches.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/tanium\">Tanium</a>:</strong> Tanium Cloud gives teams real-time visibility and control across their endpoints. It helps IT and security teams find and fix vulnerabilities, misconfigurations, and missing patches."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Development infrastructure for engineering teams",
+   "html": "<strong>Development infrastructure for engineering teams</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Datadog : Datadog Agent Observability traces agent execution through tools and services. It helps teams improve agent quality, performance, and cost efficiency by surfacing production patterns and recommending fixes.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/datadog-agent-observability\">Datadog</a>:</strong> Datadog Agent Observability traces agent execution through tools and services. It helps teams improve agent quality, performance, and cost efficiency by surfacing production patterns and recommending fixes."
+  },
+  {
+   "type": "paragraph",
+   "text": "Netlify : Netlify Enterprise deploys apps, sites, and agents to a global edge network, with preview URLs on every change. It helps teams take what they build with Claude from prototype to production with no infrastructure to configure, and includes SSO, role-based access, and audit logs.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/netlify\">Netlify</a>:</strong> Netlify Enterprise deploys apps, sites, and agents to a global edge network, with preview URLs on every change. It helps teams take what they build with Claude from prototype to production with no infrastructure to configure, and includes SSO, role-based access, and audit logs."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tools for marketing and creative work",
+   "html": "<strong>Tools for marketing and creative work</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "AirOps : AirOps provides an agentic platform for AI search strategy, content, and multichannel execution. It helps marketing teams analyze brand performance in AI search and tie results to pipeline and revenue.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/airops\">AirOps</a>:</strong> AirOps provides an agentic platform for AI search strategy, content, and multichannel execution. It helps marketing teams analyze brand performance in AI search and tie results to pipeline and revenue."
+  },
+  {
+   "type": "paragraph",
+   "text": "Runway : Runway generates and edits video, images, and audio. It helps creative and marketing teams turn a brief into finished assets and edit footage with natural language.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/runway\">Runway</a>:</strong> Runway generates and edits video, images, and audio. It helps creative and marketing teams turn a brief into finished assets and edit footage with natural language."
+  },
+  {
+   "type": "paragraph",
+   "text": "Webflow : Webflow provides built-in tools to build, manage, and optimize websites. It helps marketers, designers, developers, and agents make changes, with controls and governance built in.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/webflow\">Webflow</a>:</strong> Webflow provides built-in tools to build, manage, and optimize websites. It helps marketers, designers, developers, and agents make changes, with controls and governance built in."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Productivity apps for every team",
+   "html": "<strong>Productivity apps for every team</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Asana : Asana AI Teammates are prebuilt agents that use context from the Asana Work Graph, each with its own identity, scoped permissions, and audit trail. They help teams handle multi-step work, routing decisions that need judgment to the owner.",
+   "html": "<a href=\"https://claude.com/marketplace/agents-products/asana\"><strong>Asana</strong></a>: Asana AI Teammates are prebuilt agents that use context from the Asana Work Graph, each with its own identity, scoped permissions, and audit trail. They help teams handle multi-step work, routing decisions that need judgment to the owner."
+  },
+  {
+   "type": "paragraph",
+   "text": "Glean : Glean connects company knowledge and workflows across systems. It helps employees find answers and complete multi-step tasks across connected apps.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/glean\">Glean</a>:</strong> Glean connects company knowledge and workflows across systems. It helps employees find answers and complete multi-step tasks across connected apps."
+  },
+  {
+   "type": "paragraph",
+   "text": "monday : monday agents work inside projects, boards, docs, and meetings, using their owners and deadlines as context. They help PMO, IT, marketing, finance, and operations teams control what AI can access, approve, and spend.",
+   "html": "<strong><a href=\"https://claude.com/marketplace/agents-products/monday\">monday</a>:</strong> monday agents work inside projects, boards, docs, and meetings, using their owners and deadlines as context. They help PMO, IT, marketing, finance, and operations teams control what AI can access, approve, and spend."
+  },
+  {
+   "type": "paragraph",
+   "text": "Zoom: Zoom Agentic Search answers questions inside Claude using the latest meeting summaries, work conversations, documents, and connected third-party sources. Teams get permission-aware results without analyzing raw transcripts or chaining tools together.",
+   "html": "<a href=\"https://claude.com/marketplace/agents-products/zoom\"><strong>Zoom:</strong></a> Zoom Agentic Search answers questions inside Claude using the latest meeting summaries, work conversations, documents, and connected third-party sources. Teams get permission-aware results without analyzing raw transcripts or chaining tools together."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Get started",
+   "html": "<strong>Get started</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "You can browse all agents and products on Claude Marketplace and request to buy from any listing. If you’re building on Claude and want to join the marketplace, see the ways to join .",
+   "html": "You can browse all agents and products on <a href=\"https://claude.com/marketplace/agents-products\">Claude Marketplace</a> and request to buy from any listing. If you’re building on Claude and want to join the marketplace, see the <a href=\"https://claude.com/marketplace#join\">ways to join</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Marketplace",
+   "href": "https://claude.com/marketplace"
+  },
+  {
+   "text": "apply a portion of their committed Anthropic spend",
+   "href": "https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace"
+  },
+  {
+   "text": "Chainguard",
+   "href": "https://claude.com/marketplace/agents-products/chainguard"
+  },
+  {
+   "text": "Checkmarx",
+   "href": "https://claude.com/marketplace/agents-products/checkmarx"
+  },
+  {
+   "text": "Cyera",
+   "href": "https://claude.com/marketplace/agents-products/cyera"
+  },
+  {
+   "text": "Rubrik",
+   "href": "https://claude.com/marketplace/agents-products/rubrik"
+  },
+  {
+   "text": "Tanium",
+   "href": "https://claude.com/marketplace/agents-products/tanium"
+  },
+  {
+   "text": "Datadog",
+   "href": "https://claude.com/marketplace/agents-products/datadog-agent-observability"
+  },
+  {
+   "text": "Netlify",
+   "href": "https://claude.com/marketplace/agents-products/netlify"
+  },
+  {
+   "text": "AirOps",
+   "href": "https://claude.com/marketplace/agents-products/airops"
+  },
+  {
+   "text": "Runway",
+   "href": "https://claude.com/marketplace/agents-products/runway"
+  },
+  {
+   "text": "Webflow",
+   "href": "https://claude.com/marketplace/agents-products/webflow"
+  },
+  {
+   "text": "Asana",
+   "href": "https://claude.com/marketplace/agents-products/asana"
+  },
+  {
+   "text": "Glean",
+   "href": "https://claude.com/marketplace/agents-products/glean"
+  },
+  {
+   "text": "monday",
+   "href": "https://claude.com/marketplace/agents-products/monday"
+  },
+  {
+   "text": "Zoom:",
+   "href": "https://claude.com/marketplace/agents-products/zoom"
+  },
+  {
+   "text": "Claude Marketplace",
+   "href": "https://claude.com/marketplace/agents-products"
+  },
+  {
+   "text": "ways to join",
+   "href": "https://claude.com/marketplace#join"
+  }
+ ],
+ "word_count": 609,
+ "fetched_at": "2026-12-03T02:47:38+00:00"
+}

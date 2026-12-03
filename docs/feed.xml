@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:47:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:51:23 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -1269,6 +1269,80 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>107</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-04-investigating-vault-particles-with-claude.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-04-investigating-vault-particles-with-claude.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: New agents and products for security, productivity, and creative work on Claude Marketplace</title>
+      <itunes:title>Claude Blog: New agents and products for security, productivity, and creative work on Claude Marketplace</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/new-agents-and-products-claude-marketplace</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.
+
+Source: https://claude.com/resources/articles/new-agents-and-products-claude-marketplace
+Published November 4, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Marketplace: https://claude.com/marketplace
+• apply a portion of their committed Anthropic spend: https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace
+• Chainguard: https://claude.com/marketplace/agents-products/chainguard
+• Checkmarx: https://claude.com/marketplace/agents-products/checkmarx
+• Cyera: https://claude.com/marketplace/agents-products/cyera
+• Rubrik: https://claude.com/marketplace/agents-products/rubrik
+• Tanium: https://claude.com/marketplace/agents-products/tanium
+• Datadog: https://claude.com/marketplace/agents-products/datadog-agent-observability
+• Netlify: https://claude.com/marketplace/agents-products/netlify
+• AirOps: https://claude.com/marketplace/agents-products/airops
+• Runway: https://claude.com/marketplace/agents-products/runway
+• Webflow: https://claude.com/marketplace/agents-products/webflow
+• Asana: https://claude.com/marketplace/agents-products/asana
+• Glean: https://claude.com/marketplace/agents-products/glean
+• monday: https://claude.com/marketplace/agents-products/monday
+• Zoom:: https://claude.com/marketplace/agents-products/zoom
+• Claude Marketplace: https://claude.com/marketplace/agents-products
+• ways to join: https://claude.com/marketplace#join
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/new-agents-and-products-claude-marketplace">https://claude.com/resources/articles/new-agents-and-products-claude-marketplace</a><br/><strong>Published:</strong> November 4, 2026 · Claude Blog<br/><strong>Length:</strong> 609 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/marketplace">Claude Marketplace</a></li><li><a href="https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace">apply a portion of their committed Anthropic spend</a></li><li><a href="https://claude.com/marketplace/agents-products/chainguard">Chainguard</a></li><li><a href="https://claude.com/marketplace/agents-products/checkmarx">Checkmarx</a></li><li><a href="https://claude.com/marketplace/agents-products/cyera">Cyera</a></li><li><a href="https://claude.com/marketplace/agents-products/rubrik">Rubrik</a></li><li><a href="https://claude.com/marketplace/agents-products/tanium">Tanium</a></li><li><a href="https://claude.com/marketplace/agents-products/datadog-agent-observability">Datadog</a></li><li><a href="https://claude.com/marketplace/agents-products/netlify">Netlify</a></li><li><a href="https://claude.com/marketplace/agents-products/airops">AirOps</a></li><li><a href="https://claude.com/marketplace/agents-products/runway">Runway</a></li><li><a href="https://claude.com/marketplace/agents-products/webflow">Webflow</a></li><li><a href="https://claude.com/marketplace/agents-products/asana">Asana</a></li><li><a href="https://claude.com/marketplace/agents-products/glean">Glean</a></li><li><a href="https://claude.com/marketplace/agents-products/monday">monday</a></li><li><a href="https://claude.com/marketplace/agents-products/zoom">Zoom:</a></li><li><a href="https://claude.com/marketplace/agents-products">Claude Marketplace</a></li><li><a href="https://claude.com/marketplace#join">ways to join</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.mp3" length="3462132" type="audio/mpeg"/>
+      <itunes:duration>333</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.jpg?v=28ed7eb1"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.</itunes:subtitle>
+      <itunes:summary>Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.
+
+Source: https://claude.com/resources/articles/new-agents-and-products-claude-marketplace
+Published November 4, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Marketplace: https://claude.com/marketplace
+• apply a portion of their committed Anthropic spend: https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace
+• Chainguard: https://claude.com/marketplace/agents-products/chainguard
+• Checkmarx: https://claude.com/marketplace/agents-products/checkmarx
+• Cyera: https://claude.com/marketplace/agents-products/cyera
+• Rubrik: https://claude.com/marketplace/agents-products/rubrik
+• Tanium: https://claude.com/marketplace/agents-products/tanium
+• Datadog: https://claude.com/marketplace/agents-products/datadog-agent-observability
+• Netlify: https://claude.com/marketplace/agents-products/netlify
+• AirOps: https://claude.com/marketplace/agents-products/airops
+• Runway: https://claude.com/marketplace/agents-products/runway
+• Webflow: https://claude.com/marketplace/agents-products/webflow
+• Asana: https://claude.com/marketplace/agents-products/asana
+• Glean: https://claude.com/marketplace/agents-products/glean
+• monday: https://claude.com/marketplace/agents-products/monday
+• Zoom:: https://claude.com/marketplace/agents-products/zoom
+• Claude Marketplace: https://claude.com/marketplace/agents-products
+• ways to join: https://claude.com/marketplace#join
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>128</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-04-new-agents-and-products-claude-marketplace.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Progress on provable inference for large language models</title>

@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 71.87,
+   "title": "Products and agents for securing code and systems"
+  },
+  {
+   "startTime": 152.85,
+   "title": "Development infrastructure for engineering teams"
+  },
+  {
+   "startTime": 191.71,
+   "title": "Tools for marketing and creative work"
+  },
+  {
+   "startTime": 234.15,
+   "title": "Productivity apps for every team"
+  },
+  {
+   "startTime": 297.07,
+   "title": "Get started"
+  },
+  {
+   "startTime": 309.87,
+   "title": "Outro"
+  }
+ ]
+}

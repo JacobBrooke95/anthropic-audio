@@ -5635,6 +5635,14 @@
       "updated": "2026-12-03T02:47:32+00:00",
       "slug": "claude-blog-2026-11-02-message-threads",
       "episode": 127
+    },
+    "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace": {
+      "first_seen": "2026-12-03T02:51:22+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T02:51:22+00:00",
+      "slug": "claude-blog-2026-11-04-new-agents-and-products-claude-marketplace",
+      "episode": 128
     }
   },
   "episodes": [
@@ -11883,6 +11891,96 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/99ce1c2ac2d0649d677f097132829da2ab3c4e18-1280x1280.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-04-new-agents-and-products-claude-marketplace",
+      "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+      "source": "claude-blog",
+      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+      "subtitle": "Explore new agents and products on Claude Marketplace that help teams with security, developer infrastructure, creative work, and productivity.",
+      "date": "2026-11-04T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Marketplace",
+          "href": "https://claude.com/marketplace"
+        },
+        {
+          "text": "apply a portion of their committed Anthropic spend",
+          "href": "https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace"
+        },
+        {
+          "text": "Chainguard",
+          "href": "https://claude.com/marketplace/agents-products/chainguard"
+        },
+        {
+          "text": "Checkmarx",
+          "href": "https://claude.com/marketplace/agents-products/checkmarx"
+        },
+        {
+          "text": "Cyera",
+          "href": "https://claude.com/marketplace/agents-products/cyera"
+        },
+        {
+          "text": "Rubrik",
+          "href": "https://claude.com/marketplace/agents-products/rubrik"
+        },
+        {
+          "text": "Tanium",
+          "href": "https://claude.com/marketplace/agents-products/tanium"
+        },
+        {
+          "text": "Datadog",
+          "href": "https://claude.com/marketplace/agents-products/datadog-agent-observability"
+        },
+        {
+          "text": "Netlify",
+          "href": "https://claude.com/marketplace/agents-products/netlify"
+        },
+        {
+          "text": "AirOps",
+          "href": "https://claude.com/marketplace/agents-products/airops"
+        },
+        {
+          "text": "Runway",
+          "href": "https://claude.com/marketplace/agents-products/runway"
+        },
+        {
+          "text": "Webflow",
+          "href": "https://claude.com/marketplace/agents-products/webflow"
+        },
+        {
+          "text": "Asana",
+          "href": "https://claude.com/marketplace/agents-products/asana"
+        },
+        {
+          "text": "Glean",
+          "href": "https://claude.com/marketplace/agents-products/glean"
+        },
+        {
+          "text": "monday",
+          "href": "https://claude.com/marketplace/agents-products/monday"
+        },
+        {
+          "text": "Zoom:",
+          "href": "https://claude.com/marketplace/agents-products/zoom"
+        },
+        {
+          "text": "Claude Marketplace",
+          "href": "https://claude.com/marketplace/agents-products"
+        },
+        {
+          "text": "ways to join",
+          "href": "https://claude.com/marketplace#join"
+        }
+      ],
+      "word_count": 609,
+      "duration": 333.374694,
+      "bytes": 3462132,
+      "episode": 128,
+      "created": "2026-12-03T02:51:22+00:00",
+      "hero": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-05-how-researchers-use-claude",
       "url": "https://www.anthropic.com/research/how-researchers-use-claude",
       "source": "research",
@@ -13131,6 +13229,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 128,
+  "next_episode": 129,
   "baseline_date": "2026-08-14"
 }
