@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 74.0,
+   "title": "Claude Whiteboards"
+  },
+  {
+   "startTime": 125.19,
+   "title": "Claude Sheets"
+  },
+  {
+   "startTime": 168.17,
+   "title": "Claude Data"
+  },
+  {
+   "startTime": 276.59,
+   "title": "Work in your other tools, too"
+  },
+  {
+   "startTime": 294.57,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 324.2,
+   "title": "Outro"
+  }
+ ]
+}

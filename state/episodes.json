@@ -5691,6 +5691,14 @@
       "updated": "2026-12-03T03:18:41+00:00",
       "slug": "claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac",
       "episode": 134
+    },
+    "https://claude.com/resources/articles/sheets-whiteboards-data": {
+      "first_seen": "2026-12-03T03:22:26+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T03:22:26+00:00",
+      "slug": "claude-blog-2026-11-10-sheets-whiteboards-data",
+      "episode": 135
     }
   },
   "episodes": [
@@ -12734,6 +12742,40 @@
       "hero": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-10-sheets-whiteboards-data",
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "source": "claude-blog",
+      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+      "subtitle": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
+      "date": "2026-11-10T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Dashboards (opens in new tab)",
+          "href": "https://claude.com/resources/articles/dashboards-and-motion"
+        },
+        {
+          "text": "In a retro meeting (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-meetings"
+        },
+        {
+          "text": "Claude for Excel (opens in new tab)",
+          "href": "https://claude.com/claude-for-microsoft-365"
+        },
+        {
+          "text": "interactive connectors (opens in new tab)",
+          "href": "https://claude.com/resources/articles/interactive-connectors-full-tool"
+        }
+      ],
+      "word_count": 788,
+      "duration": 345.417143,
+      "bytes": 3559431,
+      "episode": 135,
+      "created": "2026-12-03T03:22:26+00:00",
+      "hero": "https://claude.com/resources/articles/sheets-whiteboards-data/opengraph-image/og"
+    },
+    {
       "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
       "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
       "source": "claude-blog",
@@ -13541,6 +13583,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 135,
+  "next_episode": 136,
   "baseline_date": "2026-08-14"
 }

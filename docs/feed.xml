@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:18:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:22:27 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -977,6 +977,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>134</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing Claude Whiteboards, Claude Sheets, and Claude Data</title>
+      <itunes:title>Claude Blog: Introducing Claude Whiteboards, Claude Sheets, and Claude Data</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-sheets-whiteboards-data/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/sheets-whiteboards-data</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.
+
+Source: https://claude.com/resources/articles/sheets-whiteboards-data
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Dashboards (opens in new tab): https://claude.com/resources/articles/dashboards-and-motion
+• In a retro meeting (opens in new tab): https://claude.com/resources/articles/claude-meetings
+• Claude for Excel (opens in new tab): https://claude.com/claude-for-microsoft-365
+• interactive connectors (opens in new tab): https://claude.com/resources/articles/interactive-connectors-full-tool
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-sheets-whiteboards-data/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/sheets-whiteboards-data">https://claude.com/resources/articles/sheets-whiteboards-data</a><br/><strong>Published:</strong> November 10, 2026 · Claude Blog<br/><strong>Length:</strong> 788 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/dashboards-and-motion">Claude Dashboards (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-meetings">In a retro meeting (opens in new tab)</a></li><li><a href="https://claude.com/claude-for-microsoft-365">Claude for Excel (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/interactive-connectors-full-tool">interactive connectors (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-sheets-whiteboards-data/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-10-sheets-whiteboards-data.mp3" length="3559431" type="audio/mpeg"/>
+      <itunes:duration>345</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-10-sheets-whiteboards-data.jpg?v=88762c3c"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-sheets-whiteboards-data.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-10-sheets-whiteboards-data.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.</itunes:subtitle>
+      <itunes:summary>Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.
+
+Source: https://claude.com/resources/articles/sheets-whiteboards-data
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Dashboards (opens in new tab): https://claude.com/resources/articles/dashboards-and-motion
+• In a retro meeting (opens in new tab): https://claude.com/resources/articles/claude-meetings
+• Claude for Excel (opens in new tab): https://claude.com/claude-for-microsoft-365
+• interactive connectors (opens in new tab): https://claude.com/resources/articles/interactive-connectors-full-tool
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-sheets-whiteboards-data/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>135</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-sheets-whiteboards-data.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-sheets-whiteboards-data.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Testing Claude on real-world electronics design</title>

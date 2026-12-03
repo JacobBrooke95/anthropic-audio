@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.066
+This is Anthropic, Read Aloud. Today: Introducing Claude Whiteboards, Claude Sheets, and Claude Data.
+
+2
+00:00:09.366 --> 00:00:12.631
+Introducing Claude Whiteboards, Claude Sheets, and Claude Data.
+
+3
+00:00:13.081 --> 00:00:21.349
+Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.
+
+4
+00:00:21.799 --> 00:00:25.682
+From Claude Blog, published November 10, 2026.
+
+5
+00:00:26.682 --> 00:00:47.343
+Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data. Whiteboards is a shared board where your team brainstorms with Claude, Sheets is a spreadsheet Claude builds and edits with you, and Claude Data adds data stories, certified queries, and live sharing.
+
+6
+00:00:47.463 --> 00:00:49.589
+These are available on all paid plans.
+
+7
+00:00:50.039 --> 00:01:07.553
+Working with Claude on a project often meant moving the output over to another tool or program, where Claude didn’t have live access to follow progress and changes. Now, your documents, boards, sheets, and dashboards can stay in Claude, with access for your team to continue editing together.
+
+8
+00:01:07.673 --> 00:01:13.204
+When ready, you can bring the outputs directly into tools from our partners and continue working there.
+
+9
+00:01:14.004 --> 00:01:15.119
+Claude Whiteboards.
+
+10
+00:01:15.569 --> 00:01:26.641
+Many people use Claude as a thought partner, but brainstorming with it has typically meant copy-pasting the results elsewhere so you can then start brainstorming or collaborating with your coworkers.
+
+11
+00:01:26.761 --> 00:01:47.504
+Now, you can talk through a messy plan out loud with Claude, and Claude can turn it into a board with a timeline with owners and dates, so you and your team can collaborate in real time. In a retro meeting (opens in new tab), for example, everyone can add their notes, and Claude can group them by theme and draft the action items for each person.
+
+12
+00:01:47.624 --> 00:02:04.389
+You can focus on any part of the board by dragging a box around it and asking Claude questions. When you’re done brainstorming, Claude can turn the board into a doc or deck, or bring it into tools like Lucid, Miro, or Vani by Zoho, where you can continue working on it with your team.
+
+13
+00:02:05.189 --> 00:02:06.084
+Claude Sheets.
+
+14
+00:02:06.534 --> 00:02:26.103
+Claude can now generate spreadsheets with tabs, formulas, formatting, and drop-downs, often from just a prompt like asking for a campaign tracker or a hiring budget. It can edit in the cells, outlining each new edit so you can track changes. You can share sheets with your team, so you and Claude can work on them together.
+
+15
+00:02:26.553 --> 00:02:47.375
+For now, sheets have simple spreadsheet functionality, but we are working on adding more. When you need the full functionality of Excel, you can export your file to.xlsx or C S V, or use Claude for Excel (opens in new tab). You can also continue working in partner tools including Airtable, Asana, monday.com, and Smartsheet.
+
+16
+00:02:48.175 --> 00:02:49.049
+Claude Data.
+
+17
+00:02:49.499 --> 00:03:05.334
+Claude Dashboards (opens in new tab) launched in beta in October, enabling teams to ask quick questions of their company’s data in tools like Amazon Redshift, BigQuery, and ClickHouse. Starting today, it’s generally available as Claude Data.
+
+18
+00:03:05.454 --> 00:03:19.810
+We changed the name because the way companies use their data is broader than dashboards, and the product now covers how they work more broadly. Certified queries and live sharing are in beta. Here are some ways teams can use Claude Data:
+
+19
+00:03:20.260 --> 00:03:36.332
+Create certified definitions of metrics. Your data team can certify the queries everyone should use, so you don’t end up building or working on dashboards with conflicting data. Charts built on these metrics carry a "certified" badge showing they’re certified.
+
+20
+00:03:36.572 --> 00:03:46.034
+Craft stories from data. You can work with Claude in Claude Data to draft data stories or narrated videos from your metrics, for you to review before sharing.
+
+21
+00:03:46.274 --> 00:04:03.805
+Share current numbers with everyone. With live sharing, your colleagues can see up-to-date numbers when they open a shared dashboard, even if they don’t have access to the connectors that keep that data current. Viewers see the results of the queries you’ve approved, and can’t run others with your access.
+
+22
+00:04:04.045 --> 00:04:08.347
+Match your look-and-feel. Design systems are now supported in Claude Data.
+
+23
+00:04:08.587 --> 00:04:19.993
+Get faster loading with caching. Previously, every dashboard would reload on every load. Now, dashboards support caching, and refresh cadences can be set on a per-dashboard basis.
+
+24
+00:04:20.233 --> 00:04:28.955
+Track changes over time. Claude Data now has tracked changes, so you can see who has made edits and roll back to a specific version if needed.
+
+25
+00:04:29.405 --> 00:04:35.792
+Our partners for Claude Data include Amplitude, Mixpanel, Omni, PostHog, Sigma, and ThoughtSpot.
+
+26
+00:04:36.592 --> 00:04:38.104
+Work in your other tools, too.
+
+27
+00:04:38.554 --> 00:04:53.767
+Starting today, interactive connectors (opens in new tab) can open as full apps beside your conversation or in full screen, so you can work in tools like Adobe, Atlassian, Box, and Notion yourself, or ask Claude to make changes with you.
+
+28
+00:04:54.567 --> 00:04:55.579
+Getting started.
+
+29
+00:04:56.029 --> 00:05:04.826
+Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Data needs a data connector, such as a warehouse or CRM.
+
+30
+00:05:05.276 --> 00:05:23.196
+For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 20, 2026. You can change these anytime in Organization settings > Artifacts.
+
+31
+00:05:24.196 --> 00:05:41.433
+That was Introducing Claude Whiteboards, Claude Sheets, and Claude Data, from Claude Blog, published November 10, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
