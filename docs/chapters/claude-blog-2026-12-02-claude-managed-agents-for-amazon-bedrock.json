@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 55.14,
+   "title": "Building agents with Claude on Amazon Bedrock"
+  },
+  {
+   "startTime": 87.61,
+   "title": "Bedrock governance"
+  },
+  {
+   "startTime": 116.39,
+   "title": "A W S infrastructure"
+  },
+  {
+   "startTime": 151.0,
+   "title": "Ways to use Claude Managed Agents for Amazon Bedrock"
+  },
+  {
+   "startTime": 223.25,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent observability on the Claude Platform — Anthropic, Read Aloud</title>
+<meta name="description" content="Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.">
+<meta property="og:title" content="Agent observability on the Claude Platform — Anthropic, Read Aloud">
+<meta property="og:description" content="Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.">
+<meta property="og:image" content="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (podcast)" href="https://jacobbrooke95.github.io/anthropic-audio/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (full-text posts)" href="https://jacobbrooke95.github.io/anthropic-audio/posts.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" sizes="64x64" href="../../favicon.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head><body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+<a class="brand" href="../../"><img src="../../cover.jpg" alt="">Anthropic, Read Aloud</a>
+<a class="back" href="../../">← All episodes</a>
+</div></nav>
+<main class="wrap">
+<article>
+<header class="ep-head">
+<img class="ep-art" src="../../art/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.jpg" alt="Episode artwork for “Agent observability on the Claude Platform”">
+<div class="ep-info">
+<div class="row"><span class="badge claude-blog">Claude Blog</span><span class="meta">Episode 148 · October 14, 2026 · 313 words</span></div>
+<h1 class="ep-title">Agent observability on the Claude Platform</h1>
+<p class="ep-sub">Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.</p>
+<div class="player" id="player" data-slug="claude-blog-2026-10-14-agent-observability-on-the-claude-platform" data-dur="180.0">
+<p class="plabel"><span>Listen to this episode</span><span class="dur">3:00</span></p>
+<audio controls preload="none" src="../../audio/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.mp3"></audio>
+<div class="pui" hidden>
+<div class="p-main">
+<button type="button" class="p-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+<div class="p-right">
+<div class="p-bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0" aria-valuetext="0:00">
+<div class="p-buf"></div><div class="p-fill"></div><div class="p-knob"></div>
+</div>
+<div class="p-times"><span class="p-cur">0:00</span><span class="p-chap"></span><span class="p-dur">3:00</span></div>
+</div>
+</div>
+<div class="p-ctl">
+<button type="button" data-skip="-30" title="Back 30 seconds" aria-label="Back 30 seconds">−30s</button>
+<button type="button" data-skip="-15" title="Back 15 seconds" aria-label="Back 15 seconds">−15s</button>
+<button type="button" class="p-rate" title="Playback speed" aria-label="Playback speed">1×</button>
+<button type="button" data-skip="15" title="Forward 15 seconds" aria-label="Forward 15 seconds">+15s</button>
+<button type="button" data-skip="30" title="Forward 30 seconds" aria-label="Forward 30 seconds">+30s</button>
+</div>
+<p class="p-resume" hidden>Resumed at <span class="p-resume-t"></span> — <button type="button" class="p-restart">start over</button></p>
+</div>
+</div>
+<nav class="chapters" id="chapters" hidden aria-label="Chapters" data-src="../../chapters/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.json"></nav>
+<div class="actions">
+<a class="chip" href="../../audio/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.mp3" download>Download MP3</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.vtt">Transcript (VTT)</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.txt">Transcript (text)</a>
+<a class="chip" href="../../posts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/post.md">Markdown</a>
+<a class="chip" href="../../posts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/post.json">JSON</a>
+<a class="chip" href="https://claude.com/resources/articles/agent-observability-on-the-claude-platform">Original post ↗</a>
+</div>
+</div>
+</header>
+<details class="panel notes">
+<summary>Show notes &amp; every link in the post</summary>
+<div class="inner"><p>Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/agent-observability-on-the-claude-platform">https://claude.com/resources/articles/agent-observability-on-the-claude-platform</a><br/><strong>Published:</strong> October 14, 2026 · Claude Blog<br/><strong>Length:</strong> 313 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/open-telemetry/semantic-conventions-genai/">OpenTelemetry GenAI semantic conventions</a></li><li><a href="https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/">Grafana Cloud</a></li><li><a href="https://docs.honeycomb.io/send-data/use-cases/claude-platform">Honeycomb</a></li><li><a href="https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/">Sentry</a></li><li><a href="https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude">Splunk</a></li><li><a href="https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing">Arize AI</a></li><li><a href="https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api">Braintrust</a></li><li><a href="https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents">Datadog</a></li><li><a href="https://langfuse.com/integrations/model-providers/claude-platform">Langfuse</a></li><li><a href="https://docs.langchain.com/langsmith/trace-anthropic">LangSmith by LangChain</a></li><li><a href="https://newrelic.com/blog/news/anthropic-otel-ai-observability">New Relic</a></li><li><a href="https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel">PostHog</a></li><li><a href="https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table">Databricks Unity Gateway</a></li><li><a href="https://platform.claude.com/docs/en/manage-claude/opentelemetry">docs</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p></div>
+</details>
+<details class="panel" id="transcript" data-vtt="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.vtt" data-txt="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.txt">
+<summary>Transcript</summary>
+<div class="inner"><p class="meta">Click any line to jump the audio there. Also available as <a href="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.vtt">WebVTT (timed)</a> or <a href="../../transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.txt">plain text</a>.</p>
+<div class="tr-body"><pre class="tr-out"></pre></div>
+<noscript><p class="meta">JavaScript is off — read the transcript via the links above.</p></noscript></div>
+</details>
+<details class="panel" open>
+<summary>Full text of the post</summary>
+<div class="inner"><article class="post">
+<p class="meta">Copied from <a href="https://claude.com/resources/articles/agent-observability-on-the-claude-platform">https://claude.com/resources/articles/agent-observability-on-the-claude-platform</a> on 2026-12-03 for the audio edition. © Anthropic, PBC.</p>
+<p>You can now send OpenTelemetry (OTel) traces from Claude Managed Agents, the Messages API, and Anthropic SDKs to any OTel tool, and follow each step your agents take. If you already send Claude Code or Cowork traces to your observability tool, the agents you build on the Claude Platform can also show up in the same place.</p>
+<h2>Trace agents with OpenTelemetry</h2>
+<p>Trusting an agent with more access starts with tracing its model calls, tool use, and MCP server calls. Review its traces, then widen its access as it proves reliable.</p>
+<p>Add a destination in the Claude Console, and every agent turn, model call, and tool use arrives in your observability tool as a standard OpenTelemetry trace, with latency, tokens, and IDs.</p>
+<figure><img src="../../posts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/img/01.png" alt="How OpenTelemetry traces work" loading="lazy"></figure>
+<h2>Works with your observability tools</h2>
+<p>Claude traces follow the <a href="https://github.com/open-telemetry/semantic-conventions-genai/">OpenTelemetry GenAI semantic conventions</a>, so data from Claude and other providers works in the same tools and dashboards.</p>
+<ul><li><strong>Debug agents next to the rest of your stack</strong>. In <a href="https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/">Grafana Cloud</a>, <a href="https://docs.honeycomb.io/send-data/use-cases/claude-platform">Honeycomb</a>, <a href="https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/">Sentry</a>, and <a href="https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude">Splunk</a>, agent traces sit beside your logs and metrics, so you can see which service a slow or failed step came from.</li><li><strong>Improve agents with production data</strong>. With <a href="https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing">Arize AI</a>, <a href="https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api">Braintrust</a>, <a href="https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents">Datadog</a>, <a href="https://langfuse.com/integrations/model-providers/claude-platform">Langfuse</a>, <a href="https://docs.langchain.com/langsmith/trace-anthropic">LangSmith by LangChain</a>, <a href="https://newrelic.com/blog/news/anthropic-otel-ai-observability">New Relic</a>, and <a href="https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel">PostHog</a>, you can turn real traces into evals, catch quality issues, and measure whether a change helped.</li><li><strong>Track usage across your organization</strong>. Send traces to <a href="https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table">Databricks Unity Gateway</a> so platform and security teams can see token usage by team and flag unusual activity.</li></ul>
+<p>Claude traces also work with any other OpenTelemetry tool that accepts a standard OTLP endpoint.</p>
+<h2>Get started</h2>
+<p>OpenTelemetry traces on the Claude Platform is available in public beta. Managed Agents and the Messages API need a destination in the Claude Console, while Anthropic SDKs export traces automatically. </p>
+<p>See the <a href="https://platform.claude.com/docs/en/manage-claude/opentelemetry">docs</a> to get started.</p>
+</article></div>
+</details>
+</article>
+<script src="../../player.js" defer></script></main>
+<footer><div class="wrap">Unofficial. Post content © Anthropic, PBC — copied here for the audio edition with links back to the originals. Audio generated automatically with Kokoro TTS. Not affiliated with or endorsed by Anthropic. <a href="https://github.com/JacobBrooke95/anthropic-audio">Source &amp; pipeline on GitHub</a>.</div></footer>
+</body></html>

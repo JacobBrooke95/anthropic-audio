@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 100.14,
+   "title": "Performance"
+  },
+  {
+   "startTime": 538.93,
+   "title": "Pricing"
+  },
+  {
+   "startTime": 611.36,
+   "title": "Safety"
+  },
+  {
+   "startTime": 689.06,
+   "title": "Availability"
+  },
+  {
+   "startTime": 707.64,
+   "title": "Further updates"
+  },
+  {
+   "startTime": 840.31,
+   "title": "Outro"
+  }
+ ]
+}

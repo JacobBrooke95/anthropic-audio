@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 48.35,
+   "title": "Trace agents with OpenTelemetry"
+  },
+  {
+   "startTime": 80.05,
+   "title": "Works with your observability tools"
+  },
+  {
+   "startTime": 140.42,
+   "title": "Get started"
+  },
+  {
+   "startTime": 159.33,
+   "title": "Outro"
+  }
+ ]
+}

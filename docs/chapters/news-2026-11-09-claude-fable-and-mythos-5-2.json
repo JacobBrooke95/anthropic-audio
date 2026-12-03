@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 237.54,
+   "title": "Evaluating Claude Fable 5.2 and Mythos 5.2"
+  },
+  {
+   "startTime": 717.59,
+   "title": "Coding"
+  },
+  {
+   "startTime": 1068.94,
+   "title": "Cybersecurity"
+  },
+  {
+   "startTime": 1239.44,
+   "title": "Science and engineering"
+  },
+  {
+   "startTime": 1264.52,
+   "title": "Theoretical physics"
+  },
+  {
+   "startTime": 1343.36,
+   "title": "Protein folding"
+  },
+  {
+   "startTime": 1518.79,
+   "title": "Mathematics"
+  },
+  {
+   "startTime": 1605.26,
+   "title": "Hardware and robotics"
+  },
+  {
+   "startTime": 1741.58,
+   "title": "Research and analysis"
+  },
+  {
+   "startTime": 2071.89,
+   "title": "Safety and alignment"
+  },
+  {
+   "startTime": 2124.74,
+   "title": "Alignment testing"
+  },
+  {
+   "startTime": 2370.76,
+   "title": "Safeguards"
+  },
+  {
+   "startTime": 2581.26,
+   "title": "Data privacy and Enterprise Frontier Safeguards"
+  },
+  {
+   "startTime": 2650.17,
+   "title": "Availability"
+  },
+  {
+   "startTime": 2747.38,
+   "title": "Outro"
+  }
+ ]
+}

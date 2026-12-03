@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 82.04,
+   "title": "Put your attention where it matters most"
+  },
+  {
+   "startTime": 146.03,
+   "title": "Safety and discretion are built in"
+  },
+  {
+   "startTime": 264.09,
+   "title": "How testers are using Claude Duet"
+  },
+  {
+   "startTime": 316.17,
+   "title": "Outro"
+  }
+ ]
+}

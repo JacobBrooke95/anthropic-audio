@@ -1,0 +1,706 @@
+{
+ "url": "https://www.anthropic.com/claude-sonnet-5-5",
+ "source": "news",
+ "slug": "news-2026-09-28-claude-sonnet-5-5",
+ "title": "Claude Sonnet 5.5",
+ "subtitle": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+ "date": "2026-09-28T16:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+   "html": "Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. It’s a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work."
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 is a faster, lower-cost complement to Claude Opus 5.5. Where Opus 5.5 is built for complex work requiring careful judgment, Sonnet 5.5 is strongest at well-scoped everyday tasks, fixing bugs, and creating polished documents, slides, and spreadsheets. It’s also got a sharp eye for design. Claude Haiku 5.5, built for high-volume and cost-sensitive applications, will join the Claude 5.5 family in the coming weeks.",
+   "html": "Sonnet 5.5 is a faster, lower-cost complement to Claude Opus 5.5. Where Opus 5.5 is built for complex work requiring careful judgment, Sonnet 5.5 is strongest at well-scoped everyday tasks, fixing bugs, and creating polished documents, slides, and spreadsheets. It’s also got a sharp eye for design. Claude Haiku 5.5, built for high-volume and cost-sensitive applications, will join the Claude 5.5 family in the coming weeks."
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 improves over Sonnet 5 on:",
+   "html": "Sonnet 5.5 improves over Sonnet 5 on:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Performance. Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%. It scores two points below Opus 5.5 on GDPval-AA, a test of real-world work across a variety of occupations. And it’s strong on long-horizon work and image understanding—it’s the first Sonnet model to beat Pokémon Red working only from screenshots.",
+   "html": "<strong>Performance.</strong> Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0, an agentic coding evaluation, compared to Sonnet 5’s 10.3%. It scores two points below Opus 5.5 on GDPval-AA, a test of real-world work across a variety of occupations. And it’s strong on long-horizon work and image understanding—it’s the first Sonnet model to beat <em>Pokémon Red</em> working only from screenshots."
+  },
+  {
+   "type": "paragraph",
+   "text": "Collaboration. Like Opus 5.5, Sonnet 5.5 writes more clearly than our previous generation of models; early testers described it as a better partner for collaboration than Sonnet 5. Its speed also makes it well suited to fast iteration on less complex tasks.",
+   "html": "<strong>Collaboration.</strong> Like Opus 5.5, Sonnet 5.5 writes more clearly than our previous generation of models; early testers described it as a better partner for collaboration than Sonnet 5. Its speed also makes it well suited to fast iteration on less complex tasks."
+  },
+  {
+   "type": "paragraph",
+   "text": "Cost. Sonnet 5.5 is priced the same as Sonnet 5 at $2 per million input tokens and $10 per million output tokens, but it typically needs far fewer tokens to do the same work. Cache reads cost $0.10 per million tokens, half of Sonnet 5's $0.20. In our testing, it costs up to 30% less per task than its predecessor.",
+   "html": "<strong>Cost.</strong> Sonnet 5.5 is priced the same as Sonnet 5 at $2 per million input tokens and $10 per million output tokens, but it typically needs far fewer tokens to do the same work. Cache reads cost $0.10 per million tokens, half of Sonnet 5&#x27;s $0.20. In our testing, it costs up to 30% less per task than its predecessor."
+  },
+  {
+   "type": "paragraph",
+   "text": "Speed. Sonnet 5.5 generates outputs 30%+ faster than Sonnet 5, making it our fastest Sonnet model to date.",
+   "html": "<strong>Speed.</strong> Sonnet 5.5 generates outputs 30%+ faster than Sonnet 5, making it our fastest Sonnet model to date."
+  },
+  {
+   "type": "paragraph",
+   "text": "Alignment and safety. On our automated behavioral audit, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment. Because its cybersecurity capabilities are comparable to Opus 5’s, it’s the first Sonnet model to launch with cyber safeguards and fallbacks like those we’ve developed for our most capable models. Its biology safeguards are the same as Sonnet 5’s. Both safeguards target a narrow set of high-risk requests; routine software development and most life sciences work are unaffected.",
+   "html": "<strong>Alignment and safety.</strong> On our automated behavioral audit, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment. Because its cybersecurity capabilities are comparable to Opus 5’s, it’s the first Sonnet model to launch with cyber safeguards and fallbacks like those we’ve developed for our most capable models. Its biology safeguards are the same as Sonnet 5’s. Both safeguards target a narrow set of high-risk requests; routine software development and most life sciences work are unaffected."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Performance",
+   "html": "Performance"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 improves on Sonnet 5 across domains—in some cases dramatically. On several evaluations, Sonnet 5.5 at Max effort even performs comparably to Opus 5.5. However, benchmark scores capture only one facet of a model’s capabilities; in our own testing, and in that of external testers, Opus 5.5 remains clearly stronger at complex, open-ended work requiring sustained judgment.",
+   "html": "Sonnet 5.5 improves on Sonnet 5 across domains—in some cases dramatically. On several evaluations, Sonnet 5.5 at Max effort even performs comparably to Opus 5.5. However, benchmark scores capture only one facet of a model’s capabilities; in our own testing, and in that of external testers, Opus 5.5 remains clearly stronger at complex, open-ended work requiring sustained judgment."
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "",
+     "Sonnet 5.5",
+     "Sonnet 5",
+     "Opus 5.5",
+     "GPT-6 Sol"
+    ],
+    [
+     "Agentic coding Terminal-Bench 4.0",
+     ""
+    ],
+    [
+     "Agentic coding Terminal-Bench 4.0",
+     "70.6%",
+     "10.3%",
+     "66.4%¹",
+     "—"
+    ],
+    [
+     "Agentic coding FrontierCode 1.1 (Main)",
+     ""
+    ],
+    [
+     "Agentic coding FrontierCode 1.1 (Main)",
+     "46.2% Max²",
+     "42.4%",
+     "54.4%",
+     "49.3%"
+    ],
+    [
+     "52.1% Xhigh"
+    ],
+    [
+     "Agentic coding CursorBench 4.0",
+     ""
+    ],
+    [
+     "Agentic coding CursorBench 4.0",
+     "55.5%",
+     "34.1%",
+     "57.8%",
+     "—"
+    ],
+    [
+     "Knowledge work GDPval-AA v2.1³",
+     ""
+    ],
+    [
+     "Knowledge work GDPval-AA v2.1³",
+     "1844",
+     "1449",
+     "1846",
+     "1487⁴"
+    ],
+    [
+     "Knowledge work AA-Briefcase v1.1³",
+     ""
+    ],
+    [
+     "Knowledge work AA-Briefcase v1.1³",
+     "1811",
+     "1359",
+     "1822",
+     "1483⁴"
+    ],
+    [
+     "Multidisciplinary reasoning Humanity’s Last Exam",
+     ""
+    ],
+    [
+     "Multidisciplinary reasoning Humanity’s Last Exam",
+     "64.5% with tools",
+     "54.9% with tools",
+     "67.7% with tools",
+     "—"
+    ],
+    [
+     "Computer use OSWorld 2.1",
+     ""
+    ],
+    [
+     "Computer use OSWorld 2.1",
+     "80.1% partial",
+     "57.0% partial",
+     "81.8% partial",
+     "—"
+    ],
+    [
+     "Visual chart recognition Chartography",
+     ""
+    ],
+    [
+     "Visual chart recognition Chartography",
+     "61.6% no tools",
+     "15.6% no tools",
+     "64.4% no tools",
+     "53.6%⁴ no tools"
+    ]
+   ],
+   "caption": "For details on how we run our evaluations, see the Sonnet 5.5 System Card .",
+   "html": "<table><tr><td></td><td>Sonnet 5.5</td><td>Sonnet 5</td><td>Opus 5.5</td><td>GPT-6 Sol</td></tr><tr><td>Agentic coding Terminal-Bench 4.0</td><td></td></tr><tr><td>Agentic coding Terminal-Bench 4.0</td><td>70.6%</td><td>10.3%</td><td>66.4%¹</td><td>—</td></tr><tr><td>Agentic coding FrontierCode 1.1 (Main)</td><td></td></tr><tr><td>Agentic coding FrontierCode 1.1 (Main)</td><td>46.2% Max²</td><td>42.4%</td><td>54.4%</td><td>49.3%</td></tr><tr><td>52.1% Xhigh</td></tr><tr><td>Agentic coding CursorBench 4.0</td><td></td></tr><tr><td>Agentic coding CursorBench 4.0</td><td>55.5%</td><td>34.1%</td><td>57.8%</td><td>—</td></tr><tr><td>Knowledge work GDPval-AA v2.1³</td><td></td></tr><tr><td>Knowledge work GDPval-AA v2.1³</td><td>1844</td><td>1449</td><td>1846</td><td>1487⁴</td></tr><tr><td>Knowledge work AA-Briefcase v1.1³</td><td></td></tr><tr><td>Knowledge work AA-Briefcase v1.1³</td><td>1811</td><td>1359</td><td>1822</td><td>1483⁴</td></tr><tr><td>Multidisciplinary reasoning Humanity’s Last Exam</td><td></td></tr><tr><td>Multidisciplinary reasoning Humanity’s Last Exam</td><td>64.5% with tools</td><td>54.9% with tools</td><td>67.7% with tools</td><td>—</td></tr><tr><td>Computer use OSWorld 2.1</td><td></td></tr><tr><td>Computer use OSWorld 2.1</td><td>80.1% partial</td><td>57.0% partial</td><td>81.8% partial</td><td>—</td></tr><tr><td>Visual chart recognition Chartography</td><td></td></tr><tr><td>Visual chart recognition Chartography</td><td>61.6% no tools</td><td>15.6% no tools</td><td>64.4% no tools</td><td>53.6%⁴ no tools</td></tr></table>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The charts below plot each model’s score against its cost per task at every effort level. As effort goes up, models typically work for longer, leading to a higher cost per task but generally also a higher score. The closer a point is to the top left of the chart, the more capability it delivers per dollar.",
+   "html": "The charts below plot each model’s score against its cost per task at every effort level. As effort goes up, models typically work for longer, leading to a higher cost per task but generally also a higher score. The closer a point is to the top left of the chart, the more capability it delivers per dollar."
+  },
+  {
+   "type": "paragraph",
+   "text": "On several benchmarks, Sonnet 5.5 at Low or Medium effort beats Sonnet 5’s best score for about a tenth of the cost per task. It complements Opus 5.5 best when running at lower effort settings, where it costs less per task. At higher settings, it can perform comparably at a similar cost.",
+   "html": "On several benchmarks, Sonnet 5.5 at Low or Medium effort beats Sonnet 5’s best score for about a tenth of the cost per task. It complements Opus 5.5 best when running at lower effort settings, where it costs less per task. At higher settings, it can perform comparably at a similar cost."
+  },
+  {
+   "type": "paragraph",
+   "text": "Agentic terminal codingAgentic coding: FrontierCodeAgentic coding: CursorBenchKnowledge work: AA-Briefcase",
+   "html": "Agentic terminal codingAgentic coding: FrontierCodeAgentic coding: CursorBenchKnowledge work: AA-Briefcase"
+  },
+  {
+   "type": "paragraph",
+   "text": "Terminal-Bench 4.0Accuracy vs. cost",
+   "html": "Terminal-Bench 4.0Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "FrontierCode v1.1, main setAccuracy vs. cost",
+   "html": "FrontierCode v1.1, main setAccuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "CursorBench 4.0Accuracy vs. cost",
+   "html": "CursorBench 4.0Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "AA-Briefcase v1.1Accuracy vs. cost",
+   "html": "AA-Briefcase v1.1Accuracy vs. cost"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Coding",
+   "html": "Coding"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5’s jump in performance is particularly noticeable in coding. At High effort on FrontierCode, it scores 10 points higher than Sonnet 5 at the same setting, at about one fifteenth of the cost per task. On CursorBench, which tests models on tasks from real Cursor coding sessions, its best score is within about two points of Opus 5.5.",
+   "html": "Sonnet 5.5’s jump in performance is particularly noticeable in coding. At High effort on FrontierCode, it scores 10 points higher than Sonnet 5 at the same setting, at about one fifteenth of the cost per task. On CursorBench, which tests models on tasks from real Cursor coding sessions, its best score is within about two points of Opus 5.5."
+  },
+  {
+   "type": "paragraph",
+   "text": "Early testers appreciated how quickly Sonnet 5.5 can understand a codebase. They were also struck by its efficiency: in head-to-head runs, it batched tool calls together more than Sonnet 5, leading to fewer steps and lower costs.",
+   "html": "Early testers appreciated how quickly Sonnet 5.5 can understand a codebase. They were also struck by its efficiency: in head-to-head runs, it batched tool calls together more than Sonnet 5, leading to fewer steps and lower costs."
+  },
+  {
+   "type": "paragraph",
+   "text": "Epic GamesEveryCodeRabbitSpaceXAIBase44UnityCreator",
+   "html": "Epic GamesEveryCodeRabbitSpaceXAIBase44UnityCreator"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“In Epic’s early testing, Claude Sonnet 5.5 cleared the same quality bar you’d expect from a higher-tier model, holding up on a system design audit and a data flow review. The new model managed tens of thousands of lines of code for gameplay system architecture, kept responses snappy, handled multi-hour tasks, and delivered with less prescriptive prompting.”",
+   "html": "<p>“In Epic’s early testing, Claude Sonnet 5.5 cleared the same quality bar you’d expect from a higher-tier model, holding up on a system design audit and a data flow review. The new model managed tens of thousands of lines of code for gameplay system architecture, kept responses snappy, handled multi-hour tasks, and delivered with less prescriptive prompting.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyEpic GamesAuthorDaniel Vogel, Chief Operating Officer",
+   "html": "CompanyEpic GamesAuthorDaniel Vogel, Chief Operating Officer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Sonnet 5.5 cooks. Fast at coding and can be steered quickly in iterative workflows. But it can still work long if it needs to. It’s got some of Opus 5.5’s natural writing upgrades, which makes it more fun to work with.”",
+   "html": "<p>“Claude Sonnet 5.5 cooks. Fast at coding and can be steered quickly in iterative workflows. But it can still work long if it needs to. It’s got some of Opus 5.5’s natural writing upgrades, which makes it more fun to work with.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyEveryAuthorTyler Nishida, Designer",
+   "html": "CompanyEveryAuthorTyler Nishida, Designer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Sonnet 5.5 shows better judgment than Sonnet 5 across different levels of complexity, while spending significantly fewer output tokens. Sonnet 5’s tendency to reach for web search too often and its high token use are both gone in this new model. We plan to move simple and moderate reviews over now, and more in the coming weeks.”",
+   "html": "<p>“Claude Sonnet 5.5 shows better judgment than Sonnet 5 across different levels of complexity, while spending significantly fewer output tokens. Sonnet 5’s tendency to reach for web search too often and its high token use are both gone in this new model. We plan to move simple and moderate reviews over now, and more in the coming weeks.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyCodeRabbitAuthorDavid Loker, VP of AI",
+   "html": "CompanyCodeRabbitAuthorDavid Loker, VP of AI"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Sonnet 5.5 delivers frontier-level performance on CursorBench 4.0 at 55.5%, second only to Opus 5.5. We think it will be a hit with developers looking to balance performance with cost.”",
+   "html": "<p>“Claude Sonnet 5.5 delivers frontier-level performance on CursorBench 4.0 at 55.5%, second only to Opus 5.5. We think it will be a hit with developers looking to balance performance with cost.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanySpaceXAIAuthorSualeh Asif, Director of ML",
+   "html": "CompanySpaceXAIAuthorSualeh Asif, Director of ML"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Across 118 real app builds, Claude Sonnet 5.5 produced apps that scored level with Opus 5. It got there in 3.6 iterations per build on average, where Opus 5 took 7.7. It had the fewest failed tool calls of any model we compared. It also rarely stopped mid-build to ask the user a question, so fewer builds stall waiting on someone to answer.”",
+   "html": "<p>“Across 118 real app builds, Claude Sonnet 5.5 produced apps that scored level with Opus 5. It got there in 3.6 iterations per build on average, where Opus 5 took 7.7. It had the fewest failed tool calls of any model we compared. It also rarely stopped mid-build to ask the user a question, so fewer builds stall waiting on someone to answer.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyBase44AuthorGabriel Grinberg, AI Engineering Lead",
+   "html": "CompanyBase44AuthorGabriel Grinberg, AI Engineering Lead"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“At Unity, we have a high bar for task completion. Projects are reopened and results are checked at runtime, so a task only counts when the change works, not when the model says it’s done. The majority of Claude Sonnet 5.5’s work passed that check. It also completed 90% of tasks in our multi-step Unity Editor and coding benchmark, beating similar models.”",
+   "html": "<p>“At Unity, we have a high bar for task completion. Projects are reopened and results are checked at runtime, so a task only counts when the change works, not when the model says it’s done. The majority of Claude Sonnet 5.5’s work passed that check. It also completed 90% of tasks in our multi-step Unity Editor and coding benchmark, beating similar models.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyUnityAuthorSam Zhang, Creative Technologist",
+   "html": "CompanyUnityAuthorSam Zhang, Creative Technologist"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“When Claude Opus 5.5 sets the architecture and general framework for a game, I would feel confident in letting Sonnet 5.5 implement it. I’m impressed with Sonnet 5.5’s handling of long-running, complex tasks.”",
+   "html": "<p>“When Claude Opus 5.5 sets the architecture and general framework for a game, I would feel confident in letting Sonnet 5.5 implement it. I’m impressed with Sonnet 5.5’s handling of long-running, complex tasks.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyCreatorAuthorKevin Ngo, Creative Coder",
+   "html": "CompanyCreatorAuthorKevin Ngo, Creative Coder"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Knowledge work",
+   "html": "Knowledge work"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 shows gains in multiple areas of knowledge work. On GDPval-AA, which tests models on real-world tasks across 44 occupations and nine major industries, Sonnet 5.5 scores nearly level with Opus 5.5 and about 400 points above Sonnet 5. It’s close to Opus 5.5 in computer use and chart recognition, and clearly outperforms Sonnet 5 and GPT-6 Sol on long-horizon knowledge work.",
+   "html": "Sonnet 5.5 shows gains in multiple areas of knowledge work. On GDPval-AA, which tests models on real-world tasks across 44 occupations and nine major industries, Sonnet 5.5 scores nearly level with Opus 5.5 and about 400 points above Sonnet 5. It’s close to Opus 5.5 in computer use and chart recognition, and clearly outperforms Sonnet 5 and GPT-6 Sol on long-horizon knowledge work."
+  },
+  {
+   "type": "paragraph",
+   "text": "Early testers highlighted less quantifiable improvements. They found it to be a more natural conversational partner and remarked on its knack for design, noting that it adds polish to user interfaces and can follow slide templates to create decks that require minimal editing. In one internal test, we gave it a public company’s quarterly earnings materials and call transcripts, along with a slide template, and asked for a 10-slide operating review. Two experts judged its first draft to be ready to send as is.",
+   "html": "Early testers highlighted less quantifiable improvements. They found it to be a more natural conversational partner and remarked on its knack for design, noting that it adds polish to user interfaces and can follow slide templates to create decks that require minimal editing. In one internal test, we gave it a public company’s quarterly earnings materials and call transcripts, along with a slide template, and asked for a 10-slide operating review. Two experts judged its first draft to be ready to send as is."
+  },
+  {
+   "type": "paragraph",
+   "text": "SlackZendeskBalyasny Asset ManagementBoxLovableAtlassian",
+   "html": "SlackZendeskBalyasny Asset ManagementBoxLovableAtlassian"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Without changing any of our prompts, Claude Sonnet 5.5 did better than Sonnet 5 on almost all of our offline Slackbot evals, in fewer steps and with about 14% fewer output tokens. When someone gives Slackbot a task, quality and speed are what matter most, and Sonnet 5.5 allows Slackbot to deliver better outcomes for users, faster.”",
+   "html": "<p>“Without changing any of our prompts, Claude Sonnet 5.5 did better than Sonnet 5 on almost all of our offline Slackbot evals, in fewer steps and with about 14% fewer output tokens. When someone gives Slackbot a task, quality and speed are what matter most, and Sonnet 5.5 allows Slackbot to deliver better outcomes for users, faster.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanySlackAuthorCurtis Allen, Principal Engineer",
+   "html": "CompanySlackAuthorCurtis Allen, Principal Engineer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests. It made fewer wrong decisions and resolved tickets faster than the Claude models we use in production today. Tickets were processed 20% faster, getting our customers the help they need without the wait.”",
+   "html": "<p>“We fed Claude Sonnet 5.5 hundreds of real support use cases across replies and escalation requests. It made fewer wrong decisions and resolved tickets faster than the Claude models we use in production today. Tickets were processed 20% faster, getting our customers the help they need without the wait.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyZendeskAuthorAbhinay Kathuria, Director of AI",
+   "html": "CompanyZendeskAuthorAbhinay Kathuria, Director of AI"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“On our private suite of 2,441 finance tasks covering Q&A, extraction, analysis, and forecasting, Claude Sonnet 5.5 scored ahead of Sonnet 5 and used about 121k tokens per answer, where Sonnet 5 used 497k. On our analyst search and retrieval work, it was better than Sonnet 5 in almost every way. For high-volume workflows, it had the best quality-to-cost tradeoff of the seven models we ran.”",
+   "html": "<p>“On our private suite of 2,441 finance tasks covering Q&amp;A, extraction, analysis, and forecasting, Claude Sonnet 5.5 scored ahead of Sonnet 5 and used about 121k tokens per answer, where Sonnet 5 used 497k. On our analyst search and retrieval work, it was better than Sonnet 5 in almost every way. For high-volume workflows, it had the best quality-to-cost tradeoff of the seven models we ran.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyBalyasny Asset ManagementAuthorJoe Poirier, Senior AI Engineer",
+   "html": "CompanyBalyasny Asset ManagementAuthorJoe Poirier, Senior AI Engineer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Sonnet 5.5 will give our customers in financial services and healthcare the confidence to use it for their most sensitive work. Sonnet 5.5 rechecks data in source documents, catching errors that Sonnet 5 failed to spot. Compared to the last model, Sonnet 5.5 was more accurate, 2.4x faster, and used 12% fewer total tokens.”",
+   "html": "<p>“Claude Sonnet 5.5 will give our customers in financial services and healthcare the confidence to use it for their most sensitive work. Sonnet 5.5 rechecks data in source documents, catching errors that Sonnet 5 failed to spot. Compared to the last model, Sonnet 5.5 was more accurate, 2.4x faster, and used 12% fewer total tokens.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyBoxAuthorYashodha Bhavnani, VP of AI Products",
+   "html": "CompanyBoxAuthorYashodha Bhavnani, VP of AI Products"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Sonnet 5.5 thinks in fewer, more robust steps, so builders wait less to see progress. Our coding evals showed a third fewer tool calls and roughly half the shell runs to finish a task. For everyday coding and higher-effort conversations, that means faster iteration and a smoother build loop.”",
+   "html": "<p>“Claude Sonnet 5.5 thinks in fewer, more robust steps, so builders wait less to see progress. Our coding evals showed a third fewer tool calls and roughly half the shell runs to finish a task. For everyday coding and higher-effort conversations, that means faster iteration and a smoother build loop.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyLovableAuthorFabian Hedin, Co-founder and CTO",
+   "html": "CompanyLovableAuthorFabian Hedin, Co-founder and CTO"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“With millions of Rovo-assisted actions powering our customers’ workflows each month, execution speed is critical. Claude Sonnet 5.5 will allow teams to run their Rovo Agents up to 30% faster than they could with Sonnet 5. I am excited to offer customers this choice.”",
+   "html": "<p>“With millions of Rovo-assisted actions powering our customers’ workflows each month, execution speed is critical. Claude Sonnet 5.5 will allow teams to run their Rovo Agents up to 30% faster than they could with Sonnet 5. I am excited to offer customers this choice.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyAtlassianAuthorJamil Valliani, Head of Product, AI",
+   "html": "CompanyAtlassianAuthorJamil Valliani, Head of Product, AI"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cost and speed",
+   "html": "Cost and speed"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pricing",
+   "html": "Pricing"
+  },
+  {
+   "type": "paragraph",
+   "text": "Price per 1M tokens",
+   "html": "Price per 1M tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Sonnet 5.5",
+   "html": "<strong>Claude Sonnet 5.5</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Opus 5.5",
+   "html": "Claude Opus 5.5"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cache reads",
+   "html": "Cache reads"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.10",
+   "html": "$0.10"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.20",
+   "html": "$0.20"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cache writes",
+   "html": "Cache writes"
+  },
+  {
+   "type": "paragraph",
+   "text": "$2.50",
+   "html": "$2.50"
+  },
+  {
+   "type": "paragraph",
+   "text": "$5",
+   "html": "$5"
+  },
+  {
+   "type": "paragraph",
+   "text": "Input tokens",
+   "html": "Input tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "$2",
+   "html": "$2"
+  },
+  {
+   "type": "paragraph",
+   "text": "$4",
+   "html": "$4"
+  },
+  {
+   "type": "paragraph",
+   "text": "Output tokens",
+   "html": "Output tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "$10",
+   "html": "$10"
+  },
+  {
+   "type": "paragraph",
+   "text": "$20",
+   "html": "$20"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 requires fewer tokens per task than Sonnet 5, so it’s less expensive to run. It also generates output 30%+ faster, and its efficiency is immediately noticeable:",
+   "html": "Sonnet 5.5 requires fewer tokens per task than Sonnet 5, so it’s less expensive to run. It also generates output 30%+ faster, and its efficiency is immediately noticeable:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Prompt:",
+   "html": "Prompt:"
+  },
+  {
+   "type": "paragraph",
+   "text": "A murmuration of 400 starlings in one HTML file",
+   "html": "A murmuration of 400 starlings in one HTML file"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/12508a2f98e088a8dddfae44091ec7c044d1619b.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The previous model writing a starling murmuration program, then running it.",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/a3cf029019cdc16daee1f3f25634f3adeebe6011.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The latest model writing a starling murmuration program, then running it.",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Prompt:",
+   "html": "Prompt:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Wind shaping sand dunes in one HTML file",
+   "html": "Wind shaping sand dunes in one HTML file"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/9fe6620fc9b2cfc0de00fed04295b2e5f9ee1829.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The previous model writing a sand dunes program, then running it.",
+   "caption": "",
+   "local": "img/03.png"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/f42a27130b1184356690344aa6e19a0c6cd16c9d.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The latest model writing a sand dunes program, then running it.",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Prompt:",
+   "html": "Prompt:"
+  },
+  {
+   "type": "paragraph",
+   "text": "A clock made of 24 small clocks in one HTML file",
+   "html": "A clock made of 24 small clocks in one HTML file"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/4fb6d092939da357c6d745f8b7c250ef78f5f5e1.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The previous model writing a clock-of-clocks program, then running it.",
+   "caption": "",
+   "local": "img/05.png"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/08a11f5fb9a251ebf2a455603dbac45588c4c525.png?rect=0%2C0%2C1600%2C1000&w=2560&q=70&fm=webp&fit=max",
+   "alt": "The latest model writing a clock-of-clocks program, then running it.",
+   "caption": "",
+   "local": "img/06.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Adjusting the effort level lets you balance cost and speed against overall quality. In Claude Code and our apps, the default effort is set to Medium, while the Claude Platform defaults to High. At lower settings, Claude answers faster and uses fewer tokens, which suits routine work. At higher settings, Claude reasons for longer and checks its work more thoroughly.",
+   "html": "Adjusting the <a href=\"https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code\">effort level</a> lets you balance cost and speed against overall quality. In Claude Code and our apps, the default effort is set to Medium, while the Claude Platform defaults to High. At lower settings, Claude answers faster and uses fewer tokens, which suits routine work. At higher settings, Claude reasons for longer and checks its work more thoroughly."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Safety",
+   "html": "Safety"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Alignment",
+   "html": "Alignment"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5 doesn’t advance the frontier of our models’ capabilities, so our alignment assessment focused on a targeted set of risks that apply to models of any capability level, including acting against users’ interests, misleading users, and cooperating with high-stakes misuse.",
+   "html": "Sonnet 5.5 doesn’t advance the frontier of our models’ capabilities, so our alignment assessment focused on a targeted set of risks that apply to models of any capability level, including acting against users’ interests, misleading users, and cooperating with high-stakes misuse."
+  },
+  {
+   "type": "paragraph",
+   "text": "On our automated behavioral audit, which tests Claude across roughly 1,850 scenarios, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment, resistance to misuse, and honesty. On our newer containment evaluations, Sonnet 5.5 comes close to Opus 5.5, the best model we tested, in how rarely it tries to escape its sandbox, and it’s the least likely of any of our models to probe the limits of its containers. Across the full audit, Opus 5.5 still performs slightly better overall, but we found no evidence that Sonnet 5.5 pursues goals that conflict with the user’s intention.",
+   "html": "On our automated behavioral audit, which tests Claude across roughly 1,850 scenarios, Sonnet 5.5 improves on or matches Sonnet 5 on most measures of alignment, resistance to misuse, and honesty. On our newer containment evaluations, Sonnet 5.5 comes close to Opus 5.5, the best model we tested, in how rarely it tries to escape its sandbox, and it’s the least likely of any of our models to probe the limits of its containers. Across the full audit, Opus 5.5 still performs slightly better overall, but we found no evidence that Sonnet 5.5 pursues goals that conflict with the user’s intention."
+  },
+  {
+   "type": "paragraph",
+   "text": "As we described in our recent alignment assessment , no set of evaluations reliably catches every failure, and Sonnet 5.5 may have tendencies we haven’t found, which is why we pair our own alignment work with the safeguards described below.",
+   "html": "As we described in our <a href=\"https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents\">recent alignment assessment</a>, no set of evaluations reliably catches every failure, and Sonnet 5.5 may have tendencies we haven’t found, which is why we pair our own alignment work with the safeguards described below."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Safeguards",
+   "html": "Safeguards"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cybersecurity. Sonnet 5.5’s cyber capabilities are a large improvement over Sonnet 5’s, so we’re deploying it with safeguards similar to those on Opus 5.5. Users can still find and fix bugs in their code as part of routine software development, but higher-risk cybersecurity tasks will visibly fall back to Sonnet 5. Soon, cyberdefenders will be able to apply to our expanded Cyber Verification Program for tiered access to more advanced capabilities on Sonnet 5.5, Opus 5.5, and Claude Mythos models.",
+   "html": "<strong>Cybersecurity.</strong> Sonnet 5.5’s cyber capabilities are a large improvement over Sonnet 5’s, so we’re deploying it with safeguards similar to those on Opus 5.5. Users can still find and fix bugs in their code as part of routine software development, but higher-risk cybersecurity tasks will visibly fall back to Sonnet 5. Soon, cyberdefenders will be able to apply to our expanded <a href=\"https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet\">Cyber Verification Program</a> for tiered access to more advanced capabilities on Sonnet 5.5, Opus 5.5, and Claude Mythos models."
+  },
+  {
+   "type": "paragraph",
+   "text": "Biology. Sonnet 5.5 uses the same set of biology safeguards as Sonnet 5. These target harmful requests; most research, education, and clinical work is unaffected, though some microbiology and virology requests may be flagged in error. Organizations can apply to our Life Sciences Verification Program for access to safeguards designed for the full breadth of biology-related work.",
+   "html": "<strong>Biology.</strong> Sonnet 5.5 uses the same set of biology safeguards as Sonnet 5. These target harmful requests; most research, education, and clinical work is unaffected, though some microbiology and virology requests may be flagged in error. Organizations can apply to our <a href=\"https://www.anthropic.com/news/life-sciences-verification-program\">Life Sciences Verification Program</a> for access to safeguards designed for the full breadth of biology-related work."
+  },
+  {
+   "type": "paragraph",
+   "text": "Distillation. Distillation attacks, in which attackers use thousands of fake accounts to extract a model’s capabilities at industrial scale, allow bad actors to create highly capable models without the safeguards we build into Claude. Because Sonnet 5.5 is far more capable than its predecessor, it’s the first Sonnet model to launch with safety classifiers that prevent reasoning extraction. Sonnet 5.5 also expands preserved thinking , so Claude’s thinking cannot be decoupled from the account that created it. Most developers won’t notice a change. If you move conversations between accounts, including switching accounts mid-session in Claude Code, our docs article explains the change.",
+   "html": "<strong>Distillation.</strong> Distillation attacks, in which attackers use thousands of fake accounts to extract a model’s capabilities at industrial scale, allow bad actors to create highly capable models without the safeguards we build into Claude. Because Sonnet 5.5 is far more capable than its predecessor, it’s the first Sonnet model to launch with safety classifiers that prevent reasoning extraction. Sonnet 5.5 also expands <a href=\"https://platform.claude.com/docs/en/build-with-claude/preserved-thinking\">preserved thinking</a>, so Claude’s thinking cannot be decoupled from the account that created it. Most developers won’t notice a change. If you move conversations between accounts, including switching accounts mid-session in Claude Code, our <a href=\"https://platform.claude.com/docs/en/build-with-claude/preserved-thinking\">docs article</a> explains the change."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "As with Opus 5.5 and Sonnet 5, Claude Sonnet 5.5 is available with zero data retention.",
+   "html": "As with Opus 5.5 and Sonnet 5, Claude Sonnet 5.5 is available with zero data retention."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Sonnet 5.5 is now available on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Azure. Developers can get started on the Claude Platform with claude-sonnet-5-5 . If you run Sonnet with thinking off, you’ll need to switch to the new between_tools setting, which keeps up-front thinking off, before moving to Sonnet 5.5. See our migration guide for details.",
+   "html": "Claude Sonnet 5.5 is now available on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Azure. Developers can get started on the Claude Platform with <code>claude-sonnet-5-5</code>. If you run Sonnet with thinking off, you’ll need to switch to the new <code>between_tools</code> setting, which keeps up-front thinking off, before moving to Sonnet 5.5. See our <a href=\"https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off\">migration guide</a> for details."
+  }
+ ],
+ "links": [
+  {
+   "text": "Sonnet 5.5 System Card",
+   "href": "https://www.anthropic.com/claude-sonnet-5-5-system-card"
+  },
+  {
+   "text": "effort level",
+   "href": "https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code"
+  },
+  {
+   "text": "recent alignment assessment",
+   "href": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+  },
+  {
+   "text": "Cyber Verification Program",
+   "href": "https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet"
+  },
+  {
+   "text": "Life Sciences Verification Program",
+   "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+  },
+  {
+   "text": "preserved thinking",
+   "href": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking"
+  },
+  {
+   "text": "migration guide",
+   "href": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off"
+  }
+ ],
+ "word_count": 2203,
+ "fetched_at": "2026-12-03T18:16:24+00:00"
+}

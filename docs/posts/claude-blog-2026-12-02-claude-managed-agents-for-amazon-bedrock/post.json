@@ -1,0 +1,130 @@
+{
+ "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock",
+ "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+ "subtitle": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
+ "date": "2026-12-02T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS.",
+   "html": "Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS."
+  },
+  {
+   "type": "paragraph",
+   "text": "This release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab) .",
+   "html": "This release gives AWS customers another way to build with Claude Managed Agents, alongside <a href=\"https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws\">Claude Platform on AWS (opens in new tab)</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Building agents with Claude on Amazon Bedrock",
+   "html": "Building agents with Claude on Amazon Bedrock"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Managed Agents (opens in new tab) is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use.",
+   "html": "<a href=\"https://claude.com/resources/articles/claude-managed-agents\">Claude Managed Agents (opens in new tab)</a> is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use. "
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Bedrock governance",
+   "html": "Bedrock governance"
+  },
+  {
+   "type": "paragraph",
+   "text": "AWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included.",
+   "html": "AWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "AWS infrastructure",
+   "html": "AWS infrastructure"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:",
+   "html": "Claude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Agent tools run in AgentCore Runtime sandboxes in your own AWS account, with one container per session.",
+     "html": "Agent tools run in AgentCore Runtime sandboxes in your own AWS account, with one container per session."
+    },
+    {
+     "text": "Agents can use files mounted from your Amazon S3 bucket, and reach MCP tools and internal systems through AgentCore Gateway, which holds credentials and applies the IAM roles you define.",
+     "html": "Agents can use files mounted from your Amazon S3 bucket, and reach MCP tools and internal systems through AgentCore Gateway, which holds credentials and applies the IAM roles you define."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ways to use Claude Managed Agents for Amazon Bedrock",
+   "html": "Ways to use Claude Managed Agents for Amazon Bedrock"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Managed Agents is ideal for long-running, complex work that spans many systems.",
+   "html": "Claude Managed Agents is ideal for long-running, complex work that spans many systems."
+  },
+  {
+   "type": "paragraph",
+   "text": "Developers can build agents to:",
+   "html": "Developers can build agents to:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Rewrite codebases in a new language, refactor logic, or replace outdated APIs to modernize legacy systems.",
+     "html": "Rewrite codebases in a new language, refactor logic, or replace outdated APIs to modernize legacy systems."
+    },
+    {
+     "text": "Manage incidents, patch vulnerabilities, and write detection rules to protect against threats.",
+     "html": "Manage incidents, patch vulnerabilities, and write detection rules to protect against threats."
+    },
+    {
+     "text": "Run experiments, analyze the results, and iterate until they reach the target to speed up research.",
+     "html": "Run experiments, analyze the results, and iterate until they reach the target to speed up research."
+    },
+    {
+     "text": "Gather evidence, test controls, and report what needs to be fixed when running audits.",
+     "html": "Gather evidence, test controls, and report what needs to be fixed when running audits."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "While Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run.",
+   "html": "While Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run."
+  },
+  {
+   "type": "paragraph",
+   "text": "Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps.",
+   "html": "Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Platform on AWS (opens in new tab)",
+   "href": "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws"
+  },
+  {
+   "text": "Claude Managed Agents (opens in new tab)",
+   "href": "https://claude.com/resources/articles/claude-managed-agents"
+  }
+ ],
+ "word_count": 423,
+ "fetched_at": "2026-12-03T19:12:58+00:00"
+}

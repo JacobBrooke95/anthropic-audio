@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 124.23,
+   "title": "You approve important actions"
+  },
+  {
+   "startTime": 242.54,
+   "title": "Your information is handled with discretion"
+  },
+  {
+   "startTime": 359.26,
+   "title": "You have visibility into tasks and connected apps"
+  },
+  {
+   "startTime": 412.53,
+   "title": "Credentials and the browser are isolated from the model"
+  },
+  {
+   "startTime": 653.12,
+   "title": "How we tested Claude Duet"
+  },
+  {
+   "startTime": 728.47,
+   "title": "Building this with you"
+  },
+  {
+   "startTime": 757.67,
+   "title": "Outro"
+  }
+ ]
+}

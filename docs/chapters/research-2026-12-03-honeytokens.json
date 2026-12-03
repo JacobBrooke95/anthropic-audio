@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 68.18,
+   "title": "What are honeytokens?"
+  },
+  {
+   "startTime": 189.98,
+   "title": "Containing agents using honeytokens and inference hooks"
+  },
+  {
+   "startTime": 389.07,
+   "title": "How effective are honeytokens?"
+  },
+  {
+   "startTime": 636.22,
+   "title": "Conclusion"
+  },
+  {
+   "startTime": 658.55,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 190.81,
+   "title": "Performance"
+  },
+  {
+   "startTime": 465.41,
+   "title": "Coding"
+  },
+  {
+   "startTime": 692.49,
+   "title": "Knowledge work"
+  },
+  {
+   "startTime": 936.45,
+   "title": "Cost and speed"
+  },
+  {
+   "startTime": 938.28,
+   "title": "Pricing"
+  },
+  {
+   "startTime": 1048.65,
+   "title": "Safety"
+  },
+  {
+   "startTime": 1050.17,
+   "title": "Alignment"
+  },
+  {
+   "startTime": 1129.05,
+   "title": "Safeguards"
+  },
+  {
+   "startTime": 1236.69,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 1271.36,
+   "title": "Outro"
+  }
+ ]
+}

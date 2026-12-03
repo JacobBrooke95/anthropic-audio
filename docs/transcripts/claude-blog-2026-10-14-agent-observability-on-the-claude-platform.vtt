@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.457
+This is Anthropic, Read Aloud. Today: Agent observability on the Claude Platform.
+
+2
+00:00:08.758 --> 00:00:11.321
+Agent observability on the Claude Platform.
+
+3
+00:00:11.771 --> 00:00:20.360
+Announcing OpenTelemetry traces from Claude Managed Agents, the Messages A P I, and Claude S D Ks on the Claude Platform.
+
+4
+00:00:20.810 --> 00:00:25.046
+From Claude Blog, published October 14, 2026.
+
+5
+00:00:26.046 --> 00:00:47.550
+You can now send OpenTelemetry (OTel) traces from Claude Managed Agents, the Messages A P I, and Anthropic S D Ks to any OTel tool, and follow each step your agents take. If you already send Claude Code or Cowork traces to your observability tool, the agents you build on the Claude Platform can also show up in the same place.
+
+6
+00:00:48.350 --> 00:00:50.439
+Trace agents with OpenTelemetry.
+
+7
+00:00:50.889 --> 00:01:02.315
+Trusting an agent with more access starts with tracing its model calls, tool use, and M C P server calls. Review its traces, then widen its access as it proves reliable.
+
+8
+00:01:02.765 --> 00:01:15.901
+Add a destination in the Claude Console, and every agent turn, model call, and tool use arrives in your observability tool as a standard OpenTelemetry trace, with latency, tokens, and I Ds.
+
+9
+00:01:16.351 --> 00:01:19.248
+Figure 1: How OpenTelemetry traces work.
+
+10
+00:01:20.048 --> 00:01:21.926
+Works with your observability tools.
+
+11
+00:01:22.376 --> 00:01:32.456
+Claude traces follow the OpenTelemetry GenAI semantic conventions, so data from Claude and other providers works in the same tools and dashboards.
+
+12
+00:01:32.906 --> 00:01:45.966
+Debug agents next to the rest of your stack. In Grafana Cloud, Honeycomb, Sentry, and Splunk, agent traces sit beside your logs and metrics, so you can see which service a slow or failed step came from.
+
+13
+00:01:46.206 --> 00:02:01.689
+Improve agents with production data. With Arize A I, Braintrust, Datadog, Langfuse, LangSmith by LangChain, New Relic, and PostHog, you can turn real traces into evals, catch quality issues, and measure whether a change helped.
+
+14
+00:02:01.929 --> 00:02:13.114
+Track usage across your organization. Send traces to Databricks Unity Gateway so platform and security teams can see token usage by team and flag unusual activity.
+
+15
+00:02:13.564 --> 00:02:19.617
+Claude traces also work with any other OpenTelemetry tool that accepts a standard OTLP endpoint.
+
+16
+00:02:20.417 --> 00:02:21.304
+Get started.
+
+17
+00:02:21.754 --> 00:02:36.356
+OpenTelemetry traces on the Claude Platform is available in public beta. Managed Agents and the Messages A P I need a destination in the Claude Console, while Anthropic S D Ks export traces automatically.
+
+18
+00:02:36.806 --> 00:02:38.332
+See the docs to get started.
+
+19
+00:02:39.332 --> 00:02:56.015
+That was Agent observability on the Claude Platform, from Claude Blog, published October 14, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

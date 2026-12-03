@@ -1,0 +1,17 @@
+The full Claude Platform, available on Google Cloud.
+
+Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
+
+From Claude Blog, published October 22, 2026.
+
+Claude Models on Google Cloud (Anthropic managed) is now generally available, giving Google Cloud customers the full set of Claude Platform features, with Google Cloud IAM credentials, billing, and commitment retirement. Claude also remains available via the Google managed offering, where Google is the data processor.
+
+Access the complete Claude Platform on Google Cloud.
+
+With the Anthropic managed offering, Google Cloud customers now receive the full set of Claude A P I features, with new features and betas shipping the same day they go live on the native Claude Platform.
+
+The Anthropic managed offering works with existing Google Cloud IAM credentials, so teams can stay within the tools and permissions they already manage. Billing is through a single Google Cloud invoice and Claude usage draws down your existing Google Cloud commitment.
+
+Claude Models on Google Cloud (Anthropic managed) is currently available with U S and Global endpoints.
+
+That was The full Claude Platform, available on Google Cloud, from Claude Blog, published October 22, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

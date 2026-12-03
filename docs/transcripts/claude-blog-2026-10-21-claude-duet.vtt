@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:05.733
+This is Anthropic, Read Aloud. Today: Introducing Claude Duet.
+
+2
+00:00:07.033 --> 00:00:08.584
+Introducing Claude Duet.
+
+3
+00:00:09.034 --> 00:00:19.569
+Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the U S.
+
+4
+00:00:20.019 --> 00:00:24.328
+From Claude Blog, published October 21, 2026.
+
+5
+00:00:25.328 --> 00:00:28.011
+Claude Duet Safety, Privacy, and Security
+
+6
+00:00:28.461 --> 00:00:40.537
+October 23, 2026 - We’re continuing to develop and strengthen these protections. You can read more about how Claude Duet is designed for safety, privacy and security here.
+
+7
+00:00:40.987 --> 00:00:56.801
+Today, we’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent. It comes to you with what needs your attention, completes tasks you ask of it, keeps working even when you step away, and checks with you before it acts on your behalf.
+
+8
+00:00:56.921 --> 00:01:02.745
+We built Claude Duet for professionals and small business owners with more on their plates than they can track.
+
+9
+00:01:03.195 --> 00:01:21.237
+It’s available as a standalone app on iOS and Android, and on claude.ai. For this research preview, Claude Duet is included in Pro, Max, and Ultra plans and uses the same usage limits as the rest of Claude. To get access, join the waitlist (opens in new tab).
+
+10
+00:01:22.037 --> 00:01:24.071
+Put your attention where it matters most.
+
+11
+00:01:24.521 --> 00:01:43.309
+We designed Claude Duet to be a partner you can trust. Professionals of all kinds have to juggle many decisions a day, and we think they’ll find Claude Duet most useful. It helps you prioritize where to spend your time and energy, and to leave room for the ambitious projects that felt impossible or daunting before.
+
+12
+00:01:43.759 --> 00:01:57.806
+What makes Claude Duet so helpful is its judgment. We designed it around Claude Opus 5.5 (opens in new tab) and built it to be resourceful and to decide what needs you, what can wait, and when to check with you first.
+
+13
+00:01:58.256 --> 00:02:09.631
+Each morning, it sends you a short brief on the most important items across your connected apps. Throughout the day, it keeps tabs on those apps and messages you only when something needs your attention.
+
+14
+00:02:09.751 --> 00:02:25.234
+You can also hand it tasks of all shapes, from simple administrative tasks of scheduling meetings to more complex ones, such as building dashboards with dozens of tools, creating financial or sales forecasts, prototyping, and building web apps.
+
+15
+00:02:26.034 --> 00:02:27.988
+Safety and discretion are built in.
+
+16
+00:02:28.438 --> 00:02:37.739
+Claude Duet draws on years of security, safety, and privacy work on agents, both our own and the infrastructure businesses use to run theirs:
+
+17
+00:02:38.189 --> 00:02:47.078
+Claude Duet draws on our framework for trustworthy agents (opens in new tab), which also guides agents like Claude Code and Claude in Chrome.
+
+18
+00:02:47.318 --> 00:02:58.366
+Claude Duet’s handling of credentials follows the design we use for Claude Managed Agents (opens in new tab), so it never directly sees your passwords or sign-in tokens.
+
+19
+00:02:58.606 --> 00:03:08.694
+Actions are approved by our auto mode classifier (opens in new tab), the same safeguard that protects Claude and Claude Code from taking steps you didn’t ask for.
+
+20
+00:03:08.934 --> 00:03:20.757
+Claude Duet’s defenses against hidden instructions and prompt injection come from our browser-use research (opens in new tab), and our models and safeguards also cover this more broadly.
+
+21
+00:03:20.997 --> 00:03:34.249
+We run adversarial tests for Claude Duet’s security infrastructure. Red teams and an external firm penetration tested Claude Duet, and it’s covered by our public bug bounty program (opens in new tab).
+
+22
+00:03:34.699 --> 00:03:54.537
+How Claude Duet handles sensitive information. We’re also releasing Claude Duet with a new dedicated classifier and safety system prompt that checks each message and guards against leaks of sensitive information. An agent that reads email and sends messages for you is constantly deciding where information should go.
+
+23
+00:03:54.657 --> 00:04:13.985
+This new classifier and prompt are designed to reject requests to share the strictest tier of information, including credit card numbers and government identification. Other sensitive information, such as health or personal finances, are let through only when you’ve explicitly instructed Claude Duet to send it.
+
+24
+00:04:14.435 --> 00:04:23.289
+We’re continuing to develop and strengthen these protections, and will share more details about how Claude Duet is designed for safety in the coming days.
+
+25
+00:04:24.089 --> 00:04:26.054
+How testers are using Claude Duet.
+
+26
+00:04:26.504 --> 00:04:42.820
+People at Anthropic have been using Claude Duet to accomplish more, but also to leave more room for thinking and being present. Boris Cherny, who leads our Claude Code team, talks through his mental to-do list with Claude Duet on walks, instead of saving the work for his desk.
+
+27
+00:04:42.940 --> 00:05:05.236
+Chelsea Larsson, who leads our model and product behavior design team, hands Claude Duet her to-do list before leaving to be with her kids and it saves the results for an evening report. And the team behind Claude Duet uses it to build the product. Karan Ahuja, who leads the team, works with it to schedule user interviews, partner with him on prototypes, and even ship code.
+
+28
+00:05:05.686 --> 00:05:15.174
+We gave small business owners and entrepreneurs early access to Claude Duet, and some have been using it to help run their businesses. Here’s what some of them said:
+
+29
+00:05:16.174 --> 00:05:31.712
+That was Introducing Claude Duet, from Claude Blog, published October 21, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

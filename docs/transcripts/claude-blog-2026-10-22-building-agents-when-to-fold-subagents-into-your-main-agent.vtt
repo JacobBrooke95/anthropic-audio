@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.123
+This is Anthropic, Read Aloud. Today: Building agents: When to fold subagents into your main agent loop.
+
+2
+00:00:10.423 --> 00:00:14.425
+Building agents: When to fold subagents into your main agent loop.
+
+3
+00:00:14.875 --> 00:00:19.266
+When to consider using fewer subagents and how to migrate the into your main loop.
+
+4
+00:00:19.716 --> 00:00:24.047
+From Claude Blog, published October 22, 2026.
+
+5
+00:00:25.047 --> 00:00:46.398
+If you’ve built an agent in Claude Platform that includes multiple subagents, see which may make sense to fold into the main agent loop using our migration kit. It runs a guided workflow to identify your patterns, evaluate alternatives, and verify the best approach. It includes a demo that you can try on a mock system before running on your agent.
+
+6
+00:00:46.848 --> 00:01:08.629
+Subagents to agents with their own context window, tools, and instructions, orchestrated by a coordinator to are a core component of agent design. They are effective at verification, parallel work, and modular permissioning. We use them in many of our own agents that we build using Claude Platform, for example our multi-agent research system.
+
+7
+00:01:09.079 --> 00:01:20.662
+However, recently the Applied A I team has found a pattern of enterprise agent deployments that have benefited from folding routers, planners, and domain subagents into the main agent loop.
+
+8
+00:01:20.782 --> 00:01:35.673
+In our comparisons across several enterprise deployments, a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality, and often at a lower cost and latency per task.
+
+9
+00:01:36.123 --> 00:01:49.221
+For example, one company found the dozen specialist subagents within its customer-facing agent made a consistent on-brand experience difficult to maintain and added latency that hurt the user experience.
+
+10
+00:01:49.671 --> 00:02:05.287
+We also often see proposed agent designs that follow a familiar progression: an intent classifier, a fixed multi-step reasoning pipeline, user-segment buckets, separate recommendation branches, and a multi-agent orchestrator on top.
+
+11
+00:02:05.737 --> 00:02:19.838
+In these cases feedback is often that most of this structure was doing work the model no longer needed done for it, and that one clear system prompt, 4 to 5 thin data tools, and firm output guardrails would cover most of the use case.
+
+12
+00:02:20.288 --> 00:02:22.356
+Figure 1: subagent design.
+
+13
+00:02:22.806 --> 00:02:28.269
+To be clear, subagents still have their place, including at the research frontier. Use them when:
+
+14
+00:02:28.719 --> 00:02:33.911
+A single agent loop hits measurable performance degradation from context bloat, or.
+
+15
+00:02:34.151 --> 00:02:41.767
+Multiple tasks need to be tackled in parallel with fresh context windows that can be discarded once the task is done, or.
+
+16
+00:02:42.007 --> 00:02:48.501
+A single agent struggles to select appropriate tools or there are conflicting instructions in the system prompt.
+
+17
+00:02:48.951 --> 00:02:59.783
+But too often we see enterprises give each team or problem type its own subagent, with the agent architecture becoming a copy of their org chart (Conway’s law at work).
+
+18
+00:03:00.233 --> 00:03:10.270
+This post explains when to consider folding subagents into your main agent loop with best practices we’ve learned from building agents in large organizations.
+
+19
+00:03:11.070 --> 00:03:14.308
+Agent building failure modes for large organizations.
+
+20
+00:03:14.758 --> 00:03:22.002
+Companies often want to build an agent that unites multiple products and capabilities into a single customer interface.
+
+21
+00:03:22.452 --> 00:03:42.800
+Typically, each capability is owned by a separate team, so companies start by letting each individual team build their own agent, then a central platform team builds an orchestrator on top. This can take on several structures including orchestrator-subagent or a single agent with specific agents exposed as M C P tools.
+
+22
+00:03:43.250 --> 00:03:47.851
+This looks like the simplest solution but introduces immediate complexity around:
+
+23
+00:03:48.301 --> 00:03:56.185
+Context management: You need to decide what context is exchanged between agents and often lose details in the back and forth.
+
+24
+00:03:56.425 --> 00:04:06.815
+Subagent sprawl: Every team ships its own subagent, so companies end up with hundreds of overlapping subagents with no enforced standards and no specific owner.
+
+25
+00:04:07.055 --> 00:04:14.671
+The Frankenprompt: Every team adds a sentence to the system prompt, resulting in conflicting rules and no consistent voice.
+
+26
+00:04:14.911 --> 00:04:30.100
+Unvetted, overly localized evals: Everyone adds their own evals that are overly optimized for their subtask. No one owns or maintains the whole set, and leadership makes decisions based on watered-down, overly localized scores.
+
+27
+00:04:30.340 --> 00:04:43.777
+Latency: Multi-agent architectural complexity adds latency. One customer that evaluated their multi-agent harness against a single agent loop saw a roughly 2 x faster runtime with the latter.
+
+28
+00:04:44.577 --> 00:04:47.444
+Using an agent loop with progressive disclosure.
+
+29
+00:04:47.894 --> 00:05:10.918
+The orchestrator-subagent design described above is a reasonable approach to coordinating specialists built across teams, but often a more effective approach can be progressively disclosing context via skills and progressively disclosing tools via tool search. In other words, the agent sees short descriptions of the skills and tools, which are fully loaded only when needed.
+
+30
+00:05:11.368 --> 00:05:14.353
+There are three reasons why this approach can make sense:
+
+31
+00:05:14.803 --> 00:05:34.745
+Shared context produces better answers: for longer-running agents, we want the context from several different tasks to sit in the main context window. An agent that has seen the result of each earlier step can connect them, which leads to richer outputs and better insights than a set of summaries handed back by subagents.
+
+32
+00:05:34.865 --> 00:05:38.682
+It also means fewer context windows and fewer lossy handoffs.
+
+33
+00:05:38.922 --> 00:05:58.634
+Progressive disclosure prevents context bloat: this technique allows teams to build single agents that can accomplish a wide variety of tasks without requiring all of the context to be immediately loaded into one long system prompt. This removes the main reason teams previously split work across subagents.
+
+34
+00:05:58.754 --> 00:06:09.101
+In fact, we reduced Claude Code’s system prompt for more advanced models by over 80 percent which included cuts related to progressively disclosing skills and tools.
+
+35
+00:06:09.341 --> 00:06:30.744
+Models are more capable: starting with Opus 4.5, models became capable of managing far more in a single loop than most teams expected. You cannot turn off thinking on Opus 5.5, and Fable 5.1, and recent models increasingly narrate their progress and check their work as they go, which makes some harness elements redundant.
+
+36
+00:06:30.864 --> 00:06:48.842
+Each new model lets you move more of the decision-making out of the harness and into the model itself. A simpler loop is also easier to move to the next model; in migrations we have helped customers with, rigid multi-agent structures were often what stopped the new model from doing more of the work.
+
+37
+00:06:49.292 --> 00:07:08.507
+The single agent loop design requires discipline: a carefully managed system prompt, skill and tool descriptions that trigger at the right times, and deliberate handling of context windows, memory, and note-taking. This article goes deeper into migration and design considerations in subsequent sections.
+
+38
+00:07:08.957 --> 00:07:23.856
+One central team should own end-to-end quality and the system prompt, vetting every new tool and eval before it ships. Keeping that central team small helps iteration move quickly and lowers coordination cost across a large org.
+
+39
+00:07:24.306 --> 00:07:32.564
+If you go the multi-agent route, start with the simplest pattern (generator-verifier, orchestrator-subagent, or other) that could work.
+
+40
+00:07:32.684 --> 00:07:51.357
+Decompose boundaries effectively by dividing by context: give each subagent a piece of work that needs little from the rest of the system and have it hand back a compact result (good candidates are independent research paths, separate components with clean interfaces, or black-box verification).
+
+41
+00:07:51.477 --> 00:08:00.164
+When agents are split by problem type, they engage in a "telephone game," passing information back and forth with each handoff degrading fidelity.
+
+42
+00:08:00.614 --> 00:08:03.178
+Figure 2: subagents split by problem.
+
+43
+00:08:03.978 --> 00:08:06.869
+How to fold subagents into the main agent loop.
+
+44
+00:08:07.319 --> 00:08:16.795
+Many teams already have an orchestrator and a set of specialist agents in production. The following is the single loop design we'd suggest working toward:
+
+45
+00:08:17.245 --> 00:08:25.946
+One model and one context window running an open-ended tool loop, with limits (turn and cost budgets, write gates) set in the harness.
+
+46
+00:08:26.186 --> 00:08:39.203
+Each turn, the model emits a batch of tool calls. The harness runs them in parallel and returns raw results to the same model, which decides the next step: another batch, a question to the user, or an answer.
+
+47
+00:08:39.443 --> 00:08:46.504
+The loop stops when the model answers or hits a budget. A goal or verifier check can optionally run after the answer.
+
+48
+00:08:46.744 --> 00:09:02.962
+The model writes its plan in context on the first turn and revises it as results arrive. This is the main change from the orchestrator and specialist agents setup: the model that writes the plan is also the one carrying it out, so it can change the plan mid-turn.
+
+49
+00:09:03.202 --> 00:09:25.644
+Context still gets loaded, and is managed by the agent itself:A code step that rewrites the plan from a catalog of rules is no longer needed, since the model decides each step.Ordering and domain procedure move into skills. Hard limits (validation, approval gates) and anything else that comes up mid-conversation (for example, memory lookup) move into the tools.
+
+50
+00:09:25.764 --> 00:09:41.376
+Code can still be used to load anything cheap and almost always relevant (for example, an entity resolution step), and to handle any mechanical parts (payload construction, stream parsing, resuming a clarification) inside tools the loop calls.
+
+51
+00:09:41.826 --> 00:09:55.838
+This single loop design also helps with the end state many teams are working toward (an agent that understands a user's high-level goals and acts on their behalf), since it keeps everything the agent has learned in one context.
+
+52
+00:09:56.288 --> 00:10:07.435
+The suggestions below are how a team could get from a multi-agent system to a single agent loop in stages, and how several teams can keep contributing to that agent along the way.
+
+53
+00:10:08.235 --> 00:10:09.613
+Task-completion evals.
+
+54
+00:10:10.063 --> 00:10:30.825
+The first step is to create an eval set that can help you determine whether you should fold a subagent into the main agent loop. The eval structure we’ve seen work is one shared end-to-end set owned by a central team with smaller eval sets shipped with each skill by the team that owns it. Even a set of 10 golden examples is enough to start.
+
+55
+00:10:31.275 --> 00:10:49.719
+Grading the agent's final message against a rubric is a good starting point for tracking answer quality. While you still have an orchestrator, you should also track routing accuracy (did it pick the right subagent?). Once a subagent is folded in, check instead whether the agent loaded the right skill or called the right tool.
+
+56
+00:10:49.839 --> 00:10:56.723
+Working toward task-completion evals over time is helpful as this matters most when comparing architectures.
+
+57
+00:10:57.173 --> 00:11:14.560
+This can be complex in environments where internal systems are difficult to replay and user engagement is difficult to simulate. One approach that has worked for us internally is to record timestamps on important events, so they can be replayed later to run as targeted evals.
+
+58
+00:11:15.360 --> 00:11:17.252
+Reducing subagents over time.
+
+59
+00:11:17.702 --> 00:11:30.630
+Evolving toward a single agent loop involves folding the subagents into tools and skills. This can be done by merging domain subagents, calling them as tools, or replacing them with skills and tools.
+
+60
+00:11:31.080 --> 00:11:33.353
+Figure 3: folding in subagents.
+
+61
+00:11:34.153 --> 00:11:35.759
+Combining domain agents.
+
+62
+00:11:36.209 --> 00:11:44.439
+Build a small end-to-end eval before the first merge. Then fold in by shared context starting with subagents that have the most use.
+
+63
+00:11:44.889 --> 00:12:02.425
+Merge specialists that chain on each other's output, touch the same data, or are often called together. For example, if a significant share of production traffic is one specialist followed by a second, that is a tightly coupled pair, which makes it a candidate to merge into one domain agent.
+
+64
+00:12:03.225 --> 00:12:04.872
+Subagents called as tools.
+
+65
+00:12:05.322 --> 00:12:16.798
+When one of the three conditions above applies and you keep a subagent, it can be effective to have the main agent call subagents as tools so it can continue holding the conversation with the user.
+
+66
+00:12:17.248 --> 00:12:27.961
+We’d only recommend a full handoff, where the subagent takes over the conversation, when it needs to talk to the user directly. Everything else can be a skill plus tools in the main loop.
+
+67
+00:12:28.411 --> 00:12:50.113
+This will allow you to define a shared response schema for subagents, verify the conclusion against real data with the main agent, and trim the input to any final synthesis step. This is a good first step, as you don’t need to rewrite the subagents. It also gives you a baseline on the task-completion eval before deciding to fold any subagents into the main agent.
+
+68
+00:12:50.563 --> 00:12:52.722
+However, some failure modes will remain:
+
+69
+00:12:53.172 --> 00:12:57.509
+Each specialist has its own prompt, context, owner team, and evals.
+
+70
+00:12:57.749 --> 00:13:00.136
+Each call still hands back a lossy summary.
+
+71
+00:13:00.376 --> 00:13:03.615
+Every call is a nested model loop that adds latency.
+
+72
+00:13:04.415 --> 00:13:08.099
+Folding subagents into the main agent via skills and tools.
+
+73
+00:13:08.549 --> 00:13:22.668
+Fold subagents into the main agent one at a time by turning each one’s prompts into skills and A P I calls into M C P tools. Compare eval performance with and without the subagent. Then decide which to keep.
+
+74
+00:13:23.118 --> 00:13:44.655
+When you compare, don’t just examine the final score, take a look at which tasks flipped. When we tested this on a sample support agent, folding one subagent into another lowered latency, but also broke a process that had been passing. The main agent was holding the order lookup tool and answering on its own, without asking the shipping specialist for the delivery date.
+
+75
+00:13:45.105 --> 00:14:00.050
+Before each change, make sure your eval has a task for every chain of agents that runs together in production and for every rule the agent must not break, and run each task more than once, since a break like this one only showed up in one run out of two.
+
+76
+00:14:00.850 --> 00:14:03.738
+How several teams can contribute to a single agent.
+
+77
+00:14:04.188 --> 00:14:24.455
+Domain reasoning can be retrieved from knowledge bases, skills, and M C P tools. Individual teams can shift their ownership from agents to skills and tools, with one small central team keeping ownership of the system prompt and end-to-end quality. This involves vetting new skills, tools, and evals before they ship.
+
+78
+00:14:25.255 --> 00:14:26.422
+M C P tools.
+
+79
+00:14:26.872 --> 00:14:50.083
+Tools are the right fit when the agent needs to take an action, read live data from a system, or return a result in a fixed shape. You can also use tools as a way to keep calling subagents while you migrate. We recommend tools grouped by user intent (not one tool per A P I) because once you exceed 30 to 50 tool definitions in the system prompt, tool choice tends to degrade.
+
+80
+00:14:50.533 --> 00:15:06.759
+Use tool search with deferred loading, limit hard preconditions, and move any needed ones into the tools. For example, if Y needs X's output, Y's tool checks for it and returns an instruction the model can act on. Per-user permissions work the same way.
+
+81
+00:15:06.879 --> 00:15:18.468
+Each tool checks what the calling user may see or do and returns a plain refusal the model can read, so one loop can serve users with different access without a separate agent per permission level.
+
+82
+00:15:19.268 --> 00:15:19.938
+Skills.
+
+83
+00:15:20.388 --> 00:15:30.056
+Skills are the right fit when the agent needs to know how a team does work, like the steps, rules, and judgment calls a specialist subagent's prompt used to hold.
+
+84
+00:15:30.506 --> 00:15:41.749
+Our approach to growing skill libraries is to give the maintenance work back to the people writing the skills. Claude can do the heavy lifting with skills that can build, test, and prune other skills.
+
+85
+00:15:42.199 --> 00:15:51.351
+To prevent skill sprawl, you can have DRIs per team own their skills and make sure they are well crafted, distinct, and shipped with appropriate evals.
+
+86
+00:15:51.801 --> 00:16:00.530
+/skill-creator allows you to author new skills that start well-formed, and audit existing ones to trim, deduplicate, and restructure them.
+
+87
+00:16:00.770 --> 00:16:08.330
+/skill-doctor allows you to see what each skill in your library costs and how often it’s actually used, and delete dead weight.
+
+88
+00:16:09.130 --> 00:16:10.268
+Knowledge bases.
+
+89
+00:16:10.718 --> 00:16:31.312
+Knowledge bases are the right fit for reference material the agent only needs some of the time. Facts and reference material (policies, metric definitions, product specs) can sit behind a search or lookup tool the model calls, or ship as reference files inside a skill. Avoid having code retrieve and paste this context into prompts.
+
+90
+00:16:32.112 --> 00:16:33.762
+Tools to accelerate this work.
+
+91
+00:16:34.212 --> 00:16:53.232
+We recently released a set of Claude A P I skills that can help with most of the work mentioned above. Our migration kit chains these skills together in one guided workflow for assessing and moving multi-agent systems to a single agent loop. It includes a demo you can try before running it on the real thing:
+
+92
+00:16:53.682 --> 00:17:02.628
+/claude-api build-eval: can help create a first end-to-end set owned by the central team or small evals each team ships with its skill.
+
+93
+00:17:02.868 --> 00:17:25.951
+/claude-api prompt-audit: can flag instructions written for older models in your prompts, skills, and tool descriptions and propose fixes as a diff. This can be run on your system prompts to find any rules that were added for an earlier model and are now making the agent slower or more rigid. Each team's DRI can also run it on their own skills and tool descriptions.
+
+94
+00:17:26.191 --> 00:17:47.609
+/claude-api hillclimb: can iteratively improve an app against an existing eval. This can be used for the "folded in versus kept" comparison (after folding one subagent into a skill plus tools, let it iterate on the skill and tool descriptions and see if the folded version matches or beats the subagent), as well as your system prompt.
+
+95
+00:17:47.849 --> 00:18:05.834
+/claude-api cost-optimize: profiles where your calls go and proposes savings from options such as prompt caching, trimming unneeded input and output tokens, effort, and model choice, one change at a time. This can help bring cost and latency down on a given design.
+
+96
+00:18:06.284 --> 00:18:21.513
+As models evolve, our understanding of how to best use them and guidance around best practice evolve as well. That makes any one architecture less important than the principle behind it: measure, change one thing at a time, and keep what holds up.
+
+97
+00:18:21.963 --> 00:18:42.030
+This is one of those cases. As models get more capable and agents get longer running, more of your subagents can be skills and tools. You don’t have to make that move in one step, though. Build a small end-to-end eval, fold in one subagent, and keep it as a subagent only if the folded version scores worse, then rinse and repeat.
+
+98
+00:18:43.030 --> 00:19:01.142
+That was Building agents: When to fold subagents into your main agent loop, from Claude Blog, published October 22, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -5763,6 +5763,93 @@
       "updated": "2026-12-03T04:45:21+00:00",
       "slug": "claude-blog-2026-11-23-introducing-claude-ship",
       "episode": 143
+    },
+    "https://www.anthropic.com/research/honeytokens": {
+      "first_seen": "2026-12-03T17:22:13+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T17:22:13+00:00",
+      "slug": "research-2026-12-03-honeytokens",
+      "episode": 144
+    },
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+      "first_seen": "2026-12-03T17:22:13+00:00",
+      "attempts": 1,
+      "status": "failed",
+      "updated": "2026-12-03T17:22:13+00:00",
+      "error": "article body too short (24 chars) — extraction probably failed"
+    },
+    "https://www.anthropic.com/claude-haiku-5-5": {
+      "first_seen": "2026-12-03T17:35:31+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T17:35:31+00:00",
+      "slug": "news-2026-10-07-claude-haiku-5-5",
+      "episode": 145
+    },
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+      "first_seen": "2026-12-03T18:16:23+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T18:16:23+00:00",
+      "slug": "news-2026-11-09-claude-fable-and-mythos-5-2",
+      "episode": 146
+    },
+    "https://www.anthropic.com/claude-sonnet-5-5": {
+      "first_seen": "2026-12-03T18:36:12+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T18:36:12+00:00",
+      "slug": "news-2026-09-28-claude-sonnet-5-5",
+      "episode": 147
+    },
+    "https://claude.com/resources/articles/agent-observability-on-the-claude-platform": {
+      "first_seen": "2026-12-03T18:39:01+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T18:39:01+00:00",
+      "slug": "claude-blog-2026-10-14-agent-observability-on-the-claude-platform",
+      "episode": 148
+    },
+    "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
+      "first_seen": "2026-12-03T18:56:14+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T18:56:14+00:00",
+      "slug": "claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent",
+      "episode": 149
+    },
+    "https://claude.com/resources/articles/claude-duet": {
+      "first_seen": "2026-12-03T19:01:22+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T19:01:22+00:00",
+      "slug": "claude-blog-2026-10-21-claude-duet",
+      "episode": 150
+    },
+    "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security": {
+      "first_seen": "2026-12-03T19:12:57+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T19:12:57+00:00",
+      "slug": "claude-blog-2026-10-23-claude-duet-safety-privacy-and-security",
+      "episode": 151
+    },
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+      "first_seen": "2026-12-03T19:16:55+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T19:16:55+00:00",
+      "slug": "claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock",
+      "episode": 152
+    },
+    "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed": {
+      "first_seen": "2026-12-03T19:18:43+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T19:18:43+00:00",
+      "slug": "claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed",
+      "episode": 153
     }
   },
   "episodes": [
@@ -8964,6 +9051,52 @@
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abad50555dd1dd050f63495_og_giving-companies-more-control-over-their-ai-agents-with-nvidia.jpg"
     },
     {
+      "slug": "news-2026-09-28-claude-sonnet-5-5",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "source": "news",
+      "title": "Claude Sonnet 5.5",
+      "subtitle": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+      "date": "2026-09-28T16:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Sonnet 5.5 System Card",
+          "href": "https://www.anthropic.com/claude-sonnet-5-5-system-card"
+        },
+        {
+          "text": "effort level",
+          "href": "https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code"
+        },
+        {
+          "text": "recent alignment assessment",
+          "href": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+        },
+        {
+          "text": "Cyber Verification Program",
+          "href": "https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet"
+        },
+        {
+          "text": "Life Sciences Verification Program",
+          "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+        },
+        {
+          "text": "preserved thinking",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking"
+        },
+        {
+          "text": "migration guide",
+          "href": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off"
+        }
+      ],
+      "word_count": 2203,
+      "duration": 1292.049977,
+      "bytes": 11020706,
+      "episode": 147,
+      "created": "2026-12-03T18:36:12+00:00",
+      "hero": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg"
+    },
+    {
       "slug": "research-2026-09-29-glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
       "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
       "source": "research",
@@ -9940,6 +10073,48 @@
       "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&backgroundColor=heather"
     },
     {
+      "slug": "news-2026-10-07-claude-haiku-5-5",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "source": "news",
+      "title": "Claude Haiku 5.5",
+      "subtitle": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+      "date": "2026-10-07T16:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Haiku 5.5 System Card",
+          "href": "https://www.anthropic.com/claude-haiku-5-5-system-card"
+        },
+        {
+          "text": "Life Sciences Verification Program",
+          "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+        },
+        {
+          "text": "Cyber Verification Program",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "migration guide",
+          "href": "https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide"
+        },
+        {
+          "text": "see our Help Center article",
+          "href": "https://support.claude.com/en/articles/17154008"
+        },
+        {
+          "text": "in our Claude Platform docs",
+          "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk"
+        }
+      ],
+      "word_count": 1296,
+      "duration": 860.770295,
+      "bytes": 7673179,
+      "episode": 145,
+      "created": "2026-12-03T17:35:31+00:00",
+      "hero": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg"
+    },
+    {
       "slug": "research-2026-10-08-the-missing-map-of-the-sky",
       "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
       "source": "research",
@@ -10529,6 +10704,80 @@
       "episode": 92,
       "created": "2026-10-20T20:08:42+00:00",
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f51d635fde176783a022c74b185a4dea2a54e8a0-1200x630.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-14-agent-observability-on-the-claude-platform",
+      "url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
+      "source": "claude-blog",
+      "title": "Agent observability on the Claude Platform",
+      "subtitle": "Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.",
+      "date": "2026-10-14T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "OpenTelemetry GenAI semantic conventions",
+          "href": "https://github.com/open-telemetry/semantic-conventions-genai/"
+        },
+        {
+          "text": "Grafana Cloud",
+          "href": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/"
+        },
+        {
+          "text": "Honeycomb",
+          "href": "https://docs.honeycomb.io/send-data/use-cases/claude-platform"
+        },
+        {
+          "text": "Sentry",
+          "href": "https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/"
+        },
+        {
+          "text": "Splunk",
+          "href": "https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude"
+        },
+        {
+          "text": "Arize AI",
+          "href": "https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing"
+        },
+        {
+          "text": "Braintrust",
+          "href": "https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api"
+        },
+        {
+          "text": "Datadog",
+          "href": "https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents"
+        },
+        {
+          "text": "Langfuse",
+          "href": "https://langfuse.com/integrations/model-providers/claude-platform"
+        },
+        {
+          "text": "LangSmith by LangChain",
+          "href": "https://docs.langchain.com/langsmith/trace-anthropic"
+        },
+        {
+          "text": "New Relic",
+          "href": "https://newrelic.com/blog/news/anthropic-otel-ai-observability"
+        },
+        {
+          "text": "PostHog",
+          "href": "https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&utm_source=anthropic&utm_campaign=anthropic-otel"
+        },
+        {
+          "text": "Databricks Unity Gateway",
+          "href": "https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table"
+        },
+        {
+          "text": "docs",
+          "href": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
+        }
+      ],
+      "word_count": 313,
+      "duration": 179.964558,
+      "bytes": 2190632,
+      "episode": 148,
+      "created": "2026-12-03T18:39:01+00:00",
+      "hero": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform/opengraph-image/og"
     },
     {
       "slug": "news-2026-10-14-singapore-office-opening",
@@ -11152,6 +11401,68 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-21-claude-duet",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "source": "claude-blog",
+      "title": "Introducing Claude Duet",
+      "subtitle": "Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.",
+      "date": "2026-10-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "here",
+          "href": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+        },
+        {
+          "text": "small business owners",
+          "href": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs"
+        },
+        {
+          "text": "join the waitlist (opens in new tab)",
+          "href": "https://claude.com/product/claude-duet"
+        },
+        {
+          "text": "Claude Opus 5.5 (opens in new tab)",
+          "href": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "text": "building dashboards",
+          "href": "https://claude.com/resources/articles/dashboards-and-motion"
+        },
+        {
+          "text": "framework for trustworthy agents (opens in new tab)",
+          "href": "https://www.anthropic.com/research/trustworthy-agents"
+        },
+        {
+          "text": "Claude Managed Agents (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/managed-agents"
+        },
+        {
+          "text": "auto mode classifier (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/claude-code-auto-mode"
+        },
+        {
+          "text": "browser-use research (opens in new tab)",
+          "href": "https://www.anthropic.com/research/prompt-injection-defenses"
+        },
+        {
+          "text": "bug bounty program (opens in new tab)",
+          "href": "https://hackerone.com/anthropic"
+        },
+        {
+          "text": "small business owners and entrepreneurs",
+          "href": "https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai"
+        }
+      ],
+      "word_count": 776,
+      "duration": 335.661791,
+      "bytes": 3409344,
+      "episode": 150,
+      "created": "2026-12-03T19:01:22+00:00",
+      "hero": "https://claude.com/resources/articles/claude-duet/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-22-donating-agent-skills-to-the-agentic-ai-foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "news",
@@ -11336,6 +11647,89 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/633e51e2d75a5c14022fa48961b886553d41ce9d-1200x630.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent",
+      "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "source": "claude-blog",
+      "title": "Building agents: When to fold subagents into your main agent loop",
+      "subtitle": "When to consider using fewer subagents and how to migrate the into your main loop.",
+      "date": "2026-10-22T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "migration kit",
+          "href": "https://github.com/anthropics/single-agent-loop-kit"
+        },
+        {
+          "text": "orchestrated by a coordinator",
+          "href": "https://claude.com/resources/articles/multi-agent-coordination-patterns"
+        },
+        {
+          "text": "multi-agent research system",
+          "href": "https://www.anthropic.com/engineering/multi-agent-research-system"
+        },
+        {
+          "text": "our comparisons across several enterprise deployments",
+          "href": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents#:~:text=In%20our%20comparisons%20across%20several%20enterprise%20deployments,latency%20per%20task"
+        },
+        {
+          "text": "a single agent with skills",
+          "href": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work"
+        },
+        {
+          "text": "fewer context windows and fewer lossy handoffs",
+          "href": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them"
+        },
+        {
+          "text": "reduced Claude Code’s system prompt for more advanced models by over 80%",
+          "href": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/"
+        },
+        {
+          "text": "budget",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/task-budgets"
+        },
+        {
+          "text": "shared response schema",
+          "href": "https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform"
+        },
+        {
+          "text": "tool search",
+          "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
+        },
+        {
+          "text": "code retrieve and paste this context into prompts",
+          "href": "https://claude.com/resources/articles/seeing-like-an-agent"
+        },
+        {
+          "text": "released",
+          "href": "https://code.claude.com/docs/en/commands"
+        }
+      ],
+      "word_count": 2825,
+      "duration": 1145.092426,
+      "bytes": 9942798,
+      "episode": 149,
+      "created": "2026-12-03T18:56:14+00:00",
+      "hero": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed",
+      "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+      "source": "claude-blog",
+      "title": "The full Claude Platform, available on Google Cloud",
+      "subtitle": "Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.",
+      "date": "2026-10-22T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [],
+      "word_count": 144,
+      "duration": 112.869184,
+      "bytes": 1655254,
+      "episode": 153,
+      "created": "2026-12-03T19:18:43+00:00",
+      "hero": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-10-23-alignment-assessment-ukaisi",
       "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
       "source": "research",
@@ -11392,6 +11786,56 @@
       "episode": 99,
       "created": "2026-10-23T20:27:33+00:00",
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/97d61b79f99af31d2596eced7533e6d5e3ef7731-2000x1125.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-23-claude-duet-safety-privacy-and-security",
+      "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+      "source": "claude-blog",
+      "title": "Claude Duet Safety, Privacy, and Security",
+      "subtitle": "These are the protections we built into Claude Duet for working across your accounts and acting on your behalf.",
+      "date": "2026-10-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Duet (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-duet"
+        },
+        {
+          "text": "published our framework for safe and trustworthy agents (opens in new tab)",
+          "href": "https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents"
+        },
+        {
+          "text": "no single defense is enough (opens in new tab)",
+          "href": "https://www.anthropic.com/research/trustworthy-agents"
+        },
+        {
+          "text": "protection inside the model can’t stand alone (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/how-we-contain-claude"
+        },
+        {
+          "text": "Claude Managed Agents (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/managed-agents"
+        },
+        {
+          "text": "the auto mode classifier from Claude Code (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/claude-code-auto-mode"
+        },
+        {
+          "text": "browser-use research (opens in new tab)",
+          "href": "https://www.anthropic.com/research/prompt-injection-defenses"
+        },
+        {
+          "text": "HackerOne (opens in new tab)",
+          "href": "https://hackerone.com/anthropic"
+        }
+      ],
+      "word_count": 1840,
+      "duration": 778.811179,
+      "bytes": 6990527,
+      "episode": 151,
+      "created": "2026-12-03T19:12:57+00:00",
+      "hero": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security/opengraph-image/og"
     },
     {
       "slug": "news-2026-10-26-s1-sec",
@@ -12665,6 +13109,132 @@
       "episode": 131,
       "created": "2026-12-03T03:03:55+00:00",
       "hero": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og"
+    },
+    {
+      "slug": "news-2026-11-09-claude-fable-and-mythos-5-2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "source": "news",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "subtitle": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
+      "date": "2026-11-09T16:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Life Sciences",
+          "href": "https://claude.com/form/life-sciences-verification-program"
+        },
+        {
+          "text": "Cyber",
+          "href": "https://support.claude.com/en/articles/14604842-cyber-verification-program"
+        },
+        {
+          "text": "Claude Fable 5.2 and Mythos 5.2 System Card",
+          "href": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card"
+        },
+        {
+          "text": "Advisor",
+          "href": "https://code.claude.com/docs/en/advisor"
+        },
+        {
+          "text": "Orchestrator",
+          "href": "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration"
+        },
+        {
+          "text": "Claude Security",
+          "href": "https://claude.com/product/claude-security"
+        },
+        {
+          "text": "A recent update to Claude Security",
+          "href": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes"
+        },
+        {
+          "text": "here",
+          "href": "https://hexagonmath.org/2611.00175v1"
+        },
+        {
+          "text": "here",
+          "href": "https://hexagonmath.org/2611.00174v1"
+        },
+        {
+          "text": "formalization of Fermat’s Last Theorem",
+          "href": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+        },
+        {
+          "text": "here",
+          "href": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+        },
+        {
+          "text": "increasing usefulness",
+          "href": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+        },
+        {
+          "text": "real world",
+          "href": "https://www.anthropic.com/research/project-vend-2"
+        },
+        {
+          "text": "Diode",
+          "href": "https://www.diode.computer/"
+        },
+        {
+          "text": "here",
+          "href": "https://www.anthropic.com/research/claude-electronics-design"
+        },
+        {
+          "text": "RoboDojo",
+          "href": "https://robodojo-benchmark.com/"
+        },
+        {
+          "text": "UK AI Security Institute",
+          "href": "https://www.aisi.gov.uk/"
+        },
+        {
+          "text": "Frontier Design",
+          "href": "https://www.imaginefrontier.com/"
+        },
+        {
+          "text": "METR",
+          "href": "https://metr.org/"
+        },
+        {
+          "text": "September 2026 threat intelligence report",
+          "href": "https://www.anthropic.com/threat-intelligence-report-september-2026#illicit-distillation-sep-26"
+        },
+        {
+          "text": "recent report",
+          "href": "https://www.anthropic.com/research/distillation-defenses"
+        },
+        {
+          "text": "preserved thinking",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking"
+        },
+        {
+          "text": "rely on",
+          "href": "https://support.claude.com/en/articles/15425695-covered-models"
+        },
+        {
+          "text": "Enterprise Frontier Safeguards",
+          "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        },
+        {
+          "text": "this form",
+          "href": "https://claude.com/form/enterprise-frontier-safeguards"
+        },
+        {
+          "text": "get started",
+          "href": "https://platform.claude.com/docs/en/models/overview"
+        },
+        {
+          "text": "here",
+          "href": "https://support.claude.com/en/articles/17506494"
+        }
+      ],
+      "word_count": 5033,
+      "duration": 2769.463175,
+      "bytes": 22973797,
+      "episode": 146,
+      "created": "2026-12-03T18:16:23+00:00",
+      "hero": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg"
     },
     {
       "slug": "news-2026-11-10-roadshow-launch",
@@ -14189,8 +14759,72 @@
       "episode": 122,
       "created": "2026-12-02T22:44:28+00:00",
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source": "claude-blog",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "subtitle": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
+      "date": "2026-12-02T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Platform on AWS (opens in new tab)",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws"
+        },
+        {
+          "text": "Claude Managed Agents (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-managed-agents"
+        }
+      ],
+      "word_count": 423,
+      "duration": 246.05068,
+      "bytes": 2759577,
+      "episode": 152,
+      "created": "2026-12-03T19:16:55+00:00",
+      "hero": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
+    },
+    {
+      "slug": "research-2026-12-03-honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "source": "research",
+      "title": "Containing AI agents with honeytokens",
+      "subtitle": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "date": "2026-12-03T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "defense against misbehaving AI",
+          "href": "https://www.anthropic.com/news/improving-alignment-security-efforts"
+        },
+        {
+          "text": "honeytokens",
+          "href": "https://en.wikipedia.org/wiki/Honeytoken"
+        },
+        {
+          "text": "inference hooks",
+          "href": "https://claude.com/blog/claude-enterprise-inference-hooks"
+        },
+        {
+          "text": "Rust implementation",
+          "href": "https://github.com/anthropics/honeytokens"
+        },
+        {
+          "text": "Siren",
+          "href": "https://safeguards.anthropic.com/2026/siren/"
+        }
+      ],
+      "word_count": 1190,
+      "duration": 679.45805,
+      "bytes": 6329670,
+      "episode": 144,
+      "created": "2026-12-03T17:22:13+00:00",
+      "hero": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg"
     }
   ],
-  "next_episode": 144,
+  "next_episode": 154,
   "baseline_date": "2026-08-14"
 }

@@ -1,0 +1,492 @@
+{
+ "url": "https://www.anthropic.com/claude-haiku-5-5",
+ "source": "news",
+ "slug": "news-2026-10-07-claude-haiku-5-5",
+ "title": "Claude Haiku 5.5",
+ "subtitle": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+ "date": "2026-10-07T16:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released.",
+   "html": "Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Haiku 5.5 is designed for high-volume, cost-sensitive tasks. It reliably handles quick and repetitive workloads (like summaries, compactions, database queries, and classification requests). It pairs well with Opus 5.5 and Sonnet 5.5 as a subagent on coding work. And, since it’s also our fastest model to date, it works especially well for speed-sensitive tasks like live customer support and browser use.¹",
+   "html": "Claude Haiku 5.5 is designed for high-volume, cost-sensitive tasks. It reliably handles quick and repetitive workloads (like summaries, compactions, database queries, and classification requests). It pairs well with Opus 5.5 and Sonnet 5.5 as a subagent on coding work. And, since it’s also our fastest model to date, it works especially well for speed-sensitive tasks like live customer support and browser use.¹"
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 5.5 is available at a much lower price than Haiku 4.5. On average, it now costs around 75% less to run.²",
+   "html": "Haiku 5.5 is available at a much lower price than Haiku 4.5. On average, it now costs around 75% less to run.²"
+  },
+  {
+   "type": "paragraph",
+   "text": "Along with this launch, we’re making improvements to the value of our model range. We’re halving the price of Claude Sonnet 5.5’s cache reads, which means Sonnet 5.5 now runs around 20% cheaper on most agentic work. And we’re introducing a new monthly API credit for our Claude Max, Ultra, and Team subscribers, designed to support our users in building new agents and applications that run on the Claude Platform.",
+   "html": "Along with this launch, we’re making improvements to the value of our model range. We’re halving the price of Claude Sonnet 5.5’s cache reads, which means Sonnet 5.5 now runs around 20% cheaper on most agentic work. And we’re introducing a new monthly API credit for our Claude Max, Ultra, and Team subscribers, designed to support our users in building new agents and applications that run on the Claude Platform."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Performance",
+   "html": "Performance"
+  },
+  {
+   "type": "paragraph",
+   "text": "Here’s how Claude Haiku 5.5 performs across a range of benchmarks:",
+   "html": "Here’s how Claude Haiku 5.5 performs across a range of benchmarks:"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "",
+     "Haiku 5.5",
+     "Haiku 4.5",
+     "GPT-6 Luna",
+     "",
+     "Sonnet 5.5 For reference"
+    ],
+    [
+     "Knowledge work GDPval-AA v2.1",
+     ""
+    ],
+    [
+     "Knowledge work GDPval-AA v2.1",
+     "1620",
+     "735",
+     "1437",
+     "",
+     "1840"
+    ],
+    [
+     "Knowledge work AA-Briefcase v1.1",
+     ""
+    ],
+    [
+     "Knowledge work AA-Briefcase v1.1",
+     "1578",
+     "614",
+     "1336",
+     "",
+     "1824"
+    ],
+    [
+     "Computer use OSWorld 2.1",
+     ""
+    ],
+    [
+     "Computer use OSWorld 2.1",
+     "72.4% Offline subset",
+     "15.7% Offline subset",
+     "48.9% Offline subset",
+     "",
+     "83.9% Offline subset"
+    ],
+    [
+     "Multidisciplinary reasoning Humanity’s Last Exam",
+     ""
+    ],
+    [
+     "Multidisciplinary reasoning Humanity’s Last Exam",
+     "45.9% no tools",
+     "10.2% no tools",
+     "—",
+     "",
+     "56.9% no tools"
+    ],
+    [
+     "57.4% with tools",
+     "18.7% with tools",
+     "—",
+     "",
+     "64.5% with tools"
+    ],
+    [
+     "Agentic coding Terminal-Bench 4.0",
+     ""
+    ],
+    [
+     "Agentic coding Terminal-Bench 4.0",
+     "39.2%",
+     "0.0%",
+     "16.4%",
+     "",
+     "70.6%"
+    ],
+    [
+     "Agentic coding FrontierCode 1.1 (Main)",
+     ""
+    ],
+    [
+     "Agentic coding FrontierCode 1.1 (Main)",
+     "46.4%",
+     "—",
+     "42.4%",
+     "",
+     "52.1% Xhigh"
+    ],
+    [
+     "Visual reasoning Chartography",
+     ""
+    ],
+    [
+     "Visual reasoning Chartography",
+     "46.4% no tools",
+     "6.4% no tools",
+     "29.1% no tools",
+     "",
+     "61.6% no tools"
+    ]
+   ],
+   "caption": "For details on how we run our evaluations, see the Haiku 5.5 System Card .",
+   "html": "<table><tr><td></td><td>Haiku 5.5</td><td>Haiku 4.5</td><td>GPT-6 Luna</td><td></td><td>Sonnet 5.5 For reference</td></tr><tr><td>Knowledge work GDPval-AA v2.1</td><td></td></tr><tr><td>Knowledge work GDPval-AA v2.1</td><td>1620</td><td>735</td><td>1437</td><td></td><td>1840</td></tr><tr><td>Knowledge work AA-Briefcase v1.1</td><td></td></tr><tr><td>Knowledge work AA-Briefcase v1.1</td><td>1578</td><td>614</td><td>1336</td><td></td><td>1824</td></tr><tr><td>Computer use OSWorld 2.1</td><td></td></tr><tr><td>Computer use OSWorld 2.1</td><td>72.4% Offline subset</td><td>15.7% Offline subset</td><td>48.9% Offline subset</td><td></td><td>83.9% Offline subset</td></tr><tr><td>Multidisciplinary reasoning Humanity’s Last Exam</td><td></td></tr><tr><td>Multidisciplinary reasoning Humanity’s Last Exam</td><td>45.9% no tools</td><td>10.2% no tools</td><td>—</td><td></td><td>56.9% no tools</td></tr><tr><td>57.4% with tools</td><td>18.7% with tools</td><td>—</td><td></td><td>64.5% with tools</td></tr><tr><td>Agentic coding Terminal-Bench 4.0</td><td></td></tr><tr><td>Agentic coding Terminal-Bench 4.0</td><td>39.2%</td><td>0.0%</td><td>16.4%</td><td></td><td>70.6%</td></tr><tr><td>Agentic coding FrontierCode 1.1 (Main)</td><td></td></tr><tr><td>Agentic coding FrontierCode 1.1 (Main)</td><td>46.4%</td><td>—</td><td>42.4%</td><td></td><td>52.1% Xhigh</td></tr><tr><td>Visual reasoning Chartography</td><td></td></tr><tr><td>Visual reasoning Chartography</td><td>46.4% no tools</td><td>6.4% no tools</td><td>29.1% no tools</td><td></td><td>61.6% no tools</td></tr></table>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 5.5 is our first Haiku-class model to come with an adjustable effort setting. This means that, as with our other models, users can decide whether to optimize for cost or intelligence. The charts below show how Haiku 5.5 performs on three benchmarks at each effort setting:",
+   "html": "Haiku 5.5 is our first Haiku-class model to come with an adjustable effort setting. This means that, as with our other models, users can decide whether to optimize for cost or intelligence. The charts below show how Haiku 5.5 performs on three benchmarks at each effort setting:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Computer use: OSWorldKnowledge work: GDPval-AAMultidisciplinary reasoning: Humanity’s Last Exam",
+   "html": "Computer use: OSWorldKnowledge work: GDPval-AAMultidisciplinary reasoning: Humanity’s Last Exam"
+  },
+  {
+   "type": "paragraph",
+   "text": "OSWorld 2.1 (offline subset)Accuracy vs. cost",
+   "html": "OSWorld 2.1 (offline subset)Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "GDPval-AA v2.1Accuracy vs. cost",
+   "html": "GDPval-AA v2.1Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "Humanity’s Last Exam (no tools)Accuracy vs. cost",
+   "html": "Humanity’s Last Exam (no tools)Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "In early testing, our customers reported results consistent with the performance and cost improvements shown above. Here’s what they told us about the new model:",
+   "html": "In early testing, our customers reported results consistent with the performance and cost improvements shown above. Here’s what they told us about the new model:"
+  },
+  {
+   "type": "paragraph",
+   "text": "AsanaHubSpotAlphaSenseBoxRogoCognition",
+   "html": "AsanaHubSpotAlphaSenseBoxRogoCognition"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“We’re very impressed with Claude Haiku 5.5, particularly its speed. We ran it through our eval suite for AI Teammates, our AI agent product, covering use cases like triaging bugs, setting up projects, and searching large portfolios to surface high-risk or overdue work. Compared with the model we use today, we saw over a 30% reduction in latency for task completions and up to 2.5x faster inference per agent turn. It’s a noticeably snappier experience.”",
+   "html": "<p>“We’re very impressed with Claude Haiku 5.5, particularly its speed. We ran it through our eval suite for AI Teammates, our AI agent product, covering use cases like triaging bugs, setting up projects, and searching large portfolios to surface high-risk or overdue work. Compared with the model we use today, we saw over a 30% reduction in latency for task completions and up to 2.5x faster inference per agent turn. It’s a noticeably snappier experience.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyAsanaAuthorAaron Vinh, Staff Software Engineer",
+   "html": "CompanyAsanaAuthorAaron Vinh, Staff Software Engineer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“At HubSpot, we use simulated portals to evaluate new models on CRM tasks like reporting on deals. We mostly test the smaller, more efficient models, and Claude Haiku 5.5 got the best score we’ve seen on this suite yet, at 92.8% averaged over three runs. One CRM audit task asks models to identify stale but ambiguous records. Across all of the models we tested, Haiku 5.5 was fastest to complete the task, and had the highest hit rate and the lowest false positive rate.”",
+   "html": "<p>“At HubSpot, we use simulated portals to evaluate new models on CRM tasks like reporting on deals. We mostly test the smaller, more efficient models, and Claude Haiku 5.5 got the best score we’ve seen on this suite yet, at 92.8% averaged over three runs. One CRM audit task asks models to identify stale but ambiguous records. Across all of the models we tested, Haiku 5.5 was fastest to complete the task, and had the highest hit rate and the lowest false positive rate.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyHubSpotAuthorZe’ev Klapow, Distinguished Software Engineer",
+   "html": "CompanyHubSpotAuthorZe’ev Klapow, Distinguished Software Engineer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Ask in Document is one of our big sources of spend, doing about 8M calls a week in production. It answers very specific questions on top of one or a few documents. We ran 400 queries, and Claude Haiku 5.5 was a statistically significant improvement over Haiku 4.5: 0.84 vs. 0.76.”",
+   "html": "<p>“Ask in Document is one of our big sources of spend, doing about 8M calls a week in production. It answers very specific questions on top of one or a few documents. We ran 400 queries, and Claude Haiku 5.5 was a statistically significant improvement over Haiku 4.5: 0.84 vs. 0.76.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyAlphaSenseAuthorDaniel Campos, Distinguished Engineer",
+   "html": "CompanyAlphaSenseAuthorDaniel Campos, Distinguished Engineer"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Our customers use Box AI across large volumes of their enterprise content. With widespread usage comes the need to manage efficiency and cost, and to find the best model to suit the task at hand. In early testing, Claude Haiku 5.5 scored 11 points higher than Haiku 4.5 at about half the latency. We’d put it to use on analytical work that runs at scale, from cost reports to financial summaries and weekly recurring reviews.”",
+   "html": "<p>“Our customers use Box AI across large volumes of their enterprise content. With widespread usage comes the need to manage efficiency and cost, and to find the best model to suit the task at hand. In early testing, Claude Haiku 5.5 scored 11 points higher than Haiku 4.5 at about half the latency. We’d put it to use on analytical work that runs at scale, from cost reports to financial summaries and weekly recurring reviews.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyBoxAuthorYashodha Bhavnani, VP of AI Products",
+   "html": "CompanyBoxAuthorYashodha Bhavnani, VP of AI Products"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“The short and high-volume work is where Claude Haiku 5.5 fits for us, like quick lookups, subagents, and summaries. While a bigger model builds the deck, a Haiku 5.5 subagent goes into the 10-K and pulls the segment revenue line the deck needs. It’s accurate enough that we’d trust it there, and fast and cheap enough that we can run it a lot.”",
+   "html": "<p>“The short and high-volume work is where Claude Haiku 5.5 fits for us, like quick lookups, subagents, and summaries. While a bigger model builds the deck, a Haiku 5.5 subagent goes into the 10-K and pulls the segment revenue line the deck needs. It’s accurate enough that we’d trust it there, and fast and cheap enough that we can run it a lot.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyRogoAuthorAlex Wang, Applied AI",
+   "html": "CompanyRogoAuthorAlex Wang, Applied AI"
+  },
+  {
+   "type": "paragraph",
+   "text": "Quote",
+   "html": "Quote"
+  },
+  {
+   "type": "quote",
+   "text": "“Claude Haiku 5.5 joins the sidekick lineup in Devin Fusion as an excellent option. With Haiku 5.5 as the sidekick, Fusion holds a top-tier FrontierCode score of 66.2 while cutting cost and latency. You can try it today in the Devin CLI with Opus 5.5 as the lead.”",
+   "html": "<p>“Claude Haiku 5.5 joins the sidekick lineup in Devin Fusion as an excellent option. With Haiku 5.5 as the sidekick, Fusion holds a top-tier FrontierCode score of 66.2 while cutting cost and latency. You can try it today in the Devin CLI with Opus 5.5 as the lead.”</p>"
+  },
+  {
+   "type": "paragraph",
+   "text": "CompanyCognitionAuthorWalden Yan, Co-Founder & CPO",
+   "html": "CompanyCognitionAuthorWalden Yan, Co-Founder &amp; CPO"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pricing",
+   "html": "Pricing"
+  },
+  {
+   "type": "paragraph",
+   "text": "The table below shows how Claude Haiku 5.5’s pricing compares to our other models. Haiku 5.5 is especially good value when used for tasks with prompts up to 100,000 tokens, which make up around 90% of requests to our previous Haiku model.",
+   "html": "The table below shows how Claude Haiku 5.5’s pricing compares to our other models. Haiku 5.5 is especially good value when used for tasks with prompts up to 100,000 tokens, which make up around 90% of requests to our previous Haiku model."
+  },
+  {
+   "type": "paragraph",
+   "text": "Price per 1 million tokens",
+   "html": "Price per 1 million tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 5.5 prompts up to / over 100k",
+   "html": "<strong>Haiku 5.5</strong> prompts up to / over 100k"
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 4.5",
+   "html": "<strong>Haiku 4.5</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sonnet 5.5",
+   "html": "<strong>Sonnet 5.5</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cache reads",
+   "html": "Cache reads"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.01 / $0.05",
+   "html": "$0.01 / $0.05"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.10",
+   "html": "$0.10"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.10",
+   "html": "$0.10"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cache writes",
+   "html": "Cache writes"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.125 / $0.625",
+   "html": "$0.125 / $0.625"
+  },
+  {
+   "type": "paragraph",
+   "text": "$1.25",
+   "html": "$1.25"
+  },
+  {
+   "type": "paragraph",
+   "text": "$2.50",
+   "html": "$2.50"
+  },
+  {
+   "type": "paragraph",
+   "text": "Input tokens",
+   "html": "Input tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.10 / $0.50",
+   "html": "$0.10 / $0.50"
+  },
+  {
+   "type": "paragraph",
+   "text": "$1.00",
+   "html": "$1.00"
+  },
+  {
+   "type": "paragraph",
+   "text": "$2.00",
+   "html": "$2.00"
+  },
+  {
+   "type": "paragraph",
+   "text": "Output tokens",
+   "html": "Output tokens"
+  },
+  {
+   "type": "paragraph",
+   "text": "$0.50 / $2.50",
+   "html": "$0.50 / $2.50"
+  },
+  {
+   "type": "paragraph",
+   "text": "$5.00",
+   "html": "$5.00"
+  },
+  {
+   "type": "paragraph",
+   "text": "$10.00",
+   "html": "$10.00"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Safety",
+   "html": "Safety"
+  },
+  {
+   "type": "paragraph",
+   "text": "Alignment. Claude Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5. In particular, we found far fewer instances of misaligned behavior, and a lower willingness to cooperate with misuse. The model’s system card describes our evaluation process and results in more detail.",
+   "html": "<strong>Alignment.</strong> Claude Haiku 5.5 shows major improvements across almost all of our alignment evaluations relative to Haiku 4.5. In particular, we found far fewer instances of misaligned behavior, and a lower willingness to cooperate with misuse. The model’s <a href=\"https://www.anthropic.com/claude-haiku-5-5-system-card\">system card</a> describes our evaluation process and results in more detail."
+  },
+  {
+   "type": "paragraph",
+   "text": "Safeguards. Consistent with its capabilities, Haiku 5.5’s cybersecurity safeguards are more restrictive than Haiku 4.5’s, but somewhat less restrictive than those we’ve applied to other recent models. In cybersecurity, they permit a wider range of defensive tasks than our safeguards for Sonnet 5.5, but they still block penetration testing and other techniques more likely to be used by attackers.",
+   "html": "<strong>Safeguards.</strong> Consistent with its capabilities, Haiku 5.5’s cybersecurity safeguards are more restrictive than Haiku 4.5’s, but somewhat less restrictive than those we’ve applied to other recent models. In cybersecurity, they permit a wider range of defensive tasks than our safeguards for Sonnet 5.5, but they still block penetration testing and other techniques more likely to be used by attackers."
+  },
+  {
+   "type": "paragraph",
+   "text": "Haiku 5.5’s biology safeguards are the same as for Sonnet 5, Sonnet 5.5, and Opus 5. They allow research biology questions but restrict access to requests that we judge as likely to cause harm. Organizations working on wider-ranging biology and cyber activities can apply to our Life Sciences Verification Program and Cyber Verification Program .",
+   "html": "Haiku 5.5’s biology safeguards are the same as for Sonnet 5, Sonnet 5.5, and Opus 5. They allow research biology questions but restrict access to requests that we judge as likely to cause harm. Organizations working on wider-ranging biology and cyber activities can apply to our <a href=\"https://www.anthropic.com/news/life-sciences-verification-program\">Life Sciences Verification Program</a> and <a href=\"https://www.anthropic.com/news/cyber-verification-program\">Cyber Verification Program</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Availability",
+   "html": "Availability"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Haiku 5.5 is available now on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Azure. On the Claude Platform, developers can get started with claude-haiku-5-5 .",
+   "html": "Claude Haiku 5.5 is available now on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Azure. On the Claude Platform, developers can get started with <code>claude-haiku-5-5</code>. "
+  },
+  {
+   "type": "paragraph",
+   "text": "See our migration guide for details.",
+   "html": "See our <a href=\"https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide\">migration guide</a> for details."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Further updates",
+   "html": "Further updates"
+  },
+  {
+   "type": "paragraph",
+   "text": "Alongside our new pricing for Claude Haiku 5.5, we’re making further improvements to the value of our models and products.",
+   "html": "Alongside our new pricing for Claude Haiku 5.5, we’re making further improvements to the value of our models and products."
+  },
+  {
+   "type": "paragraph",
+   "text": "First, starting today, we’re lowering the price of cache reads on Claude Sonnet 5.5 . Cache reads now cost 50% less: $0.10 per million tokens rather than $0.20. Because cache reads make up a large share of models’ token consumption, this reduces the cost of Sonnet 5.5 on most agentic tasks by around 20%.",
+   "html": "First, starting today, we’re <strong>lowering the price of cache reads on Claude Sonnet 5.5</strong>. Cache reads now cost 50% less: $0.10 per million tokens rather than $0.20. Because cache reads make up a large share of models’ token consumption, this reduces the cost of Sonnet 5.5 on most agentic tasks by around 20%."
+  },
+  {
+   "type": "paragraph",
+   "text": "For instance, here’s what the price cut means for Sonnet 5.5’s performance relative to cost on Terminal-Bench 4.0:",
+   "html": "For instance, here’s what the price cut means for Sonnet 5.5’s performance relative to cost on Terminal-Bench 4.0:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Terminal-Bench 4.0Accuracy vs. cost",
+   "html": "Terminal-Bench 4.0Accuracy vs. cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "This chart illustrates an important difference between Haiku 5.5 and our larger models. Sonnet 5.5 and Opus 5.5 remain better choices for complex agentic coding tasks like those measured by Terminal-Bench 4.0. By contrast, Haiku 5.5 is best suited to more narrowly scoped tasks that might otherwise have been cost-prohibitive with previous versions of Claude—like compaction, summarization, or subagent work.",
+   "html": "This chart illustrates an important difference between Haiku 5.5 and our larger models. Sonnet 5.5 and Opus 5.5 remain better choices for complex agentic coding tasks like those measured by Terminal-Bench 4.0. By contrast, Haiku 5.5 is best suited to more narrowly scoped tasks that might otherwise have been cost-prohibitive with previous versions of Claude—like compaction, summarization, or subagent work."
+  },
+  {
+   "type": "paragraph",
+   "text": "Second, this week, we’ll roll out a new monthly API credit to all Max, Ultra, and Team subscribers for use on the Claude Platform . Max users will get $100 in credits per month, Ultra users will get $200, and Team subscribers will receive up to $500, pooled across their users. These credits are designed to allow our users to experiment with building tools, apps, and agents that call our API. They can be used on any of our models. For more information, see our Help Center article .",
+   "html": "Second, this week, we’ll roll out <strong>a new monthly API credit to all Max, Ultra, and Team subscribers for use on the Claude Platform</strong>. Max users will get $100 in credits per month, Ultra users will get $200, and Team subscribers will receive up to $500, pooled across their users. These credits are designed to allow our users to experiment with building tools, apps, and agents that call our API. They can be used on any of our models. For more information, <a href=\"https://support.claude.com/en/articles/17154008\">see our Help Center article</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "For developers, we’re also updating our Claude Python and TypeScript SDKs to add support for computer use and browser use in beta. Haiku 5.5 is especially well-suited to these tasks, given its combination of speed, capability, and price. You can read more about this in our Claude Platform docs .",
+   "html": "For developers, we’re also <strong>updating our Claude Python and TypeScript SDKs to add support for computer use and browser use</strong> in beta. Haiku 5.5 is especially well-suited to these tasks, given its combination of speed, capability, and price. You can read more about this <a href=\"https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk\">in our Claude Platform docs</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "Haiku 5.5 System Card",
+   "href": "https://www.anthropic.com/claude-haiku-5-5-system-card"
+  },
+  {
+   "text": "Life Sciences Verification Program",
+   "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+  },
+  {
+   "text": "Cyber Verification Program",
+   "href": "https://www.anthropic.com/news/cyber-verification-program"
+  },
+  {
+   "text": "migration guide",
+   "href": "https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide"
+  },
+  {
+   "text": "see our Help Center article",
+   "href": "https://support.claude.com/en/articles/17154008"
+  },
+  {
+   "text": "in our Claude Platform docs",
+   "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk"
+  }
+ ],
+ "word_count": 1296,
+ "fetched_at": "2026-12-03T17:22:13+00:00"
+}

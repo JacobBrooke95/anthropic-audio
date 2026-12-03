@@ -1,0 +1,42 @@
+{
+ "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed",
+ "title": "The full Claude Platform, available on Google Cloud",
+ "subtitle": "Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.",
+ "date": "2026-10-22T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Models on Google Cloud (Anthropic managed) is now generally available, giving Google Cloud customers the full set of Claude Platform features, with Google Cloud IAM credentials, billing, and commitment retirement. Claude also remains available via the Google managed offering, where Google is the data processor.",
+   "html": "Claude Models on Google Cloud (Anthropic managed) is now generally available, giving Google Cloud customers the full set of Claude Platform features, with Google Cloud IAM credentials, billing, and commitment retirement. Claude also remains available via the Google managed offering, where Google is the data processor."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Access the complete Claude Platform on Google Cloud",
+   "html": "Access the complete Claude Platform on Google Cloud"
+  },
+  {
+   "type": "paragraph",
+   "text": "With the Anthropic managed offering, Google Cloud customers now receive the full set of Claude API features, with new features and betas shipping the same day they go live on the native Claude Platform.",
+   "html": "With the Anthropic managed offering, Google Cloud customers now receive the full set of Claude API features, with new features and betas shipping the same day they go live on the native Claude Platform."
+  },
+  {
+   "type": "paragraph",
+   "text": "The Anthropic managed offering works with existing Google Cloud IAM credentials, so teams can stay within the tools and permissions they already manage. Billing is through a single Google Cloud invoice and Claude usage draws down your existing Google Cloud commitment.",
+   "html": "The Anthropic managed offering works with existing Google Cloud IAM credentials, so teams can stay within the tools and permissions they already manage. Billing is through a single Google Cloud invoice and Claude usage draws down your existing Google Cloud commitment."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Models on Google Cloud (Anthropic managed) is currently available with US and Global endpoints.",
+   "html": "Claude Models on Google Cloud (Anthropic managed) is currently available with US and Global endpoints."
+  }
+ ],
+ "links": [],
+ "word_count": 144,
+ "fetched_at": "2026-12-03T19:16:56+00:00"
+}

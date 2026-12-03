@@ -1,0 +1,65 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 191.07,
+   "title": "Agent building failure modes for large organizations"
+  },
+  {
+   "startTime": 284.58,
+   "title": "Using an agent loop with progressive disclosure"
+  },
+  {
+   "startTime": 483.98,
+   "title": "How to fold subagents into the main agent loop"
+  },
+  {
+   "startTime": 608.23,
+   "title": "Task-completion evals"
+  },
+  {
+   "startTime": 675.36,
+   "title": "Reducing subagents over time"
+  },
+  {
+   "startTime": 694.15,
+   "title": "Combining domain agents"
+  },
+  {
+   "startTime": 723.23,
+   "title": "Subagents called as tools"
+  },
+  {
+   "startTime": 784.41,
+   "title": "Folding subagents into the main agent via skills and tools"
+  },
+  {
+   "startTime": 840.85,
+   "title": "How several teams can contribute to a single agent"
+  },
+  {
+   "startTime": 865.25,
+   "title": "M C P tools"
+  },
+  {
+   "startTime": 919.27,
+   "title": "Skills"
+  },
+  {
+   "startTime": 969.13,
+   "title": "Knowledge bases"
+  },
+  {
+   "startTime": 992.11,
+   "title": "Tools to accelerate this work"
+  },
+  {
+   "startTime": 1123.03,
+   "title": "Outro"
+  }
+ ]
+}

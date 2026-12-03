@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:45:22 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:18:43 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,54 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: Containing AI agents with honeytokens</title>
+      <itunes:title>Research: Containing AI agents with honeytokens</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-honeytokens/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/honeytokens</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Source: https://www.anthropic.com/research/honeytokens
+Published December 3, 2026 · Anthropic Research
+
+Links referenced in the post:
+• defense against misbehaving AI: https://www.anthropic.com/news/improving-alignment-security-efforts
+• honeytokens: https://en.wikipedia.org/wiki/Honeytoken
+• inference hooks: https://claude.com/blog/claude-enterprise-inference-hooks
+• Rust implementation: https://github.com/anthropics/honeytokens
+• Siren: https://safeguards.anthropic.com/2026/siren/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-honeytokens/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/honeytokens">https://www.anthropic.com/research/honeytokens</a><br/><strong>Published:</strong> December 3, 2026 · Anthropic Research<br/><strong>Length:</strong> 1,190 words · 11 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/news/improving-alignment-security-efforts">defense against misbehaving AI</a></li><li><a href="https://en.wikipedia.org/wiki/Honeytoken">honeytokens</a></li><li><a href="https://claude.com/blog/claude-enterprise-inference-hooks">inference hooks</a></li><li><a href="https://github.com/anthropics/honeytokens">Rust implementation</a></li><li><a href="https://safeguards.anthropic.com/2026/siren/">Siren</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-honeytokens/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-03-honeytokens.mp3" length="6329670" type="audio/mpeg"/>
+      <itunes:duration>679</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-03-honeytokens.jpg?v=15315467"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-honeytokens.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-03-honeytokens.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</itunes:subtitle>
+      <itunes:summary>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.
+
+Source: https://www.anthropic.com/research/honeytokens
+Published December 3, 2026 · Anthropic Research
+
+Links referenced in the post:
+• defense against misbehaving AI: https://www.anthropic.com/news/improving-alignment-security-efforts
+• honeytokens: https://en.wikipedia.org/wiki/Honeytoken
+• inference hooks: https://claude.com/blog/claude-enterprise-inference-hooks
+• Rust implementation: https://github.com/anthropics/honeytokens
+• Siren: https://safeguards.anthropic.com/2026/siren/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-honeytokens/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>144</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-honeytokens.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-honeytokens.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
       <itunes:title>Research: Wellbeing and AI use : A study of 2,000 Claude users</itunes:title>
@@ -193,6 +241,48 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>122</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-finding-logic-bugs.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-02-finding-logic-bugs.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+      <itunes:title>Claude Blog: Claude Managed Agents for Amazon Bedrock is now available in public preview</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.
+
+Source: https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Platform on AWS (opens in new tab): https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws
+• Claude Managed Agents (opens in new tab): https://claude.com/resources/articles/claude-managed-agents
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</a><br/><strong>Published:</strong> December 2, 2026 · Claude Blog<br/><strong>Length:</strong> 423 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws">Claude Platform on AWS (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-managed-agents">Claude Managed Agents (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.mp3" length="2759577" type="audio/mpeg"/>
+      <itunes:duration>246</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.jpg?v=88ef8eca"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.</itunes:subtitle>
+      <itunes:summary>Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.
+
+Source: https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Platform on AWS (opens in new tab): https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws
+• Claude Managed Agents (opens in new tab): https://claude.com/resources/articles/claude-managed-agents
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>152</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Finding and fixing an 18-year-old vulnerability in server firmware</title>
@@ -1529,6 +1619,98 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-sheets-whiteboards-data.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>News: Claude Fable 5.2 and Mythos 5.2</title>
+      <itunes:title>News: Claude Fable 5.2 and Mythos 5.2</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-11-09-claude-fable-and-mythos-5-2/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
+      <pubDate>Mon, 09 Nov 2026 16:00:00 +0000</pubDate>
+      <description>Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.
+
+Source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+Published November 9, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Life Sciences: https://claude.com/form/life-sciences-verification-program
+• Cyber: https://support.claude.com/en/articles/14604842-cyber-verification-program
+• Claude Fable 5.2 and Mythos 5.2 System Card: https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card
+• Advisor: https://code.claude.com/docs/en/advisor
+• Orchestrator: https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration
+• Claude Security: https://claude.com/product/claude-security
+• A recent update to Claude Security: https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
+• here: https://hexagonmath.org/2611.00175v1
+• here: https://hexagonmath.org/2611.00174v1
+• formalization of Fermat’s Last Theorem: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+• here: https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/
+• increasing usefulness: https://www.anthropic.com/news/model-hardware-standard-research-preview
+• real world: https://www.anthropic.com/research/project-vend-2
+• Diode: https://www.diode.computer/
+• here: https://www.anthropic.com/research/claude-electronics-design
+• RoboDojo: https://robodojo-benchmark.com/
+• UK AI Security Institute: https://www.aisi.gov.uk/
+• Frontier Design: https://www.imaginefrontier.com/
+• METR: https://metr.org/
+• September 2026 threat intelligence report: https://www.anthropic.com/threat-intelligence-report-september-2026#illicit-distillation-sep-26
+• recent report: https://www.anthropic.com/research/distillation-defenses
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• rely on: https://support.claude.com/en/articles/15425695-covered-models
+• Enterprise Frontier Safeguards: https://www.anthropic.com/news/enterprise-frontier-safeguards
+• this form: https://claude.com/form/enterprise-frontier-safeguards
+• get started: https://platform.claude.com/docs/en/models/overview
+• here: https://support.claude.com/en/articles/17506494
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-11-09-claude-fable-and-mythos-5-2/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">https://www.anthropic.com/claude-fable-and-mythos-5-2</a><br/><strong>Published:</strong> November 9, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 5,033 words · 46 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/form/life-sciences-verification-program">Life Sciences</a></li><li><a href="https://support.claude.com/en/articles/14604842-cyber-verification-program">Cyber</a></li><li><a href="https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card">Claude Fable 5.2 and Mythos 5.2 System Card</a></li><li><a href="https://code.claude.com/docs/en/advisor">Advisor</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration">Orchestrator</a></li><li><a href="https://claude.com/product/claude-security">Claude Security</a></li><li><a href="https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes">A recent update to Claude Security</a></li><li><a href="https://hexagonmath.org/2611.00175v1">here</a></li><li><a href="https://hexagonmath.org/2611.00174v1">here</a></li><li><a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem">formalization of Fermat’s Last Theorem</a></li><li><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">here</a></li><li><a href="https://www.anthropic.com/news/model-hardware-standard-research-preview">increasing usefulness</a></li><li><a href="https://www.anthropic.com/research/project-vend-2">real world</a></li><li><a href="https://www.diode.computer/">Diode</a></li><li><a href="https://www.anthropic.com/research/claude-electronics-design">here</a></li><li><a href="https://robodojo-benchmark.com/">RoboDojo</a></li><li><a href="https://www.aisi.gov.uk/">UK AI Security Institute</a></li><li><a href="https://www.imaginefrontier.com/">Frontier Design</a></li><li><a href="https://metr.org/">METR</a></li><li><a href="https://www.anthropic.com/threat-intelligence-report-september-2026#illicit-distillation-sep-26">September 2026 threat intelligence report</a></li><li><a href="https://www.anthropic.com/research/distillation-defenses">recent report</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/preserved-thinking">preserved thinking</a></li><li><a href="https://support.claude.com/en/articles/15425695-covered-models">rely on</a></li><li><a href="https://www.anthropic.com/news/enterprise-frontier-safeguards">Enterprise Frontier Safeguards</a></li><li><a href="https://claude.com/form/enterprise-frontier-safeguards">this form</a></li><li><a href="https://platform.claude.com/docs/en/models/overview">get started</a></li><li><a href="https://support.claude.com/en/articles/17506494">here</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-11-09-claude-fable-and-mythos-5-2/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/news-2026-11-09-claude-fable-and-mythos-5-2.mp3" length="22973797" type="audio/mpeg"/>
+      <itunes:duration>2769</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-11-09-claude-fable-and-mythos-5-2.jpg?v=c9b31bcd"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-11-09-claude-fable-and-mythos-5-2.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-11-09-claude-fable-and-mythos-5-2.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.</itunes:subtitle>
+      <itunes:summary>Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.
+
+Source: https://www.anthropic.com/claude-fable-and-mythos-5-2
+Published November 9, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Life Sciences: https://claude.com/form/life-sciences-verification-program
+• Cyber: https://support.claude.com/en/articles/14604842-cyber-verification-program
+• Claude Fable 5.2 and Mythos 5.2 System Card: https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card
+• Advisor: https://code.claude.com/docs/en/advisor
+• Orchestrator: https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration
+• Claude Security: https://claude.com/product/claude-security
+• A recent update to Claude Security: https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
+• here: https://hexagonmath.org/2611.00175v1
+• here: https://hexagonmath.org/2611.00174v1
+• formalization of Fermat’s Last Theorem: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+• here: https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/
+• increasing usefulness: https://www.anthropic.com/news/model-hardware-standard-research-preview
+• real world: https://www.anthropic.com/research/project-vend-2
+• Diode: https://www.diode.computer/
+• here: https://www.anthropic.com/research/claude-electronics-design
+• RoboDojo: https://robodojo-benchmark.com/
+• UK AI Security Institute: https://www.aisi.gov.uk/
+• Frontier Design: https://www.imaginefrontier.com/
+• METR: https://metr.org/
+• September 2026 threat intelligence report: https://www.anthropic.com/threat-intelligence-report-september-2026#illicit-distillation-sep-26
+• recent report: https://www.anthropic.com/research/distillation-defenses
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• rely on: https://support.claude.com/en/articles/15425695-covered-models
+• Enterprise Frontier Safeguards: https://www.anthropic.com/news/enterprise-frontier-safeguards
+• this form: https://claude.com/form/enterprise-frontier-safeguards
+• get started: https://platform.claude.com/docs/en/models/overview
+• here: https://support.claude.com/en/articles/17506494
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-11-09-claude-fable-and-mythos-5-2/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>146</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-11-09-claude-fable-and-mythos-5-2.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-11-09-claude-fable-and-mythos-5-2.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: Testing Claude on real-world electronics design</title>
       <itunes:title>Research: Testing Claude on real-world electronics design</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-09-claude-electronics-design/</link>
@@ -2723,6 +2905,60 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-10-23-alignment-assessment-ukaisi.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Claude Duet Safety, Privacy, and Security</title>
+      <itunes:title>Claude Blog: Claude Duet Safety, Privacy, and Security</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-duet-safety-privacy-and-security</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <description>These are the protections we built into Claude Duet for working across your accounts and acting on your behalf.
+
+Source: https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+Published October 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Duet (opens in new tab): https://claude.com/resources/articles/claude-duet
+• published our framework for safe and trustworthy agents (opens in new tab): https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents
+• no single defense is enough (opens in new tab): https://www.anthropic.com/research/trustworthy-agents
+• protection inside the model can’t stand alone (opens in new tab): https://www.anthropic.com/engineering/how-we-contain-claude
+• Claude Managed Agents (opens in new tab): https://www.anthropic.com/engineering/managed-agents
+• the auto mode classifier from Claude Code (opens in new tab): https://www.anthropic.com/engineering/claude-code-auto-mode
+• browser-use research (opens in new tab): https://www.anthropic.com/research/prompt-injection-defenses
+• HackerOne (opens in new tab): https://hackerone.com/anthropic
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>These are the protections we built into Claude Duet for working across your accounts and acting on your behalf.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-duet-safety-privacy-and-security">https://claude.com/resources/articles/claude-duet-safety-privacy-and-security</a><br/><strong>Published:</strong> October 23, 2026 · Claude Blog<br/><strong>Length:</strong> 1,840 words · 12 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/claude-duet">Claude Duet (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents">published our framework for safe and trustworthy agents (opens in new tab)</a></li><li><a href="https://www.anthropic.com/research/trustworthy-agents">no single defense is enough (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/how-we-contain-claude">protection inside the model can’t stand alone (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/managed-agents">Claude Managed Agents (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/claude-code-auto-mode">the auto mode classifier from Claude Code (opens in new tab)</a></li><li><a href="https://www.anthropic.com/research/prompt-injection-defenses">browser-use research (opens in new tab)</a></li><li><a href="https://hackerone.com/anthropic">HackerOne (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.mp3" length="6990527" type="audio/mpeg"/>
+      <itunes:duration>779</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.jpg?v=0e837488"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>These are the protections we built into Claude Duet for working across your accounts and acting on your behalf.</itunes:subtitle>
+      <itunes:summary>These are the protections we built into Claude Duet for working across your accounts and acting on your behalf.
+
+Source: https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+Published October 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Duet (opens in new tab): https://claude.com/resources/articles/claude-duet
+• published our framework for safe and trustworthy agents (opens in new tab): https://www.anthropic.com/news/our-framework-for-developing-safe-and-trustworthy-agents
+• no single defense is enough (opens in new tab): https://www.anthropic.com/research/trustworthy-agents
+• protection inside the model can’t stand alone (opens in new tab): https://www.anthropic.com/engineering/how-we-contain-claude
+• Claude Managed Agents (opens in new tab): https://www.anthropic.com/engineering/managed-agents
+• the auto mode classifier from Claude Code (opens in new tab): https://www.anthropic.com/engineering/claude-code-auto-mode
+• browser-use research (opens in new tab): https://www.anthropic.com/research/prompt-injection-defenses
+• HackerOne (opens in new tab): https://hackerone.com/anthropic
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>151</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-23-claude-duet-safety-privacy-and-security.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>News: Donating Agent Skills to the Agentic AI Foundation</title>
       <itunes:title>News: Donating Agent Skills to the Agentic AI Foundation</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-22-donating-agent-skills-to-the-agentic-ai-foundation/</link>
@@ -2895,6 +3131,102 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-22-open-call-guest-investigators-life-sciences.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Building agents: When to fold subagents into your main agent loop</title>
+      <itunes:title>Claude Blog: Building agents: When to fold subagents into your main agent loop</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <description>When to consider using fewer subagents and how to migrate the into your main loop.
+
+Source: https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+Published October 22, 2026 · Claude Blog
+
+Links referenced in the post:
+• migration kit: https://github.com/anthropics/single-agent-loop-kit
+• orchestrated by a coordinator: https://claude.com/resources/articles/multi-agent-coordination-patterns
+• multi-agent research system: https://www.anthropic.com/engineering/multi-agent-research-system
+• our comparisons across several enterprise deployments: https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents#:~:text=In%20our%20comparisons%20across%20several%20enterprise%20deployments,latency%20per%20task
+• a single agent with skills: https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work
+• fewer context windows and fewer lossy handoffs: https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them
+• reduced Claude Code’s system prompt for more advanced models by over 80%: https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/
+• budget: https://platform.claude.com/docs/en/build-with-claude/task-budgets
+• shared response schema: https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform
+• tool search: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool
+• code retrieve and paste this context into prompts: https://claude.com/resources/articles/seeing-like-an-agent
+• released: https://code.claude.com/docs/en/commands
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>When to consider using fewer subagents and how to migrate the into your main loop.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop">https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop</a><br/><strong>Published:</strong> October 22, 2026 · Claude Blog<br/><strong>Length:</strong> 2,825 words · 19 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/anthropics/single-agent-loop-kit">migration kit</a></li><li><a href="https://claude.com/resources/articles/multi-agent-coordination-patterns">orchestrated by a coordinator</a></li><li><a href="https://www.anthropic.com/engineering/multi-agent-research-system">multi-agent research system</a></li><li><a href="https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents#:~:text=In%20our%20comparisons%20across%20several%20enterprise%20deployments,latency%20per%20task">our comparisons across several enterprise deployments</a></li><li><a href="https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work">a single agent with skills</a></li><li><a href="https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them">fewer context windows and fewer lossy handoffs</a></li><li><a href="https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/">reduced Claude Code’s system prompt for more advanced models by over 80%</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/task-budgets">budget</a></li><li><a href="https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform">shared response schema</a></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool">tool search</a></li><li><a href="https://claude.com/resources/articles/seeing-like-an-agent">code retrieve and paste this context into prompts</a></li><li><a href="https://code.claude.com/docs/en/commands">released</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.mp3" length="9942798" type="audio/mpeg"/>
+      <itunes:duration>1145</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.jpg?v=8acc63bd"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>When to consider using fewer subagents and how to migrate the into your main loop.</itunes:subtitle>
+      <itunes:summary>When to consider using fewer subagents and how to migrate the into your main loop.
+
+Source: https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
+Published October 22, 2026 · Claude Blog
+
+Links referenced in the post:
+• migration kit: https://github.com/anthropics/single-agent-loop-kit
+• orchestrated by a coordinator: https://claude.com/resources/articles/multi-agent-coordination-patterns
+• multi-agent research system: https://www.anthropic.com/engineering/multi-agent-research-system
+• our comparisons across several enterprise deployments: https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents#:~:text=In%20our%20comparisons%20across%20several%20enterprise%20deployments,latency%20per%20task
+• a single agent with skills: https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work
+• fewer context windows and fewer lossy handoffs: https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them
+• reduced Claude Code’s system prompt for more advanced models by over 80%: https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/
+• budget: https://platform.claude.com/docs/en/build-with-claude/task-budgets
+• shared response schema: https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform
+• tool search: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool
+• code retrieve and paste this context into prompts: https://claude.com/resources/articles/seeing-like-an-agent
+• released: https://code.claude.com/docs/en/commands
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>149</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: The full Claude Platform, available on Google Cloud</title>
+      <itunes:title>Claude Blog: The full Claude Platform, available on Google Cloud</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
+
+Source: https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed
+Published October 22, 2026 · Claude Blog
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed">https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed</a><br/><strong>Published:</strong> October 22, 2026 · Claude Blog<br/><strong>Length:</strong> 144 words · 1 min</p><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.mp3" length="1655254" type="audio/mpeg"/>
+      <itunes:duration>113</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.jpg?v=c83be702"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.</itunes:subtitle>
+      <itunes:summary>Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.
+
+Source: https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed
+Published October 22, 2026 · Claude Blog
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>153</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>News: Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust</title>
       <itunes:title>News: Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-21-christopher-stubbs-joins-long-term-benefit-trust/</link>
@@ -2915,6 +3247,66 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>95</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-21-christopher-stubbs-joins-long-term-benefit-trust.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-21-christopher-stubbs-joins-long-term-benefit-trust.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing Claude Duet</title>
+      <itunes:title>Claude Blog: Introducing Claude Duet</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-duet/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-duet</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.
+
+Source: https://claude.com/resources/articles/claude-duet
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• here: https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+• small business owners: https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs
+• join the waitlist (opens in new tab): https://claude.com/product/claude-duet
+• Claude Opus 5.5 (opens in new tab): https://www.anthropic.com/claude-opus-5-5
+• building dashboards: https://claude.com/resources/articles/dashboards-and-motion
+• framework for trustworthy agents (opens in new tab): https://www.anthropic.com/research/trustworthy-agents
+• Claude Managed Agents (opens in new tab): https://www.anthropic.com/engineering/managed-agents
+• auto mode classifier (opens in new tab): https://www.anthropic.com/engineering/claude-code-auto-mode
+• browser-use research (opens in new tab): https://www.anthropic.com/research/prompt-injection-defenses
+• bug bounty program (opens in new tab): https://hackerone.com/anthropic
+• small business owners and entrepreneurs: https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-duet/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-duet">https://claude.com/resources/articles/claude-duet</a><br/><strong>Published:</strong> October 21, 2026 · Claude Blog<br/><strong>Length:</strong> 776 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/claude-duet-safety-privacy-and-security">here</a></li><li><a href="https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs">small business owners</a></li><li><a href="https://claude.com/product/claude-duet">join the waitlist (opens in new tab)</a></li><li><a href="https://www.anthropic.com/claude-opus-5-5">Claude Opus 5.5 (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/dashboards-and-motion">building dashboards</a></li><li><a href="https://www.anthropic.com/research/trustworthy-agents">framework for trustworthy agents (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/managed-agents">Claude Managed Agents (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/claude-code-auto-mode">auto mode classifier (opens in new tab)</a></li><li><a href="https://www.anthropic.com/research/prompt-injection-defenses">browser-use research (opens in new tab)</a></li><li><a href="https://hackerone.com/anthropic">bug bounty program (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai">small business owners and entrepreneurs</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-duet/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-21-claude-duet.mp3" length="3409344" type="audio/mpeg"/>
+      <itunes:duration>336</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-21-claude-duet.jpg?v=cf47d7cb"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-duet.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-21-claude-duet.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.</itunes:subtitle>
+      <itunes:summary>Claude Duet is a new app where Claude works as a proactive agent. The research preview opens by waitlist today for Pro, Max, and Ultra subscribers in the US.
+
+Source: https://claude.com/resources/articles/claude-duet
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• here: https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+• small business owners: https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs
+• join the waitlist (opens in new tab): https://claude.com/product/claude-duet
+• Claude Opus 5.5 (opens in new tab): https://www.anthropic.com/claude-opus-5-5
+• building dashboards: https://claude.com/resources/articles/dashboards-and-motion
+• framework for trustworthy agents (opens in new tab): https://www.anthropic.com/research/trustworthy-agents
+• Claude Managed Agents (opens in new tab): https://www.anthropic.com/engineering/managed-agents
+• auto mode classifier (opens in new tab): https://www.anthropic.com/engineering/claude-code-auto-mode
+• browser-use research (opens in new tab): https://www.anthropic.com/research/prompt-injection-defenses
+• bug bounty program (opens in new tab): https://hackerone.com/anthropic
+• small business owners and entrepreneurs: https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-duet/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>150</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-duet.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-duet.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: How Claude designed protein binders against scorpion neurotoxins</title>
@@ -3527,6 +3919,72 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-14-2026-us-midterms.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Agent observability on the Claude Platform</title>
+      <itunes:title>Claude Blog: Agent observability on the Claude Platform</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/agent-observability-on-the-claude-platform</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.
+
+Source: https://claude.com/resources/articles/agent-observability-on-the-claude-platform
+Published October 14, 2026 · Claude Blog
+
+Links referenced in the post:
+• OpenTelemetry GenAI semantic conventions: https://github.com/open-telemetry/semantic-conventions-genai/
+• Grafana Cloud: https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/
+• Honeycomb: https://docs.honeycomb.io/send-data/use-cases/claude-platform
+• Sentry: https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/
+• Splunk: https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude
+• Arize AI: https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing
+• Braintrust: https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api
+• Datadog: https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents
+• Langfuse: https://langfuse.com/integrations/model-providers/claude-platform
+• LangSmith by LangChain: https://docs.langchain.com/langsmith/trace-anthropic
+• New Relic: https://newrelic.com/blog/news/anthropic-otel-ai-observability
+• PostHog: https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel
+• Databricks Unity Gateway: https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table
+• docs: https://platform.claude.com/docs/en/manage-claude/opentelemetry
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/agent-observability-on-the-claude-platform">https://claude.com/resources/articles/agent-observability-on-the-claude-platform</a><br/><strong>Published:</strong> October 14, 2026 · Claude Blog<br/><strong>Length:</strong> 313 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/open-telemetry/semantic-conventions-genai/">OpenTelemetry GenAI semantic conventions</a></li><li><a href="https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/">Grafana Cloud</a></li><li><a href="https://docs.honeycomb.io/send-data/use-cases/claude-platform">Honeycomb</a></li><li><a href="https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/">Sentry</a></li><li><a href="https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude">Splunk</a></li><li><a href="https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing">Arize AI</a></li><li><a href="https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api">Braintrust</a></li><li><a href="https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents">Datadog</a></li><li><a href="https://langfuse.com/integrations/model-providers/claude-platform">Langfuse</a></li><li><a href="https://docs.langchain.com/langsmith/trace-anthropic">LangSmith by LangChain</a></li><li><a href="https://newrelic.com/blog/news/anthropic-otel-ai-observability">New Relic</a></li><li><a href="https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel">PostHog</a></li><li><a href="https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table">Databricks Unity Gateway</a></li><li><a href="https://platform.claude.com/docs/en/manage-claude/opentelemetry">docs</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.mp3" length="2190632" type="audio/mpeg"/>
+      <itunes:duration>180</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.jpg?v=42fea6db"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.</itunes:subtitle>
+      <itunes:summary>Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.
+
+Source: https://claude.com/resources/articles/agent-observability-on-the-claude-platform
+Published October 14, 2026 · Claude Blog
+
+Links referenced in the post:
+• OpenTelemetry GenAI semantic conventions: https://github.com/open-telemetry/semantic-conventions-genai/
+• Grafana Cloud: https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/
+• Honeycomb: https://docs.honeycomb.io/send-data/use-cases/claude-platform
+• Sentry: https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/
+• Splunk: https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude
+• Arize AI: https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing
+• Braintrust: https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api
+• Datadog: https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents
+• Langfuse: https://langfuse.com/integrations/model-providers/claude-platform
+• LangSmith by LangChain: https://docs.langchain.com/langsmith/trace-anthropic
+• New Relic: https://newrelic.com/blog/news/anthropic-otel-ai-observability
+• PostHog: https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel
+• Databricks Unity Gateway: https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table
+• docs: https://platform.claude.com/docs/en/manage-claude/opentelemetry
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-14-agent-observability-on-the-claude-platform/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>148</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-14-agent-observability-on-the-claude-platform.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: Redesigning source control at Anthropic</title>
       <itunes:title>Research: Redesigning source control at Anthropic</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-10-13-redesigning-source-control/</link>
@@ -4109,6 +4567,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>77</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-08-genesis-mission-commitment.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-08-genesis-mission-commitment.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Claude Haiku 5.5</title>
+      <itunes:title>News: Claude Haiku 5.5</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-haiku-5-5</guid>
+      <pubDate>Wed, 07 Oct 2026 16:00:00 +0000</pubDate>
+      <description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
+
+Source: https://www.anthropic.com/claude-haiku-5-5
+Published October 7, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Haiku 5.5 System Card: https://www.anthropic.com/claude-haiku-5-5-system-card
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• migration guide: https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide
+• see our Help Center article: https://support.claude.com/en/articles/17154008
+• in our Claude Platform docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/claude-haiku-5-5">https://www.anthropic.com/claude-haiku-5-5</a><br/><strong>Published:</strong> October 7, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 1,296 words · 14 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/claude-haiku-5-5-system-card">Haiku 5.5 System Card</a></li><li><a href="https://www.anthropic.com/news/life-sciences-verification-program">Life Sciences Verification Program</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program</a></li><li><a href="https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide">migration guide</a></li><li><a href="https://support.claude.com/en/articles/17154008">see our Help Center article</a></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk">in our Claude Platform docs</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/news-2026-10-07-claude-haiku-5-5.mp3" length="7673179" type="audio/mpeg"/>
+      <itunes:duration>861</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-10-07-claude-haiku-5-5.jpg?v=81ca563c"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-07-claude-haiku-5-5.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-10-07-claude-haiku-5-5.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</itunes:subtitle>
+      <itunes:summary>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
+
+Source: https://www.anthropic.com/claude-haiku-5-5
+Published October 7, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Haiku 5.5 System Card: https://www.anthropic.com/claude-haiku-5-5-system-card
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• migration guide: https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide
+• see our Help Center article: https://support.claude.com/en/articles/17154008
+• in our Claude Platform docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>145</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-07-claude-haiku-5-5.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-07-claude-haiku-5-5.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Expanding the Cyber Verification Program</title>
@@ -4821,6 +5329,58 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>60</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-09-28-giving-companies-more-control-over-their-ai-agents-with-nvid.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-09-28-giving-companies-more-control-over-their-ai-agents-with-nvid.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Claude Sonnet 5.5</title>
+      <itunes:title>News: Claude Sonnet 5.5</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-09-28-claude-sonnet-5-5/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-sonnet-5-5</guid>
+      <pubDate>Mon, 28 Sep 2026 16:00:00 +0000</pubDate>
+      <description>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
+
+Source: https://www.anthropic.com/claude-sonnet-5-5
+Published September 28, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Sonnet 5.5 System Card: https://www.anthropic.com/claude-sonnet-5-5-system-card
+• effort level: https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code
+• recent alignment assessment: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+• Cyber Verification Program: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• migration guide: https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-09-28-claude-sonnet-5-5/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/claude-sonnet-5-5">https://www.anthropic.com/claude-sonnet-5-5</a><br/><strong>Published:</strong> September 28, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 2,203 words · 21 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/claude-sonnet-5-5-system-card">Sonnet 5.5 System Card</a></li><li><a href="https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code">effort level</a></li><li><a href="https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents">recent alignment assessment</a></li><li><a href="https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet">Cyber Verification Program</a></li><li><a href="https://www.anthropic.com/news/life-sciences-verification-program">Life Sciences Verification Program</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/preserved-thinking">preserved thinking</a></li><li><a href="https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off">migration guide</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-09-28-claude-sonnet-5-5/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/news-2026-09-28-claude-sonnet-5-5.mp3" length="11020706" type="audio/mpeg"/>
+      <itunes:duration>1292</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-09-28-claude-sonnet-5-5.jpg?v=e8e826b2"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-09-28-claude-sonnet-5-5.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-09-28-claude-sonnet-5-5.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</itunes:subtitle>
+      <itunes:summary>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.
+
+Source: https://www.anthropic.com/claude-sonnet-5-5
+Published September 28, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Sonnet 5.5 System Card: https://www.anthropic.com/claude-sonnet-5-5-system-card
+• effort level: https://academy.claude.com/tutorials/choosing-the-right-effort-level-in-claude-code
+• recent alignment assessment: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+• Cyber Verification Program: https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude-opus-and-sonnet
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• migration guide: https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#turn-thinking-off
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-09-28-claude-sonnet-5-5/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>147</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-09-28-claude-sonnet-5-5.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-09-28-claude-sonnet-5-5.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Yes, Claude can do Nine Loops</title>

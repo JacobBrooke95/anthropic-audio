@@ -1,0 +1,151 @@
+{
+ "url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-14-agent-observability-on-the-claude-platform",
+ "title": "Agent observability on the Claude Platform",
+ "subtitle": "Announcing OpenTelemetry traces from Claude Managed Agents, the Messages API, and Claude SDKs on the Claude Platform.",
+ "date": "2026-10-14T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "You can now send OpenTelemetry (OTel) traces from Claude Managed Agents, the Messages API, and Anthropic SDKs to any OTel tool, and follow each step your agents take. If you already send Claude Code or Cowork traces to your observability tool, the agents you build on the Claude Platform can also show up in the same place.",
+   "html": "You can now send OpenTelemetry (OTel) traces from Claude Managed Agents, the Messages API, and Anthropic SDKs to any OTel tool, and follow each step your agents take. If you already send Claude Code or Cowork traces to your observability tool, the agents you build on the Claude Platform can also show up in the same place."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Trace agents with OpenTelemetry",
+   "html": "Trace agents with OpenTelemetry"
+  },
+  {
+   "type": "paragraph",
+   "text": "Trusting an agent with more access starts with tracing its model calls, tool use, and MCP server calls. Review its traces, then widen its access as it proves reliable.",
+   "html": "Trusting an agent with more access starts with tracing its model calls, tool use, and MCP server calls. Review its traces, then widen its access as it proves reliable."
+  },
+  {
+   "type": "paragraph",
+   "text": "Add a destination in the Claude Console, and every agent turn, model call, and tool use arrives in your observability tool as a standard OpenTelemetry trace, with latency, tokens, and IDs.",
+   "html": "Add a destination in the Claude Console, and every agent turn, model call, and tool use arrives in your observability tool as a standard OpenTelemetry trace, with latency, tokens, and IDs."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/28fe34519808d40faa51162351234a3790230860.png",
+   "alt": "How OpenTelemetry traces work",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Works with your observability tools",
+   "html": "Works with your observability tools"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude traces follow the OpenTelemetry GenAI semantic conventions , so data from Claude and other providers works in the same tools and dashboards.",
+   "html": "Claude traces follow the <a href=\"https://github.com/open-telemetry/semantic-conventions-genai/\">OpenTelemetry GenAI semantic conventions</a>, so data from Claude and other providers works in the same tools and dashboards."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Debug agents next to the rest of your stack . In Grafana Cloud , Honeycomb , Sentry , and Splunk , agent traces sit beside your logs and metrics, so you can see which service a slow or failed step came from.",
+     "html": "<strong>Debug agents next to the rest of your stack</strong>. In <a href=\"https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/\">Grafana Cloud</a>, <a href=\"https://docs.honeycomb.io/send-data/use-cases/claude-platform\">Honeycomb</a>, <a href=\"https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/\">Sentry</a>, and <a href=\"https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude\">Splunk</a>, agent traces sit beside your logs and metrics, so you can see which service a slow or failed step came from."
+    },
+    {
+     "text": "Improve agents with production data . With Arize AI , Braintrust , Datadog , Langfuse , LangSmith by LangChain , New Relic , and PostHog , you can turn real traces into evals, catch quality issues, and measure whether a change helped.",
+     "html": "<strong>Improve agents with production data</strong>. With <a href=\"https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing\">Arize AI</a>, <a href=\"https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api\">Braintrust</a>, <a href=\"https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents\">Datadog</a>, <a href=\"https://langfuse.com/integrations/model-providers/claude-platform\">Langfuse</a>, <a href=\"https://docs.langchain.com/langsmith/trace-anthropic\">LangSmith by LangChain</a>, <a href=\"https://newrelic.com/blog/news/anthropic-otel-ai-observability\">New Relic</a>, and <a href=\"https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&amp;utm_source=anthropic&amp;utm_campaign=anthropic-otel\">PostHog</a>, you can turn real traces into evals, catch quality issues, and measure whether a change helped."
+    },
+    {
+     "text": "Track usage across your organization . Send traces to Databricks Unity Gateway so platform and security teams can see token usage by team and flag unusual activity.",
+     "html": "<strong>Track usage across your organization</strong>. Send traces to <a href=\"https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table\">Databricks Unity Gateway</a> so platform and security teams can see token usage by team and flag unusual activity."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude traces also work with any other OpenTelemetry tool that accepts a standard OTLP endpoint.",
+   "html": "Claude traces also work with any other OpenTelemetry tool that accepts a standard OTLP endpoint."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Get started",
+   "html": "Get started"
+  },
+  {
+   "type": "paragraph",
+   "text": "OpenTelemetry traces on the Claude Platform is available in public beta. Managed Agents and the Messages API need a destination in the Claude Console, while Anthropic SDKs export traces automatically.",
+   "html": "OpenTelemetry traces on the Claude Platform is available in public beta. Managed Agents and the Messages API need a destination in the Claude Console, while Anthropic SDKs export traces automatically. "
+  },
+  {
+   "type": "paragraph",
+   "text": "See the docs to get started.",
+   "html": "See the <a href=\"https://platform.claude.com/docs/en/manage-claude/opentelemetry\">docs</a> to get started."
+  }
+ ],
+ "links": [
+  {
+   "text": "OpenTelemetry GenAI semantic conventions",
+   "href": "https://github.com/open-telemetry/semantic-conventions-genai/"
+  },
+  {
+   "text": "Grafana Cloud",
+   "href": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/guides/send-claude-platform-traces/"
+  },
+  {
+   "text": "Honeycomb",
+   "href": "https://docs.honeycomb.io/send-data/use-cases/claude-platform"
+  },
+  {
+   "text": "Sentry",
+   "href": "https://sentry.io/cookbook/trace-claude-platform-with-opentelemetry/"
+  },
+  {
+   "text": "Splunk",
+   "href": "https://agent-observability-docs.splunk.com/sdk-api/third-party-integrations/claude"
+  },
+  {
+   "text": "Arize AI",
+   "href": "https://arize.com/docs/ax/integrations/platforms/claude-managed-agents/claude-managed-agents-tracing"
+  },
+  {
+   "text": "Braintrust",
+   "href": "https://www.braintrust.dev/docs/integrations/ai-providers/anthropic#export-opentelemetry-traces-from-the-claude-api"
+  },
+  {
+   "text": "Datadog",
+   "href": "https://docs.datadoghq.com/llm_observability/instrument/otel_instrumentation/?tab=python#using-claude-managed-agents"
+  },
+  {
+   "text": "Langfuse",
+   "href": "https://langfuse.com/integrations/model-providers/claude-platform"
+  },
+  {
+   "text": "LangSmith by LangChain",
+   "href": "https://docs.langchain.com/langsmith/trace-anthropic"
+  },
+  {
+   "text": "New Relic",
+   "href": "https://newrelic.com/blog/news/anthropic-otel-ai-observability"
+  },
+  {
+   "text": "PostHog",
+   "href": "https://posthog.com/docs/ai-observability/installation/anthropic?tab=Claude+Platform&utm_source=anthropic&utm_campaign=anthropic-otel"
+  },
+  {
+   "text": "Databricks Unity Gateway",
+   "href": "https://docs.databricks.com/aws/en/ai-gateway/unified-trace-table"
+  },
+  {
+   "text": "docs",
+   "href": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
+  }
+ ],
+ "word_count": 313,
+ "fetched_at": "2026-12-03T18:36:12+00:00"
+}
