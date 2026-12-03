@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.436
+This is Anthropic, Read Aloud. Today: Linked billing on the Claude Platform.
+
+2
+00:00:07.736 --> 00:00:09.680
+Linked billing on the Claude Platform.
+
+3
+00:00:10.130 --> 00:00:19.893
+Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude A P I usage without sharing an A P I key.
+
+4
+00:00:20.343 --> 00:00:24.674
+From Claude Blog, published November 17, 2026.
+
+5
+00:00:25.674 --> 00:00:48.518
+Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude A P I usage without sharing an A P I key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.
+
+6
+00:00:49.318 --> 00:00:52.166
+A more secure alternative to sharing A P I keys.
+
+7
+00:00:52.616 --> 00:01:13.288
+Paying for Claude A P I usage on a third-party platform usually means sharing an A P I key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe. With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it.
+
+8
+00:01:13.408 --> 00:01:23.603
+No A P I key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ A P I keys never leave their organization.
+
+9
+00:01:24.053 --> 00:01:32.697
+Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time.
+
+10
+00:01:33.147 --> 00:01:35.909
+Figure 1: Linked billing on the Claude Platform.
+
+11
+00:01:36.709 --> 00:01:40.373
+Platforms can offer Claude to customers without building the billing.
+
+12
+00:01:40.823 --> 00:01:52.498
+Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:
+
+13
+00:01:52.948 --> 00:01:59.639
+Launch faster. Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build.
+
+14
+00:01:59.879 --> 00:02:12.054
+Understand usage by customer. Get each linked customer’s request count, token usage and models used in Console, or programmatically with the Usage and Cost Analytics A P I (beta).
+
+15
+00:02:12.294 --> 00:02:25.308
+Choose who pays. Decide on each request whether the platform or the end customer pays, so platforms can pass Claude A P I costs to customers or cover some features themselves by product or instance.
+
+16
+00:02:26.108 --> 00:02:28.521
+Customers get more visibility and control.
+
+17
+00:02:28.971 --> 00:02:41.508
+Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:
+
+18
+00:02:41.958 --> 00:02:53.030
+Link once for the whole organization. A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams.
+
+19
+00:02:53.270 --> 00:03:01.188
+Set limits for each platform. Customers can set a monthly spend limit for each platform, or a default that applies to each one.
+
+20
+00:03:01.428 --> 00:03:05.916
+See where A P I spend goes. Console shows spend for each linked platform.
+
+21
+00:03:06.156 --> 00:03:10.229
+Unlink at any time. Customers can unlink directly from Console.
+
+22
+00:03:10.679 --> 00:03:20.993
+Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply.
+
+23
+00:03:21.113 --> 00:03:36.399
+Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield A I, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp.
+
+24
+00:03:37.199 --> 00:03:38.211
+Getting started.
+
+25
+00:03:38.661 --> 00:03:58.667
+Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in Console and following the steps in the docs. Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on Claude Marketplace.
+
+26
+00:03:59.667 --> 00:04:15.880
+That was Linked billing on the Claude Platform, from Claude Blog, published November 17, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

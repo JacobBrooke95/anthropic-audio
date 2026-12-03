@@ -5739,6 +5739,14 @@
       "updated": "2026-12-03T04:07:15+00:00",
       "slug": "claude-blog-2026-11-13-claude-tag-guide-for-startups",
       "episode": 140
+    },
+    "https://claude.com/resources/articles/linked-billing-on-claude-platform": {
+      "first_seen": "2026-12-03T04:10:27+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T04:10:27+00:00",
+      "slug": "claude-blog-2026-11-17-linked-billing-on-claude-platform",
+      "episode": 141
     }
   },
   "episodes": [
@@ -13480,6 +13488,40 @@
       "hero": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-17-linked-billing-on-claude-platform",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "source": "claude-blog",
+      "title": "Linked billing on the Claude Platform",
+      "subtitle": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+      "date": "2026-11-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Usage and Cost Analytics API",
+          "href": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api"
+        },
+        {
+          "text": "Console",
+          "href": "https://platform.claude.com/settings/oauth-apps"
+        },
+        {
+          "text": "docs",
+          "href": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections"
+        },
+        {
+          "text": "Claude Marketplace",
+          "href": "https://claude.com/marketplace/agents-products?howYouPay=linkedBilling"
+        }
+      ],
+      "word_count": 506,
+      "duration": 259.866122,
+      "bytes": 2830692,
+      "episode": 141,
+      "created": "2026-12-03T04:10:27+00:00",
+      "hero": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-11-18-anthropic-prices-initial-public-offering",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "source": "news",
@@ -13949,6 +13991,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 141,
+  "next_episode": 142,
   "baseline_date": "2026-08-14"
 }

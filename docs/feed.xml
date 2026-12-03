@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:07:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:10:28 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -537,6 +537,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>116</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-17-claude-black-hole-physics.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-17-claude-black-hole-physics.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Linked billing on the Claude Platform</title>
+      <itunes:title>Claude Blog: Linked billing on the Claude Platform</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-17-linked-billing-on-claude-platform/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/linked-billing-on-claude-platform</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.
+
+Source: https://claude.com/resources/articles/linked-billing-on-claude-platform
+Published November 17, 2026 · Claude Blog
+
+Links referenced in the post:
+• Usage and Cost Analytics API: https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api
+• Console: https://platform.claude.com/settings/oauth-apps
+• docs: https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections
+• Claude Marketplace: https://claude.com/marketplace/agents-products?howYouPay=linkedBilling
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-17-linked-billing-on-claude-platform/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/linked-billing-on-claude-platform">https://claude.com/resources/articles/linked-billing-on-claude-platform</a><br/><strong>Published:</strong> November 17, 2026 · Claude Blog<br/><strong>Length:</strong> 506 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api">Usage and Cost Analytics API</a></li><li><a href="https://platform.claude.com/settings/oauth-apps">Console</a></li><li><a href="https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections">docs</a></li><li><a href="https://claude.com/marketplace/agents-products?howYouPay=linkedBilling">Claude Marketplace</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-17-linked-billing-on-claude-platform/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-17-linked-billing-on-claude-platform.mp3" length="2830692" type="audio/mpeg"/>
+      <itunes:duration>260</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-17-linked-billing-on-claude-platform.jpg?v=14f0b312"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-17-linked-billing-on-claude-platform.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-17-linked-billing-on-claude-platform.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.</itunes:subtitle>
+      <itunes:summary>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.
+
+Source: https://claude.com/resources/articles/linked-billing-on-claude-platform
+Published November 17, 2026 · Claude Blog
+
+Links referenced in the post:
+• Usage and Cost Analytics API: https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api
+• Console: https://platform.claude.com/settings/oauth-apps
+• docs: https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections
+• Claude Marketplace: https://claude.com/marketplace/agents-products?howYouPay=linkedBilling
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-17-linked-billing-on-claude-platform/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>141</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-17-linked-billing-on-claude-platform.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-17-linked-billing-on-claude-platform.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Updating our coordinated vulnerability disclosure policy timelines</title>

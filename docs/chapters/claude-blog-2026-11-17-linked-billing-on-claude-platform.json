@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 49.32,
+   "title": "A more secure alternative to sharing A P I keys"
+  },
+  {
+   "startTime": 96.71,
+   "title": "Platforms can offer Claude to customers without building the billing"
+  },
+  {
+   "startTime": 146.11,
+   "title": "Customers get more visibility and control"
+  },
+  {
+   "startTime": 217.2,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 239.67,
+   "title": "Outro"
+  }
+ ]
+}

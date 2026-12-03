@@ -1,0 +1,139 @@
+{
+ "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-17-linked-billing-on-claude-platform",
+ "title": "Linked billing on the Claude Platform",
+ "subtitle": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+ "date": "2026-11-17T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.",
+   "html": "Today we&#x27;re introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "A more secure alternative to sharing API keys",
+   "html": "A more secure alternative to sharing API keys"
+  },
+  {
+   "type": "paragraph",
+   "text": "Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe. With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it. No API key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ API keys never leave their organization.",
+   "html": "Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe.  With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it. No API key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ API keys never leave their organization."
+  },
+  {
+   "type": "paragraph",
+   "text": "Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time.",
+   "html": "Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/d5dce5584f3e356c5938201534cd671ac1c50687.png",
+   "alt": "Linked billing on the Claude Platform",
+   "caption": "Linked billing on the Claude Platform",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Platforms can offer Claude to customers without building the billing",
+   "html": "Platforms can offer Claude to customers without building the billing"
+  },
+  {
+   "type": "paragraph",
+   "text": "Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:",
+   "html": "Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Launch faster. Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build.",
+     "html": "<strong>Launch faster.</strong> Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build."
+    },
+    {
+     "text": "Understand usage by customer. Get each linked customer’s request count, token usage and models used in Console, or programmatically with the Usage and Cost Analytics API (beta).",
+     "html": "<strong>Understand usage by customer.</strong> Get each linked customer’s request count, token usage and models used in Console, or programmatically with the <a href=\"https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api\">Usage and Cost Analytics API</a> (beta)."
+    },
+    {
+     "text": "Choose who pays. Decide on each request whether the platform or the end customer pays, so platforms can pass Claude API costs to customers or cover some features themselves by product or instance.",
+     "html": "<strong>Choose who pays.</strong> Decide on each request whether the platform or the end customer pays, so platforms can pass Claude API costs to customers or cover some features themselves by product or instance."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Customers get more visibility and control",
+   "html": "Customers get more visibility and control"
+  },
+  {
+   "type": "paragraph",
+   "text": "Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:",
+   "html": "Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Link once for the whole organization. A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams.",
+     "html": "<strong>Link once for the whole organization.</strong> A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams."
+    },
+    {
+     "text": "Set limits for each platform. Customers can set a monthly spend limit for each platform, or a default that applies to each one.",
+     "html": "<strong>Set limits for each platform.</strong> Customers can set a monthly spend limit for each platform, or a default that applies to each one."
+    },
+    {
+     "text": "See where API spend goes. Console shows spend for each linked platform.",
+     "html": "<strong>See where API spend goes.</strong> Console shows spend for each linked platform."
+    },
+    {
+     "text": "Unlink at any time. Customers can unlink directly from Console.",
+     "html": "<strong>Unlink at any time.</strong> Customers can unlink directly from Console."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply. Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp.",
+   "html": "Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply.  Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in Console and following the steps in the docs . Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on Claude Marketplace .",
+   "html": "Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in <a href=\"https://platform.claude.com/settings/oauth-apps\">Console</a> and following the steps in the <a href=\"https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections\">docs</a>. Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on <a href=\"https://claude.com/marketplace/agents-products?howYouPay=linkedBilling\">Claude Marketplace</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "Usage and Cost Analytics API",
+   "href": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api"
+  },
+  {
+   "text": "Console",
+   "href": "https://platform.claude.com/settings/oauth-apps"
+  },
+  {
+   "text": "docs",
+   "href": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections"
+  },
+  {
+   "text": "Claude Marketplace",
+   "href": "https://claude.com/marketplace/agents-products?howYouPay=linkedBilling"
+  }
+ ],
+ "word_count": 506,
+ "fetched_at": "2026-12-03T04:07:23+00:00"
+}

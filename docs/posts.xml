@@ -10,7 +10,7 @@
     <webfeeds:icon>https://jacobbrooke95.github.io/anthropic-audio/icon.png</webfeeds:icon>
     <webfeeds:cover image="https://jacobbrooke95.github.io/anthropic-audio/cover.jpg"/>
     <webfeeds:accentColor>b5532e</webfeeds:accentColor>
-    <lastBuildDate>Thu, 03 Dec 2026 04:07:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:10:28 +0000</lastBuildDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <item>
       <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
@@ -533,6 +533,29 @@ rust:        190 bytes        ← fingerprint</code></pre>
 <h2>Conclusion</h2>
 <p>These two results show Claude doing two very different kinds of research. The first is a known calculation that physicists had set aside for two decades, because the work was too long and error-prone to complete by hand. The second required a new idea: spotting a pattern others had missed and bringing in a mathematical tool from another area of physics. Both were carried out largely autonomously. Neither result settles the question of quantum gravity, or even comes close to doing so, but each pushes physics forward in a longstanding area of research. </p>
 <p><em>Read the black hole phase transition paper <a href="https://hexagonmath.org/2611.00175v1">here</a>, and the modular bootstrap paper <a href="https://hexagonmath.org/2611.00174v1">here</a>.</em></p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Blog: Linked billing on the Claude Platform</title>
+      <link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
+      <guid isPermaLink="true">https://claude.com/resources/articles/linked-billing-on-claude-platform</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Anthropic</dc:creator>
+      <category>Claude Blog</category>
+      <description>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key. — Claude Blog. Audio edition: https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-17-linked-billing-on-claude-platform.mp3</description>
+      <content:encoded><![CDATA[<p><em>Claude Blog · November 17, 2026</em><br/>Original: <a href="https://claude.com/resources/articles/linked-billing-on-claude-platform">https://claude.com/resources/articles/linked-billing-on-claude-platform</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-17-linked-billing-on-claude-platform.mp3">Listen (4 min)</a> · <a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-17-linked-billing-on-claude-platform/">Episode page</a></p><p><strong>Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.</strong></p><p>Today we&#x27;re introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.</p>
+<h2>A more secure alternative to sharing API keys</h2>
+<p>Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe.  With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it. No API key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ API keys never leave their organization.</p>
+<p>Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time.</p>
+<figure><img src="https://assets.claude.com/d5dce5584f3e356c5938201534cd671ac1c50687.png" alt="Linked billing on the Claude Platform" loading="lazy"><figcaption>Linked billing on the Claude Platform</figcaption></figure>
+<h2>Platforms can offer Claude to customers without building the billing</h2>
+<p>Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:</p>
+<ul><li><strong>Launch faster.</strong> Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build.</li><li><strong>Understand usage by customer.</strong> Get each linked customer’s request count, token usage and models used in Console, or programmatically with the <a href="https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api">Usage and Cost Analytics API</a> (beta).</li><li><strong>Choose who pays.</strong> Decide on each request whether the platform or the end customer pays, so platforms can pass Claude API costs to customers or cover some features themselves by product or instance.</li></ul>
+<h2>Customers get more visibility and control</h2>
+<p>Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:</p>
+<ul><li><strong>Link once for the whole organization.</strong> A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams.</li><li><strong>Set limits for each platform.</strong> Customers can set a monthly spend limit for each platform, or a default that applies to each one.</li><li><strong>See where API spend goes.</strong> Console shows spend for each linked platform.</li><li><strong>Unlink at any time.</strong> Customers can unlink directly from Console.</li></ul>
+<p>Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply.  Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp.</p>
+<h2>Getting started</h2>
+<p>Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in <a href="https://platform.claude.com/settings/oauth-apps">Console</a> and following the steps in the <a href="https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections">docs</a>. Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on <a href="https://claude.com/marketplace/agents-products?howYouPay=linkedBilling">Claude Marketplace</a>.</p><hr/><p><em>Unofficial copy for the audio edition. Content © Anthropic, PBC.</em></p>]]></content:encoded>
     </item>
     <item>
       <title>Research: Updating our coordinated vulnerability disclosure policy timelines</title>
