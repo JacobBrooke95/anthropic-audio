@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 04:39:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:45:22 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -515,6 +515,54 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>142</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing Claude Ship</title>
+      <itunes:title>Claude Blog: Introducing Claude Ship</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-introducing-claude-ship/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/introducing-claude-ship</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+
+Source: https://claude.com/resources/articles/introducing-claude-ship
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude writes most of our code: https://claude.dev/blog/solving-code-review-at-anthropic/
+• Claude Ship: https://claude.com/product/claude-ship
+• Terms apply.: https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise
+• Code Review: https://claude.com/resources/articles/code-review-is-now-generally-available
+• Claude Tag: https://claude.com/product/tag
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-introducing-claude-ship/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team&#x27;s policy allows.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/introducing-claude-ship">https://claude.com/resources/articles/introducing-claude-ship</a><br/><strong>Published:</strong> November 23, 2026 · Claude Blog<br/><strong>Length:</strong> 875 words · 6 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.dev/blog/solving-code-review-at-anthropic/">Claude writes most of our code</a></li><li><a href="https://claude.com/product/claude-ship">Claude Ship</a></li><li><a href="https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise">Terms apply.</a></li><li><a href="https://claude.com/resources/articles/code-review-is-now-generally-available">Code Review</a></li><li><a href="https://claude.com/product/tag">Claude Tag</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-introducing-claude-ship/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-23-introducing-claude-ship.mp3" length="3992371" type="audio/mpeg"/>
+      <itunes:duration>407</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-23-introducing-claude-ship.jpg?v=6f5b9728"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-introducing-claude-ship.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-23-introducing-claude-ship.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.</itunes:subtitle>
+      <itunes:summary>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+
+Source: https://claude.com/resources/articles/introducing-claude-ship
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude writes most of our code: https://claude.dev/blog/solving-code-review-at-anthropic/
+• Claude Ship: https://claude.com/product/claude-ship
+• Terms apply.: https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise
+• Code Review: https://claude.com/resources/articles/code-review-is-now-generally-available
+• Claude Tag: https://claude.com/product/tag
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-introducing-claude-ship/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>143</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-introducing-claude-ship.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-introducing-claude-ship.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>

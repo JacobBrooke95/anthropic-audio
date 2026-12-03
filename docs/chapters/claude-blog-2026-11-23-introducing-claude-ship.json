@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 91.07,
+   "title": "How Claude Ship works: review, fix, and approve"
+  },
+  {
+   "startTime": 241.51,
+   "title": "Two ways to get started"
+  },
+  {
+   "startTime": 243.68,
+   "title": "For developers: /ship it from Claude Code"
+  },
+  {
+   "startTime": 273.47,
+   "title": "For admins and engineering leaders: set the rules, one repository at a time"
+  },
+  {
+   "startTime": 337.76,
+   "title": "How the Claude Code team ships"
+  },
+  {
+   "startTime": 384.91,
+   "title": "What customers are saying"
+  },
+  {
+   "startTime": 387.25,
+   "title": "Outro"
+  }
+ ]
+}

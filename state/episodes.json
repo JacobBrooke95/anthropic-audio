@@ -5755,6 +5755,14 @@
       "updated": "2026-12-03T04:39:33+00:00",
       "slug": "claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents",
       "episode": 142
+    },
+    "https://claude.com/resources/articles/introducing-claude-ship": {
+      "first_seen": "2026-12-03T04:45:21+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T04:45:21+00:00",
+      "slug": "claude-blog-2026-11-23-introducing-claude-ship",
+      "episode": 143
     }
   },
   "episodes": [
@@ -13830,6 +13838,44 @@
       "hero": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-23-introducing-claude-ship",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "source": "claude-blog",
+      "title": "Introducing Claude Ship",
+      "subtitle": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "date": "2026-11-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude writes most of our code",
+          "href": "https://claude.dev/blog/solving-code-review-at-anthropic/"
+        },
+        {
+          "text": "Claude Ship",
+          "href": "https://claude.com/product/claude-ship"
+        },
+        {
+          "text": "Terms apply.",
+          "href": "https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise"
+        },
+        {
+          "text": "Code Review",
+          "href": "https://claude.com/resources/articles/code-review-is-now-generally-available"
+        },
+        {
+          "text": "Claude Tag",
+          "href": "https://claude.com/product/tag"
+        }
+      ],
+      "word_count": 875,
+      "duration": 406.857143,
+      "bytes": 3992371,
+      "episode": 143,
+      "created": "2026-12-03T04:45:21+00:00",
+      "hero": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-25-migrating-api-to-rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "source": "research",
@@ -14145,6 +14191,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 143,
+  "next_episode": 144,
   "baseline_date": "2026-08-14"
 }

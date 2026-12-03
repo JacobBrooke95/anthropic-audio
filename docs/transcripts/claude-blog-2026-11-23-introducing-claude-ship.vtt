@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:05.634
+This is Anthropic, Read Aloud. Today: Introducing Claude Ship.
+
+2
+00:00:06.934 --> 00:00:08.306
+Introducing Claude Ship.
+
+3
+00:00:08.756 --> 00:00:17.423
+Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.
+
+4
+00:00:17.873 --> 00:00:22.182
+From Claude Blog, published November 23, 2026.
+
+5
+00:00:23.182 --> 00:00:37.923
+Anyone who has opened a pull request knows how this goes. They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again. Then they go find someone to approve it.
+
+6
+00:00:38.373 --> 00:00:57.098
+There's a good reason it works this way. Most teams want a person to approve every change, and that's easy to keep up with when people write every line. But a lot of developers build with agents now. On the Claude Code team, Claude writes most of our code, and we wanted everything after the P R to move that fast too.
+
+7
+00:00:57.548 --> 00:01:15.272
+That's why we built Claude Ship, available today in beta. It can review P Rs, fix them, and decide what's ready to merge based on policies each team sets. Teams stay in control of where it runs and which changes need a person. The goal: ship code as fast as teams write it.
+
+8
+00:01:15.722 --> 00:01:30.269
+Quote: Eligible Claude Enterprise organizations can claim at least 10000 dollarsin Claude Ship credits to use within 30 days of claiming. Claim by January 15, 2027. Terms apply. End quote.
+
+9
+00:01:31.069 --> 00:01:33.969
+How Claude Ship works: review, fix, and approve.
+
+10
+00:01:34.419 --> 00:01:51.092
+Claude Ship is made up of Code Review, which is already generally available, and two new agents in beta: P R Steward and Claude Approvals. Together, they take a pull request through review, fixes, and an approval decision so teams don't have to manage each step manually.
+
+11
+00:01:51.542 --> 00:02:03.567
+Figure 1: Claude Ship helps teams review P Rs, fix them, and decides what's ready to merge. Claude Ship uses A I and may miss bugs, security vulnerabilities, or other issues.
+
+12
+00:02:04.017 --> 00:02:16.853
+Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a P R.
+
+13
+00:02:16.973 --> 00:02:36.875
+On the Claude Code team, where Claude's review is one layer of a broader process, merged P Rs more than doubled from June to September while the share reverted fell by more than 40 percent. Code Review gives teams fast reviews, clear findings, and a choice of Quick, Standard, or Deep review levels for each repository.
+
+14
+00:02:37.325 --> 00:02:41.954
+Figure 2: Example of Code Review posting findings on a pull request.
+
+15
+00:02:42.404 --> 00:03:01.509
+P R Steward works to keep a P R green, but is designed not to approve or merge pull requests. It jumps in on failing CI checks, merge conflicts, and review feedback from Code Review, other review tools, or team members. After every push, it comments with what it changed and how to undo it.
+
+16
+00:03:01.629 --> 00:03:07.517
+Developers can comment @claude with an instruction to steer the work, or @claude stop to have it step back.
+
+17
+00:03:07.967 --> 00:03:12.674
+Figure 3: Example of P R Steward working on fixes on a pull request.
+
+18
+00:03:13.124 --> 00:03:30.845
+From there, Claude Approvals applies an approval policy that the team writes as a file in the repository. Claude can approve routine changes on its own if the policy allows it, or can require deeper human sign-off for certain scenarios. It works like a smarter CODEOWNERS file.
+
+19
+00:03:30.965 --> 00:03:52.038
+Teams can have Claude Approvals consider a variety of signals in its decision-making process, including Code Review findings or their own classifiers using natural language. For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light.
+
+20
+00:03:52.488 --> 00:03:55.958
+Figure 4: Example of a Claude Approvals policy file.
+
+21
+00:03:56.408 --> 00:04:00.714
+Figure 5: Example of a pull request that met its approval policy.
+
+22
+00:04:01.514 --> 00:04:02.879
+Two ways to get started.
+
+23
+00:04:03.679 --> 00:04:06.387
+For developers: /ship it from Claude Code.
+
+24
+00:04:06.837 --> 00:04:28.723
+Developers can try Claude Ship on their own pull requests with the new /ship command in Claude Code. When a change is ready, they run /ship. Claude pushes it, opens the P R, reviews the change, and works on feedback and failing checks to help get it ready to merge. What can merge depends on the developer's permissions and the repository's branch rules.
+
+25
+00:04:29.173 --> 00:04:32.668
+Figure 6: Example of running /ship in Claude Code.
+
+26
+00:04:33.468 --> 00:04:38.577
+For admins and engineering leaders: set the rules, one repository at a time.
+
+27
+00:04:39.027 --> 00:04:53.476
+Turning Claude Ship on for an entire repository puts it to work across a team's pull requests automatically, under settings and an approval policy the team controls. Developers don't need to manually invoke the /ship command.
+
+28
+00:04:53.926 --> 00:05:08.480
+Admins choose where it runs. An admin turns on Code Review and P R Steward for each repository. Claude Approvals starts when a connected repository has a policy file on its default branch, and an admin can turn it off.
+
+29
+00:05:08.720 --> 00:05:18.586
+Each repository gets the settings it needs. Admins choose the review level (Quick, Standard, or Deep), choose when reviews run, and configure spend limits.
+
+30
+00:05:18.826 --> 00:05:24.863
+Teams keep the tools they have. Claude Ship works with existing branch protection and required checks.
+
+31
+00:05:25.313 --> 00:05:36.957
+Teams set the pace. They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it.
+
+32
+00:05:37.757 --> 00:05:39.457
+How the Claude Code team ships.
+
+33
+00:05:39.907 --> 00:05:47.131
+We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback.
+
+34
+00:05:47.251 --> 00:06:03.023
+For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a P R, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
+
+35
+00:06:03.473 --> 00:06:24.113
+Recently, a customer was confused because our Analytics A P I documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening.
+
+36
+00:06:24.913 --> 00:06:26.248
+What customers are saying.
+
+37
+00:06:27.248 --> 00:06:42.861
+That was Introducing Claude Ship, from Claude Blog, published November 23, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
