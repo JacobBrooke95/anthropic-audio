@@ -5643,6 +5643,14 @@
       "updated": "2026-12-03T02:51:22+00:00",
       "slug": "claude-blog-2026-11-04-new-agents-and-products-claude-marketplace",
       "episode": 128
+    },
+    "https://claude.com/resources/articles/claude-enterprise-security-updates": {
+      "first_seen": "2026-12-03T02:57:31+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T02:57:31+00:00",
+      "slug": "claude-blog-2026-11-05-claude-enterprise-security-updates",
+      "episode": 129
     }
   },
   "episodes": [
@@ -12081,6 +12089,68 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/0c1a04cc7042949252ee54565755780fe21d5ecf-1200x630.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-05-claude-enterprise-security-updates",
+      "url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
+      "source": "claude-blog",
+      "title": "More visibility and control over Claude Enterprise for security teams",
+      "subtitle": "Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.",
+      "date": "2026-11-05T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Enterprise",
+          "href": "https://claude.com/solutions/enterprise"
+        },
+        {
+          "text": "inference hooks",
+          "href": "https://claude.com/resources/articles/claude-enterprise-inference-hooks"
+        },
+        {
+          "text": "unified Claude",
+          "href": "https://claude.com/resources/articles/unified-claude-enterprise"
+        },
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop"
+        },
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en"
+        },
+        {
+          "text": "security center",
+          "href": "https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center"
+        },
+        {
+          "text": "Inference hooks",
+          "href": "https://support.claude.com/en/articles/16059458-inference-hooks-overview"
+        },
+        {
+          "text": "Centralized management",
+          "href": "https://support.claude.com/en/articles/18232924"
+        },
+        {
+          "text": "Signing members out",
+          "href": "https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans#h_3cba7d14e5"
+        },
+        {
+          "text": "self-serve IP allowlist",
+          "href": "https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting"
+        },
+        {
+          "text": "Claude Desktop settings",
+          "href": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop#h_21135034c8"
+        }
+      ],
+      "word_count": 1163,
+      "duration": 539.480816,
+      "bytes": 5114061,
+      "episode": 129,
+      "created": "2026-12-03T02:57:31+00:00",
+      "hero": "https://claude.com/resources/articles/claude-enterprise-security-updates/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-06-project-eve-claude-plays-mmorpgs",
       "url": "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
       "source": "research",
@@ -13229,6 +13299,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 129,
+  "next_episode": 130,
   "baseline_date": "2026-08-14"
 }

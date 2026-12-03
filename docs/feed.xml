@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:51:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:57:32 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -1181,6 +1181,66 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>108</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-05-how-researchers-use-claude.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-05-how-researchers-use-claude.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: More visibility and control over Claude Enterprise for security teams</title>
+      <itunes:title>Claude Blog: More visibility and control over Claude Enterprise for security teams</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-claude-enterprise-security-updates/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-enterprise-security-updates</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.
+
+Source: https://claude.com/resources/articles/claude-enterprise-security-updates
+Published November 5, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Enterprise: https://claude.com/solutions/enterprise
+• inference hooks: https://claude.com/resources/articles/claude-enterprise-inference-hooks
+• unified Claude: https://claude.com/resources/articles/unified-claude-enterprise
+• Help Center: https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop
+• Help Center: https://support.claude.com/en
+• security center: https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center
+• Inference hooks: https://support.claude.com/en/articles/16059458-inference-hooks-overview
+• Centralized management: https://support.claude.com/en/articles/18232924
+• Signing members out: https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans#h_3cba7d14e5
+• self-serve IP allowlist: https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting
+• Claude Desktop settings: https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop#h_21135034c8
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-claude-enterprise-security-updates/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-enterprise-security-updates">https://claude.com/resources/articles/claude-enterprise-security-updates</a><br/><strong>Published:</strong> November 5, 2026 · Claude Blog<br/><strong>Length:</strong> 1,163 words · 8 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/solutions/enterprise">Claude Enterprise</a></li><li><a href="https://claude.com/resources/articles/claude-enterprise-inference-hooks">inference hooks</a></li><li><a href="https://claude.com/resources/articles/unified-claude-enterprise">unified Claude</a></li><li><a href="https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop">Help Center</a></li><li><a href="https://support.claude.com/en">Help Center</a></li><li><a href="https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center">security center</a></li><li><a href="https://support.claude.com/en/articles/16059458-inference-hooks-overview">Inference hooks</a></li><li><a href="https://support.claude.com/en/articles/18232924">Centralized management</a></li><li><a href="https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans#h_3cba7d14e5">Signing members out</a></li><li><a href="https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting">self-serve IP allowlist</a></li><li><a href="https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop#h_21135034c8">Claude Desktop settings</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-claude-enterprise-security-updates/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-05-claude-enterprise-security-updates.mp3" length="5114061" type="audio/mpeg"/>
+      <itunes:duration>539</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-05-claude-enterprise-security-updates.jpg?v=deed535f"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-claude-enterprise-security-updates.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-05-claude-enterprise-security-updates.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.</itunes:subtitle>
+      <itunes:summary>Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls.
+
+Source: https://claude.com/resources/articles/claude-enterprise-security-updates
+Published November 5, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Enterprise: https://claude.com/solutions/enterprise
+• inference hooks: https://claude.com/resources/articles/claude-enterprise-inference-hooks
+• unified Claude: https://claude.com/resources/articles/unified-claude-enterprise
+• Help Center: https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop
+• Help Center: https://support.claude.com/en
+• security center: https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center
+• Inference hooks: https://support.claude.com/en/articles/16059458-inference-hooks-overview
+• Centralized management: https://support.claude.com/en/articles/18232924
+• Signing members out: https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans#h_3cba7d14e5
+• self-serve IP allowlist: https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting
+• Claude Desktop settings: https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop#h_21135034c8
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-05-claude-enterprise-security-updates/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>129</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-claude-enterprise-security-updates.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-05-claude-enterprise-security-updates.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Investigating vault particles with Claude</title>

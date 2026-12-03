@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 94.64,
+   "title": "Security center: review your Claude security settings in one place"
+  },
+  {
+   "startTime": 186.94,
+   "title": "Inference hooks"
+  },
+  {
+   "startTime": 222.8,
+   "title": "Centralized management: one console for identity and access across your organization"
+  },
+  {
+   "startTime": 313.56,
+   "title": "Access controls: member sign-out and shadow IT prevention"
+  },
+  {
+   "startTime": 375.85,
+   "title": "Endpoint Detection and Response (EDR) in Cowork and unified Claude"
+  },
+  {
+   "startTime": 442.22,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 517.56,
+   "title": "Outro"
+  }
+ ]
+}
