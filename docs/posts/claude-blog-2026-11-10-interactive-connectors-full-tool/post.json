@@ -1,0 +1,173 @@
+{
+ "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-10-interactive-connectors-full-tool",
+ "title": "Your apps can now open in Claude, and Claude can work in them",
+ "subtitle": "Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.",
+ "date": "2026-11-10T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/interactive-connectors-full-tool/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Earlier this year, we launched interactive connectors (opens in new tab) to bring a small live view of tools into Claude. Starting today, where a connector supports it, you can open a tool beside your conversation or expand it to full screen, and ask Claude to work alongside you and make changes directly.",
+   "html": "Earlier this year, we launched <a href=\"https://claude.com/resources/articles/interactive-tools-in-claude\">interactive connectors (opens in new tab)</a> to bring a small live view of tools into Claude. Starting today, where a connector supports it, you can open a tool beside your conversation or expand it to full screen, and ask Claude to work alongside you and make changes directly."
+  },
+  {
+   "type": "paragraph",
+   "text": "This is rolling out on the web and in the Claude desktop app on all plans, as part of the new Claude experience (opens in new tab) that brings chat and Cowork together. You’ll see these features once your account is updated with the new Claude or your organization turns it on.",
+   "html": "This is rolling out on the web and in the Claude desktop app on all plans, as part of the <a href=\"https://claude.com/resources/articles/cowork-is-now-claude\">new Claude experience (opens in new tab)</a> that brings chat and Cowork together. You’ll see these features once your account is updated with the new Claude or your organization turns it on."
+  },
+  {
+   "type": "paragraph",
+   "text": "What’s new:",
+   "html": "What’s new:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Claude can work in your open tools. You can ask Claude to make changes to a page, row, or file that you have open and approve its actions the same way you approve a connector’s actions. Changes appear in the tool as Claude makes them, so you can keep working right alongside it.",
+     "html": "<strong>Claude can work in your open tools.</strong> You can ask Claude to make changes to a page, row, or file that you have open and approve its actions the same way you approve a connector’s actions. Changes appear in the tool as Claude makes them, so you can keep working right alongside it."
+    },
+    {
+     "text": "The whole tool opens next to your conversation. You can work in the tool and hide the chat or go full screen when you need room. For tools like Confluence or Notion, that means you get the full editor, signed into your own account, rather than a limited preview.",
+     "html": "<strong>The whole tool</strong> <strong>opens next to your conversation.</strong> You can work in the tool and hide the chat or go full screen when you need room. For tools like Confluence or Notion, that means you get the full editor, signed into your own account, rather than a limited preview."
+    },
+    {
+     "text": "Open a connected tool directly, without having to write a Claude prompt. When you want Claude’s help, you can ask from the same screen.",
+     "html": "<strong>Open a connected tool directly, without having to write a Claude prompt. </strong>When you want Claude’s help, you can ask from the same screen."
+    },
+    {
+     "text": "Pin the tools you use most. You can arrange them alongside your artifacts and access them with one click in your sidebar and the + menu.",
+     "html": "<strong>Pin the tools you use most.</strong> You can arrange them alongside your <a href=\"https://claude.com/resources/articles/sheets-whiteboards-data\">artifacts</a> and access them with one click in your sidebar and the + menu."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Work with Claude in the tools you use",
+   "html": "Work with Claude in the tools you use"
+  },
+  {
+   "type": "paragraph",
+   "text": "We’re starting with a small group of tools from our directory, including Asana, Canva, Carta, Dropbox, monday.com, Smartsheet, Vercel, and Webflow.",
+   "html": "We’re starting with a small group of tools from our directory, including Asana, Canva, Carta, Dropbox, monday.com, Smartsheet, Vercel, and Webflow."
+  },
+  {
+   "type": "paragraph",
+   "text": "Here’s what you can do with some of the tools available in Claude today:",
+   "html": "Here’s what you can do with some of the tools available in Claude today:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Adobe. Ask Claude to retouch, edit and add effects to photos; highlight, edit and redact PDFs.",
+     "html": "<strong>Adobe.</strong> Ask Claude to retouch, edit and add effects to photos; highlight, edit and redact PDFs."
+    },
+    {
+     "text": "Atlassian. Open a Confluence page beside your chat, ask Claude to write and edit, and review its changes live on the page.",
+     "html": "<strong>Atlassian.</strong> Open a Confluence page beside your chat, ask Claude to write and edit, and review its changes live on the page."
+    },
+    {
+     "text": "Box. Open a Box file beside your chat, ask Claude to revise it, and compare the versions side by side before you keep the changes.",
+     "html": "<strong>Box.</strong> Open a Box file beside your chat, ask Claude to revise it, and compare the versions side by side before you keep the changes."
+    },
+    {
+     "text": "HubSpot. Prioritize pipeline tasks and follow-ups, then act on them in Claude.",
+     "html": "<strong>HubSpot. </strong>Prioritize pipeline tasks and follow-ups, then act on them in Claude."
+    },
+    {
+     "text": "Notion. Ask Claude to create a Notion doc or database. Build as you chat, or edit it yourself, without leaving Claude.",
+     "html": "<strong>Notion.</strong> Ask Claude to create a Notion doc or database. Build as you chat, or edit it yourself, without leaving Claude."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/98d2cbf9c0392a81da0d53ea7666bf08528db80e.png",
+   "alt": "Logos of 13 tools that support interactive connectors in Claude",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "Figma, Harvey, and Shopify are also building integrations, and we encourage other developers to do the same.",
+   "html": "Figma, Harvey, and Shopify are also building integrations, and we encourage other developers to do the same."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "For developers: built on MCP Apps",
+   "html": "For developers: built on MCP Apps"
+  },
+  {
+   "type": "paragraph",
+   "text": "Interactive connectors run on MCP Apps, the open extension to the Model Context Protocol (opens in new tab) that lets an MCP server bring its own interface into AI applications. An MCP App you build isn’t limited to Claude and can run in any AI application that supports the extension (opens in new tab) .",
+   "html": "Interactive connectors run on MCP Apps, the open extension to the <a href=\"https://modelcontextprotocol.io/docs/getting-started/intro\">Model Context Protocol (opens in new tab)</a> that lets an MCP server bring its own interface into AI applications. An MCP App you build isn’t limited to Claude and can run in any AI application that supports the <a href=\"https://modelcontextprotocol.io/extensions/apps/overview\">extension (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "Until now, MCP Apps in Claude have mainly appeared as interactive views in the conversation. Claude now supports more of the extension, such as app tools, along with embedded sites, so a developer’s full app can run inside Claude.",
+   "html": "Until now, MCP Apps in Claude have mainly appeared as interactive views in the conversation. Claude now supports more of the extension, such as app tools, along with embedded sites, so a developer’s full app can run inside Claude."
+  },
+  {
+   "type": "paragraph",
+   "text": "Support for these capabilities is in public preview for developers. Developers can start building with them today. Read our docs (opens in new tab) to start building.",
+   "html": "Support for these capabilities is in public preview for developers. Developers can start building with them today. Read our <a href=\"https://claude.com/docs/connectors/building/mcp-apps/getting-started\">docs (opens in new tab)</a> to start building."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "You can connect the tools we mention above from the directory (opens in new tab) , then open any tool from your chat or pin it to your sidebar.",
+   "html": "You can connect the tools we mention above from the <a href=\"https://claude.ai/directory/featured/interactive-connectors\">directory (opens in new tab)</a>, then open any tool from your chat or pin it to your sidebar."
+  },
+  {
+   "type": "paragraph",
+   "text": "For admins: If your organization already allows all of a connector’s tools, its new features appear as they roll out. Admins can restrict a connector’s tools the same way they do today.",
+   "html": "<strong>For admins:</strong> If your organization already allows all of a connector’s tools, its new features appear as they roll out. Admins can restrict a connector’s tools the same way they do today."
+  }
+ ],
+ "links": [
+  {
+   "text": "interactive connectors (opens in new tab)",
+   "href": "https://claude.com/resources/articles/interactive-tools-in-claude"
+  },
+  {
+   "text": "new Claude experience (opens in new tab)",
+   "href": "https://claude.com/resources/articles/cowork-is-now-claude"
+  },
+  {
+   "text": "artifacts",
+   "href": "https://claude.com/resources/articles/sheets-whiteboards-data"
+  },
+  {
+   "text": "Model Context Protocol (opens in new tab)",
+   "href": "https://modelcontextprotocol.io/docs/getting-started/intro"
+  },
+  {
+   "text": "extension (opens in new tab)",
+   "href": "https://modelcontextprotocol.io/extensions/apps/overview"
+  },
+  {
+   "text": "docs (opens in new tab)",
+   "href": "https://claude.com/docs/connectors/building/mcp-apps/getting-started"
+  },
+  {
+   "text": "directory (opens in new tab)",
+   "href": "https://claude.ai/directory/featured/interactive-connectors"
+  }
+ ],
+ "word_count": 605,
+ "fetched_at": "2026-12-03T03:12:15+00:00"
+}

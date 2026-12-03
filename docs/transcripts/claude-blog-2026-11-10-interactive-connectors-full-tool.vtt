@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.360
+This is Anthropic, Read Aloud. Today: Your apps can now open in Claude, and Claude can work in them.
+
+2
+00:00:09.660 --> 00:00:12.904
+Your apps can now open in Claude, and Claude can work in them.
+
+3
+00:00:13.354 --> 00:00:21.967
+Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.
+
+4
+00:00:22.417 --> 00:00:26.299
+From Claude Blog, published November 10, 2026.
+
+5
+00:00:27.299 --> 00:00:45.691
+Earlier this year, we launched interactive connectors (opens in new tab) to bring a small live view of tools into Claude. Starting today, where a connector supports it, you can open a tool beside your conversation or expand it to full screen, and ask Claude to work alongside you and make changes directly.
+
+6
+00:00:46.141 --> 00:01:02.632
+This is rolling out on the web and in the Claude desktop app on all plans, as part of the new Claude experience (opens in new tab) that brings chat and Cowork together. You’ll see these features once your account is updated with the new Claude or your organization turns it on.
+
+7
+00:01:03.082 --> 00:01:03.824
+What’s new:
+
+8
+00:01:04.274 --> 00:01:20.968
+Claude can work in your open tools. You can ask Claude to make changes to a page, row, or file that you have open and approve its actions the same way you approve a connector’s actions. Changes appear in the tool as Claude makes them, so you can keep working right alongside it.
+
+9
+00:01:21.208 --> 00:01:36.518
+The whole tool opens next to your conversation. You can work in the tool and hide the chat or go full screen when you need room. For tools like Confluence or Notion, that means you get the full editor, signed into your own account, rather than a limited preview.
+
+10
+00:01:36.758 --> 00:01:44.394
+Open a connected tool directly, without having to write a Claude prompt. When you want Claude’s help, you can ask from the same screen.
+
+11
+00:01:44.634 --> 00:01:52.783
+Pin the tools you use most. You can arrange them alongside your artifacts and access them with one click in your sidebar and the + menu.
+
+12
+00:01:53.583 --> 00:01:55.561
+Work with Claude in the tools you use.
+
+13
+00:01:56.011 --> 00:02:05.511
+We’re starting with a small group of tools from our directory, including Asana, Canva, Carta, Dropbox, monday.com, Smartsheet, Vercel, and Webflow.
+
+14
+00:02:05.961 --> 00:02:09.508
+Here’s what you can do with some of the tools available in Claude today:
+
+15
+00:02:09.958 --> 00:02:16.870
+Adobe. Ask Claude to retouch, edit and add effects to photos; highlight, edit and redact P D Fs.
+
+16
+00:02:17.110 --> 00:02:25.046
+Atlassian. Open a Confluence page beside your chat, ask Claude to write and edit, and review its changes live on the page.
+
+17
+00:02:25.286 --> 00:02:33.626
+Box. Open a Box file beside your chat, ask Claude to revise it, and compare the versions side by side before you keep the changes.
+
+18
+00:02:33.866 --> 00:02:38.962
+HubSpot. Prioritize pipeline tasks and follow-ups, then act on them in Claude.
+
+19
+00:02:39.202 --> 00:02:46.851
+Notion. Ask Claude to create a Notion doc or database. Build as you chat, or edit it yourself, without leaving Claude.
+
+20
+00:02:47.301 --> 00:02:52.545
+Figure 1: Logos of 13 tools that support interactive connectors in Claude.
+
+21
+00:02:52.995 --> 00:02:59.748
+Figma, Harvey, and Shopify are also building integrations, and we encourage other developers to do the same.
+
+22
+00:03:00.548 --> 00:03:03.178
+For developers: built on M C P Apps.
+
+23
+00:03:03.628 --> 00:03:25.404
+Interactive connectors run on M C P Apps, the open extension to the Model Context Protocol (opens in new tab) that lets an M C P server bring its own interface into A I applications. An M C P App you build isn’t limited to Claude and can run in any A I application that supports the extension (opens in new tab).
+
+24
+00:03:25.854 --> 00:03:40.755
+Until now, M C P Apps in Claude have mainly appeared as interactive views in the conversation. Claude now supports more of the extension, such as app tools, along with embedded sites, so a developer’s full app can run inside Claude.
+
+25
+00:03:41.205 --> 00:03:51.460
+Support for these capabilities is in public preview for developers. Developers can start building with them today. Read our docs (opens in new tab) to start building.
+
+26
+00:03:52.260 --> 00:03:53.272
+Getting started.
+
+27
+00:03:53.722 --> 00:04:02.314
+You can connect the tools we mention above from the directory (opens in new tab), then open any tool from your chat or pin it to your sidebar.
+
+28
+00:04:02.764 --> 00:04:14.258
+For admins: If your organization already allows all of a connector’s tools, its new features appear as they roll out. Admins can restrict a connector’s tools the same way they do today.
+
+29
+00:04:15.258 --> 00:04:32.534
+That was Your apps can now open in Claude, and Claude can work in them, from Claude Blog, published November 10, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

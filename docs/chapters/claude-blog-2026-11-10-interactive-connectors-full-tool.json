@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 113.58,
+   "title": "Work with Claude in the tools you use"
+  },
+  {
+   "startTime": 180.55,
+   "title": "For developers: built on M C P Apps"
+  },
+  {
+   "startTime": 232.26,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 255.26,
+   "title": "Outro"
+  }
+ ]
+}

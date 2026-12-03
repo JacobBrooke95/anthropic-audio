@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:12:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:15:35 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -871,6 +871,58 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>132</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Your apps can now open in Claude, and Claude can work in them</title>
+      <itunes:title>Claude Blog: Your apps can now open in Claude, and Claude can work in them</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-interactive-connectors-full-tool/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/interactive-connectors-full-tool</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.
+
+Source: https://claude.com/resources/articles/interactive-connectors-full-tool
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• interactive connectors (opens in new tab): https://claude.com/resources/articles/interactive-tools-in-claude
+• new Claude experience (opens in new tab): https://claude.com/resources/articles/cowork-is-now-claude
+• artifacts: https://claude.com/resources/articles/sheets-whiteboards-data
+• Model Context Protocol (opens in new tab): https://modelcontextprotocol.io/docs/getting-started/intro
+• extension (opens in new tab): https://modelcontextprotocol.io/extensions/apps/overview
+• docs (opens in new tab): https://claude.com/docs/connectors/building/mcp-apps/getting-started
+• directory (opens in new tab): https://claude.ai/directory/featured/interactive-connectors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-interactive-connectors-full-tool/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/interactive-connectors-full-tool">https://claude.com/resources/articles/interactive-connectors-full-tool</a><br/><strong>Published:</strong> November 10, 2026 · Claude Blog<br/><strong>Length:</strong> 605 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/interactive-tools-in-claude">interactive connectors (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/cowork-is-now-claude">new Claude experience (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/sheets-whiteboards-data">artifacts</a></li><li><a href="https://modelcontextprotocol.io/docs/getting-started/intro">Model Context Protocol (opens in new tab)</a></li><li><a href="https://modelcontextprotocol.io/extensions/apps/overview">extension (opens in new tab)</a></li><li><a href="https://claude.com/docs/connectors/building/mcp-apps/getting-started">docs (opens in new tab)</a></li><li><a href="https://claude.ai/directory/featured/interactive-connectors">directory (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-interactive-connectors-full-tool/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-10-interactive-connectors-full-tool.mp3" length="2995671" type="audio/mpeg"/>
+      <itunes:duration>277</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-10-interactive-connectors-full-tool.jpg?v=69fcd213"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-interactive-connectors-full-tool.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-10-interactive-connectors-full-tool.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.</itunes:subtitle>
+      <itunes:summary>Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.
+
+Source: https://claude.com/resources/articles/interactive-connectors-full-tool
+Published November 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• interactive connectors (opens in new tab): https://claude.com/resources/articles/interactive-tools-in-claude
+• new Claude experience (opens in new tab): https://claude.com/resources/articles/cowork-is-now-claude
+• artifacts: https://claude.com/resources/articles/sheets-whiteboards-data
+• Model Context Protocol (opens in new tab): https://modelcontextprotocol.io/docs/getting-started/intro
+• extension (opens in new tab): https://modelcontextprotocol.io/extensions/apps/overview
+• docs (opens in new tab): https://claude.com/docs/connectors/building/mcp-apps/getting-started
+• directory (opens in new tab): https://claude.ai/directory/featured/interactive-connectors
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-10-interactive-connectors-full-tool/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>133</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-interactive-connectors-full-tool.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-10-interactive-connectors-full-tool.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Testing Claude on real-world electronics design</title>
