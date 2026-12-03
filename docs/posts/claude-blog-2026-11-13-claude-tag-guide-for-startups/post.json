@@ -1,0 +1,1403 @@
+{
+ "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-11-13-claude-tag-guide-for-startups",
+ "title": "The Claude Tag guide for startups",
+ "subtitle": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
+ "date": "2026-11-13T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-tag-guide-for-startups/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Startups frequently work at a fast pace with lean teams wearing many hats. In many ways, Claude Tag (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together.",
+   "html": "Startups frequently work at a fast pace with lean teams wearing many hats. In many ways, <a href=\"https://claude.com/product/tag\">Claude Tag</a> (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together."
+  },
+  {
+   "type": "paragraph",
+   "text": "For startup teams new to using Claude Tag, one of the most frequent questions is “which channels should I add Claude to first?” To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams.",
+   "html": "For startup teams new to using Claude Tag, one of the most frequent questions is “which channels should I add Claude to first?” To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Featuring insights from",
+   "html": "Featuring insights from"
+  },
+  {
+   "type": "paragraph",
+   "text": "We heard from leaders at companies with visions from reinventing law firms to building the next generation of resource planning software. Some had added Claude to nearly every channel while others had focused deeply on one or two specific use cases.",
+   "html": "We heard from leaders at companies with visions from reinventing law firms to building the next generation of resource planning software. Some had added Claude to nearly every channel while others had focused deeply on one or two specific use cases."
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Company",
+     "On call",
+     "Thread to PR",
+     "Company brain",
+     "Self-serve data",
+     "Routine reporting"
+    ],
+    [
+     "Kikoff",
+     "●",
+     "●",
+     "",
+     "●",
+     "●"
+    ],
+    [
+     "NavigateAI",
+     "●",
+     "●",
+     "●",
+     "",
+     "●"
+    ],
+    [
+     "Campfire",
+     "●",
+     "●",
+     "●",
+     "",
+     ""
+    ],
+    [
+     "Flagler Health",
+     "●",
+     "●",
+     "●",
+     "",
+     ""
+    ],
+    [
+     "Moritz",
+     "",
+     "",
+     "●",
+     "",
+     "●"
+    ],
+    [
+     "Orderful",
+     "●",
+     "●",
+     "●",
+     "●",
+     ""
+    ],
+    [
+     "Valence",
+     "",
+     "●",
+     "●",
+     "",
+     "●"
+    ],
+    [
+     "Descript",
+     "",
+     "●",
+     "",
+     "●",
+     "●"
+    ]
+   ],
+   "caption": "",
+   "html": "<table><tr><td>Company</td><td>On call</td><td>Thread to PR</td><td>Company brain</td><td>Self-serve data</td><td>Routine reporting</td></tr><tr><td>Kikoff</td><td>●</td><td>●</td><td></td><td>●</td><td>●</td></tr><tr><td>NavigateAI</td><td>●</td><td>●</td><td>●</td><td></td><td>●</td></tr><tr><td>Campfire</td><td>●</td><td>●</td><td>●</td><td></td><td></td></tr><tr><td>Flagler Health</td><td>●</td><td>●</td><td>●</td><td></td><td></td></tr><tr><td>Moritz</td><td></td><td></td><td>●</td><td></td><td>●</td></tr><tr><td>Orderful</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>Valence</td><td></td><td>●</td><td>●</td><td></td><td>●</td></tr><tr><td>Descript</td><td></td><td>●</td><td></td><td>●</td><td>●</td></tr></table>"
+  },
+  {
+   "type": "paragraph",
+   "text": "But everyone we spoke with shared an “aha!” moment where they realized a minutes-long Claude Tag conversation replaced days of work or uncovered insights that would otherwise have remained hidden.",
+   "html": "But everyone we spoke with shared an “aha!” moment where they realized a minutes-long Claude Tag conversation replaced days of work or uncovered insights that would otherwise have remained hidden."
+  },
+  {
+   "type": "paragraph",
+   "text": "The most common are contained in this guide, each with practical implementation details designed to help founders find and deploy the use cases that will move the needle for their team. Here are some examples of how the needle moved for the startups we spoke with:",
+   "html": "The most common are contained in this guide, each with practical implementation details designed to help founders find and deploy the use cases that will move the needle for their team. Here are some examples of how the needle moved for the startups we spoke with:"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/547f3af27e33331c1409324c549d765f790ca68d.svg",
+   "alt": "Campfire",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "21",
+   "html": "21"
+  },
+  {
+   "type": "paragraph",
+   "text": "minutes from Slack mention to open PR",
+   "html": "minutes from Slack mention to open PR"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/5348eaceef888ace36b50da1a6c9f8126ad2f1bb.svg",
+   "alt": "NavigateAI",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "134",
+   "html": "134"
+  },
+  {
+   "type": "paragraph",
+   "text": "pull requests merged from Slack threads",
+   "html": "pull requests merged from Slack threads"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/6b65c9f5d995c188f6273248826bbe5fc494b4ff.svg",
+   "alt": "Moritz",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "5",
+   "html": "5"
+  },
+  {
+   "type": "paragraph",
+   "text": "minutes for the daily end-of-shift update, down from 1 hour",
+   "html": "minutes for the daily end-of-shift update, down from 1 hour"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/5855d903e0e618842304aaf2e9b02e7d648a90e2.png",
+   "alt": "Valence",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "<1",
+   "html": "&lt;1"
+  },
+  {
+   "type": "paragraph",
+   "text": "hour from client ask to no-code solution",
+   "html": "hour from client ask to no-code solution"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/dcd269d39d743ba04bbf4a2e803b60367c0d6b88.svg",
+   "alt": "Orderful",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "2",
+   "html": "2"
+  },
+  {
+   "type": "paragraph",
+   "text": "days from Slack question to production",
+   "html": "days from Slack question to production"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/05128b9e935b6625beecc1bc4c6fa08814473e3e.svg",
+   "alt": "Descript",
+   "caption": "",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "Days to hours",
+   "html": "Days to hours"
+  },
+  {
+   "type": "paragraph",
+   "text": "of recurring reporting prep",
+   "html": "of recurring reporting prep"
+  },
+  {
+   "type": "paragraph",
+   "text": "In this guide, we share the most common use cases, channels, and collective insights from leading startups for using Claude Tag.",
+   "html": "In this guide, we share the most common use cases, channels, and collective insights from leading startups for using Claude Tag."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Top channels to tag Claude",
+   "html": "Top channels to tag Claude"
+  },
+  {
+   "type": "paragraph",
+   "text": "The eight startups we spoke with use Claude Tag across Slack, but a handful of channels came up again and again as the best places to start.",
+   "html": "The eight startups we spoke with use Claude Tag across Slack, but a handful of channels came up again and again as the best places to start."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "01 Claude on call",
+   "html": "01  Claude on call"
+  },
+  {
+   "type": "paragraph",
+   "text": "Example setups:",
+   "html": "Example setups:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Channels",
+   "html": "Channels"
+  },
+  {
+   "type": "paragraph",
+   "text": "#on-call #alerts-ci #deploy-watch #support-escalations",
+   "html": "<code>#on-call</code> <code>#alerts-ci</code> <code>#deploy-watch</code> <code>#support-escalations</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connectors",
+   "html": "Connectors"
+  },
+  {
+   "type": "paragraph",
+   "text": "GitHub, GitLab, Sentry, dbt, PagerDuty, Linear, Datadog, Jira, Grafana, incident.io",
+   "html": "GitHub, GitLab, Sentry, dbt, PagerDuty, Linear, Datadog, Jira, Grafana, incident.io"
+  },
+  {
+   "type": "paragraph",
+   "text": "Threads and routines",
+   "html": "Threads and routines"
+  },
+  {
+   "type": "paragraph",
+   "text": "Incident response, morning incident digest, Monday on-call handoff, daily health summary, hourly incident recap",
+   "html": "Incident response, morning incident digest, Monday on-call handoff, daily health summary, hourly incident recap"
+  },
+  {
+   "type": "paragraph",
+   "text": "Starter instruction",
+   "html": "Starter instruction"
+  },
+  {
+   "type": "paragraph",
+   "text": "@Claude remember for this channel: monitor alerts and immediately triage each one in its own thread. Check for an existing ticket. Query the data first, then theorize, and separate what you verified from what you inferred. If it's real, name the likely root cause with links, tag the owner, and open a draft PR only if the fix is contained. If no action is needed, say so. After each incident, add what you learned to [lessons file].",
+   "html": "@Claude remember for this channel: monitor alerts and immediately triage each one in its own thread. Check for an existing ticket. Query the data first, then theorize, and separate what you verified from what you inferred. If it&#x27;s real, name the likely root cause with links, tag the owner, and open a draft PR only if the fix is contained. If no action is needed, say so. After each incident, add what you learned to [lessons file]."
+  },
+  {
+   "type": "paragraph",
+   "text": "Triage channels are notoriously noisy. There are constant interruptions from Sentry errors, Datadog alerts, customer bug reports, and support requests making it difficult to find the signal from noise. It's usually the first task teams hand to Claude.",
+   "html": "Triage channels are notoriously noisy. There are constant interruptions from Sentry errors, Datadog alerts, customer bug reports, and support requests making it difficult to find the signal from noise. It&#x27;s usually the first task teams hand to Claude."
+  },
+  {
+   "type": "paragraph",
+   "text": "With Claude in the channel as a first responder , the first pass is often done before the on-call engineer opens their laptop. Claude reads each item as it lands, investigates the codebase and the tools it has access to, and shares what it found. If the fix is contained, it opens a draft PR; if not, it routes the issue to the right person with the investigation attached. In these setups, a person reviews each fix before it merges, and only genuinely new problems need someone to start the investigation themselves.",
+   "html": "With Claude in the channel as <a href=\"https://claude.com/resources/articles/ai-ci-cd-on-call\">a first responder</a>, the first pass is often done before the on-call engineer opens their laptop. Claude reads each item as it lands, investigates the codebase and the tools it has access to, and shares what it found. If the fix is contained, it opens a draft PR; if not, it routes the issue to the right person with the investigation attached. In these setups, a person reviews each fix before it merges, and only genuinely new problems need someone to start the investigation themselves."
+  },
+  {
+   "type": "paragraph",
+   "text": "At Campfire, which builds an AI-native ERP for finance teams, an engineer tagged Claude on a report that some of its AI agent’s finished answers weren’t reaching users. Claude had a PR open 21 minutes later, and it merged that afternoon.",
+   "html": "At Campfire, which builds an AI-native ERP for finance teams, an engineer tagged Claude on a report that some of its AI agent’s finished answers weren’t reaching users. Claude had a PR open 21 minutes later, and it merged that afternoon."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Kikoff: A first responder in every triage channel",
+   "html": "Kikoff: A first responder in every triage channel"
+  },
+  {
+   "type": "paragraph",
+   "text": "Kikoff is a fintech startup that helps consumers build credit, solve liquidity needs, and achieve financial security. Claude Tag is the first responder in triage channels across the company, including:",
+   "html": "Kikoff is a fintech startup that helps consumers build credit, solve liquidity needs, and achieve financial security. Claude Tag is the first responder in triage channels across the company, including:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "#deploys : Claude decides what to watch after each release and flags anything it broke.",
+     "html": "<code>#deploys</code>: Claude decides what to watch after each release and flags anything it broke."
+    },
+    {
+     "text": "#alerts-ci : When a build fails, Claude finds out why and proposes a fix as a draft PR.",
+     "html": "<code>#alerts-ci</code>: When a build fails, Claude finds out why and proposes a fix as a draft PR."
+    },
+    {
+     "text": "#alerts-sentry-backend : Claude takes the first pass on Sentry exceptions and crashes.",
+     "html": "<code>#alerts-sentry-backend</code>: Claude takes the first pass on Sentry exceptions and crashes."
+    },
+    {
+     "text": "#dog-fooding : Claude investigates what employees flag while dogfooding and tags the right owner.",
+     "html": "<code>#dog-fooding</code>: Claude investigates what employees flag while dogfooding and tags the right owner."
+    },
+    {
+     "text": "#support : Claude takes the first pass on support tickets.",
+     "html": "<code>#support</code>: Claude takes the first pass on support tickets."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Kikoff started with Claude contributing to the conversation only when mentioned, and the biggest wins came once the team let it jump in on its own. When sign-up broke, Claude traced it to a backend change, sized the impact, named the team that owned the fix, and opened a draft PR so the app would fail softly in the meantime.",
+   "html": "Kikoff started with Claude contributing to the conversation only when mentioned, and the biggest wins came once the team let it jump in on its own. When sign-up broke, Claude traced it to a backend change, sized the impact, named the team that owned the fix, and opened a draft PR so the app would fail softly in the meantime."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/2b0f5523a07eac627cacb997fda4823706524505.png",
+   "alt": "Slack message in which Claude flags that sign-up is broken and gives the cause, scope, fix owner, and a draft PR.",
+   "caption": "Claude flags that sign-up is broken, traces it to a backend change, sizes the impact, names the team that owns the fix, and opens a draft PR so the app fails softly. A recreated conversation from Kikoff. Names and images have been modified. Used with permission from Kikoff.",
+   "local": null
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/a6d8144b8cb41f297d29241e3e22bcb6898594d2.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Alex Dejeu, engineering manager at Kikoff",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "NavigateAI: Fixing bugs with fragmented context",
+   "html": "NavigateAI: Fixing bugs with fragmented context"
+  },
+  {
+   "type": "paragraph",
+   "text": "NavigateAI builds AI copilots for construction field teams. They run Claude Tag in about 90 channels for alert triage, bug bashes, quick feature building, and support escalations. Since June, Claude has opened about 223 PRs straight from Slack threads and 134 have merged with a median of two hours from open to merge.",
+   "html": "NavigateAI builds AI copilots for construction field teams. They run Claude Tag in about 90 channels for alert triage, bug bashes, quick feature building, and support escalations. Since June, Claude has opened about 223 PRs straight from Slack threads and 134 have merged with a median of two hours from open to merge."
+  },
+  {
+   "type": "paragraph",
+   "text": "Triage has been a particularly valuable use case for NavigateAI. Because Claude has so much context, it can find unintuitive root causes to issues that may have been missed at first glance.",
+   "html": "Triage has been a particularly valuable use case for NavigateAI. Because Claude has so much context, it can find unintuitive root causes to issues that may have been missed at first glance."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/8146467a01dc8932c5071f62327bec5e7fa4b7bc.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Mike Chen, head of engineering at NavigateAI",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "With Claude, mean time to resolve issues has improved. In one case, Claude had the root cause eight minutes after a Sentry alert fired, and the fix was merged 93 minutes after the alert.",
+   "html": "With Claude, mean time to resolve issues has improved. In one case, Claude had the root cause eight minutes after a Sentry alert fired, and the fix was merged 93 minutes after the alert."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Fast-moving startups typically have to pick speed over structure. Claude Tag gives us both. It’s a brain that connects the dots across all our tools, so we get the structure without having to build it ourselves,” said Mike.",
+   "html": "“Fast-moving startups typically have to pick speed over structure. Claude Tag gives us both. It’s a brain that connects the dots across all our tools, so we get the structure without having to build it ourselves,” said Mike."
+  },
+  {
+   "type": "paragraph",
+   "text": "Tip",
+   "html": "Tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "“Investing in a skills repo and giving Claude access to the skills repo has helped a lot,” said Mike. At Anthropic, our on-call setup keeps Claude’s instructions in an oncall.md file in a repo, and Claude adds what it learned to a lessons.md file after each incident.",
+   "html": "“Investing in a skills repo and giving Claude access to the skills repo has helped a lot,” said Mike. At Anthropic, our on-call setup keeps Claude’s instructions in an <code>oncall.md</code> file in a repo, and Claude adds what it learned to a <code>lessons.md</code> file after each incident."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "02 Thread to PR",
+   "html": "02  Thread to PR"
+  },
+  {
+   "type": "paragraph",
+   "text": "Example setups:",
+   "html": "Example setups:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Channels",
+   "html": "Channels"
+  },
+  {
+   "type": "paragraph",
+   "text": "#quick-wins #bug-bash #product-feedback #feature-requests #ux-papercuts #tech-debt #design-polish",
+   "html": "<code>#quick-wins</code> <code>#bug-bash</code> <code>#product-feedback</code> <code>#feature-requests</code> <code>#ux-papercuts</code> <code>#tech-debt</code> <code>#design-polish</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connectors",
+   "html": "Connectors"
+  },
+  {
+   "type": "paragraph",
+   "text": "GitHub, GitLab, Linear, Jira, Confluence, Notion, Figma, Sentry",
+   "html": "GitHub, GitLab, Linear, Jira, Confluence, Notion, Figma, Sentry"
+  },
+  {
+   "type": "paragraph",
+   "text": "Threads and routines",
+   "html": "Threads and routines"
+  },
+  {
+   "type": "paragraph",
+   "text": "One request per thread, weekly backlog sweep, daily PR roundup, weekly shipped recap",
+   "html": "One request per thread, weekly backlog sweep, daily PR roundup, weekly shipped recap"
+  },
+  {
+   "type": "paragraph",
+   "text": "Starter instruction",
+   "html": "Starter instruction"
+  },
+  {
+   "type": "paragraph",
+   "text": "@Claude remember for this channel: when someone describes a bug or small feature, work on it in its own thread. Check for an existing ticket and read the related code first. If details are missing, ask for them or for a real example instead of guessing. If the change is small and contained, open a draft PR with a short summary of what changed and how you tested it. Never merge; a person reviews and approves. If it's too big or risky, say why and suggest a ticket.",
+   "html": "@Claude remember for this channel: when someone describes a bug or small feature, work on it in its own thread. Check for an existing ticket and read the related code first. If details are missing, ask for them or for a real example instead of guessing. If the change is small and contained, open a draft PR with a short summary of what changed and how you tested it. Never merge; a person reviews and approves. If it&#x27;s too big or risky, say why and suggest a ticket."
+  },
+  {
+   "type": "paragraph",
+   "text": "Speed is one of a startup’s biggest advantages, but often small requests that delight users can get lost in the shuffle. The intelligence is often gathered by customer-facing teams, submitted in Slack, and, if it's not overlooked, eventually makes its way to Linear or Jira where it’s prioritized against hundreds of other tickets.",
+   "html": "Speed is one of a startup’s biggest advantages, but often small requests that delight users can get lost in the shuffle. The intelligence is often gathered by customer-facing teams, submitted in Slack, and, if it&#x27;s not overlooked, eventually makes its way to Linear or Jira where it’s prioritized against hundreds of other tickets."
+  },
+  {
+   "type": "paragraph",
+   "text": "With Claude Tag, anyone can draft the PR, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place, and Claude turns the thread into a draft PR that reflects everyone’s input.",
+   "html": "With Claude Tag, anyone can draft the PR, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place, and Claude turns the thread into a draft PR that reflects everyone’s input."
+  },
+  {
+   "type": "paragraph",
+   "text": "Many of the startups we spoke with used Claude Tag for the “light and delight” features or to remove papercuts that are quick to review but would otherwise not get prioritized.",
+   "html": "Many of the startups we spoke with used Claude Tag for the “light and delight” features or to remove papercuts that are quick to review but would otherwise not  get prioritized."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Orderful: From Slack exchange to production feature in two days",
+   "html": "Orderful: From Slack exchange to production feature in two days"
+  },
+  {
+   "type": "paragraph",
+   "text": "Orderful is an EDI platform that connects companies with their trading partners, through an API or straight from the browser. Its customers trade standard documents with their partners through the platform.",
+   "html": "Orderful is an EDI platform that connects companies with their trading partners, through an API or straight from the browser. Its customers trade standard documents with their partners through the platform."
+  },
+  {
+   "type": "paragraph",
+   "text": "One document type, the 753, wasn’t supported in Orderful’s web app. The request had sat in the backlog, and shipments for one large retailer were delayed.",
+   "html": "One document type, the 753, wasn’t supported in Orderful’s web app. The request had sat in the backlog, and shipments for one large retailer were delayed."
+  },
+  {
+   "type": "paragraph",
+   "text": "When an account manager followed up in Slack, the PM tagged Claude in: “@Claude, you should build one.” Claude asked for real examples of the document so it could build to the actual format, then opened a draft PR adding 753 support.",
+   "html": "When an account manager followed up in Slack, the PM tagged Claude in: “@Claude, you should build one.” Claude asked for real examples of the document so it could build to the actual format, then opened a draft PR adding 753 support."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/1921c58bc091958f185f0fc960870d6dd18f7bd3.png",
+   "alt": "Slack thread in which Claude confirms a print view fix works on a real 753 transaction, and a teammate reacts.",
+   "caption": "Claude confirms a fix works on a real 753 transaction. Names and images have been changed. Used with permission from Orderful.",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "The next morning, Claude filed a ticket for the accompanying 754, the retailer’s response, and opened a second PR. Both were in production about two days after the Slack exchange.",
+   "html": "The next morning, Claude filed a ticket for the accompanying 754, the retailer’s response, and opened a second PR. Both were in production about two days after the Slack exchange."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Something that took weeks or months before just took a Slack conversation,” said Piers MacDonald, CTO at Orderful. “Light features with hard-to-prove value used to get stuck in the backlog. Now they have a way out.”",
+   "html": "“Something that took weeks or months before just took a Slack conversation,” said Piers MacDonald, CTO at Orderful. “Light features with hard-to-prove value used to get stuck in the backlog. Now they have a way out.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "Tip",
+   "html": "Tip"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Give Claude something real to build from.",
+   "html": "Give Claude something real to build from."
+  },
+  {
+   "type": "paragraph",
+   "text": "Drop a sample file, a customer message, or a screenshot in the thread, so it builds what you actually need instead of guessing.",
+   "html": "Drop a sample file, a customer message, or a screenshot in the thread, so it builds what you actually need instead of guessing."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Valence: From feature request to rollout",
+   "html": "Valence: From feature request to rollout"
+  },
+  {
+   "type": "paragraph",
+   "text": "Valence works with the world’s largest employers to connect enterprise talent and performance with Nadia, an AI coach. When a Valence engineer explained in Slack how to address an urgent product change requested by an important client, Claude didn’t just follow directions, it identified additional changes that needed to be made as the same configuration lived in two spots. Without Claude, the initial change would have been incomplete.",
+   "html": "Valence works with the world’s largest employers to connect enterprise talent and performance with Nadia, an AI coach. When a Valence engineer explained in Slack how to address an urgent product change requested by an important client, Claude didn’t just follow directions, it identified additional changes that needed to be made as the same configuration lived in two spots. Without Claude, the initial change would have been incomplete."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/20696126082a923a5dc573f7571aadb71caf617e.png",
+   "alt": "Slack exchange in which a Valence engineer asks Claude to confirm a change, and Claude replies that it is two changes.",
+   "caption": "Claude calls out that a requested change is actually two changes. Used with permission from Valence.",
+   "local": null
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/3a62ff7d092a4f9d3cd4b74f49c1aa2e0a9a8340.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Sameer Bansal, principal AI engineer at Valence",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "In another case, a client urgently asked for a customization. Claude checked the code and, working with an engineer, confirmed it could ship with no code change. In under an hour, a teammate had a solution ready for the client.",
+   "html": "In another case, a client urgently asked for a customization. Claude checked the code and, working with an engineer, confirmed it could ship with no code change. In under an hour, a teammate had a solution ready for the client."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "03 Company brain",
+   "html": "03  Company brain"
+  },
+  {
+   "type": "paragraph",
+   "text": "Example setups:",
+   "html": "Example setups:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Channels",
+   "html": "Channels"
+  },
+  {
+   "type": "paragraph",
+   "text": "#ask-anything #company-wiki #product-questions",
+   "html": "<code>#ask-anything</code> <code>#company-wiki</code> <code>#product-questions</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connectors",
+   "html": "Connectors"
+  },
+  {
+   "type": "paragraph",
+   "text": "GitHub, Notion, Google Drive, Linear, Jira, Confluence, Granola, Metabase",
+   "html": "GitHub, Notion, Google Drive, Linear, Jira, Confluence, Granola, Metabase"
+  },
+  {
+   "type": "paragraph",
+   "text": "Threads and routines",
+   "html": "Threads and routines"
+  },
+  {
+   "type": "paragraph",
+   "text": "One question per thread, decision log updates, weekly stale doc check, repeat questions recap",
+   "html": "One question per thread, decision log updates, weekly stale doc check, repeat questions recap"
+  },
+  {
+   "type": "paragraph",
+   "text": "Starter instruction",
+   "html": "Starter instruction"
+  },
+  {
+   "type": "paragraph",
+   "text": "@Claude remember for this channel: answer questions from our code, docs and past threads, and link your sources. If sources disagree, check the code, give the current answer, and flag the stale doc. If you aren’t sure, say so and tag the owner. When a thread reaches a decision, record it in [docs location]. Anything going to a client needs a human check first.",
+   "html": "@Claude remember for this channel: answer questions from our code, docs and past threads, and link your sources. If sources disagree, check the code, give the current answer, and flag the stale doc. If you aren’t sure, say so and tag the owner. When a thread reaches a decision, record it in [docs location]. Anything going to a client needs a human check first."
+  },
+  {
+   "type": "paragraph",
+   "text": "At a startup, institutional knowledge often lives in people's heads, from the intricacies of product billing codes to where the onboarding docs are hosted.",
+   "html": "At a startup, institutional knowledge often lives in people&#x27;s heads, from the intricacies of product billing codes to where the onboarding docs are hosted."
+  },
+  {
+   "type": "paragraph",
+   "text": "For many of the startups we spoke with, Claude Tag has become the company brain. Claude answers with the source, and tags the owner when it isn't confident. It keeps that knowledge current too: when a thread reaches a decision, Claude can record it in your docs the same day and flag docs that have gone stale.",
+   "html": "For many of the startups we spoke with, Claude Tag has become the company brain. Claude answers with the source, and tags the owner when it isn&#x27;t confident. It keeps that knowledge current too: when a thread reaches a decision, Claude can record it in your docs the same day and flag docs that have gone stale."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/a4edb94f8444bc21a1fc8aa3d489f15358328129.png",
+   "alt": "Slack channel in which a teammate asks Claude what got decided, and Claude summarizes the channel.",
+   "caption": "Example exchange.",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Moritz: A live source of truth from intake to staffing",
+   "html": "Moritz: A live source of truth from intake to staffing"
+  },
+  {
+   "type": "paragraph",
+   "text": "Moritz is an AI-native law firm that promises a same-day turnaround on contracts, against what Moritz cites as an industry standard of at least three weeks. Everything around the legal work, from intake and quoting to staffing and follow-up, lives in Slack, with a thread per matter and a channel per client.",
+   "html": "Moritz is an AI-native law firm that promises a same-day turnaround on contracts, against what Moritz cites as an industry standard of at least three weeks. Everything around the legal work, from intake and quoting to staffing and follow-up, lives in Slack, with a thread per matter and a channel per client."
+  },
+  {
+   "type": "paragraph",
+   "text": "Now everyone from the CEO to paralegals asks Claude first. Questions that took up to 30 minutes of searching in Slack get answered in under two. The end-of-shift update, now drafted from the day’s threads, went from about an hour of assembly to a five-minute edit.",
+   "html": "Now everyone from the CEO to paralegals asks Claude first. Questions that took up to 30 minutes of searching in Slack get answered in under two. The end-of-shift update, now drafted from the day’s threads, went from about an hour of assembly to a five-minute edit."
+  },
+  {
+   "type": "paragraph",
+   "text": "That time goes back to legal work. Claude Tag handles the administrative work around a case, like follow-up questions, reminders, and status updates. It can’t access client documents or privileged conversations with Moritz’s lawyers.",
+   "html": "That time goes back to legal work. Claude Tag handles the administrative work around a case, like follow-up questions, reminders, and status updates. It can’t access client documents or privileged conversations with Moritz’s lawyers."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/39f487100b408fabef0773334afb8c15e050525f.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Stefan Mandaric, co-founder and CTO at Moritz",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Campfire: Customer experience on demand",
+   "html": "Campfire: Customer experience on demand"
+  },
+  {
+   "type": "paragraph",
+   "text": "One Slack channel in particular “exploded in popularity”: their CX (or customer experience) channel. Sales uses this channel “to validate certain functionality during prospect conversations,” rather than having to “ping 10 different people.”",
+   "html": "One Slack channel in particular “exploded in popularity”: their CX (or customer experience) channel. Sales uses this channel “to validate certain functionality during prospect conversations,” rather than having to “ping 10 different people.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "This type of channel is particularly effective because sales can answer in the moment, while the customer is paying attention, and can operate more independently and confidently in early customer conversations.",
+   "html": "This type of channel is particularly effective because sales can answer in the moment, while the customer is paying attention, and can operate more independently and confidently in early customer conversations."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/921fd10de481a1094bdd4b483f52933e68791fb2.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Nancy Jin, AI engineering manager at Campfire",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "04 Self-serve data",
+   "html": "04  Self-serve data"
+  },
+  {
+   "type": "paragraph",
+   "text": "Example setups:",
+   "html": "Example setups:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Channels",
+   "html": "Channels"
+  },
+  {
+   "type": "paragraph",
+   "text": "#data-requests #ask-revops #metric-definitions",
+   "html": "<code>#data-requests</code> <code>#ask-revops</code> <code>#metric-definitions</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connectors",
+   "html": "Connectors"
+  },
+  {
+   "type": "paragraph",
+   "text": "dbt, GitHub, Metabase, BigQuery, Snowflake, Databricks, Notion",
+   "html": "dbt, GitHub, Metabase, BigQuery, Snowflake, Databricks, Notion"
+  },
+  {
+   "type": "paragraph",
+   "text": "Threads and routines",
+   "html": "Threads and routines"
+  },
+  {
+   "type": "paragraph",
+   "text": "One question per thread, weekly pre-standup readout, launch and experiment readouts, pipeline failure triage, new question triage",
+   "html": "One question per thread, weekly pre-standup readout, launch and experiment readouts, pipeline failure triage, new question triage"
+  },
+  {
+   "type": "paragraph",
+   "text": "Starter instruction",
+   "html": "Starter instruction"
+  },
+  {
+   "type": "paragraph",
+   "text": "@Claude remember for this channel: answer from our governed models and the definitions in [data skills repo]. If the data isn’t covered there, say it’s unvalidated instead of guessing. Lead with the answer, then give the number, what’s driving it, and any caveat. Check recent incidents, releases, and Slack discussions before explaining a change. If a metric’s definition is unclear, ask which one we mean. For anything important, share your plan or SQL before you run it. Separate what you verified from what you assumed, and list any open data quality warnings at the end of your answer. If someone finds a mistake, draft a fix for a data team member to review. If a question comes up twice, suggest scheduling it.",
+   "html": "@Claude remember for this channel: answer from our governed models and the definitions in [data skills repo]. If the data isn’t covered there, say it’s unvalidated instead of guessing. Lead with the answer, then give the number, what’s driving it, and any caveat. Check recent incidents, releases, and Slack discussions before explaining a change. If a metric’s definition is unclear, ask which one we mean. For anything important, share your plan or SQL before you run it. Separate what you verified from what you assumed, and list any open data quality warnings at the end of your answer. If someone finds a mistake, draft a fix for a data team member to review. If a question comes up twice, suggest scheduling it."
+  },
+  {
+   "type": "paragraph",
+   "text": "At a fast-growing startup every function wants numbers, and the data team has to decide whose request comes first. With Claude Tag connected to your data, anyone can ask in plain English without waiting in the data team’s queue.",
+   "html": "At a fast-growing startup every function wants numbers, and the data team has to decide whose request comes first. With Claude Tag connected to your data, anyone can ask in plain English without waiting in the data team’s queue."
+  },
+  {
+   "type": "paragraph",
+   "text": "This is a use case we have adopted as well. In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two . It works from governed data and the same definitions analysts use, which live in a versioned repo that Claude re-reads in every conversation.",
+   "html": "This is a use case we have adopted as well. <a href=\"https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions\">In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two</a>. It works from governed data and the same definitions analysts use, which live in a versioned repo that Claude re-reads in every conversation."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/4cf8ac80c074a4f3b28e78bd605ec9a881a611a8.png",
+   "alt": "Diagram showing Claude Tag combining what moved in the warehouse with why from a knowledge index into one answer about a dip in sign-ups.",
+   "caption": "From Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions.",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Descript: Answering ad-hoc data requests",
+   "html": "Descript: Answering ad-hoc data requests"
+  },
+  {
+   "type": "paragraph",
+   "text": "Descript is an AI-powered video editing platform. Claude Tag is now the first line of support for data requests and initial analyses. Product, growth, RevOps, and finance ask questions in Slack and get answers grounded in Descript’s dbt models.",
+   "html": "Descript is an AI-powered video editing platform. Claude Tag is now the first line of support for data requests and initial analyses. Product, growth, RevOps, and finance ask questions in Slack and get answers grounded in Descript’s dbt models."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/93f058c356e58c0f49205fd19e8f3585533542bf.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Daisy Zhang, head of growth marketing at Descript",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "Daisy’s recurring reporting prep went from days to hours.",
+   "html": "Daisy’s recurring reporting prep went from days to hours."
+  },
+  {
+   "type": "paragraph",
+   "text": "The growth team, for example, asks why lifecycle subscriptions dropped, whether paid search is losing last-touch credit to other channels, or how long a self-serve account takes to become an enterprise opportunity. The data team tracks the artifacts Claude generates to see which data assets matter most across teams, and spends its own time on strategic questions and on building the context that makes self-serve work.",
+   "html": "The growth team, for example, asks why lifecycle subscriptions dropped, whether paid search is losing last-touch credit to other channels, or how long a self-serve account takes to become an enterprise opportunity. The data team tracks the artifacts Claude generates to see which data assets matter most across teams, and spends its own time on strategic questions and on building the context that makes self-serve work."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/04cc4542c1f0cb9d273d22b2597f8e856abe542a.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Jen Huhn, monetization PM at Descript",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "Tip",
+   "html": "Tip"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Invest in context first.",
+   "html": "Invest in context first."
+  },
+  {
+   "type": "paragraph",
+   "text": "Have your data team document the core models and metric definitions, because self-serve is only as good as the context Claude has. See Answer data questions .",
+   "html": "Have your data team document the core models and metric definitions, because self-serve is only as good as the context Claude has. See <a href=\"https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions\">Answer data questions</a>."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Orderful: From question to dashboard",
+   "html": "Orderful: From question to dashboard"
+  },
+  {
+   "type": "paragraph",
+   "text": "At Orderful, self-serve analytics spans conversational analytics and full data builds: anyone can go from a question in Slack to a dashboard merged to production. The key is a semantic layer that encodes agreed definitions and metrics, so every answer and every build uses the same definitions.",
+   "html": "At Orderful, self-serve analytics spans conversational analytics and full data builds: anyone can go from a question in Slack to a dashboard merged to production. The key is a semantic layer that encodes agreed definitions and metrics, so every answer and every build uses the same definitions."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/ae41953c096037ea0d3a369b9af1e1f52378367a.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Piers MacDonald, CTO at Orderful",
+   "local": null
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "05 Reporting and handoffs",
+   "html": "05  Reporting and handoffs"
+  },
+  {
+   "type": "paragraph",
+   "text": "Example setups:",
+   "html": "Example setups:"
+  },
+  {
+   "type": "paragraph",
+   "text": "Channels",
+   "html": "Channels"
+  },
+  {
+   "type": "paragraph",
+   "text": "#sales-pipeline #customer-handoffs #standup-summary #qbr-prep",
+   "html": "<code>#sales-pipeline</code> <code>#customer-handoffs</code> <code>#standup-summary</code> <code>#qbr-prep</code>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connectors",
+   "html": "Connectors"
+  },
+  {
+   "type": "paragraph",
+   "text": "Notion, Google Drive, Gong, Salesforce, Gainsight",
+   "html": "Notion, Google Drive, Gong, Salesforce, Gainsight"
+  },
+  {
+   "type": "paragraph",
+   "text": "Threads and routines",
+   "html": "Threads and routines"
+  },
+  {
+   "type": "paragraph",
+   "text": "End-of-day status draft, pre-QBR brief, deal handoff",
+   "html": "End-of-day status draft, pre-QBR brief, deal handoff"
+  },
+  {
+   "type": "paragraph",
+   "text": "Starter instruction",
+   "html": "Starter instruction"
+  },
+  {
+   "type": "paragraph",
+   "text": "@Claude remember for this channel: draft each recurring report from our threads, docs, and data, and link your sources. Lead with what changed and what needs a decision. Separate what you verified from what you assumed, and flag anything missing instead of filling the gap. Post the draft in its own thread for [owner] to edit. Nothing goes out until a person approves it. If a report keeps getting the same edits, suggest updating these instructions.",
+   "html": "@Claude remember for this channel: draft each recurring report from our threads, docs, and data, and link your sources. Lead with what changed and what needs a decision. Separate what you verified from what you assumed, and flag anything missing instead of filling the gap. Post the draft in its own thread for [owner] to edit. Nothing goes out until a person approves it. If a report keeps getting the same edits, suggest updating these instructions."
+  },
+  {
+   "type": "paragraph",
+   "text": "Many of the examples we’ve covered are reactive: something happens, Claude responds. Routine reporting is work Claude owns on a schedule, the way a teammate owns a recurring deliverable.",
+   "html": "Many of the examples we’ve covered are reactive: something happens, Claude responds. Routine reporting is work Claude owns on a schedule, the way a teammate owns a recurring deliverable."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/8d3d8fd8252fc93f3bd80bb28ae0a728142a7ef2.png",
+   "alt": "Slack exchange in which a teammate asks Claude for a Monday pipeline update, and Claude posts a weekly digest with a chart.",
+   "caption": "Example of using Routines in Claude Tag.",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "You describe the outcome once; Claude runs it every time and posts the result where the team already works.",
+   "html": "You describe the outcome once; Claude runs it every time and posts the result where the team already works."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Valence: Deal reviews and handoffs",
+   "html": "Valence: Deal reviews and handoffs"
+  },
+  {
+   "type": "paragraph",
+   "text": "Valence is setting Claude up to brief the team before every quarterly business review, with customer health, open deals, blockers, and next steps. They are also working to make the handoff from sales to customer success when a deal closes more seamless. Claude saves the team time by helping to aggregate details across their engagement and often finds key items they may have missed.",
+   "html": "Valence is setting Claude up to brief the team before every quarterly business review, with customer health, open deals, blockers, and next steps. They are also working to make the handoff from sales to customer success when a deal closes more seamless. Claude saves the team time by helping to aggregate details across their engagement and often finds key items they may have missed."
+  },
+  {
+   "type": "paragraph",
+   "text": "“When a deal closes, Tag builds the handoff from the deal history, calls and contract: who’s who, what was promised, what’s customized, and what’s still open. Customer success then reviews it before their kickoff,” said Sameer.",
+   "html": "“When a deal closes, Tag builds the handoff from the deal history, calls and contract: who’s who, what was promised, what’s customized, and what’s still open. Customer success then reviews it before their kickoff,” said Sameer."
+  },
+  {
+   "type": "paragraph",
+   "text": "Tip",
+   "html": "Tip"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "If you’ve asked it twice, schedule it.",
+   "html": "If you’ve asked it twice, schedule it."
+  },
+  {
+   "type": "paragraph",
+   "text": "“@Claude every Monday at 9am Eastern, post a brief on each account with a QBR this month: health, open deals, blockers, and next steps.” See Set up routines .",
+   "html": "“@Claude every Monday at 9am Eastern, post a brief on each account with a QBR this month: health, open deals, blockers, and next steps.” See <a href=\"https://claude.com/docs/claude-tag/users/proactivity\">Set up routines</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "06 Getting started checklist",
+   "html": "06  Getting started checklist"
+  },
+  {
+   "type": "paragraph",
+   "text": "The checklist below pulls together these startup teams’ best practices so you can apply them to your own workflows.",
+   "html": "The checklist below pulls together these startup teams’ best practices so you can apply them to your own workflows."
+  },
+  {
+   "type": "paragraph",
+   "text": "Before launch",
+   "html": "Before launch"
+  },
+  {
+   "type": "paragraph",
+   "text": "Check the prerequisites.",
+   "html": "Check the prerequisites."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Tag is in public beta on Claude Team and Enterprise plans, and isn’t available on Free, Pro, or Max. You’ll need a Claude organization Owner and a Slack workspace admin to connect the two. An admin must also turn on Routines, and Team plans need usage credits before Claude responds.",
+   "html": "Claude Tag is in public beta on Claude Team and Enterprise plans, and isn’t available on Free, Pro, or Max. You’ll need a Claude organization Owner and a Slack workspace admin to connect the two. An admin must also turn on Routines, and Team plans need usage credits before Claude responds."
+  },
+  {
+   "type": "paragraph",
+   "text": "Set up Claude’s access with a bundle.",
+   "html": "Set up Claude’s access with a bundle."
+  },
+  {
+   "type": "paragraph",
+   "text": "In channels, Claude works under its own agent identity , with service accounts rather than anyone’s personal login. Group the connectors, repos, and instructions it needs in a bundle , and attach them org-wide, per workspace, or per channel. That sets what Claude can reach in each place, and everyone in a channel gets the same access. Start narrow: only what the first channel’s job needs.",
+   "html": "In channels, Claude works under its own <a href=\"https://claude.com/docs/claude-tag/concepts/agent-identity\">agent identity</a>, with service accounts rather than anyone’s personal login. Group the connectors, repos, and instructions it needs in a <a href=\"https://claude.com/docs/claude-tag/admins/add-connections\">bundle</a>, and attach them org-wide, per workspace, or per channel. That sets what Claude can reach in each place, and everyone in a channel gets the same access. Start narrow: only what the first channel’s job needs."
+  },
+  {
+   "type": "paragraph",
+   "text": "Experiment in a private channel.",
+   "html": "Experiment in a private channel."
+  },
+  {
+   "type": "paragraph",
+   "text": "Nearly half the startups we spoke with started their Claude Tag journey by having a small cross-functional team experiment in a private channel. “Start private with a mix of roles, then move to a group channel,” said Sameer.",
+   "html": "Nearly half the startups we spoke with started their Claude Tag journey by having a small cross-functional team experiment in a private channel. “Start private with a mix of roles, then move to a group channel,” said Sameer."
+  },
+  {
+   "type": "paragraph",
+   "text": "Determine the boundaries.",
+   "html": "Determine the boundaries."
+  },
+  {
+   "type": "paragraph",
+   "text": "By default, anyone in your Slack workspace can use Claude, even without a Claude account. You can restrict access to your org and limit search to channels Claude is in. On Enterprise, you can also restrict access to specific roles or chosen channels.",
+   "html": "By default, anyone in your Slack workspace can use Claude, even without a Claude account. You can <a href=\"https://claude.com/docs/claude-tag/admins/restrict-access\">restrict access</a> to your org and limit search to channels Claude is in. On Enterprise, you can also restrict access to specific roles or chosen channels."
+  },
+  {
+   "type": "paragraph",
+   "text": "Set clear expectations for what Claude can do and can never do. Several teams we spoke with let Claude open draft PRs, but people review and merge. For Orderful, Claude Code , not Tag, handles “infrastructure changes, audits, sensitive data.” For a “hard call,” such as “a PR that touches more than one service,” Claude gets a second opinion. Moritz doesn’t give Claude Tag access to client documents or privileged conversations with its lawyers.",
+   "html": "Set clear expectations for what Claude can do and can never do. Several teams we spoke with let Claude open draft PRs, but people review and merge. For Orderful, <a href=\"https://claude.com/resources/articles/claude-code-guide-for-startups\">Claude Code</a>, not Tag, handles “infrastructure changes, audits, sensitive data.” For a “hard call,” such as “a PR that touches more than one service,” Claude gets a second opinion. Moritz doesn’t give Claude Tag access to client documents or privileged conversations with its lawyers."
+  },
+  {
+   "type": "paragraph",
+   "text": "Start your security review early.",
+   "html": "Start your security review early."
+  },
+  {
+   "type": "paragraph",
+   "text": "The usual questions are data retention and what Claude can reach, and the security and data lifecycle pages answer both. Claude Tag isn’t available to orgs with zero data retention turned on, a customer-managed encryption (CMEK) policy, or the HIPAA configuration, and it isn’t covered by our Business Associate Agreement, so check that before you plan a rollout.",
+   "html": "The usual questions are data retention and what Claude can reach, and the <a href=\"https://claude.com/docs/claude-tag/concepts/security-and-data\">security</a> and <a href=\"https://claude.com/docs/claude-tag/concepts/data-lifecycle\">data lifecycle</a> pages answer both. Claude Tag isn’t available to orgs with zero data retention turned on, a customer-managed encryption (CMEK) policy, or the HIPAA configuration, and it isn’t covered by our Business Associate Agreement, so check that before you plan a rollout."
+  },
+  {
+   "type": "paragraph",
+   "text": "Set a budget and alerts.",
+   "html": "Set a budget and alerts."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Tag bills by usage, so an early conversation avoids surprises as adoption grows. You can set spend limits overall and per channel, choose the model per channel, and attribute costs by user using the Enterprise Analytics API. Orderful runs an org-wide cap with alerts at 75% and 90%. “We have extreme ownership on the channel costs. The owner justifies that ‘yes, this spend is reasonable for the output / outcomes,’” said Alex Dejeu, engineering manager at Kikoff. Use your first channel’s actual costs to size the next one.",
+   "html": "Claude Tag bills by usage, so an early conversation avoids surprises as adoption grows. You can <a href=\"https://claude.com/docs/claude-tag/admins/set-spend-limit\">set spend limits</a> overall and per channel, choose the model per channel, and <a href=\"https://claude.com/docs/claude-tag/admins/attribute-costs\">attribute costs</a> by user using the Enterprise Analytics API. Orderful runs an org-wide cap with alerts at 75% and 90%. “We have extreme ownership on the channel costs. The owner justifies that ‘yes, this spend is reasonable for the output / outcomes,’” said Alex Dejeu, engineering manager at Kikoff. Use your first channel’s actual costs to size the next one."
+  },
+  {
+   "type": "paragraph",
+   "text": "Deployment",
+   "html": "Deployment"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pick one clear task in a channel your team already uses, like on-call alerts or bug triage.",
+   "html": "Pick one clear task in a channel your team already uses, like on-call alerts or bug triage."
+  },
+  {
+   "type": "paragraph",
+   "text": "“We experiment on certain teams, see what works, then once confident we’ve worked out the kinks, we push the idea out to other teams to add to their own similar channels as well. We want to avoid trust breaking experiences with folks with lower tolerance to AI mistakes,” said Alex Dejeu, engineering manager at Kikoff.",
+   "html": "“We experiment on certain teams, see what works, then once confident we’ve worked out the kinks, we push the idea out to other teams to add to their own similar channels as well. We want to avoid trust breaking experiences with folks with lower tolerance to AI mistakes,” said Alex Dejeu, engineering manager at Kikoff."
+  },
+  {
+   "type": "paragraph",
+   "text": "Prime your experts and culture bearers.",
+   "html": "Prime your experts and culture bearers."
+  },
+  {
+   "type": "paragraph",
+   "text": "Have the people your team already trusts use Claude first, and in the open.",
+   "html": "Have the people your team already trusts use Claude first, and in the open."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Going back and forth with Claude in the open has been productive and fun. Several people in sales and customer success have watched experts [interact with Claude Tag], then started asking Claude themselves, and got value fast,” said Sameer Bansal, principal AI engineer at Valence.",
+   "html": "“Going back and forth with Claude in the open has been productive and fun. Several people in sales and customer success have watched experts [interact with Claude Tag], then started asking Claude themselves, and got value fast,” said Sameer Bansal, principal AI engineer at Valence."
+  },
+  {
+   "type": "paragraph",
+   "text": "Tune the noise.",
+   "html": "Tune the noise."
+  },
+  {
+   "type": "paragraph",
+   "text": "Multiple startups told us they needed to adjust Claude’s chattiness. Too chatty is one risk.",
+   "html": "Multiple startups told us they needed to adjust Claude’s chattiness. Too chatty is one risk."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Conversation in ad hoc requests can sometimes get noisy. We’ve been trying to tune down the responsiveness here and also be more principled on what we use Claude on ad hoc requests for,” said Mike Chen, head of engineering at NavigateAI.",
+   "html": "“Conversation in ad hoc requests can sometimes get noisy. We’ve been trying to tune down the responsiveness here and also be more principled on what we use Claude on ad hoc requests for,” said Mike Chen, head of engineering at NavigateAI."
+  },
+  {
+   "type": "paragraph",
+   "text": "Too little chattiness is also a risk, however. In busy channels, “You either have to @ every time or it won’t do much,” said Will Hu, cofounder at Flagler Health. And “if no one is watching a channel closely or interacts with it, it will sit idle.”",
+   "html": "Too little chattiness is also a risk, however. In busy channels, “You either have to @ every time or it won’t do much,” said Will Hu, cofounder at Flagler Health. And “if no one is watching a channel closely or interacts with it, it will sit idle.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "Have teammates connect their own accounts.",
+   "html": "Have teammates connect their own accounts."
+  },
+  {
+   "type": "paragraph",
+   "text": "The admin bundles from setup are what Claude can reach for everyone in a channel. Personal connectors work differently: Claude acts with the permissions of the person asking, so it can pull from their docs, inbox, or CRM once they approve it (an Owner adds the connector for the org first, and on Enterprise an admin manages personal connectors). The answer still posts in the channel, so choose “Allow with review” for anything sensitive.",
+   "html": "The admin bundles from setup are what Claude can reach for everyone in a channel. <a href=\"https://claude.com/docs/claude-tag/concepts/personal-connectors\">Personal connectors</a> work differently: Claude acts with the permissions of the person asking, so it can pull from their docs, inbox, or CRM once they approve it (an Owner adds the connector for the org first, and on Enterprise an admin manages personal connectors). The answer still posts in the channel, so choose “Allow with review” for anything sensitive."
+  },
+  {
+   "type": "paragraph",
+   "text": "Write channel instructions like you’re onboarding a new hire:",
+   "html": "Write channel instructions like you’re onboarding a new hire:"
+  },
+  {
+   "type": "paragraph",
+   "text": "what to check first, when to open a PR, when to ask, and that “no action needed” is a valid answer.",
+   "html": "what to check first, when to open a PR, when to ask, and that “no action needed” is a valid answer."
+  },
+  {
+   "type": "paragraph",
+   "text": "Give Claude feedback in the channel, not in DMs.",
+   "html": "Give Claude feedback in the channel, not in DMs."
+  },
+  {
+   "type": "paragraph",
+   "text": "Correct it in the thread. It remembers per channel , and teammates learn how to work with it by watching. For a lasting fix, ask Claude to update its memory for this channel.",
+   "html": "Correct it in the thread. It <a href=\"https://claude.com/docs/claude-tag/users/memory\">remembers per channel</a>, and teammates learn how to work with it by watching. For a lasting fix, ask Claude to update its memory for this channel."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/7e4a82b6f73aabecf6a5a5fe148c38a53659ba7a.png",
+   "alt": "Two Slack messages from Valence employees thanking a colleague for working through a question with Claude in the open.",
+   "caption": "Two Valence employees thank a colleague after watching them work through a question with Claude in the open. Used with permission from Valence.",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "Not sure where to go next? Tag Claude and ask what it has learned about your org and which use cases it would expand to.",
+   "html": "Not sure where to go next? Tag Claude and ask what it has learned about your org and which use cases it would expand to."
+  },
+  {
+   "type": "paragraph",
+   "text": "Moritz’s co-founder and CTO, Stefan Mandaric, asked Claude to recommend use cases for each team. Fifteen minutes later, it had read the firm’s Slack channels, Linear issues, Notion SOPs, Drive, and Metabase dashboards, and published 25. “18 of 25 worked with no further setup. That became our rollout plan.”",
+   "html": "Moritz’s co-founder and CTO, Stefan Mandaric, asked Claude to recommend use cases for each team. Fifteen minutes later, it had read the firm’s Slack channels, Linear issues, Notion SOPs, Drive, and Metabase dashboards, and published 25. “18 of 25 worked with no further setup. That became our rollout plan.”"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Last word: what we learned from the wow moments",
+   "html": "Last word: what we learned from the wow moments"
+  },
+  {
+   "type": "paragraph",
+   "text": "The wow moments weren’t always about speed. Often, Claude found something no one had asked it to look for. Sometimes the surprise was restraint. And sometimes the surprise was the unexpected exchanges. “Eventually you get used to Claude jumping in on jokes, and you soon appreciate that it’s an easy audience and the first one to laugh,” said Piers MacDonald, CTO at Orderful.",
+   "html": "The wow moments weren’t always about speed. Often, Claude found something no one had asked it to look for. Sometimes the surprise was restraint. And sometimes the surprise was the unexpected exchanges. “Eventually you get used to Claude jumping in on jokes, and you soon appreciate that it’s an easy audience and the first one to laugh,” said Piers MacDonald, CTO at Orderful."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/8884ca89d9b6e0bf91eb7b426d8546c971d8079d.png",
+   "alt": "Slack thread with an image reply and reactions.",
+   "caption": "Recreated Orderful conversation in Slack. Used with permission from Orderful.",
+   "local": null
+  },
+  {
+   "type": "paragraph",
+   "text": "We hope you found this guide useful. Special thanks to Campfire, Descript, Flagler Health, Kikoff, Moritz, NavigateAI, Orderful and Valence for sharing their experiences and insights.",
+   "html": "We hope you found this guide useful. Special thanks to Campfire, Descript, Flagler Health, Kikoff, Moritz, NavigateAI, Orderful and Valence for sharing their experiences and insights."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Additional resources",
+   "html": "Additional resources"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Get started",
+   "html": "Get started"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Claude Tag overview",
+     "html": "<a href=\"https://claude.com/product/tag\">Claude Tag overview</a>"
+    },
+    {
+     "text": "Claude Tag documentation",
+     "html": "<a href=\"https://claude.com/docs/claude-tag\">Claude Tag documentation</a>"
+    },
+    {
+     "text": "Set up Claude Tag",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/setup-overview\">Set up Claude Tag</a>"
+    },
+    {
+     "text": "On-call guided setup",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/setup-oncall\">On-call guided setup</a>"
+    },
+    {
+     "text": "Troubleshoot setup",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/troubleshooting\">Troubleshoot setup</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Connect your tools",
+   "html": "Connect your tools"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Add connections and bundles",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/add-connections\">Add connections and bundles</a>"
+    },
+    {
+     "text": "Configure GitHub access",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/configure-github\">Configure GitHub access</a>"
+    },
+    {
+     "text": "Personal connectors",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/concepts/personal-connectors\">Personal connectors</a>"
+    },
+    {
+     "text": "Network requirements",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/network-requirements\">Network requirements</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Access, security and spend",
+   "html": "Access, security and spend"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Restrict access",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/restrict-access\">Restrict access</a>"
+    },
+    {
+     "text": "How agent identity works",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/concepts/agent-identity\">How agent identity works</a>"
+    },
+    {
+     "text": "Security and data",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/concepts/security-and-data\">Security and data</a>"
+    },
+    {
+     "text": "Data lifecycle and deletion",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/concepts/data-lifecycle\">Data lifecycle and deletion</a>"
+    },
+    {
+     "text": "What the Claude Slack app can access",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/for-slack-admins\">What the Claude Slack app can access</a>"
+    },
+    {
+     "text": "Set spend limits",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/set-spend-limit\">Set spend limits</a>"
+    },
+    {
+     "text": "Attribute costs to users",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/admins/attribute-costs\">Attribute costs to users</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Work with Claude in Slack",
+   "html": "Work with Claude in Slack"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Control when Claude responds",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/when-claude-responds\">Control when Claude responds</a>"
+    },
+    {
+     "text": "Commands Claude Tag understands",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/commands\">Commands Claude Tag understands</a>"
+    },
+    {
+     "text": "Channel memory",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/memory\">Channel memory</a>"
+    },
+    {
+     "text": "Set up routines",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/proactivity\">Set up routines</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Use cases",
+   "html": "Use cases"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Use case library",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/use-cases\">Use case library</a>"
+    },
+    {
+     "text": "Fix bugs",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/use-cases/fix-bugs\">Fix bugs</a>"
+    },
+    {
+     "text": "Answer data questions",
+     "html": "<a href=\"https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions\">Answer data questions</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "How Anthropic uses Claude Tag",
+   "html": "How Anthropic uses Claude Tag"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "How Claude Tag serves as Anthropic’s first responder for CI/CD failures",
+     "html": "<a href=\"https://claude.com/resources/articles/ai-ci-cd-on-call\">How Claude Tag serves as Anthropic’s first responder for CI/CD failures</a>"
+    },
+    {
+     "text": "How Anthropic enables self-service data analytics with Claude",
+     "html": "<a href=\"https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude\">How Anthropic enables self-service data analytics with Claude</a>"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Tag",
+   "href": "https://claude.com/product/tag"
+  },
+  {
+   "text": "a first responder",
+   "href": "https://claude.com/resources/articles/ai-ci-cd-on-call"
+  },
+  {
+   "text": "In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two",
+   "href": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions"
+  },
+  {
+   "text": "Answer data questions",
+   "href": "https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions"
+  },
+  {
+   "text": "Set up routines",
+   "href": "https://claude.com/docs/claude-tag/users/proactivity"
+  },
+  {
+   "text": "agent identity",
+   "href": "https://claude.com/docs/claude-tag/concepts/agent-identity"
+  },
+  {
+   "text": "bundle",
+   "href": "https://claude.com/docs/claude-tag/admins/add-connections"
+  },
+  {
+   "text": "restrict access",
+   "href": "https://claude.com/docs/claude-tag/admins/restrict-access"
+  },
+  {
+   "text": "Claude Code",
+   "href": "https://claude.com/resources/articles/claude-code-guide-for-startups"
+  },
+  {
+   "text": "security",
+   "href": "https://claude.com/docs/claude-tag/concepts/security-and-data"
+  },
+  {
+   "text": "data lifecycle",
+   "href": "https://claude.com/docs/claude-tag/concepts/data-lifecycle"
+  },
+  {
+   "text": "set spend limits",
+   "href": "https://claude.com/docs/claude-tag/admins/set-spend-limit"
+  },
+  {
+   "text": "attribute costs",
+   "href": "https://claude.com/docs/claude-tag/admins/attribute-costs"
+  },
+  {
+   "text": "Personal connectors",
+   "href": "https://claude.com/docs/claude-tag/concepts/personal-connectors"
+  },
+  {
+   "text": "remembers per channel",
+   "href": "https://claude.com/docs/claude-tag/users/memory"
+  },
+  {
+   "text": "Claude Tag documentation",
+   "href": "https://claude.com/docs/claude-tag"
+  },
+  {
+   "text": "Set up Claude Tag",
+   "href": "https://claude.com/docs/claude-tag/admins/setup-overview"
+  },
+  {
+   "text": "On-call guided setup",
+   "href": "https://claude.com/docs/claude-tag/admins/setup-oncall"
+  },
+  {
+   "text": "Troubleshoot setup",
+   "href": "https://claude.com/docs/claude-tag/admins/troubleshooting"
+  },
+  {
+   "text": "Configure GitHub access",
+   "href": "https://claude.com/docs/claude-tag/admins/configure-github"
+  },
+  {
+   "text": "Network requirements",
+   "href": "https://claude.com/docs/claude-tag/admins/network-requirements"
+  },
+  {
+   "text": "What the Claude Slack app can access",
+   "href": "https://claude.com/docs/claude-tag/admins/for-slack-admins"
+  },
+  {
+   "text": "Control when Claude responds",
+   "href": "https://claude.com/docs/claude-tag/users/when-claude-responds"
+  },
+  {
+   "text": "Commands Claude Tag understands",
+   "href": "https://claude.com/docs/claude-tag/users/commands"
+  },
+  {
+   "text": "Use case library",
+   "href": "https://claude.com/docs/claude-tag/users/use-cases"
+  },
+  {
+   "text": "Fix bugs",
+   "href": "https://claude.com/docs/claude-tag/users/use-cases/fix-bugs"
+  },
+  {
+   "text": "How Anthropic enables self-service data analytics with Claude",
+   "href": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude"
+  }
+ ],
+ "word_count": 3860,
+ "fetched_at": "2026-12-03T03:43:21+00:00"
+}

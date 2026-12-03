@@ -5731,6 +5731,14 @@
       "updated": "2026-12-03T03:43:15+00:00",
       "slug": "claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor",
       "episode": 139
+    },
+    "https://claude.com/resources/articles/claude-tag-guide-for-startups": {
+      "first_seen": "2026-12-03T04:07:15+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-03T04:07:15+00:00",
+      "slug": "claude-blog-2026-11-13-claude-tag-guide-for-startups",
+      "episode": 140
     }
   },
   "episodes": [
@@ -13254,6 +13262,132 @@
       "hero": "https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-13-claude-tag-guide-for-startups",
+      "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "source": "claude-blog",
+      "title": "The Claude Tag guide for startups",
+      "subtitle": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
+      "date": "2026-11-13T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Tag",
+          "href": "https://claude.com/product/tag"
+        },
+        {
+          "text": "a first responder",
+          "href": "https://claude.com/resources/articles/ai-ci-cd-on-call"
+        },
+        {
+          "text": "In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two",
+          "href": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions"
+        },
+        {
+          "text": "Answer data questions",
+          "href": "https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions"
+        },
+        {
+          "text": "Set up routines",
+          "href": "https://claude.com/docs/claude-tag/users/proactivity"
+        },
+        {
+          "text": "agent identity",
+          "href": "https://claude.com/docs/claude-tag/concepts/agent-identity"
+        },
+        {
+          "text": "bundle",
+          "href": "https://claude.com/docs/claude-tag/admins/add-connections"
+        },
+        {
+          "text": "restrict access",
+          "href": "https://claude.com/docs/claude-tag/admins/restrict-access"
+        },
+        {
+          "text": "Claude Code",
+          "href": "https://claude.com/resources/articles/claude-code-guide-for-startups"
+        },
+        {
+          "text": "security",
+          "href": "https://claude.com/docs/claude-tag/concepts/security-and-data"
+        },
+        {
+          "text": "data lifecycle",
+          "href": "https://claude.com/docs/claude-tag/concepts/data-lifecycle"
+        },
+        {
+          "text": "set spend limits",
+          "href": "https://claude.com/docs/claude-tag/admins/set-spend-limit"
+        },
+        {
+          "text": "attribute costs",
+          "href": "https://claude.com/docs/claude-tag/admins/attribute-costs"
+        },
+        {
+          "text": "Personal connectors",
+          "href": "https://claude.com/docs/claude-tag/concepts/personal-connectors"
+        },
+        {
+          "text": "remembers per channel",
+          "href": "https://claude.com/docs/claude-tag/users/memory"
+        },
+        {
+          "text": "Claude Tag documentation",
+          "href": "https://claude.com/docs/claude-tag"
+        },
+        {
+          "text": "Set up Claude Tag",
+          "href": "https://claude.com/docs/claude-tag/admins/setup-overview"
+        },
+        {
+          "text": "On-call guided setup",
+          "href": "https://claude.com/docs/claude-tag/admins/setup-oncall"
+        },
+        {
+          "text": "Troubleshoot setup",
+          "href": "https://claude.com/docs/claude-tag/admins/troubleshooting"
+        },
+        {
+          "text": "Configure GitHub access",
+          "href": "https://claude.com/docs/claude-tag/admins/configure-github"
+        },
+        {
+          "text": "Network requirements",
+          "href": "https://claude.com/docs/claude-tag/admins/network-requirements"
+        },
+        {
+          "text": "What the Claude Slack app can access",
+          "href": "https://claude.com/docs/claude-tag/admins/for-slack-admins"
+        },
+        {
+          "text": "Control when Claude responds",
+          "href": "https://claude.com/docs/claude-tag/users/when-claude-responds"
+        },
+        {
+          "text": "Commands Claude Tag understands",
+          "href": "https://claude.com/docs/claude-tag/users/commands"
+        },
+        {
+          "text": "Use case library",
+          "href": "https://claude.com/docs/claude-tag/users/use-cases"
+        },
+        {
+          "text": "Fix bugs",
+          "href": "https://claude.com/docs/claude-tag/users/use-cases/fix-bugs"
+        },
+        {
+          "text": "How Anthropic enables self-service data analytics with Claude",
+          "href": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude"
+        }
+      ],
+      "word_count": 3860,
+      "duration": 1857.724082,
+      "bytes": 15623273,
+      "episode": 140,
+      "created": "2026-12-03T04:07:15+00:00",
+      "hero": "https://claude.com/resources/articles/claude-tag-guide-for-startups/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-16-coordinated-vulnerability-disclosure-timelines",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
       "source": "research",
@@ -13815,6 +13949,6 @@
       "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
     }
   ],
-  "next_episode": 140,
+  "next_episode": 141,
   "baseline_date": "2026-08-14"
 }

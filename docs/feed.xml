@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 03:43:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:07:16 +0000</lastBuildDate>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -745,6 +745,98 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>126</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-building-always-on-agents.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-building-always-on-agents.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: The Claude Tag guide for startups</title>
+      <itunes:title>Claude Blog: The Claude Tag guide for startups</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-claude-tag-guide-for-startups/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-tag-guide-for-startups</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.
+
+Source: https://claude.com/resources/articles/claude-tag-guide-for-startups
+Published November 13, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Tag: https://claude.com/product/tag
+• a first responder: https://claude.com/resources/articles/ai-ci-cd-on-call
+• In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two: https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions
+• Answer data questions: https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions
+• Set up routines: https://claude.com/docs/claude-tag/users/proactivity
+• agent identity: https://claude.com/docs/claude-tag/concepts/agent-identity
+• bundle: https://claude.com/docs/claude-tag/admins/add-connections
+• restrict access: https://claude.com/docs/claude-tag/admins/restrict-access
+• Claude Code: https://claude.com/resources/articles/claude-code-guide-for-startups
+• security: https://claude.com/docs/claude-tag/concepts/security-and-data
+• data lifecycle: https://claude.com/docs/claude-tag/concepts/data-lifecycle
+• set spend limits: https://claude.com/docs/claude-tag/admins/set-spend-limit
+• attribute costs: https://claude.com/docs/claude-tag/admins/attribute-costs
+• Personal connectors: https://claude.com/docs/claude-tag/concepts/personal-connectors
+• remembers per channel: https://claude.com/docs/claude-tag/users/memory
+• Claude Tag documentation: https://claude.com/docs/claude-tag
+• Set up Claude Tag: https://claude.com/docs/claude-tag/admins/setup-overview
+• On-call guided setup: https://claude.com/docs/claude-tag/admins/setup-oncall
+• Troubleshoot setup: https://claude.com/docs/claude-tag/admins/troubleshooting
+• Configure GitHub access: https://claude.com/docs/claude-tag/admins/configure-github
+• Network requirements: https://claude.com/docs/claude-tag/admins/network-requirements
+• What the Claude Slack app can access: https://claude.com/docs/claude-tag/admins/for-slack-admins
+• Control when Claude responds: https://claude.com/docs/claude-tag/users/when-claude-responds
+• Commands Claude Tag understands: https://claude.com/docs/claude-tag/users/commands
+• Use case library: https://claude.com/docs/claude-tag/users/use-cases
+• Fix bugs: https://claude.com/docs/claude-tag/users/use-cases/fix-bugs
+• How Anthropic enables self-service data analytics with Claude: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-claude-tag-guide-for-startups/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-tag-guide-for-startups">https://claude.com/resources/articles/claude-tag-guide-for-startups</a><br/><strong>Published:</strong> November 13, 2026 · Claude Blog<br/><strong>Length:</strong> 3,860 words · 30 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/product/tag">Claude Tag</a></li><li><a href="https://claude.com/resources/articles/ai-ci-cd-on-call">a first responder</a></li><li><a href="https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions">In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two</a></li><li><a href="https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions">Answer data questions</a></li><li><a href="https://claude.com/docs/claude-tag/users/proactivity">Set up routines</a></li><li><a href="https://claude.com/docs/claude-tag/concepts/agent-identity">agent identity</a></li><li><a href="https://claude.com/docs/claude-tag/admins/add-connections">bundle</a></li><li><a href="https://claude.com/docs/claude-tag/admins/restrict-access">restrict access</a></li><li><a href="https://claude.com/resources/articles/claude-code-guide-for-startups">Claude Code</a></li><li><a href="https://claude.com/docs/claude-tag/concepts/security-and-data">security</a></li><li><a href="https://claude.com/docs/claude-tag/concepts/data-lifecycle">data lifecycle</a></li><li><a href="https://claude.com/docs/claude-tag/admins/set-spend-limit">set spend limits</a></li><li><a href="https://claude.com/docs/claude-tag/admins/attribute-costs">attribute costs</a></li><li><a href="https://claude.com/docs/claude-tag/concepts/personal-connectors">Personal connectors</a></li><li><a href="https://claude.com/docs/claude-tag/users/memory">remembers per channel</a></li><li><a href="https://claude.com/docs/claude-tag">Claude Tag documentation</a></li><li><a href="https://claude.com/docs/claude-tag/admins/setup-overview">Set up Claude Tag</a></li><li><a href="https://claude.com/docs/claude-tag/admins/setup-oncall">On-call guided setup</a></li><li><a href="https://claude.com/docs/claude-tag/admins/troubleshooting">Troubleshoot setup</a></li><li><a href="https://claude.com/docs/claude-tag/admins/configure-github">Configure GitHub access</a></li><li><a href="https://claude.com/docs/claude-tag/admins/network-requirements">Network requirements</a></li><li><a href="https://claude.com/docs/claude-tag/admins/for-slack-admins">What the Claude Slack app can access</a></li><li><a href="https://claude.com/docs/claude-tag/users/when-claude-responds">Control when Claude responds</a></li><li><a href="https://claude.com/docs/claude-tag/users/commands">Commands Claude Tag understands</a></li><li><a href="https://claude.com/docs/claude-tag/users/use-cases">Use case library</a></li><li><a href="https://claude.com/docs/claude-tag/users/use-cases/fix-bugs">Fix bugs</a></li><li><a href="https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude">How Anthropic enables self-service data analytics with Claude</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-claude-tag-guide-for-startups/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-13-claude-tag-guide-for-startups.mp3" length="15623273" type="audio/mpeg"/>
+      <itunes:duration>1858</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-13-claude-tag-guide-for-startups.jpg?v=840376f6"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-claude-tag-guide-for-startups.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-13-claude-tag-guide-for-startups.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.</itunes:subtitle>
+      <itunes:summary>Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.
+
+Source: https://claude.com/resources/articles/claude-tag-guide-for-startups
+Published November 13, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Tag: https://claude.com/product/tag
+• a first responder: https://claude.com/resources/articles/ai-ci-cd-on-call
+• In one of our data channels over a month, Claude Tag answered more than 75% of questions people posted, typically within a minute or two: https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions
+• Answer data questions: https://claude.com/docs/claude-tag/users/use-cases/answer-data-questions
+• Set up routines: https://claude.com/docs/claude-tag/users/proactivity
+• agent identity: https://claude.com/docs/claude-tag/concepts/agent-identity
+• bundle: https://claude.com/docs/claude-tag/admins/add-connections
+• restrict access: https://claude.com/docs/claude-tag/admins/restrict-access
+• Claude Code: https://claude.com/resources/articles/claude-code-guide-for-startups
+• security: https://claude.com/docs/claude-tag/concepts/security-and-data
+• data lifecycle: https://claude.com/docs/claude-tag/concepts/data-lifecycle
+• set spend limits: https://claude.com/docs/claude-tag/admins/set-spend-limit
+• attribute costs: https://claude.com/docs/claude-tag/admins/attribute-costs
+• Personal connectors: https://claude.com/docs/claude-tag/concepts/personal-connectors
+• remembers per channel: https://claude.com/docs/claude-tag/users/memory
+• Claude Tag documentation: https://claude.com/docs/claude-tag
+• Set up Claude Tag: https://claude.com/docs/claude-tag/admins/setup-overview
+• On-call guided setup: https://claude.com/docs/claude-tag/admins/setup-oncall
+• Troubleshoot setup: https://claude.com/docs/claude-tag/admins/troubleshooting
+• Configure GitHub access: https://claude.com/docs/claude-tag/admins/configure-github
+• Network requirements: https://claude.com/docs/claude-tag/admins/network-requirements
+• What the Claude Slack app can access: https://claude.com/docs/claude-tag/admins/for-slack-admins
+• Control when Claude responds: https://claude.com/docs/claude-tag/users/when-claude-responds
+• Commands Claude Tag understands: https://claude.com/docs/claude-tag/users/commands
+• Use case library: https://claude.com/docs/claude-tag/users/use-cases
+• Fix bugs: https://claude.com/docs/claude-tag/users/use-cases/fix-bugs
+• How Anthropic enables self-service data analytics with Claude: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-13-claude-tag-guide-for-startups/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>140</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-claude-tag-guide-for-startups.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-13-claude-tag-guide-for-startups.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: J. Crew brings its signature approach to styling to life with Claude</title>

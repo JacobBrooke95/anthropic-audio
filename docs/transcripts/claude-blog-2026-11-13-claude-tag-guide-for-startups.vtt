@@ -1,0 +1,1005 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.569
+This is Anthropic, Read Aloud. Today: The Claude Tag guide for startups.
+
+2
+00:00:07.869 --> 00:00:09.811
+The Claude Tag guide for startups.
+
+3
+00:00:10.261 --> 00:00:18.805
+Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.
+
+4
+00:00:19.255 --> 00:00:23.458
+From Claude Blog, published November 13, 2026.
+
+5
+00:00:24.458 --> 00:00:40.921
+Startups frequently work at a fast pace with lean teams wearing many hats. In many ways, Claude Tag (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together.
+
+6
+00:00:41.371 --> 00:00:55.109
+For startup teams new to using Claude Tag, one of the most frequent questions is “which channels should I add Claude to first?” To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams.
+
+7
+00:00:55.909 --> 00:00:57.314
+Featuring insights from.
+
+8
+00:00:57.764 --> 00:01:13.018
+We heard from leaders at companies with visions from reinventing law firms to building the next generation of resource planning software. Some had added Claude to nearly every channel while others had focused deeply on one or two specific use cases.
+
+9
+00:01:13.468 --> 00:01:14.843
+Table with 9 rows.
+
+10
+00:01:15.083 --> 00:01:21.017
+Header: Company; On call; Thread to P R; Company brain; Self-serve data; Routine reporting.
+
+11
+00:01:21.257 --> 00:01:30.141
+Company: Kikoff; On call: ●; Thread to P R: ●; Self-serve data: ●; Routine reporting: ●.
+
+12
+00:01:30.381 --> 00:01:39.468
+Company: NavigateAI; On call: ●; Thread to P R: ●; Company brain: ●; Routine reporting: ●.
+
+13
+00:01:39.708 --> 00:01:46.040
+Company: Campfire; On call: ●; Thread to P R: ●; Company brain: ●.
+
+14
+00:01:46.280 --> 00:01:52.788
+Company: Flagler Health; On call: ●; Thread to P R: ●; Company brain: ●.
+
+15
+00:01:53.028 --> 00:01:57.838
+Company: Moritz; Company brain: ●; Routine reporting: ●.
+
+16
+00:01:58.078 --> 00:02:06.413
+Company: Orderful; On call: ●; Thread to P R: ●; Company brain: ●; Self-serve data: ●.
+
+17
+00:02:06.653 --> 00:02:13.561
+Company: Valence; Thread to P R: ●; Company brain: ●; Routine reporting: ●.
+
+18
+00:02:13.801 --> 00:02:21.116
+Company: Descript; Thread to P R: ●; Self-serve data: ●; Routine reporting: ●.
+
+19
+00:02:21.566 --> 00:02:33.435
+But everyone we spoke with shared an “aha!” moment where they realized a minutes-long Claude Tag conversation replaced days of work or uncovered insights that would otherwise have remained hidden.
+
+20
+00:02:33.885 --> 00:02:49.172
+The most common are contained in this guide, each with practical implementation details designed to help founders find and deploy the use cases that will move the needle for their team. Here are some examples of how the needle moved for the startups we spoke with:
+
+21
+00:02:49.622 --> 00:02:51.251
+Figure 1: Campfire.
+
+22
+00:02:51.701 --> 00:02:52.477
+21
+
+23
+00:02:52.927 --> 00:02:55.183
+minutes from Slack mention to open P R
+
+24
+00:02:55.633 --> 00:02:57.539
+Figure 2: NavigateAI.
+
+25
+00:02:57.989 --> 00:02:59.373
+134
+
+26
+00:02:59.823 --> 00:03:01.913
+pull requests merged from Slack threads
+
+27
+00:03:02.363 --> 00:03:03.808
+Figure 3: Moritz.
+
+28
+00:03:04.258 --> 00:03:04.852
+5
+
+29
+00:03:05.302 --> 00:03:08.609
+minutes for the daily end-of-shift update, down from 1 hour
+
+30
+00:03:09.059 --> 00:03:10.635
+Figure 4: Valence.
+
+31
+00:03:11.085 --> 00:03:11.602
+<1
+
+32
+00:03:12.052 --> 00:03:14.645
+hour from client ask to no-code solution
+
+33
+00:03:15.095 --> 00:03:16.574
+Figure 5: Orderful.
+
+34
+00:03:17.024 --> 00:03:17.541
+2
+
+35
+00:03:17.991 --> 00:03:20.107
+days from Slack question to production
+
+36
+00:03:20.557 --> 00:03:22.101
+Figure 6: Descript.
+
+37
+00:03:22.551 --> 00:03:23.526
+Days to hours
+
+38
+00:03:23.976 --> 00:03:25.516
+of recurring reporting prep
+
+39
+00:03:25.966 --> 00:03:33.584
+In this guide, we share the most common use cases, channels, and collective insights from leading startups for using Claude Tag.
+
+40
+00:03:34.384 --> 00:03:36.007
+Top channels to tag Claude.
+
+41
+00:03:36.457 --> 00:03:44.657
+The eight startups we spoke with use Claude Tag across Slack, but a handful of channels came up again and again as the best places to start.
+
+42
+00:03:45.457 --> 00:03:46.933
+01 Claude on call.
+
+43
+00:03:47.383 --> 00:03:48.525
+Example setups:
+
+44
+00:03:48.975 --> 00:03:49.637
+Channels
+
+45
+00:03:50.087 --> 00:03:54.474
+#on-call #alerts-ci #deploy-watch #support-escalations
+
+46
+00:03:54.924 --> 00:03:55.750
+Connectors
+
+47
+00:03:56.200 --> 00:04:02.521
+GitHub, GitLab, Sentry, dbt, PagerDuty, Linear, Datadog, Jira, Grafana, incident.io
+
+48
+00:04:02.971 --> 00:04:04.272
+Threads and routines
+
+49
+00:04:04.722 --> 00:04:11.710
+Incident response, morning incident digest, Monday on-call handoff, daily health summary, hourly incident recap
+
+50
+00:04:12.160 --> 00:04:13.244
+Starter instruction
+
+51
+00:04:13.694 --> 00:04:36.265
+@Claude remember for this channel: monitor alerts and immediately triage each one in its own thread. Check for an existing ticket. Query the data first, then theorize, and separate what you verified from what you inferred. If it's real, name the likely root cause with links, tag the owner, and open a draft P R only if the fix is contained. If no action is needed, say so.
+
+52
+00:04:36.385 --> 00:04:39.473
+After each incident, add what you learned to [lessons file].
+
+53
+00:04:39.923 --> 00:04:55.699
+Triage channels are notoriously noisy. There are constant interruptions from Sentry errors, Datadog alerts, customer bug reports, and support requests making it difficult to find the signal from noise. It's usually the first task teams hand to Claude.
+
+54
+00:04:56.149 --> 00:05:19.337
+With Claude in the channel as a first responder, the first pass is often done before the on-call engineer opens their laptop. Claude reads each item as it lands, investigates the codebase and the tools it has access to, and shares what it found. If the fix is contained, it opens a draft P R; if not, it routes the issue to the right person with the investigation attached.
+
+55
+00:05:19.457 --> 00:05:28.387
+In these setups, a person reviews each fix before it merges, and only genuinely new problems need someone to start the investigation themselves.
+
+56
+00:05:28.837 --> 00:05:44.433
+At Campfire, which builds an A I-native ERP for finance teams, an engineer tagged Claude on a report that some of its A I agent’s finished answers weren’t reaching users. Claude had a P R open 21 minutes later, and it merged that afternoon.
+
+57
+00:05:45.233 --> 00:05:48.222
+Kikoff: A first responder in every triage channel.
+
+58
+00:05:48.672 --> 00:06:01.531
+Kikoff is a fintech startup that helps consumers build credit, solve liquidity needs, and achieve financial security. Claude Tag is the first responder in triage channels across the company, including:
+
+59
+00:06:01.981 --> 00:06:07.343
+#deploys: Claude decides what to watch after each release and flags anything it broke.
+
+60
+00:06:07.583 --> 00:06:13.796
+#alerts-ci: When a build fails, Claude finds out why and proposes a fix as a draft P R.
+
+61
+00:06:14.036 --> 00:06:19.446
+#alerts-sentry-backend: Claude takes the first pass on Sentry exceptions and crashes.
+
+62
+00:06:19.686 --> 00:06:25.983
+#dog-fooding: Claude investigates what employees flag while dogfooding and tags the right owner.
+
+63
+00:06:26.223 --> 00:06:29.602
+#support: Claude takes the first pass on support tickets.
+
+64
+00:06:30.052 --> 00:06:49.622
+Kikoff started with Claude contributing to the conversation only when mentioned, and the biggest wins came once the team let it jump in on its own. When sign-up broke, Claude traced it to a backend change, sized the impact, named the team that owned the fix, and opened a draft P R so the app would fail softly in the meantime.
+
+65
+00:06:50.072 --> 00:07:09.963
+Figure 7: Claude flags that sign-up is broken, traces it to a backend change, sizes the impact, names the team that owns the fix, and opens a draft P R so the app fails softly. A recreated conversation from Kikoff. Names and images have been modified. Used with permission from Kikoff.
+
+66
+00:07:10.083 --> 00:07:18.700
+Image description: Slack message in which Claude flags that sign-up is broken and gives the cause, scope, fix owner, and a draft P R.
+
+67
+00:07:19.150 --> 00:07:22.893
+Figure 8: Alex Dejeu, engineering manager at Kikoff.
+
+68
+00:07:23.693 --> 00:07:27.350
+NavigateAI: Fixing bugs with fragmented context.
+
+69
+00:07:27.800 --> 00:07:50.280
+NavigateAI builds A I copilots for construction field teams. They run Claude Tag in about 90 channels for alert triage, bug bashes, quick feature building, and support escalations. Since June, Claude has opened about 223 P Rs straight from Slack threads and 134 have merged with a median of two hours from open to merge.
+
+70
+00:07:50.730 --> 00:08:02.804
+Triage has been a particularly valuable use case for NavigateAI. Because Claude has so much context, it can find unintuitive root causes to issues that may have been missed at first glance.
+
+71
+00:08:03.254 --> 00:08:07.397
+Figure 9: Mike Chen, head of engineering at NavigateAI.
+
+72
+00:08:07.847 --> 00:08:19.785
+With Claude, mean time to resolve issues has improved. In one case, Claude had the root cause eight minutes after a Sentry alert fired, and the fix was merged 93 minutes after the alert.
+
+73
+00:08:20.235 --> 00:08:33.393
+“Fast-moving startups typically have to pick speed over structure. Claude Tag gives us both. It’s a brain that connects the dots across all our tools, so we get the structure without having to build it ourselves,” said Mike.
+
+74
+00:08:33.843 --> 00:08:34.369
+Tip
+
+75
+00:08:34.819 --> 00:08:52.027
+“Investing in a skills repo and giving Claude access to the skills repo has helped a lot,” said Mike. At Anthropic, our on-call setup keeps Claude’s instructions in an oncall.md file in a repo, and Claude adds what it learned to a lessons.md file after each incident.
+
+76
+00:08:52.827 --> 00:08:54.569
+02 Thread to P R.
+
+77
+00:08:55.019 --> 00:08:56.161
+Example setups:
+
+78
+00:08:56.611 --> 00:08:57.273
+Channels
+
+79
+00:08:57.723 --> 00:09:05.548
+#quick-wins #bug-bash #product-feedback #feature-requests #ux-papercuts #tech-debt #design-polish
+
+80
+00:09:05.998 --> 00:09:06.824
+Connectors
+
+81
+00:09:07.274 --> 00:09:11.424
+GitHub, GitLab, Linear, Jira, Confluence, Notion, Figma, Sentry
+
+82
+00:09:11.874 --> 00:09:13.175
+Threads and routines
+
+83
+00:09:13.625 --> 00:09:19.044
+One request per thread, weekly backlog sweep, daily P R roundup, weekly shipped recap
+
+84
+00:09:19.494 --> 00:09:20.578
+Starter instruction
+
+85
+00:09:21.028 --> 00:09:43.370
+@Claude remember for this channel: when someone describes a bug or small feature, work on it in its own thread. Check for an existing ticket and read the related code first. If details are missing, ask for them or for a real example instead of guessing. If the change is small and contained, open a draft P R with a short summary of what changed and how you tested it.
+
+86
+00:09:43.490 --> 00:09:49.889
+Never merge; a person reviews and approves. If it's too big or risky, say why and suggest a ticket.
+
+87
+00:09:50.339 --> 00:10:10.734
+Speed is one of a startup’s biggest advantages, but often small requests that delight users can get lost in the shuffle. The intelligence is often gathered by customer-facing teams, submitted in Slack, and, if it's not overlooked, eventually makes its way to Linear or Jira where it’s prioritized against hundreds of other tickets.
+
+88
+00:10:11.184 --> 00:10:27.141
+With Claude Tag, anyone can draft the P R, technical or not. Surface an idea in a thread, get live feedback from product, engineering, and GTM in the same place, and Claude turns the thread into a draft P R that reflects everyone’s input.
+
+89
+00:10:27.591 --> 00:10:38.407
+Many of the startups we spoke with used Claude Tag for the “light and delight” features or to remove papercuts that are quick to review but would otherwise not get prioritized.
+
+90
+00:10:39.207 --> 00:10:42.737
+Orderful: From Slack exchange to production feature in two days.
+
+91
+00:10:43.187 --> 00:10:55.704
+Orderful is an EDI platform that connects companies with their trading partners, through an A P I or straight from the browser. Its customers trade standard documents with their partners through the platform.
+
+92
+00:10:56.154 --> 00:11:06.744
+One document type, the 753, wasn’t supported in Orderful’s web app. The request had sat in the backlog, and shipments for one large retailer were delayed.
+
+93
+00:11:07.194 --> 00:11:23.245
+When an account manager followed up in Slack, the PM tagged Claude in: “@Claude, you should build one.” Claude asked for real examples of the document so it could build to the actual format, then opened a draft P R adding 753 support.
+
+94
+00:11:23.695 --> 00:11:42.767
+Figure 10: Claude confirms a fix works on a real 753 transaction. Names and images have been changed. Used with permission from Orderful. Image description: Slack thread in which Claude confirms a print view fix works on a real 753 transaction, and a teammate reacts.
+
+95
+00:11:43.217 --> 00:11:55.505
+The next morning, Claude filed a ticket for the accompanying 754, the retailer’s response, and opened a second P R. Both were in production about two days after the Slack exchange.
+
+96
+00:11:55.955 --> 00:12:09.442
+“Something that took weeks or months before just took a Slack conversation,” said Piers MacDonald, C T O at Orderful. “Light features with hard-to-prove value used to get stuck in the backlog. Now they have a way out.”
+
+97
+00:12:09.892 --> 00:12:10.418
+Tip
+
+98
+00:12:11.218 --> 00:12:13.176
+Give Claude something real to build from.
+
+99
+00:12:13.626 --> 00:12:21.142
+Drop a sample file, a customer message, or a screenshot in the thread, so it builds what you actually need instead of guessing.
+
+100
+00:12:21.942 --> 00:12:24.365
+Valence: From feature request to rollout.
+
+101
+00:12:24.815 --> 00:12:47.940
+Valence works with the world’s largest employers to connect enterprise talent and performance with Nadia, an A I coach. When a Valence engineer explained in Slack how to address an urgent product change requested by an important client, Claude didn’t just follow directions, it identified additional changes that needed to be made as the same configuration lived in two spots.
+
+102
+00:12:48.060 --> 00:12:51.260
+Without Claude, the initial change would have been incomplete.
+
+103
+00:12:51.710 --> 00:13:07.537
+Figure 11: Claude calls out that a requested change is actually two changes. Used with permission from Valence. Image description: Slack exchange in which a Valence engineer asks Claude to confirm a change, and Claude replies that it is two changes.
+
+104
+00:13:07.987 --> 00:13:12.083
+Figure 12: Sameer Bansal, principal A I engineer at Valence.
+
+105
+00:13:12.533 --> 00:13:26.089
+In another case, a client urgently asked for a customization. Claude checked the code and, working with an engineer, confirmed it could ship with no code change. In under an hour, a teammate had a solution ready for the client.
+
+106
+00:13:26.889 --> 00:13:28.452
+03 Company brain.
+
+107
+00:13:28.902 --> 00:13:30.045
+Example setups:
+
+108
+00:13:30.495 --> 00:13:31.157
+Channels
+
+109
+00:13:31.607 --> 00:13:34.842
+#ask-anything #company-wiki #product-questions
+
+110
+00:13:35.292 --> 00:13:36.118
+Connectors
+
+111
+00:13:36.568 --> 00:13:41.496
+GitHub, Notion, Google Drive, Linear, Jira, Confluence, Granola, Metabase
+
+112
+00:13:41.946 --> 00:13:43.246
+Threads and routines
+
+113
+00:13:43.696 --> 00:13:49.709
+One question per thread, decision log updates, weekly stale doc check, repeat questions recap
+
+114
+00:13:50.159 --> 00:13:51.244
+Starter instruction
+
+115
+00:13:51.694 --> 00:14:13.134
+@Claude remember for this channel: answer questions from our code, docs and past threads, and link your sources. If sources disagree, check the code, give the current answer, and flag the stale doc. If you aren’t sure, say so and tag the owner. When a thread reaches a decision, record it in [docs location]. Anything going to a client needs a human check first.
+
+116
+00:14:13.584 --> 00:14:22.782
+At a startup, institutional knowledge often lives in people's heads, from the intricacies of product billing codes to where the onboarding docs are hosted.
+
+117
+00:14:23.232 --> 00:14:41.189
+For many of the startups we spoke with, Claude Tag has become the company brain. Claude answers with the source, and tags the owner when it isn't confident. It keeps that knowledge current too: when a thread reaches a decision, Claude can record it in your docs the same day and flag docs that have gone stale.
+
+118
+00:14:41.639 --> 00:14:51.445
+Figure 13: Example exchange. Image description: Slack channel in which a teammate asks Claude what got decided, and Claude summarizes the channel.
+
+119
+00:14:52.245 --> 00:14:55.358
+Moritz: A live source of truth from intake to staffing.
+
+120
+00:14:55.808 --> 00:15:14.164
+Moritz is an A I-native law firm that promises a same-day turnaround on contracts, against what Moritz cites as an industry standard of at least three weeks. Everything around the legal work, from intake and quoting to staffing and follow-up, lives in Slack, with a thread per matter and a channel per client.
+
+121
+00:15:14.614 --> 00:15:31.379
+Now everyone from the C E O to paralegals asks Claude first. Questions that took up to 30 minutes of searching in Slack get answered in under two. The end-of-shift update, now drafted from the day’s threads, went from about an hour of assembly to a five-minute edit.
+
+122
+00:15:31.829 --> 00:15:46.933
+That time goes back to legal work. Claude Tag handles the administrative work around a case, like follow-up questions, reminders, and status updates. It can’t access client documents or privileged conversations with Moritz’s lawyers.
+
+123
+00:15:47.383 --> 00:15:51.877
+Figure 14: Stefan Mandaric, co-founder and C T O at Moritz.
+
+124
+00:15:52.677 --> 00:15:55.203
+Campfire: Customer experience on demand.
+
+125
+00:15:55.653 --> 00:16:10.908
+One Slack channel in particular “exploded in popularity”: their CX (or customer experience) channel. Sales uses this channel “to validate certain functionality during prospect conversations,” rather than having to “ping 10 different people.”
+
+126
+00:16:11.358 --> 00:16:24.179
+This type of channel is particularly effective because sales can answer in the moment, while the customer is paying attention, and can operate more independently and confidently in early customer conversations.
+
+127
+00:16:24.629 --> 00:16:29.008
+Figure 15: Nancy Jin, A I engineering manager at Campfire.
+
+128
+00:16:29.808 --> 00:16:31.525
+04 Self-serve data.
+
+129
+00:16:31.975 --> 00:16:33.117
+Example setups:
+
+130
+00:16:33.567 --> 00:16:34.229
+Channels
+
+131
+00:16:34.679 --> 00:16:38.276
+#data-requests #ask-revops #metric-definitions
+
+132
+00:16:38.726 --> 00:16:39.552
+Connectors
+
+133
+00:16:40.002 --> 00:16:44.445
+dbt, GitHub, Metabase, BigQuery, Snowflake, Databricks, Notion
+
+134
+00:16:44.895 --> 00:16:46.195
+Threads and routines
+
+135
+00:16:46.645 --> 00:16:54.965
+One question per thread, weekly pre-standup readout, launch and experiment readouts, pipeline failure triage, new question triage
+
+136
+00:16:55.415 --> 00:16:56.500
+Starter instruction
+
+137
+00:16:56.950 --> 00:17:17.672
+@Claude remember for this channel: answer from our governed models and the definitions in [data skills repo]. If the data isn’t covered there, say it’s unvalidated instead of guessing. Lead with the answer, then give the number, what’s driving it, and any caveat. Check recent incidents, releases, and Slack discussions before explaining a change.
+
+138
+00:17:17.792 --> 00:17:39.372
+If a metric’s definition is unclear, ask which one we mean. For anything important, share your plan or sequel before you run it. Separate what you verified from what you assumed, and list any open data quality warnings at the end of your answer. If someone finds a mistake, draft a fix for a data team member to review. If a question comes up twice, suggest scheduling it.
+
+139
+00:17:39.822 --> 00:17:53.847
+At a fast-growing startup every function wants numbers, and the data team has to decide whose request comes first. With Claude Tag connected to your data, anyone can ask in plain English without waiting in the data team’s queue.
+
+140
+00:17:54.297 --> 00:18:14.589
+This is a use case we have adopted as well. In one of our data channels over a month, Claude Tag answered more than 75 percent of questions people posted, typically within a minute or two. It works from governed data and the same definitions analysts use, which live in a versioned repo that Claude re-reads in every conversation.
+
+141
+00:18:15.039 --> 00:18:32.296
+Figure 16: From Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions. Image description: Diagram showing Claude Tag combining what moved in the warehouse with why from a knowledge index into one answer about a dip in sign-ups.
+
+142
+00:18:33.096 --> 00:18:35.695
+Descript: Answering ad-hoc data requests.
+
+143
+00:18:36.145 --> 00:18:52.775
+Descript is an A I-powered video editing platform. Claude Tag is now the first line of support for data requests and initial analyses. Product, growth, RevOps, and finance ask questions in Slack and get answers grounded in Descript’s dbt models.
+
+144
+00:18:53.225 --> 00:18:57.358
+Figure 17: Daisy Zhang, head of growth marketing at Descript.
+
+145
+00:18:57.808 --> 00:19:01.148
+Daisy’s recurring reporting prep went from days to hours.
+
+146
+00:19:01.598 --> 00:19:14.668
+The growth team, for example, asks why lifecycle subscriptions dropped, whether paid search is losing last-touch credit to other channels, or how long a self-serve account takes to become an enterprise opportunity.
+
+147
+00:19:14.788 --> 00:19:27.477
+The data team tracks the artifacts Claude generates to see which data assets matter most across teams, and spends its own time on strategic questions and on building the context that makes self-serve work.
+
+148
+00:19:27.927 --> 00:19:31.761
+Figure 18: Jen Huhn, monetization PM at Descript.
+
+149
+00:19:32.211 --> 00:19:32.737
+Tip
+
+150
+00:19:33.537 --> 00:19:35.176
+Invest in context first.
+
+151
+00:19:35.626 --> 00:19:45.311
+Have your data team document the core models and metric definitions, because self-serve is only as good as the context Claude has. See Answer data questions.
+
+152
+00:19:46.111 --> 00:19:48.178
+Orderful: From question to dashboard.
+
+153
+00:19:48.628 --> 00:20:07.614
+At Orderful, self-serve analytics spans conversational analytics and full data builds: anyone can go from a question in Slack to a dashboard merged to production. The key is a semantic layer that encodes agreed definitions and metrics, so every answer and every build uses the same definitions.
+
+154
+00:20:08.064 --> 00:20:11.671
+Figure 19: Piers MacDonald, C T O at Orderful.
+
+155
+00:20:12.471 --> 00:20:14.642
+05 Reporting and handoffs.
+
+156
+00:20:15.092 --> 00:20:16.235
+Example setups:
+
+157
+00:20:16.685 --> 00:20:17.346
+Channels
+
+158
+00:20:17.796 --> 00:20:22.772
+#sales-pipeline #customer-handoffs #standup-summary #qbr-prep
+
+159
+00:20:23.222 --> 00:20:24.048
+Connectors
+
+160
+00:20:24.498 --> 00:20:27.622
+Notion, Google Drive, Gong, Salesforce, Gainsight
+
+161
+00:20:28.072 --> 00:20:29.373
+Threads and routines
+
+162
+00:20:29.823 --> 00:20:33.241
+End-of-day status draft, pre-QBR brief, deal handoff
+
+163
+00:20:33.691 --> 00:20:34.775
+Starter instruction
+
+164
+00:20:35.225 --> 00:20:56.469
+@Claude remember for this channel: draft each recurring report from our threads, docs, and data, and link your sources. Lead with what changed and what needs a decision. Separate what you verified from what you assumed, and flag anything missing instead of filling the gap. Post the draft in its own thread for [owner] to edit. Nothing goes out until a person approves it.
+
+165
+00:20:56.589 --> 00:21:01.067
+If a report keeps getting the same edits, suggest updating these instructions.
+
+166
+00:21:01.517 --> 00:21:13.147
+Many of the examples we’ve covered are reactive: something happens, Claude responds. Routine reporting is work Claude owns on a schedule, the way a teammate owns a recurring deliverable.
+
+167
+00:21:13.597 --> 00:21:26.525
+Figure 20: Example of using Routines in Claude Tag. Image description: Slack exchange in which a teammate asks Claude for a Monday pipeline update, and Claude posts a weekly digest with a chart.
+
+168
+00:21:26.975 --> 00:21:33.264
+You describe the outcome once; Claude runs it every time and posts the result where the team already works.
+
+169
+00:21:34.064 --> 00:21:36.257
+Valence: Deal reviews and handoffs.
+
+170
+00:21:36.707 --> 00:21:52.017
+Valence is setting Claude up to brief the team before every quarterly business review, with customer health, open deals, blockers, and next steps. They are also working to make the handoff from sales to customer success when a deal closes more seamless.
+
+171
+00:21:52.137 --> 00:22:00.201
+Claude saves the team time by helping to aggregate details across their engagement and often finds key items they may have missed.
+
+172
+00:22:00.651 --> 00:22:14.362
+“When a deal closes, Tag builds the handoff from the deal history, calls and contract: who’s who, what was promised, what’s customized, and what’s still open. Customer success then reviews it before their kickoff,” said Sameer.
+
+173
+00:22:14.812 --> 00:22:15.338
+Tip
+
+174
+00:22:16.138 --> 00:22:18.068
+If you’ve asked it twice, schedule it.
+
+175
+00:22:18.518 --> 00:22:29.498
+“@Claude every Monday at 9am Eastern, post a brief on each account with a QBR this month: health, open deals, blockers, and next steps.” See Set up routines.
+
+176
+00:22:30.298 --> 00:22:32.385
+06 Getting started checklist.
+
+177
+00:22:32.835 --> 00:22:39.032
+The checklist below pulls together these startup teams’ best practices so you can apply them to your own workflows.
+
+178
+00:22:39.482 --> 00:22:40.325
+Before launch
+
+179
+00:22:40.775 --> 00:22:42.135
+Check the prerequisites.
+
+180
+00:22:42.585 --> 00:23:01.422
+Claude Tag is in public beta on Claude Team and Enterprise plans, and isn’t available on Free, Pro, or Max. You’ll need a Claude organization Owner and a Slack workspace admin to connect the two. An admin must also turn on Routines, and Team plans need usage credits before Claude responds.
+
+181
+00:23:01.872 --> 00:23:03.757
+Set up Claude’s access with a bundle.
+
+182
+00:23:04.207 --> 00:23:24.282
+In channels, Claude works under its own agent identity, with service accounts rather than anyone’s personal login. Group the connectors, repos, and instructions it needs in a bundle, and attach them org-wide, per workspace, or per channel. That sets what Claude can reach in each place, and everyone in a channel gets the same access.
+
+183
+00:23:24.402 --> 00:23:27.596
+Start narrow: only what the first channel’s job needs.
+
+184
+00:23:28.046 --> 00:23:29.797
+Experiment in a private channel.
+
+185
+00:23:30.247 --> 00:23:42.998
+Nearly half the startups we spoke with started their Claude Tag journey by having a small cross-functional team experiment in a private channel. “Start private with a mix of roles, then move to a group channel,” said Sameer.
+
+186
+00:23:43.448 --> 00:23:44.815
+Determine the boundaries.
+
+187
+00:23:45.265 --> 00:24:00.817
+By default, anyone in your Slack workspace can use Claude, even without a Claude account. You can restrict access to your org and limit search to channels Claude is in. On Enterprise, you can also restrict access to specific roles or chosen channels.
+
+188
+00:24:01.267 --> 00:24:23.181
+Set clear expectations for what Claude can do and can never do. Several teams we spoke with let Claude open draft P Rs, but people review and merge. For Orderful, Claude Code, not Tag, handles “infrastructure changes, audits, sensitive data.” For a “hard call,” such as “a P R that touches more than one service,” Claude gets a second opinion.
+
+189
+00:24:23.301 --> 00:24:29.424
+Moritz doesn’t give Claude Tag access to client documents or privileged conversations with its lawyers.
+
+190
+00:24:29.874 --> 00:24:31.501
+Start your security review early.
+
+191
+00:24:31.951 --> 00:24:55.043
+The usual questions are data retention and what Claude can reach, and the security and data lifecycle pages answer both. Claude Tag isn’t available to orgs with zero data retention turned on, a customer-managed encryption (CMEK) policy, or the HIPAA configuration, and it isn’t covered by our Business Associate Agreement, so check that before you plan a rollout.
+
+192
+00:24:55.493 --> 00:24:57.006
+Set a budget and alerts.
+
+193
+00:24:57.456 --> 00:25:20.317
+Claude Tag bills by usage, so an early conversation avoids surprises as adoption grows. You can set spend limits overall and per channel, choose the model per channel, and attribute costs by user using the Enterprise Analytics A P I. Orderful runs an org-wide cap with alerts at 75 percent and 90 percent. “We have extreme ownership on the channel costs.
+
+194
+00:25:20.437 --> 00:25:33.128
+The owner justifies that ‘yes, this spend is reasonable for the output / outcomes,’” said Alex Dejeu, engineering manager at Kikoff. Use your first channel’s actual costs to size the next one.
+
+195
+00:25:33.578 --> 00:25:34.355
+Deployment
+
+196
+00:25:34.805 --> 00:25:40.415
+Pick one clear task in a channel your team already uses, like on-call alerts or bug triage.
+
+197
+00:25:40.865 --> 00:26:00.551
+“We experiment on certain teams, see what works, then once confident we’ve worked out the kinks, we push the idea out to other teams to add to their own similar channels as well. We want to avoid trust breaking experiences with folks with lower tolerance to A I mistakes,” said Alex Dejeu, engineering manager at Kikoff.
+
+198
+00:26:01.001 --> 00:26:03.001
+Prime your experts and culture bearers.
+
+199
+00:26:03.451 --> 00:26:07.395
+Have the people your team already trusts use Claude first, and in the open.
+
+200
+00:26:07.845 --> 00:26:25.787
+“Going back and forth with Claude in the open has been productive and fun. Several people in sales and customer success have watched experts [interact with Claude Tag], then started asking Claude themselves, and got value fast,” said Sameer Bansal, principal A I engineer at Valence.
+
+201
+00:26:26.237 --> 00:26:27.111
+Tune the noise.
+
+202
+00:26:27.561 --> 00:26:33.257
+Multiple startups told us they needed to adjust Claude’s chattiness. Too chatty is one risk.
+
+203
+00:26:33.707 --> 00:26:48.755
+“Conversation in ad hoc requests can sometimes get noisy. We’ve been trying to tune down the responsiveness here and also be more principled on what we use Claude on ad hoc requests for,” said Mike Chen, head of engineering at NavigateAI.
+
+204
+00:26:49.205 --> 00:27:04.295
+Too little chattiness is also a risk, however. In busy channels, “You either have to @ every time or it won’t do much,” said Will Hu, cofounder at Flagler Health. And “if no one is watching a channel closely or interacts with it, it will sit idle.”
+
+205
+00:27:04.745 --> 00:27:06.692
+Have teammates connect their own accounts.
+
+206
+00:27:07.142 --> 00:27:27.963
+The admin bundles from setup are what Claude can reach for everyone in a channel. Personal connectors work differently: Claude acts with the permissions of the person asking, so it can pull from their docs, inbox, or CRM once they approve it (an Owner adds the connector for the org first, and on Enterprise an admin manages personal connectors).
+
+207
+00:27:28.083 --> 00:27:33.274
+The answer still posts in the channel, so choose “Allow with review” for anything sensitive.
+
+208
+00:27:33.724 --> 00:27:36.893
+Write channel instructions like you’re onboarding a new hire:
+
+209
+00:27:37.343 --> 00:27:43.350
+what to check first, when to open a P R, when to ask, and that “no action needed” is a valid answer.
+
+210
+00:27:43.800 --> 00:27:46.611
+Give Claude feedback in the channel, not in DMs.
+
+211
+00:27:47.061 --> 00:27:57.291
+Correct it in the thread. It remembers per channel, and teammates learn how to work with it by watching. For a lasting fix, ask Claude to update its memory for this channel.
+
+212
+00:27:57.741 --> 00:28:15.550
+Figure 21: Two Valence employees thank a colleague after watching them work through a question with Claude in the open. Used with permission from Valence. Image description: Two Slack messages from Valence employees thanking a colleague for working through a question with Claude in the open.
+
+213
+00:28:16.000 --> 00:28:22.522
+Not sure where to go next? Tag Claude and ask what it has learned about your org and which use cases it would expand to.
+
+214
+00:28:22.972 --> 00:28:43.616
+Moritz’s co-founder and C T O, Stefan Mandaric, asked Claude to recommend use cases for each team. Fifteen minutes later, it had read the firm’s Slack channels, Linear issues, Notion SOPs, Drive, and Metabase dashboards, and published 25. “18 of 25 worked with no further setup. That became our rollout plan.”
+
+215
+00:28:44.416 --> 00:28:46.988
+Last word: what we learned from the wow moments.
+
+216
+00:28:47.438 --> 00:29:10.526
+The wow moments weren’t always about speed. Often, Claude found something no one had asked it to look for. Sometimes the surprise was restraint. And sometimes the surprise was the unexpected exchanges. “Eventually you get used to Claude jumping in on jokes, and you soon appreciate that it’s an easy audience and the first one to laugh,” said Piers MacDonald, C T O at Orderful.
+
+217
+00:29:10.976 --> 00:29:21.700
+Figure 22: Recreated Orderful conversation in Slack. Used with permission from Orderful. Image description: Slack thread with an image reply and reactions.
+
+218
+00:29:22.150 --> 00:29:33.947
+We hope you found this guide useful. Special thanks to Campfire, Descript, Flagler Health, Kikoff, Moritz, NavigateAI, Orderful and Valence for sharing their experiences and insights.
+
+219
+00:29:34.747 --> 00:29:36.061
+Additional resources.
+
+220
+00:29:36.861 --> 00:29:37.748
+Get started.
+
+221
+00:29:38.198 --> 00:29:39.459
+Claude Tag overview.
+
+222
+00:29:39.699 --> 00:29:41.373
+Claude Tag documentation.
+
+223
+00:29:41.613 --> 00:29:42.724
+Set up Claude Tag.
+
+224
+00:29:42.964 --> 00:29:44.375
+On-call guided setup.
+
+225
+00:29:44.615 --> 00:29:45.691
+Troubleshoot setup.
+
+226
+00:29:46.491 --> 00:29:47.551
+Connect your tools.
+
+227
+00:29:48.001 --> 00:29:49.658
+Add connections and bundles.
+
+228
+00:29:49.898 --> 00:29:51.413
+Configure GitHub access.
+
+229
+00:29:51.653 --> 00:29:52.888
+Personal connectors.
+
+230
+00:29:53.128 --> 00:29:54.442
+Network requirements.
+
+231
+00:29:55.242 --> 00:29:56.955
+Access, security and spend.
+
+232
+00:29:57.405 --> 00:29:58.538
+Restrict access.
+
+233
+00:29:58.778 --> 00:30:00.406
+How agent identity works.
+
+234
+00:30:00.646 --> 00:30:01.886
+Security and data.
+
+235
+00:30:02.126 --> 00:30:03.878
+Data lifecycle and deletion.
+
+236
+00:30:04.118 --> 00:30:05.951
+What the Claude Slack app can access.
+
+237
+00:30:06.191 --> 00:30:07.247
+Set spend limits.
+
+238
+00:30:07.487 --> 00:30:09.100
+Attribute costs to users.
+
+239
+00:30:09.900 --> 00:30:11.268
+Work with Claude in Slack.
+
+240
+00:30:11.718 --> 00:30:13.416
+Control when Claude responds.
+
+241
+00:30:13.656 --> 00:30:15.395
+Commands Claude Tag understands.
+
+242
+00:30:15.635 --> 00:30:16.525
+Channel memory.
+
+243
+00:30:16.765 --> 00:30:17.853
+Set up routines.
+
+244
+00:30:18.653 --> 00:30:19.609
+Use cases.
+
+245
+00:30:20.059 --> 00:30:21.352
+Use case library.
+
+246
+00:30:21.592 --> 00:30:22.488
+Fix bugs.
+
+247
+00:30:22.728 --> 00:30:24.159
+Answer data questions.
+
+248
+00:30:24.959 --> 00:30:26.854
+How Anthropic uses Claude Tag.
+
+249
+00:30:27.304 --> 00:30:32.768
+How Claude Tag serves as Anthropic’s first responder for CI/CD failures.
+
+250
+00:30:33.008 --> 00:30:36.634
+How Anthropic enables self-service data analytics with Claude.
+
+251
+00:30:37.634 --> 00:30:53.747
+That was The Claude Tag guide for startups, from Claude Blog, published November 13, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
