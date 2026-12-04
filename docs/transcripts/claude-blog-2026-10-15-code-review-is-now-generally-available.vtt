@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.136
+This is Anthropic, Read Aloud. Today: Code Review is now generally available.
+
+2
+00:00:08.436 --> 00:00:10.812
+Code Review is now generally available.
+
+3
+00:00:11.262 --> 00:00:18.878
+Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.
+
+4
+00:00:19.328 --> 00:00:23.434
+From Claude Blog, published October 15, 2026.
+
+5
+00:00:24.434 --> 00:00:30.124
+Code Review is out of research preview and available to Claude Team and Enterprise organizations.
+
+6
+00:00:30.574 --> 00:00:45.805
+Quote: Eligible Claude Enterprise organizations can claim at least 10000 dollarsin Code Review credits by January 15, 2027. Credits expire 30 days after you claim them. Terms apply. End quote.
+
+7
+00:00:46.605 --> 00:00:48.064
+What's new in Code Review.
+
+8
+00:00:48.514 --> 00:01:03.554
+Coding agents keep increasing the pace at which teams write code, and the review bottleneck hasn't eased. For general availability, we made Code Review faster, better at finding the bugs that matter, and easier to tune to each of your repositories.
+
+9
+00:01:04.004 --> 00:01:18.707
+Since we released the research preview, Code Review has gotten sharper, catching more of the bugs that would otherwise reach production. We also run Code Review on pull requests at Anthropic, which shows us where reviews slow our own engineers down.
+
+10
+00:01:18.827 --> 00:01:32.867
+Teams using Code Review during the preview told us the rest: it was catching real issues before a human reviewer looked at the P R, but they wanted reviews that were quieter, sized to each change, and faster. Here’s what we shipped:
+
+11
+00:01:33.317 --> 00:01:41.149
+Speed: Most reviews now finish about 3 x faster (about 20 minutes down to 6 to 10 minutes) compared to during preview.
+
+12
+00:01:41.389 --> 00:01:49.965
+Quality: Find more of the bugs that matter, with clear, concise findings that state the problem, what triggers it, and the fix in a few sentences.
+
+13
+00:01:50.205 --> 00:02:03.888
+Flexibility: Admins choose Quick, Standard (default), or Deep for each repository, so routine codebases get a quick pass and the most critical ones get a deep review. Every level delivers high-quality reviews.
+
+14
+00:02:04.688 --> 00:02:05.575
+Get started.
+
+15
+00:02:06.025 --> 00:02:10.237
+Code Review is now generally available for Team and Enterprise plans.
+
+16
+00:02:10.687 --> 00:02:19.574
+For admins: Enable Code Review in your Claude Code settings, install the GitHub App, and select repositories you’d like to run reviews on.
+
+17
+00:02:19.814 --> 00:02:26.774
+For developers: Once enabled, reviews run automatically on new P Rs. No configuration needed.
+
+18
+00:02:27.224 --> 00:02:29.167
+Explore the docs for more information.
+
+19
+00:02:30.167 --> 00:02:46.718
+That was Code Review is now generally available, from Claude Blog, published October 15, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

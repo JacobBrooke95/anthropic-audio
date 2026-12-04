@@ -1,0 +1,23 @@
+HCLTech joins the Claude Partner Network as a Global Premier partner.
+
+HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers.
+
+From Claude Blog, published October 21, 2026.
+
+Anthropic is partnering with HCLTech (opens in new tab), a global technology company with more than 230000 people in 60 countries. HCLTech will build agentic solutions on Claude for its clients through a dedicated Anthropic Business Unit and Center of Excellence, embed Claude in HCLSoftware products, and integrate Claude and Claude Code into A I Force, the platform it uses to run IT services for clients. HCLTech becomes a Global Premier Partner (opens in new tab) in the Claude Partner Network, the top tier, which requires 1000 certified practitioners (opens in new tab).
+
+HCLTech provides solutions for financial services, manufacturing, life sciences and healthcare, technology, semiconductor, telecom and media, retail and CPG, and mobility and public services. In these environments, a mistake is expensive and every change needs to be reviewed, logged, and approved. The partnership is built to put Claude into that work with the controls designed for those environments.
+
+How HCLTech is putting Claude to work.
+
+HCLTech is bringing Claude into its business in three places and is designing each with guardrails and human review.
+
+A dedicated Anthropic Business Unit and Center of Excellence. HCLTech’s forward-deployed engineers will set up secure sandbox environments where clients can test Claude against their own systems and data before deploying. The Center will train client workforces, help engineering teams adopt A I-native practices, and build the organizational controls for running agents safely at scale. Claude inside HCLSoftware products. HCLSoftware becomes an Anthropic independent software vendor (ISV) partner and will embed Claude in select products across cybersecurity, automation, business process applications, and application development. The first are HCL BigFix for endpoint management, HCL AppScan for application security testing, and the Actian A I analyst for data and analytics. Claude and Claude Code in A I Force. A I Force is how HCLTech delivers IT support, code remediation, and digital employee services for the enterprises it serves. Claude and Claude Code go into that platform with policy guardrails and exception handling. Agents handle the routine work, and HCLTech engineers oversee high-impact changes.
+
+“Few technology companies combine the scale of a global systems integrator with the product depth of an ISV,” says C Vijayakumar, C E O and Managing Director at HCLTech. “That gives us a rare advantage to securely engineer and deploy Agentic A I at scale and deliver the business outcomes that matter most to our clients. Our partnership with Anthropic further strengthens our capabilities to achieve the same.”
+
+"A I can only be as useful as it is trustworthy, and we build Claude to give companies the confidence to bring it into their most sensitive and valuable work,” says Daniela Amodei, Co-founder and President at Anthropic. “HCLTech manages those kinds of systems for banks, hospitals, telecom companies and manufacturers, and we’re excited to partner with them as they integrate Claude and Claude Code. This partnership, and our broader commitment to advancing capability and safety together, is how A I will change the way entire industries run for the better.”
+
+To learn more about working with Anthropic partners, visit the Claude Partner Network (opens in new tab).
+
+That was HCLTech joins the Claude Partner Network as a Global Premier partner, from Claude Blog, published October 21, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

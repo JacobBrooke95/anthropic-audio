@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.804
+This is Anthropic, Read Aloud. Today: Expanding Claude for Nonprofits.
+
+2
+00:00:08.104 --> 00:00:10.001
+Expanding Claude for Nonprofits.
+
+3
+00:00:10.451 --> 00:00:20.174
+Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.
+
+4
+00:00:20.624 --> 00:00:24.998
+From Claude Blog, published October 26, 2026.
+
+5
+00:00:25.998 --> 00:00:45.214
+Today, we're releasing the Claude for Nonprofits plugin, a set of skills and connectors built with about 30 nonprofits. It helps teams set up Claude responsibly with their organization's context and policies, supports fundraising from research through reporting, and takes on the operational work that stretches small teams.
+
+6
+00:00:45.334 --> 00:00:56.686
+We're also planning to extend Claude Corps (opens in new tab), our program for placing early-career fellows in U S nonprofits, through a partnership with Taproot (opens in new tab).
+
+7
+00:00:57.136 --> 00:01:07.609
+As a public benefit corporation, Anthropic has a responsibility to make sure our products are accessible and useful to organizations working on the world’s hardest problems.
+
+8
+00:01:07.729 --> 00:01:25.214
+Last December, we launched Claude for Nonprofits (opens in new tab) with discounts of up to 75 percent, connectors for Blackbaud, Candid, and Benevity, and a free A I Fluency course built with GivingTuesday. More than 25000 nonprofits now use Claude in their work.
+
+9
+00:01:25.334 --> 00:01:37.848
+Most of those organizations are small, local operations: more than 75 percent of them have fewer than 10 Claude seats. We think today's update will have the biggest impact on these organizations.
+
+10
+00:01:38.298 --> 00:01:50.157
+Katherine Rodrigues, who leads A I Transformation at the International Rescue Committee (IRC), explains how Claude helped spot a spike in pneumonia cases and mobilize their response.
+
+11
+00:01:50.607 --> 00:02:08.970
+We’ve spent the last year working directly with nonprofits to meet their needs. We expanded nonprofit plans to the same models as our standard Team and Enterprise plans, lowered the Team plan minimum to orgs with as few as two people, and included Claude Code in nonprofit plans at no additional cost.
+
+12
+00:02:09.090 --> 00:02:23.103
+And during the United Nations General Assembly in September, we launched a new discount of about 90 percent for verified nonprofits in low- and middle-income countries, bringing standard Team seats to 3 dollars per user per month.
+
+13
+00:02:23.553 --> 00:02:35.185
+Cost is only one barrier. Nonprofits told us two others stood in the way: a lack of people with the skills to put A I to work, and a lack of tools built specifically for how nonprofits operate.
+
+14
+00:02:35.635 --> 00:02:57.642
+Too few people with A I skills. Claude Corps is placing 1000 early-career fellows in at least 400 U S nonprofits to build with Claude alongside their teams. Hosts include a wide variety of organizations, from large organizations to small, local teams, including food banks, art museums, and veteran support organizations.
+
+15
+00:02:57.762 --> 00:03:07.957
+We’re now planning to extend this program through a partnership with Taproot, which would match nonprofits with experienced pro bono consultants for shorter, project-based work.
+
+16
+00:03:08.077 --> 00:03:26.060
+A growing group of partners can support nonprofit adoption, including Accenture, Boston Consulting Group (BCG), The Bridgespan Group, Civis Analytics, Deloitte, fusionSpan, Idealist Consulting, Myridius, SapienAI, Slalom, v4c.ai, and Vera Solutions.
+
+17
+00:03:26.180 --> 00:03:46.537
+And for teams getting started on their own, we’re hosting two live webinars: Claude for Nonprofits: An Admin's Guide to Data Handling and A I Use Policy (opens in new tab), for admins, on November 10, and Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab) on November 12.
+
+18
+00:03:46.777 --> 00:03:55.100
+Too few tools built to meet nonprofits where they’re at. We built the skills we're releasing today with the nonprofits in our Design Partner Circle.
+
+19
+00:03:55.220 --> 00:04:13.211
+It includes about 30 organizations, from small teams serving one region of the United States to international organizations operating in dozens of countries, working on education, economic mobility, health, humanitarian response, and more. Many are funders themselves.
+
+20
+00:04:13.331 --> 00:04:29.020
+This fall, fundraisers, operations leads, and chiefs of staff at many of these organizations tried early versions of our skills on real work and told us what wasn't working. We brainstormed, iterated, and updated our solution based on what we heard.
+
+21
+00:04:29.820 --> 00:04:30.842
+What's in the plugin.
+
+22
+00:04:31.292 --> 00:04:38.031
+We’re starting with three areas nonprofits told us were most urgent, especially as year-end fundraising picks up.
+
+23
+00:04:38.831 --> 00:04:39.862
+Extend your team.
+
+24
+00:04:40.312 --> 00:04:54.481
+Many nonprofits told us the same thing: there are more jobs to do than people to do them, so everyone covers several roles at once. Claude extends your team, so a small staff can work like a bigger one and spend more of its time on the mission.
+
+25
+00:04:54.931 --> 00:05:04.465
+Marketing: plan a campaign sized to your team’s bandwidth, teach Claude to draft in your organization’s voice, and get a second read on your content before it goes out.
+
+26
+00:05:04.705 --> 00:05:14.679
+Hiring and people: build a job post with an interview guide and scoring rubric, plan a new hire's first 90 days, and answer staff questions from your own handbook.
+
+27
+00:05:14.919 --> 00:05:26.730
+Board and leadership: see what skills your board is missing, draft outreach to the candidates you have in mind, get new members up to speed with an orientation packet, and plan the deck for your next meeting.
+
+28
+00:05:27.530 --> 00:05:31.309
+Set up Claude responsibly: security, governance, and context.
+
+29
+00:05:31.759 --> 00:05:45.673
+Claude works best when it has your organization’s context, including your mission, programs, workstreams, communication principles, and policies, and when your staff have clear rules for working with it. Start by asking Claude to:
+
+30
+00:05:46.123 --> 00:06:08.541
+Map your organization. Claude asks where you keep each kind of record, like donor data, grant files, finances and policies, and, with memory on, saves that map for each person. It then offers to connect the tools it can't reach yet. Every other skill in the plugin reads the map first, so Claude knows where to look and you don't have to point it to the same source for each task.
+
+31
+00:06:08.781 --> 00:06:21.722
+Check what your A I policy allows. Staff can ask "Can I use Claude for this?" and get the answer based on your organization's own A I policy. (No policy yet? See the Claude Academy tutorial below.).
+
+32
+00:06:22.522 --> 00:06:23.464
+Fund your mission.
+
+33
+00:06:23.914 --> 00:06:46.753
+Fundraising is the lifeline for nonprofits, and it matters even more toward the end of the year. It's also time-intensive and process-heavy, which can be challenging for small organizations. The plugin supports the full fundraising lifecycle, freeing up your team's time for the irreplaceable human work, like managing relationships and deciding which opportunities to pursue.
+
+34
+00:06:47.203 --> 00:06:54.775
+Find the right funders and grants. Research donors, foundations, companies, and surface open grants, with sources cited.
+
+35
+00:06:55.015 --> 00:07:02.799
+Decide what to pursue. Forward an RFP and get a breakdown on eligibility, requirements, and what it would take to compete.
+
+36
+00:07:03.039 --> 00:07:13.572
+Write proposals and reports. Turn an RFP into a requirements list and a first draft built from your own material. Grant reports include sources for their figures.
+
+37
+00:07:13.812 --> 00:07:25.063
+Keep relationships warm. Get a brief before a funder call, a write-up and thank-you note after, and donor updates in your voice. Ask how to re-engage donors and receive a stewardship plan.
+
+38
+00:07:25.863 --> 00:07:27.724
+Where nonprofits are seeing impact.
+
+39
+00:07:28.724 --> 00:07:45.087
+That was Expanding Claude for Nonprofits, from Claude Blog, published October 26, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

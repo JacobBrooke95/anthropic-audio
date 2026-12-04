@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 84.22,
+   "title": "Claude Dashboards: ask quick questions of your company’s data"
+  },
+  {
+   "startTime": 154.28,
+   "title": "Claude Motion: explain your ideas with animation"
+  },
+  {
+   "startTime": 212.54,
+   "title": "Docs, Slides, and Design are ready for everyday work"
+  },
+  {
+   "startTime": 275.39,
+   "title": "Claude Design has moved into Claude"
+  },
+  {
+   "startTime": 344.16,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 378.31,
+   "title": "Outro"
+  }
+ ]
+}

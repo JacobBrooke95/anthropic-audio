@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.507
+This is Anthropic, Read Aloud. Today: Claude Security now scans continuously and tracks fixes.
+
+2
+00:00:09.807 --> 00:00:13.471
+Claude Security now scans continuously and tracks fixes.
+
+3
+00:00:13.921 --> 00:00:30.297
+Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an A P I and M C P. Available in public beta for Claude Enterprise customers.
+
+4
+00:00:30.747 --> 00:00:35.056
+From Claude Blog, published October 21, 2026.
+
+5
+00:00:36.056 --> 00:00:44.184
+Since Claude Security entered public beta in April, thousands of organizations have used it to find over a million vulnerabilities.
+
+6
+00:00:44.634 --> 00:01:06.906
+Instead of waiting for someone to start a scan, Claude Security now keeps up with your repositories as your code changes, keeps track of which findings get fixed, and uses what your team tells it about your environment to decide what matters. Claude Security is powered by our full family of models, including Claude Mythos, with no Cyber Verification Program access required.
+
+7
+00:01:07.356 --> 00:01:27.394
+The latest version of Claude Security is available today in public beta for Claude Enterprise customers. Organizations receive 25000 dollarsin free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the Help Center.
+
+8
+00:01:28.194 --> 00:01:30.632
+Continuous monitoring keeps up with your code.
+
+9
+00:01:31.082 --> 00:01:40.306
+A scan captures one moment, and code changes every day. Teams told us they wanted coverage that stays current without anyone having to schedule it.
+
+10
+00:01:40.756 --> 00:01:53.652
+Create a project, connect your repositories through the Claude GitHub app (including GitHub Enterprise Server) or with an access token from GitLab and other Git providers, and choose the branch and scope for each.
+
+11
+00:01:53.772 --> 00:02:04.298
+Claude runs a deep baseline scan, then scans changes regularly based upon their risk and complexity, so your list of findings stays close to the current state of your code.
+
+12
+00:02:04.748 --> 00:02:14.829
+A project can hold multiple repositories, so Claude can catch issues that live between services, like a backend that trusts input a client was supposed to validate.
+
+13
+00:02:15.279 --> 00:02:17.455
+Figure 1: Claude Security U I.
+
+14
+00:02:18.255 --> 00:02:20.477
+Findings are marked fixed when the fix ships.
+
+15
+00:02:20.927 --> 00:02:39.841
+Most fixes happen outside the tool that found the issue. Claude Security checks open findings against the code that changed and marks them fixed when the fix lands, whether your team fixed it in Claude Code or in a separate process. If Claude Security finds the issue again later, the finding reopens automatically.
+
+16
+00:02:40.291 --> 00:02:42.449
+Figure 2: Claude Security U I.
+
+17
+00:02:43.249 --> 00:02:45.097
+Your team’s knowledge shapes the scan.
+
+18
+00:02:45.547 --> 00:02:56.783
+Every environment has controls a scanner can’t see from the code alone. Teams wanted a way to tell Claude Security about those controls, and to look across services that depend on each other.
+
+19
+00:02:56.903 --> 00:03:08.191
+Now, each project has a knowledge base where you can describe how your code is deployed, which security policies apply, and anything a new security engineer on your team would need to know.
+
+20
+00:03:08.641 --> 00:03:10.842
+Figure 3: Claude Security U I.
+
+21
+00:03:11.292 --> 00:03:27.697
+Claude Security also generates a threat model from your code that your team can review and edit. Subsequent scans use those threat models to decide what’s worth flagging. Added context also helps Claude Security skip risks your environment already handles.
+
+22
+00:03:28.497 --> 00:03:31.214
+Severity and exploit paths for every finding.
+
+23
+00:03:31.664 --> 00:03:47.199
+Each finding comes with a severity rating, judged against your project’s threat model, and an explanation of how an attacker could reach the vulnerable code, so teams can fix what’s actually reachable first. Findings can include a diagram of the attack path.
+
+24
+00:03:47.649 --> 00:03:49.823
+Figure 4: Claude Security U I.
+
+25
+00:03:50.623 --> 00:03:54.293
+Findings reach your tools, with controls for larger rollouts.
+
+26
+00:03:54.743 --> 00:04:15.366
+The new A P I lets you integrate Claude Security into your existing workflows. You can list and read projects and findings, resolve or reopen findings, and create and manage projects and their repositories. Users can create a personal access token in Claude Security settings, and it can only see and change what the user can.
+
+27
+00:04:15.486 --> 00:04:19.296
+Webhooks can also notify your systems when a new finding lands.
+
+28
+00:04:19.746 --> 00:04:33.165
+Claude Security is also available as an M C P connector in Claude.ai and Claude Code. An engineer can pull up a finding, ask Claude about it, start the fix, and mark it resolved in the same session.
+
+29
+00:04:33.615 --> 00:04:48.988
+New role-based access controls let admins decide who can view projects, triage findings, and create projects. Organizations can open Claude Security to more teams that own the code without giving everyone access to create projects.
+
+30
+00:04:49.788 --> 00:04:50.800
+Getting started.
+
+31
+00:04:51.250 --> 00:05:03.495
+The latest version of Claude Security is available in public beta for Claude Enterprise customers starting today. Admins can enable it in the admin console and set who on their team can access it.
+
+32
+00:05:03.945 --> 00:05:09.470
+Use the Getting Started Guide to set up your first project, and visit the Help Center for more details.
+
+33
+00:05:09.920 --> 00:05:23.649
+Organizations receive 25000 dollarsin free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the Help Center.
+
+34
+00:05:24.649 --> 00:05:42.524
+That was Claude Security now scans continuously and tracks fixes, from Claude Blog, published October 21, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

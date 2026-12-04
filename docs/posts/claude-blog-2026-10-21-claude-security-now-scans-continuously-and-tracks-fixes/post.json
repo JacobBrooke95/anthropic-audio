@@ -1,0 +1,185 @@
+{
+ "url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes",
+ "title": "Claude Security now scans continuously and tracks fixes",
+ "subtitle": "Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.",
+ "date": "2026-10-21T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Since Claude Security entered public beta in April , thousands of organizations have used it to find over a million vulnerabilities.",
+   "html": "Since <a href=\"https://claude.com/product/claude-security\">Claude Security</a> <a href=\"https://claude.com/resources/articles/claude-security-public-beta\">entered public beta in April</a>, thousands of organizations have used it to find over a million vulnerabilities."
+  },
+  {
+   "type": "paragraph",
+   "text": "Instead of waiting for someone to start a scan, Claude Security now keeps up with your repositories as your code changes, keeps track of which findings get fixed, and uses what your team tells it about your environment to decide what matters. Claude Security is powered by our full family of models, including Claude Mythos, with no Cyber Verification Program access required.",
+   "html": "Instead of waiting for someone to start a scan, Claude Security now keeps up with your repositories as your code changes, keeps track of which findings get fixed, and uses what your team tells it about your environment to decide what matters. Claude Security is powered by our full family of models, including Claude Mythos, with no Cyber Verification Program access required."
+  },
+  {
+   "type": "paragraph",
+   "text": "The latest version of Claude Security is available today in public beta for Claude Enterprise customers. Organizations receive $25,000 in free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the Help Center .",
+   "html": "The latest version of Claude Security is available today in public beta for Claude Enterprise customers. Organizations receive $25,000 in free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the <a href=\"https://support.claude.com/en/articles/14661296-use-claude-security\">Help Center</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Continuous monitoring keeps up with your code",
+   "html": "<strong>Continuous monitoring keeps up with your code</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "A scan captures one moment, and code changes every day. Teams told us they wanted coverage that stays current without anyone having to schedule it.",
+   "html": "A scan captures one moment, and code changes every day. Teams told us they wanted coverage that stays current without anyone having to schedule it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Create a project, connect your repositories through the Claude GitHub app (including GitHub Enterprise Server) or with an access token from GitLab and other Git providers, and choose the branch and scope for each. Claude runs a deep baseline scan, then scans changes regularly based upon their risk and complexity, so your list of findings stays close to the current state of your code.",
+   "html": "Create a project, connect your repositories through the Claude GitHub app (including GitHub Enterprise Server) or with an access token from GitLab and other Git providers, and choose the branch and scope for each. Claude runs a deep baseline scan, then scans changes regularly based upon their risk and complexity, so your list of findings stays close to the current state of your code."
+  },
+  {
+   "type": "paragraph",
+   "text": "A project can hold multiple repositories, so Claude can catch issues that live between services, like a backend that trusts input a client was supposed to validate.",
+   "html": "A project can hold multiple repositories, so Claude can catch issues that live between services, like a backend that trusts input a client was supposed to validate."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/fe39204ec42e8d48c853bf16bb08bdb19bf99a22.png",
+   "alt": "Claude Security UI",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Findings are marked fixed when the fix ships",
+   "html": "<strong>Findings are marked fixed when the fix ships</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Most fixes happen outside the tool that found the issue. Claude Security checks open findings against the code that changed and marks them fixed when the fix lands, whether your team fixed it in Claude Code or in a separate process. If Claude Security finds the issue again later, the finding reopens automatically.",
+   "html": "Most fixes happen outside the tool that found the issue. Claude Security checks open findings against the code that changed and marks them fixed when the fix lands, whether your team fixed it in Claude Code or in a separate process. If Claude Security finds the issue again later, the finding reopens automatically."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/579a7fb43c95d281cf38ba2dafca75eea40a7058.png",
+   "alt": "Claude Security UI",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Your team’s knowledge shapes the scan",
+   "html": "<strong>Your team’s knowledge shapes the scan</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Every environment has controls a scanner can’t see from the code alone. Teams wanted a way to tell Claude Security about those controls, and to look across services that depend on each other. Now, each project has a knowledge base where you can describe how your code is deployed, which security policies apply, and anything a new security engineer on your team would need to know.",
+   "html": "Every environment has controls a scanner can’t see from the code alone. Teams wanted a way to tell Claude Security about those controls, and to look across services that depend on each other. Now, each project has a knowledge base where you can describe how your code is deployed, which security policies apply, and anything a new security engineer on your team would need to know."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/440f4c1037a629695ec66eb0a17c218782b51d35.png",
+   "alt": "Claude Security UI",
+   "caption": "",
+   "local": "img/03.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Security also generates a threat model from your code that your team can review and edit. Subsequent scans use those threat models to decide what’s worth flagging. Added context also helps Claude Security skip risks your environment already handles.",
+   "html": "Claude Security also generates a threat model from your code that your team can review and edit. Subsequent scans use those threat models to decide what’s worth flagging. Added context also helps Claude Security skip risks your environment already handles."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Severity and exploit paths for every finding",
+   "html": "<strong>Severity and exploit paths for every finding</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Each finding comes with a severity rating, judged against your project’s threat model, and an explanation of how an attacker could reach the vulnerable code, so teams can fix what’s actually reachable first. Findings can include a diagram of the attack path.",
+   "html": "Each finding comes with a severity rating, judged against your project’s threat model, and an explanation of how an attacker could reach the vulnerable code, so teams can fix what’s actually reachable first. Findings can include a diagram of the attack path."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/58c85ec0105dd3b16b367ae71e70c14db55e6d4f.png",
+   "alt": "Claude Security UI",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Findings reach your tools, with controls for larger rollouts",
+   "html": "<strong>Findings reach your tools, with controls for larger rollouts</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The new API lets you integrate Claude Security into your existing workflows. You can list and read projects and findings, resolve or reopen findings, and create and manage projects and their repositories. Users can create a personal access token in Claude Security settings, and it can only see and change what the user can. Webhooks can also notify your systems when a new finding lands.",
+   "html": "The new API lets you integrate Claude Security into your existing workflows. You can list and read projects and findings, resolve or reopen findings, and create and manage projects and their repositories. Users can create a personal access token in Claude Security settings, and it can only see and change what the user can. Webhooks can also notify your systems when a new finding lands."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Security is also available as an MCP connector in Claude.ai and Claude Code. An engineer can pull up a finding, ask Claude about it, start the fix, and mark it resolved in the same session.",
+   "html": "Claude Security is also available as an MCP connector in <a href=\"http://claude.ai\">Claude.ai</a> and Claude Code. An engineer can pull up a finding, ask Claude about it, start the fix, and mark it resolved in the same session."
+  },
+  {
+   "type": "paragraph",
+   "text": "New role-based access controls let admins decide who can view projects, triage findings, and create projects. Organizations can open Claude Security to more teams that own the code without giving everyone access to create projects.",
+   "html": "New role-based access controls let admins decide who can view projects, triage findings, and create projects. Organizations can open Claude Security to more teams that own the code without giving everyone access to create projects."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "<strong>Getting started</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The latest version of Claude Security is available in public beta for Claude Enterprise customers starting today. Admins can enable it in the admin console and set who on their team can access it.",
+   "html": "The latest version of <a href=\"http://claude.ai/security\">Claude Security</a> is available in public beta for Claude Enterprise customers starting today. Admins can enable it in the admin console and set who on their team can access it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Use the Getting Started Guide to set up your first project, and visit the Help Center for more details.",
+   "html": "Use the <a href=\"https://academy.claude.com/tutorials/getting-started-with-claude-security\">Getting Started Guide</a> to set up your first project, and visit the <a href=\"https://support.claude.com/en/articles/14661296-use-claude-security\">Help Center</a> for more details."
+  },
+  {
+   "type": "paragraph",
+   "text": "Organizations receive $25,000 in free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the Help Center .",
+   "html": "<em>Organizations receive $25,000 in free usage credits each month, for two months. The offer applies to usage through December 31, 2026. You can view full terms in the <a href=\"https://support.claude.com/en/articles/14661296-use-claude-security\">Help Center</a>.</em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Security",
+   "href": "https://claude.com/product/claude-security"
+  },
+  {
+   "text": "entered public beta in April",
+   "href": "https://claude.com/resources/articles/claude-security-public-beta"
+  },
+  {
+   "text": "Help Center",
+   "href": "https://support.claude.com/en/articles/14661296-use-claude-security"
+  },
+  {
+   "text": "Claude.ai",
+   "href": "http://claude.ai"
+  },
+  {
+   "text": "Claude Security",
+   "href": "http://claude.ai/security"
+  },
+  {
+   "text": "Getting Started Guide",
+   "href": "https://academy.claude.com/tutorials/getting-started-with-claude-security"
+  }
+ ],
+ "word_count": 706,
+ "fetched_at": "2026-12-04T01:10:21+00:00"
+}

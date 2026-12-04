@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.961
+This is Anthropic, Read Aloud. Today: How an Anthropic BDR in Japan runs his day with Claude Managed Agents.
+
+2
+00:00:11.261 --> 00:00:16.061
+How an Anthropic BDR in Japan runs his day with Claude Managed Agents.
+
+3
+00:00:16.511 --> 00:00:26.143
+How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
+
+4
+00:00:26.593 --> 00:00:30.772
+From Claude Blog, published October 16, 2026.
+
+5
+00:00:31.772 --> 00:00:52.570
+As a business development representative on Anthropic's Japan team, my job is to show Japanese companies how Claude can simplify and automate their workflows, but until earlier this year, most of mine were still manual. I was spending a couple of hours each morning routing and qualifying leads, then writing emails in Japanese or English.
+
+6
+00:00:52.690 --> 00:01:02.478
+In the time I had left, I was updating our CRM, often a day or more behind. Now my agents prepare most of that before my day starts, and I review it.
+
+7
+00:01:02.928 --> 00:01:18.652
+The first Claude-run workflow I built was pretty scrappy, but it did the job. I'd hand Claude one piece of my work at a time, correct what it got wrong, and save those corrections. Over time, that grew into a handful of agents, each covering a different routine.
+
+8
+00:01:19.102 --> 00:01:40.043
+Word got around quickly, and teammates started asking for my prompts and skills so they could build their own. All I could send them was a zip file with my skills and a few Markdown files from the knowledge base, which they had to upload to Claude and then answer a round of setup questions before anything worked. My own setup was getting harder to keep track of, too.
+
+9
+00:01:40.163 --> 00:01:52.502
+Each agent was a skill, a scheduled task and a shared folder, and I changed them by asking Claude in whatever chat I had open, so the same skill was being edited from lots of different conversations.
+
+10
+00:01:52.952 --> 00:02:07.665
+I wanted to define each agent once, in one place, and be able to see every change I'd made to it. So I decided to try Claude Managed Agents (opens in new tab) (beta), our managed agent infrastructure on the Claude Platform.
+
+11
+00:02:08.115 --> 00:02:27.346
+I was hesitant to try it at first. The docs talk about schedules, tools, and credential vaults, and I'm a sales rep, so I assumed Managed Agents was for developers who can build and maintain the necessary infrastructure. I tried it anyway because my agents already existed, and I only had to move them over.
+
+12
+00:02:27.796 --> 00:02:47.997
+It turned out I didn't need to be a developer. I described each agent's job in plain language, Claude wrote a few short setup scripts, and I ran them from the terminal on my laptop. (If you're starting from scratch, the Console also has a quickstart with ready-made agent templates.) Since then, there has been no infrastructure for me to look after.
+
+13
+00:02:48.447 --> 00:03:06.452
+In this post, I'll walk through how I designed and prototyped the fleet, why I moved it to Managed Agents, how Claude Tag picks up anything that falls outside the routine, how it all changed my week, and what I'd tell sellers who want to build their own agents to automate manual, repetitive workflows.
+
+14
+00:03:07.252 --> 00:03:08.932
+Designing my fleet of agents.
+
+15
+00:03:09.382 --> 00:03:32.243
+I divided up my workflow across several agents and gave every agent one clear job. A single responsibility keeps each one easy to reason about and easy to track, especially when something is off. I also gave every agent a Japanese name, because they mostly work in Japanese. Together they're called the Nakama, "the crew," or more literally, the companions you work with:
+
+16
+00:03:32.693 --> 00:03:48.624
+Furiwake ("sorting") kicks off first: it reads the daily inbound queue and routes each lead to the right rep on the team, balancing the number of leads and the priority of each one and checking who's in that day, so every lead has an owner before any of us start our day.
+
+17
+00:03:48.744 --> 00:03:56.680
+At the end of each run it posts a report to a dedicated Slack channel (every lead in, every lead assigned) so I can track the handoff.
+
+18
+00:03:56.920 --> 00:04:17.593
+Sabaki ("handling") triages the leads that are assigned to me: it qualifies each lead, categorizes it against pre-set criteria, takes the defined next step for that category (draft a reply pointing them to self-serve, craft a customized first email), updates the lead record in Salesforce, and drafts the first-touch email.
+
+19
+00:04:17.713 --> 00:04:27.676
+It sources the draft's contents from the Nakama 's shared knowledge base, a memory store (opens in new tab) every agent reads and writes (more on this below).
+
+20
+00:04:27.916 --> 00:04:43.825
+Henji ("reply") scans my inbox hourly for customer emails that need a response and prepares a draft reply in Japanese or English, depending on the thread, drawing on the same knowledge base as Sabaki. I can review, edit, and send the draft.
+
+21
+00:04:44.065 --> 00:04:54.140
+Shoudan ("opportunity") reads recent customer interactions and pushes updates into Salesforce, so opportunity records stay current without manual data entry.
+
+22
+00:04:54.380 --> 00:05:06.881
+Nokori ("what remains") runs at the end of the day: it scans my calendar, reads the attached meeting transcripts, summarizes each meeting, and drafts the follow-ups, again from the same knowledge base.
+
+23
+00:05:07.331 --> 00:05:30.578
+Each agent runs on a schedule. A sixth agent, the Nakama's coordinator, is the fleet’s operations manager. It updates the agents’ instructions and the shared knowledge base between runs. When I want to change how an agent works, I write what I want in plain language in the Nakama’s Slack channel. Only I can post requests for changes to agents’ instructions and system prompts.
+
+24
+00:05:30.698 --> 00:05:36.457
+The coordinator checks that channel every 15 minutes or so, picks up the request, and makes the update.
+
+25
+00:05:36.907 --> 00:05:40.128
+Figure 1: A graphic showing the agents and their roles.
+
+26
+00:05:40.928 --> 00:05:42.701
+Prototyping the fleet in Claude.
+
+27
+00:05:43.151 --> 00:05:49.992
+You don't need Managed Agents to start. I prototyped the whole fleet in Claude first, using the following pieces:
+
+28
+00:05:50.442 --> 00:05:53.505
+A skill per agent: the instructions for one job.
+
+29
+00:05:53.745 --> 00:05:57.368
+A scheduled task for each skill, so I don’t need to run it manually.
+
+30
+00:05:57.608 --> 00:06:08.877
+A shared folder on my laptop as the knowledge base every skill writes its learnings back into: the difference between what it drafted and what I sent, plus anything new it dug up along the way.
+
+31
+00:06:09.327 --> 00:06:21.082
+On Managed Agents, the skill became the agent's system prompt, the scheduled task became a schedule on the agent's deployment (opens in new tab), and the shared folder became a memory store.
+
+32
+00:06:21.202 --> 00:06:41.874
+I still ask for changes in plain language, but now I do it all in one Slack channel, and each change to an agent's instructions is saved as a new version, so each agent keeps a numbered history of its instructions. I'd suggest starting in Claude and moving your agents to Managed Agents once you have more than you can comfortably keep track of.
+
+33
+00:06:42.324 --> 00:06:47.198
+Figure 2: graphic showing how the agents were deployed on Claude Managed Agents.
+
+34
+00:06:47.998 --> 00:06:50.430
+Running the fleet on Claude Managed Agents.
+
+35
+00:06:50.880 --> 00:06:55.026
+Three things I got on Managed Agents that mattered most for my workflow:
+
+36
+00:06:55.476 --> 00:06:57.359
+The agents can run in the background
+
+37
+00:06:57.809 --> 00:07:12.710
+The agents run on their schedule whether my laptop is open or not, even when it's offline. The schedule is part of each agent's deployment. I could schedule skills in Claude too, but each of those schedules was a task set up in my own app.
+
+38
+00:07:12.830 --> 00:07:28.659
+On Managed Agents, I set the cadence and timezone in the Console, next to the deployed agent's instructions and tools, and I have no cron jobs to maintain on the side. If a run goes wrong, I can open it in the Console and see each step the agent took.
+
+39
+00:07:28.779 --> 00:07:37.924
+And while I'm trying out a change to an agent, the scheduled runs keep using the version that’s deployed, so a half-finished edit doesn't end up in tomorrow's run.
+
+40
+00:07:38.374 --> 00:07:41.456
+The Nakama shares one memory and learns from my edits
+
+41
+00:07:41.906 --> 00:08:03.687
+Every agent reads and writes the same memory store (opens in new tab), so any agent can use the others’ learnings. The agents compare the drafts they wrote with the emails I sent, and they save each difference as a note on how I'd phrase it. They also keep whatever new information they dig up while researching an answer, from our internal docs and our official websites.
+
+42
+00:08:03.807 --> 00:08:09.481
+I fix a phrasing once in Henji's drafts, and Sabaki and Nokori stop making the same mistake.
+
+43
+00:08:09.931 --> 00:08:13.183
+Credentials live in a managed vault with scoped permissions
+
+44
+00:08:13.633 --> 00:08:37.590
+My agents have access to my email and our Salesforce records, but since these are customer conversations and company records, I wanted that access under control. The credentials live in managed vaults (opens in new tab), which protect credentials agents use to log in to outside services, such as OAuth access and refresh tokens, A P I keys, and personal access tokens.
+
+45
+00:08:37.710 --> 00:08:45.973
+Each agent’s deployment uses only the vaults its job needs, it never sees the credentials, and I can revoke access in one step.
+
+46
+00:08:46.773 --> 00:08:48.692
+Handing the next steps to Claude Tag.
+
+47
+00:08:49.142 --> 00:09:05.777
+For most of what the Nakama produces, I only need to read a draft in my inbox and send it, or glance at an updated Salesforce record. But some items need a follow-up step, such as figuring out an upgrade path or a purchasing route, or escalating an issue to another team.
+
+48
+00:09:06.227 --> 00:09:26.259
+For those, the agents don't stop and wait for me. They hand the item to Claude Tag (opens in new tab) (in beta). Claude Tag is Claude set up as a member of our Slack workspace: anyone in a channel it has joined, a person or one of my agents, can tag @Claude with a request and it picks the request up and works on it in the thread.
+
+49
+00:09:26.379 --> 00:09:32.192
+Once it's configured in your workspace there is nothing new to learn. You tag Claude the way you would a colleague.
+
+50
+00:09:32.642 --> 00:09:50.197
+In my setup it works like this. An agent posts the action item to the Nakama's Slack channel and tags Claude. Claude reads the thread, checks our rules and the terms that apply, lays out the options, and drafts what's needed. It tags me when a step needs my review or sign-off.
+
+51
+00:09:50.317 --> 00:10:10.680
+When a customer or another team needs to reply first, Claude sets a reminder for itself to check back on a set day. In the thread below, it set a reminder for Tuesday to check whether the customer had replied and whether the deal desk had answered the ticket. When the reminder comes due, Claude checks both and posts where things stand in the same thread.
+
+52
+00:10:10.800 --> 00:10:14.636
+If someone needs a nudge, it drafts the message and tags me to send it.
+
+53
+00:10:15.086 --> 00:10:20.619
+Figure 3: A screenshot mock of a conversation between a human, Claude, and an agent.
+
+54
+00:10:21.069 --> 00:10:31.500
+Claude also posts a morning brief of product and pricing updates. The Nakama coordinator picks up that brief and writes the necessary changes into the shared knowledge base.
+
+55
+00:10:32.300 --> 00:10:33.627
+What changed in my week.
+
+56
+00:10:34.077 --> 00:10:53.785
+Now that Claude prepares inbound replies and keeps CRM records current (mostly) without my manual input, my role is to review anything that requires human judgment. A written rulebook defines each agent's lane and items like pricing questions, sensitive accounts, or ambiguous asks route to me.
+
+57
+00:10:53.905 --> 00:11:08.668
+Every email draft from Henji, Sabaki, or Nokori arrives with a short summary at the top of what's going on, so I don't have to trace the whole thread to understand the context: I read the summary, confirm, make revisions, and send.
+
+58
+00:11:09.118 --> 00:11:14.201
+Figure 4: A screenshot of an email drafted by Claude, for review by the human.
+
+59
+00:11:14.651 --> 00:11:36.111
+Looking at the weekly log of what the Nakama gets through and counting each task as the time it would have taken me to do manually, the fleet saves me around 60 hours of work. I spend the time that frees up on work that agents can't effectively do (yet): conversations with customers, outbound strategy, cross-functional projects, and helping teammates build their own fleets.
+
+60
+00:11:36.911 --> 00:11:38.990
+Designing agents to be more efficient.
+
+61
+00:11:39.440 --> 00:11:59.877
+Scheduled agents run every day whether I'm watching or not, so waste can add up, in cost and reliability. Some of the most common mistakes include adding to existing instructions rather than updating them, giving agents more context than they need for their tasks, and running every job on the biggest model at the highest effort level.
+
+62
+00:12:00.327 --> 00:12:18.893
+Most of what keeps the agents efficient is how I designed the fleet: each agent has one job, so its instructions stay focused on that job; each working agent runs on a schedule, so it wakes up, does its pass, and stops; and the agents share memory, so a correction made once is reused everywhere.
+
+63
+00:12:19.343 --> 00:12:39.976
+The other big factor is which model each agent runs on. Once an agent's job is well defined, it may not need our most capable model. Furiwake and Shoudan follow a written rulebook, so they run on Sonnet, our smaller model. Sabaki, Nokori and the coordinator run on Opus, our larger model, because their work needs more judgment.
+
+64
+00:12:40.096 --> 00:12:57.382
+The coordinator needs it most, since it edits the other agents' instructions and one bad edit would reach every agent. Henji needs as much judgment as Sabaki, because every customer's email is different, but it also runs more often than any other agent, all through the working day.
+
+65
+00:12:57.502 --> 00:13:13.267
+Running it on Opus every time would be the most expensive option, so I use the advisor strategy (opens in new tab) in Managed Agents: Henji runs on Sonnet, and when it reaches a decision it can't make on its own, it asks Opus for advice.
+
+66
+00:13:13.387 --> 00:13:33.749
+The advisor reads what Henji has done so far and sends back a plan, a correction, or a stop signal, and Henji then finishes the draft for my review. I also set each agent's effort level (how long the model thinks before it answers) separately from its model, and I raise it only where the reasoning is hard, as with Henji's replies.
+
+67
+00:13:34.199 --> 00:13:39.126
+Figure 5: A graphic showing which models the different agents use for their jobs.
+
+68
+00:13:39.926 --> 00:13:40.773
+What I learned.
+
+69
+00:13:41.223 --> 00:13:44.456
+Three things I'd pass on to anyone building their own fleet.
+
+70
+00:13:44.906 --> 00:13:52.757
+1. You don't need a detailed prompt every time. Describe the job once, let Claude draft, fix the draft, and let it keep the fix.
+
+71
+00:13:52.997 --> 00:14:11.829
+2. The knowledge base matters more than the prompt. Every correction and past interaction is saved where all the agents can read it and write to it, so Claude takes its context from there instead of from a longer prompt. It took a few hundred cheap rounds of drafting, fixing, and saving to get the drafts to sound like me.
+
+72
+00:14:12.069 --> 00:14:34.676
+3. Give Claude more room, sooner. At first I kept doing the tasks that I assumed needed me: updating the knowledge base, or editing each agent's instructions by hand. Both worked fine once I let go of them. The agents now write what they learn into the knowledge base themselves, and the coordinator updates the other agents' instructions when I ask in plain English.
+
+73
+00:14:34.796 --> 00:14:38.325
+I had been too cautious with work I could trust the agents to do.
+
+74
+00:14:38.775 --> 00:14:42.308
+Get started with Claude Managed Agents (opens in new tab)
+
+75
+00:14:43.308 --> 00:15:02.183
+That was How an Anthropic BDR in Japan runs his day with Claude Managed Agents, from Claude Blog, published October 16, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

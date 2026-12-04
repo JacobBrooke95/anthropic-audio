@@ -1,0 +1,184 @@
+{
+ "url": "https://claude.com/resources/articles/dashboards-and-motion",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-08-dashboards-and-motion",
+ "title": "Build live dashboards and animate explainers with Claude",
+ "subtitle": "Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.",
+ "date": "2026-10-08T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/dashboards-and-motion/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Starting today, Claude can turn your data into a dashboard that stays current, and your ideas into an animated explainer for your next presentation. Claude Dashboards connects to a data platform like BigQuery, Databricks or Snowflake, or a CRM tool like Salesforce, and is in beta on paid plans. Claude Motion is in beta on Team and Enterprise. Claude Docs, Slides, and Design are out of beta and available on every plan, including Free.",
+   "html": "Starting today, Claude can turn your data into a dashboard that stays current, and your ideas into an animated explainer for your next presentation. Claude Dashboards connects to a data platform like BigQuery, Databricks or Snowflake, or a CRM tool like Salesforce, and is in beta on paid plans. Claude Motion is in beta on Team and Enterprise. Claude Docs, Slides, and Design are out of beta and available on every plan, including Free."
+  },
+  {
+   "type": "paragraph",
+   "text": "Asking questions about company data usually means filing a ticket or writing SQL. And ideas that would land better in motion usually end up as another static slide. So people wait, or skip it. Claude could already help with parts of this. Now you can ask for the dashboard or the animation itself, and see how Claude made it. Each chart shows the query behind it, and each animation is built as code you can edit. Claude makes the first version, and you decide what gets shared.",
+   "html": "<a href=\"https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude\">Asking questions about company data</a> usually means filing a ticket or writing SQL. And ideas that would land better in motion usually end up as another static slide. So people wait, or skip it. Claude could already help with parts of this. Now you can ask for the dashboard or the animation itself, and see how Claude made it. Each chart shows the query behind it, and each animation is built as code you can edit. Claude makes the first version, and you decide what gets shared."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Claude Dashboards: ask quick questions of your company’s data",
+   "html": "Claude Dashboards: ask quick questions of your company’s data"
+  },
+  {
+   "type": "paragraph",
+   "text": "Connect your company’s data platform, such as Amazon Redshift, BigQuery, ClickHouse, Databricks, or Snowflake, and ask a question in plain language. Claude pulls answers from your data, builds the dashboard, and keeps it current as the data changes. It works with your other connectors too. For example, you can ask for a dashboard of your Salesforce opportunities. Dashboards work well for quick, exploratory questions, like how this week’s signups compare with last month’s. Click any number to see the query behind it, or ask Claude to explain it. Each chart shows when its data was last refreshed.",
+   "html": "Connect your company’s data platform, such as Amazon Redshift, BigQuery, ClickHouse, Databricks, or Snowflake, and ask a question in plain language. Claude pulls answers from your data, builds the dashboard, and keeps it current as the data changes. It works with your other connectors too. For example, you can ask for a dashboard of your Salesforce opportunities. Dashboards work well for quick, exploratory questions, like how this week’s signups compare with last month’s. Click any number to see the query behind it, or ask Claude to explain it. Each chart shows when its data was last refreshed."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/7688d4d3b888c17cf4b3553f537f291882a92656.png",
+   "alt": "Claude builds a bike share dashboard from a year of ride data, with trip totals and charts of rides per day and by hour.",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Dashboards work alongside your BI and analytics tools. When a question needs deeper analysis, send the dashboard from Claude straight to Amplitude, Grafana, Hex, Mixpanel, Omni, Perplexity, PostHog, or Sigma and pick up the analysis from there, with Databricks Genie, Looker, monday.com, and Tableau coming soon.",
+   "html": "Dashboards work alongside your BI and analytics tools. When a question needs deeper analysis, send the dashboard from Claude straight to Amplitude, Grafana, Hex, Mixpanel, Omni, Perplexity, PostHog, or Sigma and pick up the analysis from there, with Databricks Genie, Looker, monday.com, and Tableau coming soon."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Claude Motion: explain your ideas with animation",
+   "html": "Claude Motion: explain your ideas with animation"
+  },
+  {
+   "type": "paragraph",
+   "text": "Ask Claude to turn a quarterly report into a 30-second explainer for an all-hands, add motion to a chart in a board deck, or make a product walkthrough for customer onboarding. Claude builds an animation from your prompt, and it plays like a short video. You can adjust it in the editor or ask Claude to change it, then download it as an MP4 file.",
+   "html": "Ask Claude to turn a quarterly report into a 30-second explainer for an all-hands, add motion to a chart in a board deck, or make a product walkthrough for customer onboarding. Claude builds an animation from your prompt, and it plays like a short video. You can adjust it in the editor or ask Claude to change it, then download it as an MP4 file."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/46f88e8de631c732fa245ad453262e6ef35c0e73.png",
+   "alt": "Typing “/motion” in the Claude message box brings up the Motion option.",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Motion is built for explaining your own work. Claude writes code that animates your text, charts, shapes, and images, so you can change any word, number, or timing. It doesn’t use a video generation model, so there’s no generated footage and no AI-generated people. When you want to take it further, open it in Adobe, Descript, HeyGen, Higgsfield, invideo, Luma AI, or Runway, with Canva and Captions coming soon.",
+   "html": "Claude Motion is built for explaining your own work. Claude writes code that animates your text, charts, shapes, and images, so you can change any word, number, or timing. It doesn’t use a video generation model, so there’s no generated footage and no AI-generated people. When you want to take it further, open it in Adobe, Descript, HeyGen, Higgsfield, invideo, Luma AI, or Runway, with Canva and Captions coming soon."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Docs, Slides, and Design are ready for everyday work",
+   "html": "Docs, Slides, and Design are ready for everyday work"
+  },
+  {
+   "type": "paragraph",
+   "text": "Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab) , people have made more than 45 million docs, decks, and designs in Claude. Most of what we’ve shipped since came from your feedback, and it makes them easier to use every day. So we’re taking the beta label off.",
+   "html": "<a href=\"https://claude.com/resources/articles/cowork-is-now-claude\">Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab)</a>, people have made more than 45 million <a href=\"https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them\">docs, decks, and designs</a> in Claude. Most of what we’ve shipped since came from your feedback, and it makes them easier to use every day. So we’re taking the beta label off."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Ready for enterprise. Artifacts now support CMEK, and admins choose which artifact templates their organization uses.",
+     "html": "<strong>Ready for enterprise.</strong> Artifacts now support CMEK, and admins choose which artifact templates their organization uses."
+    },
+    {
+     "text": "Edit with your team. Your team and Claude can work on the same doc, deck, design, or dashboard.",
+     "html": "<strong>Edit with your team. </strong>Your team and Claude can work on the same doc, deck, design, or dashboard."
+    },
+    {
+     "text": "Share beyond your team. Share slides, designs, dashboards, and animations with people outside your organization, or with anyone who has the link, if your admin allows it.",
+     "html": "<strong>Share beyond your team.</strong> Share slides, designs, dashboards, and animations with people outside your organization, or with anyone who has the link, if your admin allows it."
+    },
+    {
+     "text": "Exports that keep your formatting. PowerPoint and PDF downloads look like what you made in the editor, and decks go straight to Google Slides as editable files.",
+     "html": "<strong>Exports that keep your formatting.</strong> PowerPoint and PDF downloads look like what you made in the editor, and decks <a href=\"https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides\">go straight to Google Slides</a> as editable files."
+    },
+    {
+     "text": "Edit on your phone. Change a doc, deck, or design in the Claude mobile app.",
+     "html": "<strong>Edit on your phone.</strong> Change a doc, deck, or design in the Claude mobile app."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Claude Design has moved into Claude",
+   "html": "Claude Design has moved into Claude"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Design started at its own URL, claude.ai/design. Since September 16, Design also works inside every Claude conversation, where it can use your context, files, and connectors. Running two versions slows down fixes for both, so we’re folding the standalone site into Claude. It stays at claude.ai/design (opens in new tab) until December 14, so you have time to move over.",
+   "html": "Claude Design started at its own URL, claude.ai/design. Since September 16, Design also works inside every Claude conversation, where it can use your context, files, and connectors. Running two versions slows down fixes for both, so we’re folding the standalone site into Claude. It stays at <a href=\"http://claude.ai/design\">claude.ai/design (opens in new tab)</a> until December 14, so you have time to move over."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Migrate your design systems today. On the Artifacts page in Claude, click \"Migrate team design systems.\" One migration brings over every design system in your organization, and the originals stay unchanged in the standalone version until it closes.",
+     "html": "<strong>Migrate your design systems today.</strong> On the Artifacts page in Claude, click &quot;Migrate team design systems.&quot; One migration brings over every design system in your organization, and the originals stay unchanged in the standalone version until it closes."
+    },
+    {
+     "text": "Your projects need nothing from you yet. They keep working in the standalone version until it closes.",
+     "html": "<strong>Your projects need nothing from you yet.</strong> They keep working in the standalone version until it closes."
+    },
+    {
+     "text": "Save your chats and comments. Chats with Claude and comments on your projects stay in the standalone version and won't be available after it closes. Public links to standalone projects stop working then too.",
+     "html": "<strong>Save your chats and comments.</strong> Chats with Claude and comments on your projects stay in the standalone version and won&#x27;t be available after it closes. Public links to standalone projects stop working then too."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Read the migration guide (opens in new tab) for more information.",
+   "html": "Read the <a href=\"https://support.claude.com/en/articles/17440474\">migration guide (opens in new tab)</a> for more information."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Open Claude and ask for what you need, like “Build a dashboard of this quarter’s revenue by region,” “Animate how our pricing plans compare for the sales kickoff,” or “Turn these notes into a deck for Monday.” Start with the dashboard you’d wait for, or the report that needs more than a slide.",
+   "html": "Open Claude and ask for what you need, like “Build a dashboard of this quarter’s revenue by region,” “Animate how our pricing plans compare for the sales kickoff,” or “Turn these notes into a deck for Monday.” Start with the dashboard you’d wait for, or the report that needs more than a slide."
+  },
+  {
+   "type": "paragraph",
+   "text": "For Enterprise admins: Dashboards and Motion are off by default, and you can turn them on in Organization settings > Artifacts. Docs, Slides, and Design turn on by default October 15, or you can turn them on today.",
+   "html": "<strong>For Enterprise admins:</strong> Dashboards and Motion are off by default, and you can turn them on in Organization settings &gt; Artifacts. Docs, Slides, and Design turn on by default October 15, or you can turn them on today."
+  }
+ ],
+ "links": [
+  {
+   "text": "Asking questions about company data",
+   "href": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude"
+  },
+  {
+   "text": "Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab)",
+   "href": "https://claude.com/resources/articles/cowork-is-now-claude"
+  },
+  {
+   "text": "docs, decks, and designs",
+   "href": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them"
+  },
+  {
+   "text": "go straight to Google Slides",
+   "href": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides"
+  },
+  {
+   "text": "claude.ai/design (opens in new tab)",
+   "href": "http://claude.ai/design"
+  },
+  {
+   "text": "migration guide (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/17440474"
+  }
+ ],
+ "word_count": 882,
+ "fetched_at": "2026-12-04T01:14:25+00:00"
+}

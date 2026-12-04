@@ -1,0 +1,115 @@
+{
+ "url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-15-code-review-is-now-generally-available",
+ "title": "Code Review is now generally available",
+ "subtitle": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.",
+ "date": "2026-10-15T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/code-review-is-now-generally-available/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Code Review is out of research preview and available to Claude Team and Enterprise organizations.",
+   "html": "<a href=\"https://claude.com/product/code-review\">Code Review</a> is out of research preview and available to Claude Team and Enterprise organizations."
+  },
+  {
+   "type": "quote",
+   "text": "Eligible Claude Enterprise organizations can claim at least $10,000 in Code Review credits by January 15, 2027. Credits expire 30 days after you claim them. Terms apply.",
+   "html": "Eligible Claude Enterprise organizations can claim at least $10,000 in Code Review credits by January 15, 2027. Credits expire 30 days after you claim them. <a href=\"https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise\">Terms apply.</a>"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "What's new in Code Review",
+   "html": "What&#x27;s new in Code Review"
+  },
+  {
+   "type": "paragraph",
+   "text": "Coding agents keep increasing the pace at which teams write code, and the review bottleneck hasn't eased. For general availability, we made Code Review faster, better at finding the bugs that matter, and easier to tune to each of your repositories.",
+   "html": "Coding agents keep increasing the pace at which teams write code, and <a href=\"https://claude.com/resources/articles/the-ai-native-sdlc-playbook\">the review bottleneck</a> hasn&#x27;t eased. For general availability, we made Code Review faster, better at finding the bugs that matter, and easier to tune to each of your repositories."
+  },
+  {
+   "type": "paragraph",
+   "text": "Since we released the research preview , Code Review has gotten sharper, catching more of the bugs that would otherwise reach production. We also run Code Review on pull requests at Anthropic, which shows us where reviews slow our own engineers down. Teams using Code Review during the preview told us the rest: it was catching real issues before a human reviewer looked at the PR, but they wanted reviews that were quieter, sized to each change, and faster. Here’s what we shipped:",
+   "html": "Since we released the <a href=\"https://claude.com/resources/articles/code-review\">research preview</a>, Code Review has gotten sharper, catching more of the bugs that would otherwise reach production. We also run Code Review on pull requests at Anthropic, which shows us where reviews slow our own engineers down. Teams using Code Review during the preview told us the rest: it was catching real issues before a human reviewer looked at the PR, but they wanted reviews that were quieter, sized to each change, and faster. Here’s what we shipped:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Speed: Most reviews now finish about 3x faster (~20 minutes down to 6-10 minutes) compared to during preview.",
+     "html": "<strong>Speed:</strong> Most reviews now finish about 3x faster (~20 minutes down to 6-10 minutes) compared to during preview."
+    },
+    {
+     "text": "Quality: Find more of the bugs that matter, with clear, concise findings that state the problem, what triggers it, and the fix in a few sentences.",
+     "html": "<strong>Quality:</strong> Find more of the bugs that matter, with clear, concise findings that state the problem, what triggers it, and the fix in a few sentences."
+    },
+    {
+     "text": "Flexibility: Admins choose Quick, Standard (default), or Deep for each repository, so routine codebases get a quick pass and the most critical ones get a deep review. Every level delivers high-quality reviews.",
+     "html": "<strong>Flexibility:</strong> Admins choose Quick, Standard (default), or Deep for each repository, so routine codebases get a quick pass and the most critical ones get a deep review. Every level delivers high-quality reviews."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Get started",
+   "html": "Get started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Code Review is now generally available for Team and Enterprise plans.",
+   "html": "Code Review is now generally available for Team and Enterprise plans."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "For admins : Enable Code Review in your Claude Code settings , install the GitHub App, and select repositories you’d like to run reviews on.",
+     "html": "<strong>For admins</strong>: Enable Code Review in your<a href=\"http://claude.ai/admin-settings/claude-code\"> Claude Code settings</a>, install the GitHub App, and select repositories you’d like to run reviews on."
+    },
+    {
+     "text": "For developers : Once enabled, reviews run automatically on new PRs. No configuration needed.",
+     "html": "<strong>For developers</strong>: Once enabled, reviews run automatically on new PRs. No configuration needed."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Explore the docs for more information.",
+   "html": "<a href=\"http://code.claude.com/docs/en/code-review\">Explore the docs</a> for more information."
+  }
+ ],
+ "links": [
+  {
+   "text": "Code Review",
+   "href": "https://claude.com/product/code-review"
+  },
+  {
+   "text": "Terms apply.",
+   "href": "https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise"
+  },
+  {
+   "text": "the review bottleneck",
+   "href": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+  },
+  {
+   "text": "research preview",
+   "href": "https://claude.com/resources/articles/code-review"
+  },
+  {
+   "text": "Claude Code settings",
+   "href": "http://claude.ai/admin-settings/claude-code"
+  },
+  {
+   "text": "Explore the docs",
+   "href": "http://code.claude.com/docs/en/code-review"
+  }
+ ],
+ "word_count": 305,
+ "fetched_at": "2026-12-04T01:13:03+00:00"
+}

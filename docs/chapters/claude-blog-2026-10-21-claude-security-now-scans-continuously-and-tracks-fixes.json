@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 88.19,
+   "title": "Continuous monitoring keeps up with your code"
+  },
+  {
+   "startTime": 138.26,
+   "title": "Findings are marked fixed when the fix ships"
+  },
+  {
+   "startTime": 163.25,
+   "title": "Your team’s knowledge shapes the scan"
+  },
+  {
+   "startTime": 208.5,
+   "title": "Severity and exploit paths for every finding"
+  },
+  {
+   "startTime": 230.62,
+   "title": "Findings reach your tools, with controls for larger rollouts"
+  },
+  {
+   "startTime": 289.79,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 324.65,
+   "title": "Outro"
+  }
+ ]
+}

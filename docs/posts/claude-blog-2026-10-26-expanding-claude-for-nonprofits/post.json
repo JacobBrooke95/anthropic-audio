@@ -1,0 +1,180 @@
+{
+ "url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-26-expanding-claude-for-nonprofits",
+ "title": "Expanding Claude for Nonprofits",
+ "subtitle": "Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.",
+ "date": "2026-10-26T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/expanding-claude-for-nonprofits/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Today, we're releasing the Claude for Nonprofits plugin, a set of skills and connectors built with ~30 nonprofits. It helps teams set up Claude responsibly with their organization's context and policies, supports fundraising from research through reporting, and takes on the operational work that stretches small teams. We're also planning to extend Claude Corps (opens in new tab) , our program for placing early-career fellows in U.S. nonprofits, through a partnership with Taproot (opens in new tab) .",
+   "html": "Today, we&#x27;re releasing the Claude for Nonprofits plugin, a set of skills and connectors built with ~30 nonprofits. It helps teams set up Claude responsibly with their organization&#x27;s context and policies, supports fundraising from research through reporting, and takes on the operational work that stretches small teams. We&#x27;re also planning to extend <a href=\"http://anthropic.com/claude-corps\">Claude Corps (opens in new tab)</a>, our program for placing early-career fellows in U.S. nonprofits, through a partnership with <a href=\"https://taprootfoundation.org/\">Taproot (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "As a public benefit corporation, Anthropic has a responsibility to make sure our products are accessible and useful to organizations working on the world’s hardest problems. Last December, we launched Claude for Nonprofits (opens in new tab) with discounts of up to 75%, connectors for Blackbaud, Candid, and Benevity, and a free AI Fluency course built with GivingTuesday. More than 25,000 nonprofits now use Claude in their work. Most of those organizations are small, local operations: more than 75% of them have fewer than 10 Claude seats. We think today's update will have the biggest impact on these organizations.",
+   "html": "As a public benefit corporation, Anthropic has a responsibility to make sure our products are accessible and useful to organizations working on the world’s hardest problems. Last December, we launched <a href=\"https://www.anthropic.com/news/claude-for-nonprofits\">Claude for Nonprofits (opens in new tab)</a> with discounts of up to 75%, connectors for Blackbaud, Candid, and Benevity, and a free AI Fluency course built with GivingTuesday. More than 25,000 nonprofits now use Claude in their work. Most of those organizations are small, local operations: more than 75% of them have fewer than 10 Claude seats. We think today&#x27;s update will have the biggest impact on these organizations."
+  },
+  {
+   "type": "paragraph",
+   "text": "Katherine Rodrigues, who leads AI Transformation at the International Rescue Committee (IRC), explains how Claude helped spot a spike in pneumonia cases and mobilize their response.",
+   "html": "Katherine Rodrigues, who leads AI Transformation at the International Rescue Committee (IRC), explains how Claude helped spot a spike in pneumonia cases and mobilize their response."
+  },
+  {
+   "type": "paragraph",
+   "text": "We’ve spent the last year working directly with nonprofits to meet their needs. We expanded nonprofit plans to the same models as our standard Team and Enterprise plans, lowered the Team plan minimum to orgs with as few as two people, and included Claude Code in nonprofit plans at no additional cost. And during the United Nations General Assembly in September, we launched a new discount of ~90% for verified nonprofits in low- and middle-income countries, bringing standard Team seats to $3/user/month.",
+   "html": "We’ve spent the last year working directly with nonprofits to meet their needs. We expanded nonprofit plans to the same models as our standard Team and Enterprise plans, lowered the Team plan minimum to orgs with as few as two people, and included Claude Code in nonprofit plans at no additional cost. And during the United Nations General Assembly in September, we launched a new discount of ~90% for verified nonprofits in low- and middle-income countries, bringing standard Team seats to $3/user/month."
+  },
+  {
+   "type": "paragraph",
+   "text": "Cost is only one barrier. Nonprofits told us two others stood in the way: a lack of people with the skills to put AI to work, and a lack of tools built specifically for how nonprofits operate.",
+   "html": "Cost is only one barrier. Nonprofits told us two others stood in the way: a lack of people with the skills to put AI to work, and a lack of tools built specifically for how nonprofits operate."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Too few people with AI skills . Claude Corps is placing 1,000 early-career fellows in at least 400 US nonprofits to build with Claude alongside their teams. Hosts include a wide variety of organizations, from large organizations to small, local teams, including food banks, art museums, and veteran support organizations. We’re now planning to extend this program through a partnership with Taproot, which would match nonprofits with experienced pro bono consultants for shorter, project-based work. A growing group of partners can support nonprofit adoption, including Accenture, Boston Consulting Group (BCG), The Bridgespan Group, Civis Analytics, Deloitte, fusionSpan, Idealist Consulting, Myridius, SapienAI, Slalom, v4c.ai, and Vera Solutions. And for teams getting started on their own, we’re hosting two live webinars: Claude for Nonprofits: An Admin's Guide to Data Handling and AI Use Policy (opens in new tab) , for admins, on November 10, and Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab) on November 12.",
+     "html": "<strong>Too few people with AI skills</strong>. Claude Corps is placing 1,000 early-career fellows in at least 400 US nonprofits to build with Claude alongside their teams. Hosts include a wide variety of organizations, from large organizations to small, local teams, including food banks, art museums, and veteran support organizations. We’re now planning to extend this program through a partnership with Taproot, which would match nonprofits with experienced pro bono consultants for shorter, project-based work. A growing group of partners can support nonprofit adoption, including Accenture, Boston Consulting Group (BCG), The Bridgespan Group, Civis Analytics, Deloitte, fusionSpan, Idealist Consulting, Myridius, SapienAI, Slalom, v4c.ai, and Vera Solutions. And for teams getting started on their own, we’re hosting two live webinars: <a href=\"https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy\">Claude for Nonprofits: An Admin&#x27;s Guide to Data Handling and AI Use Policy (opens in new tab)</a>, for admins, on November 10, and <a href=\"https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one\">Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab)</a> on November 12."
+    },
+    {
+     "text": "Too few tools built to meet nonprofits where they’re at. We built the skills we're releasing today with the nonprofits in our Design Partner Circle. It includes ~30 organizations, from small teams serving one region of the United States to international organizations operating in dozens of countries, working on education, economic mobility, health, humanitarian response, and more. Many are funders themselves. This fall, fundraisers, operations leads, and chiefs of staff at many of these organizations tried early versions of our skills on real work and told us what wasn't working. We brainstormed, iterated, and updated our solution based on what we heard.",
+     "html": "<strong>Too few tools built to meet nonprofits where they’re at.</strong> We built the skills we&#x27;re releasing today with the nonprofits in our Design Partner Circle. It includes ~30 organizations, from small teams serving one region of the United States to international organizations operating in dozens of countries, working on education, economic mobility, health, humanitarian response, and more. Many are funders themselves. This fall, fundraisers, operations leads, and chiefs of staff at many of these organizations tried early versions of our skills on real work and told us what wasn&#x27;t working. We brainstormed, iterated, and updated our solution based on what we heard."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What's in the plugin",
+   "html": "<strong>What&#x27;s in the plugin</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "We’re starting with three areas nonprofits told us were most urgent, especially as year-end fundraising picks up.",
+   "html": "We’re starting with three areas nonprofits told us were most urgent, especially as year-end fundraising picks up."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Extend your team",
+   "html": "<strong>Extend your team</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Many nonprofits told us the same thing: there are more jobs to do than people to do them, so everyone covers several roles at once. Claude extends your team, so a small staff can work like a bigger one and spend more of its time on the mission.",
+   "html": "Many nonprofits told us the same thing: there are more jobs to do than people to do them, so everyone covers several roles at once. Claude extends your team, so a small staff can work like a bigger one and spend more of its time on the mission."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Marketing: plan a campaign sized to your team’s bandwidth, teach Claude to draft in your organization’s voice, and get a second read on your content before it goes out.",
+     "html": "<strong>Marketing:</strong> plan a campaign sized to your team’s bandwidth, teach Claude to draft in your organization’s voice, and get a second read on your content before it goes out."
+    },
+    {
+     "text": "Hiring and people: build a job post with an interview guide and scoring rubric, plan a new hire's first 90 days, and answer staff questions from your own handbook.",
+     "html": "<strong>Hiring and people:</strong> build a job post with an interview guide and scoring rubric, plan a new hire&#x27;s first 90 days, and answer staff questions from your own handbook."
+    },
+    {
+     "text": "Board and leadership : see what skills your board is missing, draft outreach to the candidates you have in mind, get new members up to speed with an orientation packet, and plan the deck for your next meeting.",
+     "html": "<strong>Board and leadership</strong>: see what skills your board is missing, draft outreach to the candidates you have in mind, get new members up to speed with an orientation packet, and plan the deck for your next meeting."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Set up Claude responsibly: security, governance, and context",
+   "html": "<strong>Set up Claude responsibly: security, governance, and context</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude works best when it has your organization’s context, including your mission, programs, workstreams, communication principles, and policies, and when your staff have clear rules for working with it. Start by asking Claude to:",
+   "html": "Claude works best when it has your organization’s context, including your mission, programs, workstreams, communication principles, and policies, and when your staff have clear rules for working with it. Start by asking Claude to:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Map your organization . Claude asks where you keep each kind of record, like donor data, grant files, finances and policies, and, with memory on, saves that map for each person. It then offers to connect the tools it can't reach yet. Every other skill in the plugin reads the map first, so Claude knows where to look and you don't have to point it to the same source for each task.",
+     "html": "<strong>Map your organization</strong>. Claude asks where you keep each kind of record, like donor data, grant files, finances and policies, and, with memory on, saves that map for each person. It then offers to connect the tools it can&#x27;t reach yet. Every other skill in the plugin reads the map first, so Claude knows where to look and you don&#x27;t have to point it to the same source for each task."
+    },
+    {
+     "text": "Check what your AI policy allows . Staff can ask \"Can I use Claude for this?\" and get the answer based on your organization's own AI policy. (No policy yet? See the Claude Academy tutorial below.)",
+     "html": "<strong>Check what your AI policy allows</strong>. Staff can ask &quot;Can I use Claude for this?&quot; and get the answer based on your organization&#x27;s own AI policy. (No policy yet? See the Claude Academy tutorial below.)"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Fund your mission",
+   "html": "<strong>Fund your mission</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Fundraising is the lifeline for nonprofits, and it matters even more toward the end of the year. It's also time-intensive and process-heavy, which can be challenging for small organizations. The plugin supports the full fundraising lifecycle, freeing up your team's time for the irreplaceable human work, like managing relationships and deciding which opportunities to pursue.",
+   "html": "Fundraising is the lifeline for nonprofits, and it matters even more toward the end of the year. It&#x27;s also time-intensive and process-heavy, which can be challenging for small organizations. The plugin supports the full fundraising lifecycle, freeing up your team&#x27;s time for the irreplaceable human work, like managing relationships and deciding which opportunities to pursue."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Find the right funders and grants. Research donors, foundations, companies, and surface open grants, with sources cited.",
+     "html": "<strong>Find the right funders and grants.</strong> Research donors, foundations, companies, and surface open grants, with sources cited."
+    },
+    {
+     "text": "Decide what to pursue . Forward an RFP and get a breakdown on eligibility, requirements, and what it would take to compete.",
+     "html": "<strong>Decide what to pursue</strong>. Forward an RFP and get a breakdown on eligibility, requirements, and what it would take to compete."
+    },
+    {
+     "text": "Write proposals and reports . Turn an RFP into a requirements list and a first draft built from your own material. Grant reports include sources for their figures.",
+     "html": "<strong>Write proposals and reports</strong>. Turn an RFP into a requirements list and a first draft built from your own material. Grant reports include sources for their figures."
+    },
+    {
+     "text": "Keep relationships warm . Get a brief before a funder call, a write-up and thank-you note after, and donor updates in your voice. Ask how to re-engage donors and receive a stewardship plan.",
+     "html": "<strong>Keep relationships warm</strong>. Get a brief before a funder call, a write-up and thank-you note after, and donor updates in your voice. Ask how to re-engage donors and receive a stewardship plan."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Where nonprofits are seeing impact",
+   "html": "<strong>Where nonprofits are seeing impact</strong>"
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Corps (opens in new tab)",
+   "href": "http://anthropic.com/claude-corps"
+  },
+  {
+   "text": "Taproot (opens in new tab)",
+   "href": "https://taprootfoundation.org/"
+  },
+  {
+   "text": "Claude for Nonprofits (opens in new tab)",
+   "href": "https://www.anthropic.com/news/claude-for-nonprofits"
+  },
+  {
+   "text": "Claude for Nonprofits: An Admin's Guide to Data Handling and AI Use Policy (opens in new tab)",
+   "href": "https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy"
+  },
+  {
+   "text": "Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab)",
+   "href": "https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one"
+  }
+ ],
+ "word_count": 1068,
+ "fetched_at": "2026-12-04T01:17:28+00:00"
+}

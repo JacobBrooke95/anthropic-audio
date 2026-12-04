@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.149
+This is Anthropic, Read Aloud. Today: Build live dashboards and animate explainers with Claude.
+
+2
+00:00:09.449 --> 00:00:12.701
+Build live dashboards and animate explainers with Claude.
+
+3
+00:00:13.151 --> 00:00:20.615
+Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.
+
+4
+00:00:21.065 --> 00:00:25.002
+From Claude Blog, published October 8, 2026.
+
+5
+00:00:26.002 --> 00:00:47.654
+Starting today, Claude can turn your data into a dashboard that stays current, and your ideas into an animated explainer for your next presentation. Claude Dashboards connects to a data platform like BigQuery, Databricks or Snowflake, or a CRM tool like Salesforce, and is in beta on paid plans. Claude Motion is in beta on Team and Enterprise.
+
+6
+00:00:47.774 --> 00:00:53.538
+Claude Docs, Slides, and Design are out of beta and available on every plan, including Free.
+
+7
+00:00:53.988 --> 00:01:14.041
+Asking questions about company data usually means filing a ticket or writing sequel. And ideas that would land better in motion usually end up as another static slide. So people wait, or skip it. Claude could already help with parts of this. Now you can ask for the dashboard or the animation itself, and see how Claude made it.
+
+8
+00:01:14.161 --> 00:01:23.424
+Each chart shows the query behind it, and each animation is built as code you can edit. Claude makes the first version, and you decide what gets shared.
+
+9
+00:01:24.224 --> 00:01:27.773
+Claude Dashboards: ask quick questions of your company’s data.
+
+10
+00:01:28.223 --> 00:01:50.047
+Connect your company’s data platform, such as Amazon Redshift, BigQuery, ClickHouse, Databricks, or Snowflake, and ask a question in plain language. Claude pulls answers from your data, builds the dashboard, and keeps it current as the data changes. It works with your other connectors too. For example, you can ask for a dashboard of your Salesforce opportunities.
+
+11
+00:01:50.167 --> 00:02:04.586
+Dashboards work well for quick, exploratory questions, like how this week’s signups compare with last month’s. Click any number to see the query behind it, or ask Claude to explain it. Each chart shows when its data was last refreshed.
+
+12
+00:02:05.036 --> 00:02:12.998
+Figure 1: Claude builds a bike share dashboard from a year of ride data, with trip totals and charts of rides per day and by hour.
+
+13
+00:02:13.448 --> 00:02:33.481
+Dashboards work alongside your BI and analytics tools. When a question needs deeper analysis, send the dashboard from Claude straight to Amplitude, Grafana, Hex, Mixpanel, Omni, Perplexity, PostHog, or Sigma and pick up the analysis from there, with Databricks Genie, Looker, monday.com, and Tableau coming soon.
+
+14
+00:02:34.281 --> 00:02:37.404
+Claude Motion: explain your ideas with animation.
+
+15
+00:02:37.854 --> 00:02:58.986
+Ask Claude to turn a quarterly report into a 30-second explainer for an all-hands, add motion to a chart in a board deck, or make a product walkthrough for customer onboarding. Claude builds an animation from your prompt, and it plays like a short video. You can adjust it in the editor or ask Claude to change it, then download it as an MP4 file.
+
+16
+00:02:59.436 --> 00:03:04.892
+Figure 2: Typing “/motion” in the Claude message box brings up the Motion option.
+
+17
+00:03:05.342 --> 00:03:22.095
+Claude Motion is built for explaining your own work. Claude writes code that animates your text, charts, shapes, and images, so you can change any word, number, or timing. It doesn’t use a video generation model, so there’s no generated footage and no A I-generated people.
+
+18
+00:03:22.215 --> 00:03:31.737
+When you want to take it further, open it in Adobe, Descript, HeyGen, Higgsfield, invideo, Luma A I, or Runway, with Canva and Captions coming soon.
+
+19
+00:03:32.537 --> 00:03:35.881
+Docs, Slides, and Design are ready for everyday work.
+
+20
+00:03:36.331 --> 00:03:55.126
+Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab), people have made more than 45 million docs, decks, and designs in Claude. Most of what we’ve shipped since came from your feedback, and it makes them easier to use every day. So we’re taking the beta label off.
+
+21
+00:03:55.576 --> 00:04:03.202
+Ready for enterprise. Artifacts now support CMEK, and admins choose which artifact templates their organization uses.
+
+22
+00:04:03.442 --> 00:04:08.943
+Edit with your team. Your team and Claude can work on the same doc, deck, design, or dashboard.
+
+23
+00:04:09.183 --> 00:04:19.799
+Share beyond your team. Share slides, designs, dashboards, and animations with people outside your organization, or with anyone who has the link, if your admin allows it.
+
+24
+00:04:20.039 --> 00:04:29.852
+Exports that keep your formatting. PowerPoint and P D F downloads look like what you made in the editor, and decks go straight to Google Slides as editable files.
+
+25
+00:04:30.092 --> 00:04:34.593
+Edit on your phone. Change a doc, deck, or design in the Claude mobile app.
+
+26
+00:04:35.393 --> 00:04:37.442
+Claude Design has moved into Claude.
+
+27
+00:04:37.892 --> 00:05:03.378
+Claude Design started at its own U R L, claude.ai/design. Since September 16, Design also works inside every Claude conversation, where it can use your context, files, and connectors. Running two versions slows down fixes for both, so we’re folding the standalone site into Claude. It stays at claude.ai/design (opens in new tab) until December 14, so you have time to move over.
+
+28
+00:05:03.828 --> 00:05:20.106
+Migrate your design systems today. On the Artifacts page in Claude, click "Migrate team design systems." One migration brings over every design system in your organization, and the originals stay unchanged in the standalone version until it closes.
+
+29
+00:05:20.346 --> 00:05:25.907
+Your projects need nothing from you yet. They keep working in the standalone version until it closes.
+
+30
+00:05:26.147 --> 00:05:38.882
+Save your chats and comments. Chats with Claude and comments on your projects stay in the standalone version and won't be available after it closes. Public links to standalone projects stop working then too.
+
+31
+00:05:39.332 --> 00:05:43.355
+Read the migration guide (opens in new tab) for more information.
+
+32
+00:05:44.155 --> 00:05:45.168
+Getting started.
+
+33
+00:05:45.618 --> 00:06:02.834
+Open Claude and ask for what you need, like “Build a dashboard of this quarter’s revenue by region,” “Animate how our pricing plans compare for the sales kickoff,” or “Turn these notes into a deck for Monday.” Start with the dashboard you’d wait for, or the report that needs more than a slide.
+
+34
+00:06:03.284 --> 00:06:17.312
+For Enterprise admins: Dashboards and Motion are off by default, and you can turn them on in Organization settings > Artifacts. Docs, Slides, and Design turn on by default October 15, or you can turn them on today.
+
+35
+00:06:18.312 --> 00:06:35.488
+That was Build live dashboards and animate explainers with Claude, from Claude Blog, published October 8, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

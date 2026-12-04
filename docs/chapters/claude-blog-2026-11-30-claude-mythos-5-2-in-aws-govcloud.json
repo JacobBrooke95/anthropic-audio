@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 82.21,
+   "title": "Finding hidden vulnerabilities beneath the surface"
+  },
+  {
+   "startTime": 160.7,
+   "title": "What cyber defenders have found with Mythos models"
+  },
+  {
+   "startTime": 218.79,
+   "title": "Increasing validation and remediation capacity"
+  },
+  {
+   "startTime": 246.14,
+   "title": "Cyber Verification Program now available in A W S GovCloud (U S)"
+  },
+  {
+   "startTime": 304.76,
+   "title": "Outro"
+  }
+ ]
+}

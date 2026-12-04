@@ -1,0 +1,337 @@
+{
+ "url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r",
+ "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+ "subtitle": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
+ "date": "2026-10-16T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "As a business development representative on Anthropic's Japan team, my job is to show Japanese companies how Claude can simplify and automate their workflows, but until earlier this year, most of mine were still manual. I was spending a couple of hours each morning routing and qualifying leads, then writing emails in Japanese or English. In the time I had left, I was updating our CRM, often a day or more behind. Now my agents prepare most of that before my day starts, and I review it.",
+   "html": "As a business development representative on Anthropic&#x27;s Japan team, my job is to show Japanese companies how Claude can simplify and automate their workflows, but until earlier this year, most of mine were still manual. I was spending a couple of hours each morning routing and qualifying leads, then writing emails in Japanese or English. In the time I had left, I was updating our CRM, often a day or more behind. Now my agents prepare most of that before my day starts, and I review it."
+  },
+  {
+   "type": "paragraph",
+   "text": "The first Claude-run workflow I built was pretty scrappy, but it did the job. I'd hand Claude one piece of my work at a time, correct what it got wrong, and save those corrections. Over time, that grew into a handful of agents, each covering a different routine.",
+   "html": "The first Claude-run workflow I built was pretty scrappy, but it did the job. I&#x27;d hand Claude one piece of my work at a time, correct what it got wrong, and save those corrections. Over time, that grew into a handful of agents, each covering a different routine."
+  },
+  {
+   "type": "paragraph",
+   "text": "Word got around quickly, and teammates started asking for my prompts and skills so they could build their own. All I could send them was a zip file with my skills and a few Markdown files from the knowledge base, which they had to upload to Claude and then answer a round of setup questions before anything worked. My own setup was getting harder to keep track of, too. Each agent was a skill, a scheduled task and a shared folder, and I changed them by asking Claude in whatever chat I had open, so the same skill was being edited from lots of different conversations.",
+   "html": "Word got around quickly, and teammates started asking for my prompts and skills so they could build their own. All I could send them was a zip file with my skills and a few Markdown files from the knowledge base, which they had to upload to Claude and then answer a round of setup questions before anything worked. My own setup was getting harder to keep track of, too. Each agent was a skill, a scheduled task and a shared folder, and I changed them by asking Claude in whatever chat I had open, so the same skill was being edited from lots of different conversations."
+  },
+  {
+   "type": "paragraph",
+   "text": "I wanted to define each agent once, in one place, and be able to see every change I'd made to it. So I decided to try Claude Managed Agents (opens in new tab) (beta), our managed agent infrastructure on the Claude Platform.",
+   "html": "I wanted to define each agent once, in one place, and be able to see every change I&#x27;d made to it. So I decided to try <a href=\"https://platform.claude.com/docs/en/managed-agents/overview\">Claude Managed Agents (opens in new tab)</a> (beta), our managed agent infrastructure on the Claude Platform."
+  },
+  {
+   "type": "paragraph",
+   "text": "I was hesitant to try it at first. The docs talk about schedules, tools, and credential vaults, and I'm a sales rep, so I assumed Managed Agents was for developers who can build and maintain the necessary infrastructure. I tried it anyway because my agents already existed, and I only had to move them over.",
+   "html": "I was hesitant to try it at first. The docs talk about schedules, tools, and credential vaults, and I&#x27;m a sales rep, so I assumed Managed Agents was for developers who can build and maintain the necessary infrastructure. I tried it anyway because my agents already existed, and I only had to move them over."
+  },
+  {
+   "type": "paragraph",
+   "text": "It turned out I didn't need to be a developer. I described each agent's job in plain language, Claude wrote a few short setup scripts, and I ran them from the terminal on my laptop. (If you're starting from scratch, the Console also has a quickstart with ready-made agent templates.) Since then, there has been no infrastructure for me to look after.",
+   "html": "It turned out I didn&#x27;t need to be a developer. I described each agent&#x27;s job in plain language, Claude wrote a few short setup scripts, and I ran them from the terminal on my laptop. (If you&#x27;re starting from scratch, the Console also has a <a href=\"https://platform.claude.com/workspaces/default/agent-quickstart\">quickstart</a> with ready-made agent templates.) Since then, there has been no infrastructure for me to look after."
+  },
+  {
+   "type": "paragraph",
+   "text": "In this post, I'll walk through how I designed and prototyped the fleet, why I moved it to Managed Agents, how Claude Tag picks up anything that falls outside the routine, how it all changed my week, and what I'd tell sellers who want to build their own agents to automate manual, repetitive workflows.",
+   "html": "In this post, I&#x27;ll walk through how I designed and prototyped the fleet, why I moved it to Managed Agents, how Claude Tag picks up anything that falls outside the routine, how it all changed my week, and what I&#x27;d tell sellers who want to build their own agents to automate manual, repetitive workflows."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Designing my fleet of agents",
+   "html": "Designing my fleet of agents"
+  },
+  {
+   "type": "paragraph",
+   "text": "I divided up my workflow across several agents and gave every agent one clear job. A single responsibility keeps each one easy to reason about and easy to track, especially when something is off. I also gave every agent a Japanese name, because they mostly work in Japanese. Together they're called the Nakama , \"the crew,\" or more literally, the companions you work with:",
+   "html": "I divided up my workflow across several agents and gave every agent one clear job. A single responsibility keeps each one easy to reason about and easy to track, especially when something is off. I also gave every agent a Japanese name, because they mostly work in Japanese. Together they&#x27;re called the <em>Nakama</em>, &quot;the crew,&quot; or more literally, the companions you work with:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Furiwake (\"sorting\") kicks off first: it reads the daily inbound queue and routes each lead to the right rep on the team, balancing the number of leads and the priority of each one and checking who's in that day, so every lead has an owner before any of us start our day. At the end of each run it posts a report to a dedicated Slack channel (every lead in, every lead assigned) so I can track the handoff.",
+     "html": "<strong><em>Furiwake</em></strong> (&quot;sorting&quot;) kicks off first: it reads the daily inbound queue and routes each lead to the right rep on the team, balancing the number of leads and the priority of each one and checking who&#x27;s in that day, so every lead has an owner before any of us start our day. At the end of each run it posts a report to a dedicated Slack channel (every lead in, every lead assigned) so I can track the handoff."
+    },
+    {
+     "text": "Sabaki (\"handling\") triages the leads that are assigned to me: it qualifies each lead, categorizes it against pre-set criteria, takes the defined next step for that category (draft a reply pointing them to self-serve, craft a customized first email), updates the lead record in Salesforce, and drafts the first-touch email. It sources the draft's contents from the Nakama 's shared knowledge base, a memory store (opens in new tab) every agent reads and writes (more on this below).",
+     "html": "<strong><em>Sabaki</em> </strong>(&quot;handling&quot;) triages the leads that are assigned to me: it qualifies each lead, categorizes it against pre-set criteria, takes the defined next step for that category (draft a reply pointing them to self-serve, craft a customized first email), updates the lead record in Salesforce, and drafts the first-touch email. It sources the draft&#x27;s contents from the <em>Nakama</em>&#x27;s shared knowledge base, a <a href=\"https://claude.com/resources/articles/claude-managed-agents-memory\">memory store (opens in new tab)</a> every agent reads and writes (more on this below)."
+    },
+    {
+     "text": "Henji (\"reply\") scans my inbox hourly for customer emails that need a response and prepares a draft reply in Japanese or English, depending on the thread, drawing on the same knowledge base as Sabaki . I can review, edit, and send the draft.",
+     "html": "<strong><em>Henji</em> </strong>(&quot;reply&quot;) scans my inbox hourly for customer emails that need a response and prepares a draft reply in Japanese or English, depending on the thread, drawing on the same knowledge base as <em>Sabaki</em>. I can review, edit, and send the draft."
+    },
+    {
+     "text": "Shoudan (\"opportunity\") reads recent customer interactions and pushes updates into Salesforce , so opportunity records stay current without manual data entry.",
+     "html": "<strong><em>Shoudan</em></strong> (&quot;opportunity&quot;) reads recent customer interactions and pushes updates into <a href=\"https://claude.com/resources/articles/salesforce-in-claude\">Salesforce</a>, so opportunity records stay current without manual data entry."
+    },
+    {
+     "text": "Nokori (\"what remains\") runs at the end of the day: it scans my calendar, reads the attached meeting transcripts, summarizes each meeting, and drafts the follow-ups, again from the same knowledge base.",
+     "html": "<strong><em>Nokori</em> </strong>(&quot;what remains&quot;) runs at the end of the day: it scans my calendar, reads the attached meeting transcripts, summarizes each meeting, and drafts the follow-ups, again from the same knowledge base."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Each agent runs on a schedule . A sixth agent, the Nakama's coordinator, is the fleet’s operations manager. It updates the agents’ instructions and the shared knowledge base between runs. When I want to change how an agent works, I write what I want in plain language in the Nakama’s Slack channel. Only I can post requests for changes to agents’ instructions and system prompts. The coordinator checks that channel every 15 minutes or so, picks up the request, and makes the update.",
+   "html": "Each agent runs on a <a href=\"https://claude.com/resources/articles/whats-new-in-claude-managed-agents\">schedule</a>. A sixth agent, the Nakama&#x27;s coordinator, is the fleet’s operations manager. It updates the agents’ instructions and the shared knowledge base between runs. When I want to change how an agent works, I write what I want in plain language in the Nakama’s Slack channel. Only I can post requests for changes to agents’ instructions and system prompts. The coordinator checks that channel every 15 minutes or so, picks up the request, and makes the update."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/1fabdce2187d0997e43f9b0518820c25606a0f1d.png",
+   "alt": "A graphic showing the agents and their roles",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prototyping the fleet in Claude",
+   "html": "Prototyping the fleet in Claude"
+  },
+  {
+   "type": "paragraph",
+   "text": "You don't need Managed Agents to start. I prototyped the whole fleet in Claude first, using the following pieces:",
+   "html": "You don&#x27;t need Managed Agents to start. I prototyped the whole fleet in Claude first, using the following pieces:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "A skill per agent: the instructions for one job.",
+     "html": "A skill per agent: the instructions for one job."
+    },
+    {
+     "text": "A scheduled task for each skill, so I don’t need to run it manually.",
+     "html": "A scheduled task for each skill, so I don’t need to run it manually."
+    },
+    {
+     "text": "A shared folder on my laptop as the knowledge base every skill writes its learnings back into: the difference between what it drafted and what I sent, plus anything new it dug up along the way.",
+     "html": "A shared folder on my laptop as the knowledge base every skill writes its learnings back into: the difference between what it drafted and what I sent, plus anything new it dug up along the way."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "On Managed Agents, the skill became the agent's system prompt, the scheduled task became a schedule on the agent's deployment (opens in new tab) , and the shared folder became a memory store. I still ask for changes in plain language, but now I do it all in one Slack channel, and each change to an agent's instructions is saved as a new version, so each agent keeps a numbered history of its instructions. I'd suggest starting in Claude and moving your agents to Managed Agents once you have more than you can comfortably keep track of.",
+   "html": "On Managed Agents, the skill became the agent&#x27;s system prompt, the scheduled task became a <a href=\"https://platform.claude.com/docs/en/managed-agents/scheduled-deployments\">schedule on the agent&#x27;s deployment (opens in new tab)</a>, and the shared folder became a memory store. I still ask for changes in plain language, but now I do it all in one Slack channel, and each change to an agent&#x27;s instructions is saved as a new version, so each agent keeps a numbered history of its instructions. I&#x27;d suggest starting in Claude and moving your agents to Managed Agents once you have more than you can comfortably keep track of."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/a04a480dffb7c328be71e45d708df2ccb10c3e30.png",
+   "alt": "graphic showing how the agents were deployed on Claude Managed Agents",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Running the fleet on Claude Managed Agents",
+   "html": "Running the fleet on Claude Managed Agents"
+  },
+  {
+   "type": "paragraph",
+   "text": "Three things I got on Managed Agents that mattered most for my workflow:",
+   "html": "Three things I got on Managed Agents that mattered most for my workflow:"
+  },
+  {
+   "type": "paragraph",
+   "text": "The agents can run in the background",
+   "html": "<strong>The agents can run in the background</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The agents run on their schedule whether my laptop is open or not, even when it's offline. The schedule is part of each agent's deployment. I could schedule skills in Claude too, but each of those schedules was a task set up in my own app. On Managed Agents, I set the cadence and timezone in the Console, next to the deployed agent's instructions and tools, and I have no cron jobs to maintain on the side. If a run goes wrong, I can open it in the Console and see each step the agent took. And while I'm trying out a change to an agent, the scheduled runs keep using the version that’s deployed, so a half-finished edit doesn't end up in tomorrow's run.",
+   "html": "The agents run on their schedule whether my laptop is open or not, even when it&#x27;s offline. The schedule is part of each agent&#x27;s deployment. I could schedule skills in Claude too, but each of those schedules was a task set up in my own app. On Managed Agents, I set the cadence and timezone in the Console, next to the deployed agent&#x27;s instructions and tools, and I have no cron jobs to maintain on the side. If a run goes wrong, I can open it in the Console and see each step the agent took. And while I&#x27;m trying out a change to an agent, the scheduled runs keep using the version that’s deployed, so a half-finished edit doesn&#x27;t end up in tomorrow&#x27;s run."
+  },
+  {
+   "type": "paragraph",
+   "text": "The Nakama shares one memory and learns from my edits",
+   "html": "<strong>The Nakama shares one memory and learns from my edits</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Every agent reads and writes the same memory store (opens in new tab) , so any agent can use the others’ learnings. The agents compare the drafts they wrote with the emails I sent, and they save each difference as a note on how I'd phrase it. They also keep whatever new information they dig up while researching an answer, from our internal docs and our official websites. I fix a phrasing once in Henji's drafts, and Sabaki and Nokori stop making the same mistake.",
+   "html": "Every agent reads and writes the same <a href=\"https://claude.com/resources/articles/claude-managed-agents-memory\">memory store (opens in new tab)</a>, so any agent can use the others’ learnings. The agents compare the drafts they wrote with the emails I sent, and they save each difference as a note on how I&#x27;d phrase it. They also keep whatever new information they dig up while researching an answer, from our internal docs and our official websites. I fix a phrasing once in Henji&#x27;s drafts, and Sabaki and Nokori stop making the same mistake."
+  },
+  {
+   "type": "paragraph",
+   "text": "Credentials live in a managed vault with scoped permissions",
+   "html": "<strong>Credentials live in a managed vault with scoped permissions</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "My agents have access to my email and our Salesforce records, but since these are customer conversations and company records, I wanted that access under control. The credentials live in managed vaults (opens in new tab) , which protect credentials agents use to log in to outside services, such as OAuth access and refresh tokens, API keys, and personal access tokens. Each agent’s deployment uses only the vaults its job needs, it never sees the credentials, and I can revoke access in one step.",
+   "html": "My agents have access to my email and our Salesforce records, but since these are customer conversations and company records, I wanted that access under control. The credentials live in <a href=\"https://platform.claude.com/docs/en/managed-agents/vaults\">managed vaults (opens in new tab)</a>, which protect credentials agents use to log in to outside services, such as OAuth access and refresh tokens, API keys, and personal access tokens. Each agent’s deployment uses only the vaults its job needs, it never sees the credentials, and I can revoke access in one step."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Handing the next steps to Claude Tag",
+   "html": "Handing the next steps to Claude Tag"
+  },
+  {
+   "type": "paragraph",
+   "text": "For most of what the Nakama produces, I only need to read a draft in my inbox and send it, or glance at an updated Salesforce record. But some items need a follow-up step, such as figuring out an upgrade path or a purchasing route, or escalating an issue to another team.",
+   "html": "For most of what the Nakama produces, I only need to read a draft in my inbox and send it, or glance at an updated Salesforce record. But some items need a follow-up step, such as figuring out an upgrade path or a purchasing route, or escalating an issue to another team."
+  },
+  {
+   "type": "paragraph",
+   "text": "For those, the agents don't stop and wait for me. They hand the item to Claude Tag (opens in new tab) (in beta). Claude Tag is Claude set up as a member of our Slack workspace: anyone in a channel it has joined, a person or one of my agents, can tag @Claude with a request and it picks the request up and works on it in the thread. Once it's configured in your workspace there is nothing new to learn. You tag Claude the way you would a colleague.",
+   "html": "For those, the agents don&#x27;t stop and wait for me. They hand the item to <a href=\"https://www.anthropic.com/news/introducing-claude-tag\">Claude Tag (opens in new tab)</a> (in beta). Claude Tag is Claude set up as a member of our Slack workspace: anyone in a channel it has joined, a person or one of my agents, can tag @Claude with a request and it picks the request up and works on it in the thread. Once it&#x27;s configured in your workspace there is nothing new to learn. You tag Claude the way you would a colleague."
+  },
+  {
+   "type": "paragraph",
+   "text": "In my setup it works like this. An agent posts the action item to the Nakama's Slack channel and tags Claude. Claude reads the thread, checks our rules and the terms that apply, lays out the options, and drafts what's needed. It tags me when a step needs my review or sign-off. When a customer or another team needs to reply first, Claude sets a reminder for itself to check back on a set day. In the thread below, it set a reminder for Tuesday to check whether the customer had replied and whether the deal desk had answered the ticket. When the reminder comes due, Claude checks both and posts where things stand in the same thread. If someone needs a nudge, it drafts the message and tags me to send it.",
+   "html": "In my setup it works like this. An agent posts the action item to the Nakama&#x27;s Slack channel and tags Claude. Claude reads the thread, checks our rules and the terms that apply, lays out the options, and drafts what&#x27;s needed. It tags me when a step needs my review or sign-off. When a customer or another team needs to reply first, Claude sets a reminder for itself to check back on a set day. In the thread below, it set a reminder for Tuesday to check whether the customer had replied and whether the deal desk had answered the ticket. When the reminder comes due, Claude checks both and posts where things stand in the same thread. If someone needs a nudge, it drafts the message and tags me to send it."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/407d1a67eadd3ebd1d4ec34fd1fabebb42b64829.png",
+   "alt": "A screenshot mock of a conversation between a human, Claude, and an agent",
+   "caption": "",
+   "local": "img/03.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude also posts a morning brief of product and pricing updates. The Nakama coordinator picks up that brief and writes the necessary changes into the shared knowledge base.",
+   "html": "Claude also posts a morning brief of product and pricing updates. The Nakama coordinator picks up that brief and writes the necessary changes into the shared knowledge base."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What changed in my week",
+   "html": "What changed in my week"
+  },
+  {
+   "type": "paragraph",
+   "text": "Now that Claude prepares inbound replies and keeps CRM records current (mostly) without my manual input, my role is to review anything that requires human judgment. A written rulebook defines each agent's lane and items like pricing questions, sensitive accounts, or ambiguous asks route to me. Every email draft from Henji, Sabaki, or Nokori arrives with a short summary at the top of what's going on, so I don't have to trace the whole thread to understand the context: I read the summary, confirm, make revisions, and send.",
+   "html": "Now that Claude prepares inbound replies and keeps CRM records current (mostly) without my manual input, my role is to review anything that requires human judgment. A written rulebook defines each agent&#x27;s lane and items like pricing questions, sensitive accounts, or ambiguous asks route to me. Every email draft from Henji, Sabaki, or Nokori arrives with a short summary at the top of what&#x27;s going on, so I don&#x27;t have to trace the whole thread to understand the context: I read the summary, confirm, make revisions, and send."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/209fde33711300fd8cfb2f1fc7005f21bca2a20d.png",
+   "alt": "A screenshot of an email drafted by Claude, for review by the human.",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Looking at the weekly log of what the Nakama gets through and counting each task as the time it would have taken me to do manually, the fleet saves me around 60 hours of work. I spend the time that frees up on work that agents can't effectively do (yet): conversations with customers, outbound strategy, cross-functional projects, and helping teammates build their own fleets.",
+   "html": "Looking at the weekly log of what the Nakama gets through and counting each task as the time it would have taken me to do manually, the fleet saves me around 60 hours of work. I spend the time that frees up on work that agents can&#x27;t effectively do (yet): conversations with customers, outbound strategy, cross-functional projects, and helping teammates build their own fleets."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Designing agents to be more efficient",
+   "html": "Designing agents to be more efficient"
+  },
+  {
+   "type": "paragraph",
+   "text": "Scheduled agents run every day whether I'm watching or not, so waste can add up, in cost and reliability. Some of the most common mistakes include adding to existing instructions rather than updating them, giving agents more context than they need for their tasks, and running every job on the biggest model at the highest effort level.",
+   "html": "Scheduled agents run every day whether I&#x27;m watching or not, so waste can add up, in cost and reliability. Some of the most common mistakes include adding to existing instructions rather than updating them, giving agents more context than they need for their tasks, and running every job on the biggest model at the highest effort level."
+  },
+  {
+   "type": "paragraph",
+   "text": "Most of what keeps the agents efficient is how I designed the fleet: each agent has one job, so its instructions stay focused on that job; each working agent runs on a schedule, so it wakes up, does its pass, and stops; and the agents share memory, so a correction made once is reused everywhere.",
+   "html": "Most of what keeps the agents efficient is how I designed the fleet: each agent has one job, so its instructions stay focused on that job; each working agent runs on a schedule, so it wakes up, does its pass, and stops; and the agents share memory, so a correction made once is reused everywhere."
+  },
+  {
+   "type": "paragraph",
+   "text": "The other big factor is which model each agent runs on. Once an agent's job is well defined, it may not need our most capable model. Furiwake and Shoudan follow a written rulebook, so they run on Sonnet, our smaller model. Sabaki, Nokori and the coordinator run on Opus, our larger model, because their work needs more judgment. The coordinator needs it most, since it edits the other agents' instructions and one bad edit would reach every agent. Henji needs as much judgment as Sabaki, because every customer's email is different, but it also runs more often than any other agent, all through the working day. Running it on Opus every time would be the most expensive option, so I use the advisor strategy (opens in new tab) in Managed Agents: Henji runs on Sonnet, and when it reaches a decision it can't make on its own, it asks Opus for advice. The advisor reads what Henji has done so far and sends back a plan, a correction, or a stop signal, and Henji then finishes the draft for my review. I also set each agent's effort level (how long the model thinks before it answers) separately from its model, and I raise it only where the reasoning is hard, as with Henji's replies.",
+   "html": "The other big factor is which model each agent runs on. Once an agent&#x27;s job is well defined, it may not need our most capable model. Furiwake and Shoudan follow a written rulebook, so they run on Sonnet, our smaller model. Sabaki, Nokori and the coordinator run on Opus, our larger model, because their work needs more judgment. The coordinator needs it most, since it edits the other agents&#x27; instructions and one bad edit would reach every agent. Henji needs as much judgment as Sabaki, because every customer&#x27;s email is different, but it also runs more often than any other agent, all through the working day. Running it on Opus every time would be the most expensive option, so I use the <a href=\"https://claude.com/resources/articles/the-advisor-strategy\">advisor strategy (opens in new tab)</a> in Managed Agents: Henji runs on Sonnet, and when it reaches a decision it can&#x27;t make on its own, it asks Opus for advice. The advisor reads what Henji has done so far and sends back a plan, a correction, or a stop signal, and Henji then finishes the draft for my review. I also set each agent&#x27;s effort level (how long the model thinks before it answers) separately from its model, and I raise it only where the reasoning is hard, as with Henji&#x27;s replies."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/f9f71df9bc447aba6114949e002ce0fb8dd34ba2.png",
+   "alt": "A graphic showing which models the different agents use for their jobs",
+   "caption": "",
+   "local": "img/05.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What I learned",
+   "html": "What I learned"
+  },
+  {
+   "type": "paragraph",
+   "text": "Three things I'd pass on to anyone building their own fleet.",
+   "html": "Three things I&#x27;d pass on to anyone building their own fleet."
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "You don't need a detailed prompt every time. Describe the job once, let Claude draft, fix the draft, and let it keep the fix.",
+     "html": "<strong>You don&#x27;t need a detailed prompt every time.</strong> Describe the job once, let Claude draft, fix the draft, and let it keep the fix."
+    },
+    {
+     "text": "The knowledge base matters more than the prompt. Every correction and past interaction is saved where all the agents can read it and write to it, so Claude takes its context from there instead of from a longer prompt. It took a few hundred cheap rounds of drafting, fixing, and saving to get the drafts to sound like me.",
+     "html": "<strong>The knowledge base matters more than the prompt.</strong> Every correction and past interaction is saved where all the agents can read it and write to it, so Claude takes its context from there instead of from a longer prompt. It took a few hundred cheap rounds of drafting, fixing, and saving to get the drafts to sound like me."
+    },
+    {
+     "text": "Give Claude more room, sooner. At first I kept doing the tasks that I assumed needed me: updating the knowledge base, or editing each agent's instructions by hand. Both worked fine once I let go of them. The agents now write what they learn into the knowledge base themselves, and the coordinator updates the other agents' instructions when I ask in plain English. I had been too cautious with work I could trust the agents to do.",
+     "html": "<strong>Give Claude more room, sooner.</strong> At first I kept doing the tasks that I assumed needed me: updating the knowledge base, or editing each agent&#x27;s instructions by hand. Both worked fine once I let go of them. The agents now write what they learn into the knowledge base themselves, and the coordinator updates the other agents&#x27; instructions when I ask in plain English. I had been too cautious with work I could trust the agents to do."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Get started with Claude Managed Agents (opens in new tab)",
+   "html": "<a href=\"https://platform.claude.com/workspaces/default/agent-quickstart\">Get started with Claude Managed Agents (opens in new tab)</a>"
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Managed Agents (opens in new tab)",
+   "href": "https://platform.claude.com/docs/en/managed-agents/overview"
+  },
+  {
+   "text": "quickstart",
+   "href": "https://platform.claude.com/workspaces/default/agent-quickstart"
+  },
+  {
+   "text": "memory store (opens in new tab)",
+   "href": "https://claude.com/resources/articles/claude-managed-agents-memory"
+  },
+  {
+   "text": "Salesforce",
+   "href": "https://claude.com/resources/articles/salesforce-in-claude"
+  },
+  {
+   "text": "schedule",
+   "href": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents"
+  },
+  {
+   "text": "schedule on the agent's deployment (opens in new tab)",
+   "href": "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments"
+  },
+  {
+   "text": "managed vaults (opens in new tab)",
+   "href": "https://platform.claude.com/docs/en/managed-agents/vaults"
+  },
+  {
+   "text": "Claude Tag (opens in new tab)",
+   "href": "https://www.anthropic.com/news/introducing-claude-tag"
+  },
+  {
+   "text": "advisor strategy (opens in new tab)",
+   "href": "https://claude.com/resources/articles/the-advisor-strategy"
+  }
+ ],
+ "word_count": 2362,
+ "fetched_at": "2026-12-04T01:23:15+00:00"
+}

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 187.25,
+   "title": "Designing my fleet of agents"
+  },
+  {
+   "startTime": 340.93,
+   "title": "Prototyping the fleet in Claude"
+  },
+  {
+   "startTime": 408.0,
+   "title": "Running the fleet on Claude Managed Agents"
+  },
+  {
+   "startTime": 526.77,
+   "title": "Handing the next steps to Claude Tag"
+  },
+  {
+   "startTime": 632.3,
+   "title": "What changed in my week"
+  },
+  {
+   "startTime": 696.91,
+   "title": "Designing agents to be more efficient"
+  },
+  {
+   "startTime": 819.93,
+   "title": "What I learned"
+  },
+  {
+   "startTime": 883.31,
+   "title": "Outro"
+  }
+ ]
+}

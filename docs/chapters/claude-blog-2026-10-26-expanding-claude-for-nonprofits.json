@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 269.82,
+   "title": "What's in the plugin"
+  },
+  {
+   "startTime": 278.83,
+   "title": "Extend your team"
+  },
+  {
+   "startTime": 327.53,
+   "title": "Set up Claude responsibly: security, governance, and context"
+  },
+  {
+   "startTime": 382.52,
+   "title": "Fund your mission"
+  },
+  {
+   "startTime": 445.86,
+   "title": "Where nonprofits are seeing impact"
+  },
+  {
+   "startTime": 448.72,
+   "title": "Outro"
+  }
+ ]
+}

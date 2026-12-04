@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 46.61,
+   "title": "What's new in Code Review"
+  },
+  {
+   "startTime": 124.69,
+   "title": "Get started"
+  },
+  {
+   "startTime": 150.17,
+   "title": "Outro"
+  }
+ ]
+}

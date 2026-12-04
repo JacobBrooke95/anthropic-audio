@@ -5774,9 +5774,9 @@
     },
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
       "first_seen": "2026-12-03T17:22:13+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "updated": "2026-12-03T17:22:13+00:00",
+      "updated": "2026-12-04T00:56:38+00:00",
       "error": "article body too short (24 chars) — extraction probably failed"
     },
     "https://www.anthropic.com/claude-haiku-5-5": {
@@ -5850,6 +5850,86 @@
       "updated": "2026-12-03T19:18:43+00:00",
       "slug": "claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed",
       "episode": 153
+    },
+    "https://www.anthropic.com/research/2026-midterms": {
+      "first_seen": "2026-12-04T01:03:00+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:03:00+00:00",
+      "slug": "research-2026-12-03-2026-midterms",
+      "episode": 154
+    },
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+      "first_seen": "2026-12-04T01:05:38+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:05:38+00:00",
+      "slug": "claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud",
+      "episode": 155
+    },
+    "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides": {
+      "first_seen": "2026-12-04T01:07:57+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:07:57+00:00",
+      "slug": "claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides",
+      "episode": 156
+    },
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
+      "first_seen": "2026-12-04T01:10:21+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:10:21+00:00",
+      "slug": "claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise",
+      "episode": 157
+    },
+    "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes": {
+      "first_seen": "2026-12-04T01:13:02+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:13:02+00:00",
+      "slug": "claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes",
+      "episode": 158
+    },
+    "https://claude.com/resources/articles/code-review-is-now-generally-available": {
+      "first_seen": "2026-12-04T01:14:24+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:14:24+00:00",
+      "slug": "claude-blog-2026-10-15-code-review-is-now-generally-available",
+      "episode": 159
+    },
+    "https://claude.com/resources/articles/dashboards-and-motion": {
+      "first_seen": "2026-12-04T01:17:28+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:17:28+00:00",
+      "slug": "claude-blog-2026-10-08-dashboards-and-motion",
+      "episode": 160
+    },
+    "https://claude.com/resources/articles/expanding-claude-for-nonprofits": {
+      "first_seen": "2026-12-04T01:21:03+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:21:03+00:00",
+      "slug": "claude-blog-2026-10-26-expanding-claude-for-nonprofits",
+      "episode": 161
+    },
+    "https://claude.com/resources/articles/hcltech-joins-claude-partner-network": {
+      "first_seen": "2026-12-04T01:23:15+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:23:15+00:00",
+      "slug": "claude-blog-2026-10-21-hcltech-joins-claude-partner-network",
+      "episode": 162
+    },
+    "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day": {
+      "first_seen": "2026-12-04T01:30:16+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T01:30:16+00:00",
+      "slug": "claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r",
+      "episode": 163
     }
   },
   "episodes": [
@@ -10011,6 +10091,48 @@
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ac3abb461da4f99937643c6_og_how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides",
+      "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+      "source": "claude-blog",
+      "title": "Claude now works with Google Docs, Sheets, and Slides",
+      "subtitle": "With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.",
+      "date": "2026-10-06T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "connectors (opens in new tab)",
+          "href": "https://claude.com/marketplace/connectors-plugins"
+        },
+        {
+          "text": "skills (opens in new tab)",
+          "href": "https://claude.com/skills"
+        },
+        {
+          "text": "Google Docs, Sheets, and Slides connectors (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        },
+        {
+          "text": "Claude for Google Workspace (opens in new tab)",
+          "href": "https://claude.com/claude-for-google-workspace"
+        },
+        {
+          "text": "Google Workspace Marketplace (opens in new tab)",
+          "href": "https://workspace.google.com/marketplace/app/claude/12459801340"
+        },
+        {
+          "text": "The Help Center guide covers setup (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides"
+        }
+      ],
+      "word_count": 678,
+      "duration": 287.08093,
+      "bytes": 3077784,
+      "episode": 156,
+      "created": "2026-12-04T01:07:57+00:00",
+      "hero": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-06-cyber-verification-program",
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "source": "news",
@@ -10113,6 +10235,48 @@
       "episode": 145,
       "created": "2026-12-03T17:35:31+00:00",
       "hero": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-08-dashboards-and-motion",
+      "url": "https://claude.com/resources/articles/dashboards-and-motion",
+      "source": "claude-blog",
+      "title": "Build live dashboards and animate explainers with Claude",
+      "subtitle": "Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.",
+      "date": "2026-10-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Asking questions about company data",
+          "href": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude"
+        },
+        {
+          "text": "Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab)",
+          "href": "https://claude.com/resources/articles/cowork-is-now-claude"
+        },
+        {
+          "text": "docs, decks, and designs",
+          "href": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them"
+        },
+        {
+          "text": "go straight to Google Slides",
+          "href": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides"
+        },
+        {
+          "text": "claude.ai/design (opens in new tab)",
+          "href": "http://claude.ai/design"
+        },
+        {
+          "text": "migration guide (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/17440474"
+        }
+      ],
+      "word_count": 882,
+      "duration": 399.437891,
+      "bytes": 3979175,
+      "episode": 160,
+      "created": "2026-12-04T01:17:28+00:00",
+      "hero": "https://claude.com/resources/articles/dashboards-and-motion/opengraph-image/og"
     },
     {
       "slug": "research-2026-10-08-the-missing-map-of-the-sky",
@@ -10900,6 +11064,48 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/609927c7af2a454cedad848e4b2adc980c1f5fe6-2000x1125.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-15-code-review-is-now-generally-available",
+      "url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+      "source": "claude-blog",
+      "title": "Code Review is now generally available",
+      "subtitle": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.",
+      "date": "2026-10-15T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Code Review",
+          "href": "https://claude.com/product/code-review"
+        },
+        {
+          "text": "Terms apply.",
+          "href": "https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise"
+        },
+        {
+          "text": "the review bottleneck",
+          "href": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+        },
+        {
+          "text": "research preview",
+          "href": "https://claude.com/resources/articles/code-review"
+        },
+        {
+          "text": "Claude Code settings",
+          "href": "http://claude.ai/admin-settings/claude-code"
+        },
+        {
+          "text": "Explore the docs",
+          "href": "http://code.claude.com/docs/en/code-review"
+        }
+      ],
+      "word_count": 305,
+      "duration": 170.668299,
+      "bytes": 2129819,
+      "episode": 159,
+      "created": "2026-12-04T01:14:24+00:00",
+      "hero": "https://claude.com/resources/articles/code-review-is-now-generally-available/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-15-an-update-on-independent-evaluators",
       "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "source": "news",
@@ -10956,6 +11162,60 @@
       "episode": 83,
       "created": "2026-10-15T19:10:53+00:00",
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2e351e6311a0ada8ea4a0304ce6cda39243eaf4-1200x630.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+      "source": "claude-blog",
+      "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+      "subtitle": "How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.",
+      "date": "2026-10-16T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Managed Agents (opens in new tab)",
+          "href": "https://platform.claude.com/docs/en/managed-agents/overview"
+        },
+        {
+          "text": "quickstart",
+          "href": "https://platform.claude.com/workspaces/default/agent-quickstart"
+        },
+        {
+          "text": "memory store (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-managed-agents-memory"
+        },
+        {
+          "text": "Salesforce",
+          "href": "https://claude.com/resources/articles/salesforce-in-claude"
+        },
+        {
+          "text": "schedule",
+          "href": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents"
+        },
+        {
+          "text": "schedule on the agent's deployment (opens in new tab)",
+          "href": "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments"
+        },
+        {
+          "text": "managed vaults (opens in new tab)",
+          "href": "https://platform.claude.com/docs/en/managed-agents/vaults"
+        },
+        {
+          "text": "Claude Tag (opens in new tab)",
+          "href": "https://www.anthropic.com/news/introducing-claude-tag"
+        },
+        {
+          "text": "advisor strategy (opens in new tab)",
+          "href": "https://claude.com/resources/articles/the-advisor-strategy"
+        }
+      ],
+      "word_count": 2362,
+      "duration": 906.132676,
+      "bytes": 8045907,
+      "episode": 163,
+      "created": "2026-12-04T01:30:16+00:00",
+      "hero": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day/opengraph-image/og"
     },
     {
       "slug": "research-2026-10-16-ecdsa-curve-origins",
@@ -11463,6 +11723,78 @@
       "hero": "https://claude.com/resources/articles/claude-duet/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes",
+      "url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+      "source": "claude-blog",
+      "title": "Claude Security now scans continuously and tracks fixes",
+      "subtitle": "Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.",
+      "date": "2026-10-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Security",
+          "href": "https://claude.com/product/claude-security"
+        },
+        {
+          "text": "entered public beta in April",
+          "href": "https://claude.com/resources/articles/claude-security-public-beta"
+        },
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en/articles/14661296-use-claude-security"
+        },
+        {
+          "text": "Claude.ai",
+          "href": "http://claude.ai"
+        },
+        {
+          "text": "Claude Security",
+          "href": "http://claude.ai/security"
+        },
+        {
+          "text": "Getting Started Guide",
+          "href": "https://academy.claude.com/tutorials/getting-started-with-claude-security"
+        }
+      ],
+      "word_count": 706,
+      "duration": 346.474308,
+      "bytes": 3558185,
+      "episode": 158,
+      "created": "2026-12-04T01:13:02+00:00",
+      "hero": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-10-21-hcltech-joins-claude-partner-network",
+      "url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+      "source": "claude-blog",
+      "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
+      "subtitle": "HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers",
+      "date": "2026-10-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "HCLTech (opens in new tab)",
+          "href": "https://www.hcltech.com/"
+        },
+        {
+          "text": "Global Premier Partner (opens in new tab)",
+          "href": "https://claude.com/partners"
+        },
+        {
+          "text": "certified practitioners (opens in new tab)",
+          "href": "https://claude.com/resources/articles/four-role-based-claude-certifications"
+        }
+      ],
+      "word_count": 509,
+      "duration": 279.974512,
+      "bytes": 3032771,
+      "episode": 162,
+      "created": "2026-12-04T01:23:15+00:00",
+      "hero": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-22-donating-agent-skills-to-the-agentic-ai-foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "news",
@@ -11853,6 +12185,44 @@
       "episode": 100,
       "created": "2026-10-26T20:28:37+00:00",
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-26-expanding-claude-for-nonprofits",
+      "url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+      "source": "claude-blog",
+      "title": "Expanding Claude for Nonprofits",
+      "subtitle": "Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.",
+      "date": "2026-10-26T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Corps (opens in new tab)",
+          "href": "http://anthropic.com/claude-corps"
+        },
+        {
+          "text": "Taproot (opens in new tab)",
+          "href": "https://taprootfoundation.org/"
+        },
+        {
+          "text": "Claude for Nonprofits (opens in new tab)",
+          "href": "https://www.anthropic.com/news/claude-for-nonprofits"
+        },
+        {
+          "text": "Claude for Nonprofits: An Admin's Guide to Data Handling and AI Use Policy (opens in new tab)",
+          "href": "https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy"
+        },
+        {
+          "text": "Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab)",
+          "href": "https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one"
+        }
+      ],
+      "word_count": 1068,
+      "duration": 469.036848,
+      "bytes": 4516942,
+      "episode": 161,
+      "created": "2026-12-04T01:21:03+00:00",
+      "hero": "https://claude.com/resources/articles/expanding-claude-for-nonprofits/opengraph-image/og"
     },
     {
       "slug": "research-2026-10-27-agents-judgment-calls",
@@ -14540,6 +14910,78 @@
       "hero": "https://assets.claude.com/375c71c81c81be5df3899a85f4caec562ccdfe6e.jpg"
     },
     {
+      "slug": "claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "claude-blog",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "subtitle": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "date": "2026-11-30T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Cyber Verification Program",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "exploit chain",
+          "href": "https://www.anthropic.com/research/mythos-preview"
+        },
+        {
+          "text": "eight production systems across 138 repositories in twelve days",
+          "href": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases"
+        },
+        {
+          "text": "Our research",
+          "href": "https://www.boozallen.com/insights/cyber/cyber-weapon-index.html"
+        },
+        {
+          "text": "solutions for government",
+          "href": "https://claude.com/solutions/government"
+        },
+        {
+          "text": "the AWS announcement",
+          "href": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/"
+        }
+      ],
+      "word_count": 552,
+      "duration": 331.061882,
+      "bytes": 3457420,
+      "episode": 155,
+      "created": "2026-12-04T01:05:38+00:00",
+      "hero": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source": "claude-blog",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "subtitle": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
+      "date": "2026-11-30T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "redesigned projects experience (opens in new tab)",
+          "href": "https://claude.com/resources/articles/projects-redesigned"
+        },
+        {
+          "text": "thread (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/claude-projects"
+        },
+        {
+          "text": "Organization settings > Projects (opens in new tab)",
+          "href": "https://claude.ai/admin-settings/projects"
+        }
+      ],
+      "word_count": 682,
+      "duration": 308.329093,
+      "bytes": 3252722,
+      "episode": 157,
+      "created": "2026-12-04T01:10:21+00:00",
+      "hero": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop"
+    },
+    {
       "slug": "research-2026-12-02-wellbeing-ai-use",
       "url": "https://www.anthropic.com/research/wellbeing-ai-use",
       "source": "research",
@@ -14823,8 +15265,50 @@
       "episode": 144,
       "created": "2026-12-03T17:22:13+00:00",
       "hero": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg"
+    },
+    {
+      "slug": "research-2026-12-03-2026-midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "source": "research",
+      "title": "Looking back on the 2026 midterms",
+      "subtitle": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "date": "2026-12-03T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "we wrote about our election safeguards",
+          "href": "https://www.anthropic.com/news/election-safeguards-update"
+        },
+        {
+          "text": "preparing for the 2026 midterms",
+          "href": "https://www.anthropic.com/news/2026-us-midterms"
+        },
+        {
+          "text": "Anthropic Insights",
+          "href": "https://www.anthropic.com/research/clio"
+        },
+        {
+          "text": "2024 US presidential election",
+          "href": "https://www.anthropic.com/news/elections-ai-2024"
+        },
+        {
+          "text": "Democracy Works",
+          "href": "https://www.democracy.works/"
+        },
+        {
+          "text": "election integrity policies",
+          "href": "https://www.anthropic.com/legal/aup"
+        }
+      ],
+      "word_count": 1435,
+      "duration": 846.852336,
+      "bytes": 7542636,
+      "episode": 154,
+      "created": "2026-12-04T01:03:00+00:00",
+      "hero": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg"
     }
   ],
-  "next_episode": 154,
+  "next_episode": 164,
   "baseline_date": "2026-08-14"
 }

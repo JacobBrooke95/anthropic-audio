@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 19:18:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:30:17 +0000</lastBuildDate>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -75,6 +75,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>144</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-honeytokens.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-honeytokens.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Looking back on the 2026 midterms</title>
+      <itunes:title>Research: Looking back on the 2026 midterms</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-2026-midterms/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/2026-midterms</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.
+
+Source: https://www.anthropic.com/research/2026-midterms
+Published December 3, 2026 · Anthropic Research
+
+Links referenced in the post:
+• we wrote about our election safeguards: https://www.anthropic.com/news/election-safeguards-update
+• preparing for the 2026 midterms: https://www.anthropic.com/news/2026-us-midterms
+• Anthropic Insights: https://www.anthropic.com/research/clio
+• 2024 US presidential election: https://www.anthropic.com/news/elections-ai-2024
+• Democracy Works: https://www.democracy.works/
+• election integrity policies: https://www.anthropic.com/legal/aup
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-2026-midterms/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/2026-midterms">https://www.anthropic.com/research/2026-midterms</a><br/><strong>Published:</strong> December 3, 2026 · Anthropic Research<br/><strong>Length:</strong> 1,435 words · 14 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/news/election-safeguards-update">we wrote about our election safeguards</a></li><li><a href="https://www.anthropic.com/news/2026-us-midterms">preparing for the 2026 midterms</a></li><li><a href="https://www.anthropic.com/research/clio">Anthropic Insights</a></li><li><a href="https://www.anthropic.com/news/elections-ai-2024">2024 US presidential election</a></li><li><a href="https://www.democracy.works/">Democracy Works</a></li><li><a href="https://www.anthropic.com/legal/aup">election integrity policies</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-2026-midterms/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-03-2026-midterms.mp3" length="7542636" type="audio/mpeg"/>
+      <itunes:duration>847</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-03-2026-midterms.jpg?v=aacd4d1f"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-2026-midterms.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-03-2026-midterms.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.</itunes:subtitle>
+      <itunes:summary>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.
+
+Source: https://www.anthropic.com/research/2026-midterms
+Published December 3, 2026 · Anthropic Research
+
+Links referenced in the post:
+• we wrote about our election safeguards: https://www.anthropic.com/news/election-safeguards-update
+• preparing for the 2026 midterms: https://www.anthropic.com/news/2026-us-midterms
+• Anthropic Insights: https://www.anthropic.com/research/clio
+• 2024 US presidential election: https://www.anthropic.com/news/elections-ai-2024
+• Democracy Works: https://www.democracy.works/
+• election integrity policies: https://www.anthropic.com/legal/aup
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-03-2026-midterms/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>154</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-2026-midterms.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-03-2026-midterms.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Wellbeing and AI use : A study of 2,000 Claude users</title>
@@ -327,6 +377,100 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>123</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-30-server-firmware-vulnerability.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-30-server-firmware-vulnerability.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
+      <itunes:title>Claude Blog: Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Source: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
+Published November 30, 2026 · Claude Blog
+
+Links referenced in the post:
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• exploit chain: https://www.anthropic.com/research/mythos-preview
+• eight production systems across 138 repositories in twelve days: https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases
+• Our research: https://www.boozallen.com/insights/cyber/cyber-weapon-index.html
+• solutions for government: https://claude.com/solutions/government
+• the AWS announcement: https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</a><br/><strong>Published:</strong> November 30, 2026 · Claude Blog<br/><strong>Length:</strong> 552 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program</a></li><li><a href="https://www.anthropic.com/research/mythos-preview">exploit chain</a></li><li><a href="https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases">eight production systems across 138 repositories in twelve days</a></li><li><a href="https://www.boozallen.com/insights/cyber/cyber-weapon-index.html">Our research</a></li><li><a href="https://claude.com/solutions/government">solutions for government</a></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/">the AWS announcement</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.mp3" length="3457420" type="audio/mpeg"/>
+      <itunes:duration>331</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.jpg?v=bfbf7d26"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</itunes:subtitle>
+      <itunes:summary>Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).
+
+Source: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud
+Published November 30, 2026 · Claude Blog
+
+Links referenced in the post:
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• exploit chain: https://www.anthropic.com/research/mythos-preview
+• eight production systems across 138 repositories in twelve days: https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases
+• Our research: https://www.boozallen.com/insights/cyber/cyber-weapon-index.html
+• solutions for government: https://claude.com/solutions/government
+• the AWS announcement: https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>155</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Claude projects are now in beta on Team and Enterprise plans</title>
+      <itunes:title>Claude Blog: Claude projects are now in beta on Team and Enterprise plans</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.
+
+Source: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+Published November 30, 2026 · Claude Blog
+
+Links referenced in the post:
+• redesigned projects experience (opens in new tab): https://claude.com/resources/articles/projects-redesigned
+• thread (opens in new tab): https://code.claude.com/docs/en/claude-projects
+• Organization settings &gt; Projects (opens in new tab): https://claude.ai/admin-settings/projects
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise">https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</a><br/><strong>Published:</strong> November 30, 2026 · Claude Blog<br/><strong>Length:</strong> 682 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/projects-redesigned">redesigned projects experience (opens in new tab)</a></li><li><a href="https://code.claude.com/docs/en/claude-projects">thread (opens in new tab)</a></li><li><a href="https://claude.ai/admin-settings/projects">Organization settings &gt; Projects (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.mp3" length="3252722" type="audio/mpeg"/>
+      <itunes:duration>308</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.jpg?v=575308b4"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.</itunes:subtitle>
+      <itunes:summary>Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.
+
+Source: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+Published November 30, 2026 · Claude Blog
+
+Links referenced in the post:
+• redesigned projects experience (opens in new tab): https://claude.com/resources/articles/projects-redesigned
+• thread (opens in new tab): https://code.claude.com/docs/en/claude-projects
+• Organization settings &gt; Projects (opens in new tab): https://claude.ai/admin-settings/projects
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>157</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Migrating our Messages API to Rust</title>
@@ -2847,6 +2991,54 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-26-s1-sec.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Expanding Claude for Nonprofits</title>
+      <itunes:title>Claude Blog: Expanding Claude for Nonprofits</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-26-expanding-claude-for-nonprofits/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/expanding-claude-for-nonprofits</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.
+
+Source: https://claude.com/resources/articles/expanding-claude-for-nonprofits
+Published October 26, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Corps (opens in new tab): http://anthropic.com/claude-corps
+• Taproot (opens in new tab): https://taprootfoundation.org/
+• Claude for Nonprofits (opens in new tab): https://www.anthropic.com/news/claude-for-nonprofits
+• Claude for Nonprofits: An Admin's Guide to Data Handling and AI Use Policy (opens in new tab): https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy
+• Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab): https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-26-expanding-claude-for-nonprofits/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Anthropic&#x27;s new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/expanding-claude-for-nonprofits">https://claude.com/resources/articles/expanding-claude-for-nonprofits</a><br/><strong>Published:</strong> October 26, 2026 · Claude Blog<br/><strong>Length:</strong> 1,068 words · 7 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="http://anthropic.com/claude-corps">Claude Corps (opens in new tab)</a></li><li><a href="https://taprootfoundation.org/">Taproot (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/claude-for-nonprofits">Claude for Nonprofits (opens in new tab)</a></li><li><a href="https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy">Claude for Nonprofits: An Admin&#x27;s Guide to Data Handling and AI Use Policy (opens in new tab)</a></li><li><a href="https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one">Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-26-expanding-claude-for-nonprofits/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-26-expanding-claude-for-nonprofits.mp3" length="4516942" type="audio/mpeg"/>
+      <itunes:duration>469</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-26-expanding-claude-for-nonprofits.jpg?v=9f78cf7e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-26-expanding-claude-for-nonprofits.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-26-expanding-claude-for-nonprofits.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.</itunes:subtitle>
+      <itunes:summary>Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.
+
+Source: https://claude.com/resources/articles/expanding-claude-for-nonprofits
+Published October 26, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Corps (opens in new tab): http://anthropic.com/claude-corps
+• Taproot (opens in new tab): https://taprootfoundation.org/
+• Claude for Nonprofits (opens in new tab): https://www.anthropic.com/news/claude-for-nonprofits
+• Claude for Nonprofits: An Admin's Guide to Data Handling and AI Use Policy (opens in new tab): https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy
+• Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One (opens in new tab): https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-26-expanding-claude-for-nonprofits/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>161</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-26-expanding-claude-for-nonprofits.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-26-expanding-claude-for-nonprofits.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: An alignment assessment of the UK AISI cybertesting incident</title>
       <itunes:title>Research: An alignment assessment of the UK AISI cybertesting incident</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-10-23-alignment-assessment-ukaisi/</link>
@@ -3309,6 +3501,100 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-duet.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Claude Security now scans continuously and tracks fixes</title>
+      <itunes:title>Claude Blog: Claude Security now scans continuously and tracks fixes</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.
+
+Source: https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Security: https://claude.com/product/claude-security
+• entered public beta in April: https://claude.com/resources/articles/claude-security-public-beta
+• Help Center: https://support.claude.com/en/articles/14661296-use-claude-security
+• Claude.ai: http://claude.ai
+• Claude Security: http://claude.ai/security
+• Getting Started Guide: https://academy.claude.com/tutorials/getting-started-with-claude-security
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes">https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes</a><br/><strong>Published:</strong> October 21, 2026 · Claude Blog<br/><strong>Length:</strong> 706 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/product/claude-security">Claude Security</a></li><li><a href="https://claude.com/resources/articles/claude-security-public-beta">entered public beta in April</a></li><li><a href="https://support.claude.com/en/articles/14661296-use-claude-security">Help Center</a></li><li><a href="http://claude.ai">Claude.ai</a></li><li><a href="http://claude.ai/security">Claude Security</a></li><li><a href="https://academy.claude.com/tutorials/getting-started-with-claude-security">Getting Started Guide</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.mp3" length="3558185" type="audio/mpeg"/>
+      <itunes:duration>346</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.jpg?v=6ce9a1e9"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.</itunes:subtitle>
+      <itunes:summary>Claude Security now watches your repositories as code changes, tracks findings until they’re fixed, learns from the context your team adds, and connects to your tools through an API and MCP. Available in public beta for Claude Enterprise customers.
+
+Source: https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Security: https://claude.com/product/claude-security
+• entered public beta in April: https://claude.com/resources/articles/claude-security-public-beta
+• Help Center: https://support.claude.com/en/articles/14661296-use-claude-security
+• Claude.ai: http://claude.ai
+• Claude Security: http://claude.ai/security
+• Getting Started Guide: https://academy.claude.com/tutorials/getting-started-with-claude-security
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>158</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: HCLTech joins the Claude Partner Network as a Global Premier partner</title>
+      <itunes:title>Claude Blog: HCLTech joins the Claude Partner Network as a Global Premier partner</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-hcltech-joins-claude-partner-network/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/hcltech-joins-claude-partner-network</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers
+
+Source: https://claude.com/resources/articles/hcltech-joins-claude-partner-network
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• HCLTech (opens in new tab): https://www.hcltech.com/
+• Global Premier Partner (opens in new tab): https://claude.com/partners
+• certified practitioners (opens in new tab): https://claude.com/resources/articles/four-role-based-claude-certifications
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-hcltech-joins-claude-partner-network/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/hcltech-joins-claude-partner-network">https://claude.com/resources/articles/hcltech-joins-claude-partner-network</a><br/><strong>Published:</strong> October 21, 2026 · Claude Blog<br/><strong>Length:</strong> 509 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.hcltech.com/">HCLTech (opens in new tab)</a></li><li><a href="https://claude.com/partners">Global Premier Partner (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/four-role-based-claude-certifications">certified practitioners (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-hcltech-joins-claude-partner-network/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.mp3" length="3032771" type="audio/mpeg"/>
+      <itunes:duration>280</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.jpg?v=26154dce"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers</itunes:subtitle>
+      <itunes:summary>HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers
+
+Source: https://claude.com/resources/articles/hcltech-joins-claude-partner-network
+Published October 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• HCLTech (opens in new tab): https://www.hcltech.com/
+• Global Premier Partner (opens in new tab): https://claude.com/partners
+• certified practitioners (opens in new tab): https://claude.com/resources/articles/four-role-based-claude-certifications
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-21-hcltech-joins-claude-partner-network/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>162</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-21-hcltech-joins-claude-partner-network.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: How Claude designed protein binders against scorpion neurotoxins</title>
       <itunes:title>Research: How Claude designed protein binders against scorpion neurotoxins</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-10-20-claude-scorpion-toxin-binder-design/</link>
@@ -3743,6 +4029,62 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-10-16-expectations-for-the-future.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: How an Anthropic BDR in Japan runs his day with Claude Managed Agents</title>
+      <itunes:title>Claude Blog: How an Anthropic BDR in Japan runs his day with Claude Managed Agents</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+      <description>How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
+
+Source: https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day
+Published October 16, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Managed Agents (opens in new tab): https://platform.claude.com/docs/en/managed-agents/overview
+• quickstart: https://platform.claude.com/workspaces/default/agent-quickstart
+• memory store (opens in new tab): https://claude.com/resources/articles/claude-managed-agents-memory
+• Salesforce: https://claude.com/resources/articles/salesforce-in-claude
+• schedule: https://claude.com/resources/articles/whats-new-in-claude-managed-agents
+• schedule on the agent's deployment (opens in new tab): https://platform.claude.com/docs/en/managed-agents/scheduled-deployments
+• managed vaults (opens in new tab): https://platform.claude.com/docs/en/managed-agents/vaults
+• Claude Tag (opens in new tab): https://www.anthropic.com/news/introducing-claude-tag
+• advisor strategy (opens in new tab): https://claude.com/resources/articles/the-advisor-strategy
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day">https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day</a><br/><strong>Published:</strong> October 16, 2026 · Claude Blog<br/><strong>Length:</strong> 2,362 words · 15 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/managed-agents/overview">Claude Managed Agents (opens in new tab)</a></li><li><a href="https://platform.claude.com/workspaces/default/agent-quickstart">quickstart</a></li><li><a href="https://claude.com/resources/articles/claude-managed-agents-memory">memory store (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/salesforce-in-claude">Salesforce</a></li><li><a href="https://claude.com/resources/articles/whats-new-in-claude-managed-agents">schedule</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/scheduled-deployments">schedule on the agent&#x27;s deployment (opens in new tab)</a></li><li><a href="https://platform.claude.com/docs/en/managed-agents/vaults">managed vaults (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/introducing-claude-tag">Claude Tag (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/the-advisor-strategy">advisor strategy (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.mp3" length="8045907" type="audio/mpeg"/>
+      <itunes:duration>906</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.jpg?v=eb0d83df"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.</itunes:subtitle>
+      <itunes:summary>How one business development representative clears his inbound queue and drafts bilingual customer emails with Claude Managed Agents and Claude Tag.
+
+Source: https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day
+Published October 16, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Managed Agents (opens in new tab): https://platform.claude.com/docs/en/managed-agents/overview
+• quickstart: https://platform.claude.com/workspaces/default/agent-quickstart
+• memory store (opens in new tab): https://claude.com/resources/articles/claude-managed-agents-memory
+• Salesforce: https://claude.com/resources/articles/salesforce-in-claude
+• schedule: https://claude.com/resources/articles/whats-new-in-claude-managed-agents
+• schedule on the agent's deployment (opens in new tab): https://platform.claude.com/docs/en/managed-agents/scheduled-deployments
+• managed vaults (opens in new tab): https://platform.claude.com/docs/en/managed-agents/vaults
+• Claude Tag (opens in new tab): https://www.anthropic.com/news/introducing-claude-tag
+• advisor strategy (opens in new tab): https://claude.com/resources/articles/the-advisor-strategy
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>163</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>News: An update on independent evaluators</title>
       <itunes:title>News: An update on independent evaluators</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-15-an-update-on-independent-evaluators/</link>
@@ -3799,6 +4141,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>83</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-15-an-update-on-independent-evaluators.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-15-an-update-on-independent-evaluators.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Code Review is now generally available</title>
+      <itunes:title>Claude Blog: Code Review is now generally available</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-15-code-review-is-now-generally-available/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/code-review-is-now-generally-available</guid>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.
+
+Source: https://claude.com/resources/articles/code-review-is-now-generally-available
+Published October 15, 2026 · Claude Blog
+
+Links referenced in the post:
+• Code Review: https://claude.com/product/code-review
+• Terms apply.: https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise
+• the review bottleneck: https://claude.com/resources/articles/the-ai-native-sdlc-playbook
+• research preview: https://claude.com/resources/articles/code-review
+• Claude Code settings: http://claude.ai/admin-settings/claude-code
+• Explore the docs: http://code.claude.com/docs/en/code-review
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-15-code-review-is-now-generally-available/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/code-review-is-now-generally-available">https://claude.com/resources/articles/code-review-is-now-generally-available</a><br/><strong>Published:</strong> October 15, 2026 · Claude Blog<br/><strong>Length:</strong> 305 words · 2 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/product/code-review">Code Review</a></li><li><a href="https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise">Terms apply.</a></li><li><a href="https://claude.com/resources/articles/the-ai-native-sdlc-playbook">the review bottleneck</a></li><li><a href="https://claude.com/resources/articles/code-review">research preview</a></li><li><a href="http://claude.ai/admin-settings/claude-code">Claude Code settings</a></li><li><a href="http://code.claude.com/docs/en/code-review">Explore the docs</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-15-code-review-is-now-generally-available/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-15-code-review-is-now-generally-available.mp3" length="2129819" type="audio/mpeg"/>
+      <itunes:duration>171</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-15-code-review-is-now-generally-available.jpg?v=1763e145"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-15-code-review-is-now-generally-available.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-15-code-review-is-now-generally-available.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.</itunes:subtitle>
+      <itunes:summary>Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.
+
+Source: https://claude.com/resources/articles/code-review-is-now-generally-available
+Published October 15, 2026 · Claude Blog
+
+Links referenced in the post:
+• Code Review: https://claude.com/product/code-review
+• Terms apply.: https://support.claude.com/en/articles/17603594-free-code-review-promotional-credits-for-claude-enterprise
+• the review bottleneck: https://claude.com/resources/articles/the-ai-native-sdlc-playbook
+• research preview: https://claude.com/resources/articles/code-review
+• Claude Code settings: http://claude.ai/admin-settings/claude-code
+• Explore the docs: http://code.claude.com/docs/en/code-review
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-15-code-review-is-now-generally-available/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>159</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-15-code-review-is-now-generally-available.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-15-code-review-is-now-generally-available.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic opens Singapore office and signs MOU with the Government of Singapore</title>
@@ -4569,6 +4961,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-08-genesis-mission-commitment.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: Build live dashboards and animate explainers with Claude</title>
+      <itunes:title>Claude Blog: Build live dashboards and animate explainers with Claude</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-dashboards-and-motion/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/dashboards-and-motion</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.
+
+Source: https://claude.com/resources/articles/dashboards-and-motion
+Published October 8, 2026 · Claude Blog
+
+Links referenced in the post:
+• Asking questions about company data: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude
+• Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab): https://claude.com/resources/articles/cowork-is-now-claude
+• docs, decks, and designs: https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them
+• go straight to Google Slides: https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides
+• claude.ai/design (opens in new tab): http://claude.ai/design
+• migration guide (opens in new tab): https://support.claude.com/en/articles/17440474
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-dashboards-and-motion/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/dashboards-and-motion">https://claude.com/resources/articles/dashboards-and-motion</a><br/><strong>Published:</strong> October 8, 2026 · Claude Blog<br/><strong>Length:</strong> 882 words · 6 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude">Asking questions about company data</a></li><li><a href="https://claude.com/resources/articles/cowork-is-now-claude">Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them">docs, decks, and designs</a></li><li><a href="https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides">go straight to Google Slides</a></li><li><a href="http://claude.ai/design">claude.ai/design (opens in new tab)</a></li><li><a href="https://support.claude.com/en/articles/17440474">migration guide (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-dashboards-and-motion/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-08-dashboards-and-motion.mp3" length="3979175" type="audio/mpeg"/>
+      <itunes:duration>399</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-08-dashboards-and-motion.jpg?v=954c1f75"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-dashboards-and-motion.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-08-dashboards-and-motion.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.</itunes:subtitle>
+      <itunes:summary>Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are now on every plan, including Free.
+
+Source: https://claude.com/resources/articles/dashboards-and-motion
+Published October 8, 2026 · Claude Blog
+
+Links referenced in the post:
+• Asking questions about company data: https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude
+• Since we introduced Docs, Slides, and Design in every Claude conversation (opens in new tab): https://claude.com/resources/articles/cowork-is-now-claude
+• docs, decks, and designs: https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them
+• go straight to Google Slides: https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides
+• claude.ai/design (opens in new tab): http://claude.ai/design
+• migration guide (opens in new tab): https://support.claude.com/en/articles/17440474
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-dashboards-and-motion/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>160</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-dashboards-and-motion.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-dashboards-and-motion.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>News: Claude Haiku 5.5</title>
       <itunes:title>News: Claude Haiku 5.5</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/</link>
@@ -4677,6 +5119,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>72</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-06-cyber-verification-program.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-06-cyber-verification-program.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Claude now works with Google Docs, Sheets, and Slides</title>
+      <itunes:title>Claude Blog: Claude now works with Google Docs, Sheets, and Slides</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <description>With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.
+
+Source: https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides
+Published October 6, 2026 · Claude Blog
+
+Links referenced in the post:
+• connectors (opens in new tab): https://claude.com/marketplace/connectors-plugins
+• skills (opens in new tab): https://claude.com/skills
+• Google Docs, Sheets, and Slides connectors (opens in new tab): https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
+• Claude for Google Workspace (opens in new tab): https://claude.com/claude-for-google-workspace
+• Google Workspace Marketplace (opens in new tab): https://workspace.google.com/marketplace/app/claude/12459801340
+• The Help Center guide covers setup (opens in new tab): https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides">https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides</a><br/><strong>Published:</strong> October 6, 2026 · Claude Blog<br/><strong>Length:</strong> 678 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/marketplace/connectors-plugins">connectors (opens in new tab)</a></li><li><a href="https://claude.com/skills">skills (opens in new tab)</a></li><li><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">Google Docs, Sheets, and Slides connectors (opens in new tab)</a></li><li><a href="https://claude.com/claude-for-google-workspace">Claude for Google Workspace (opens in new tab)</a></li><li><a href="https://workspace.google.com/marketplace/app/claude/12459801340">Google Workspace Marketplace (opens in new tab)</a></li><li><a href="https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides">The Help Center guide covers setup (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.mp3" length="3077784" type="audio/mpeg"/>
+      <itunes:duration>287</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.jpg?v=15f6a783"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.</itunes:subtitle>
+      <itunes:summary>With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.
+
+Source: https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides
+Published October 6, 2026 · Claude Blog
+
+Links referenced in the post:
+• connectors (opens in new tab): https://claude.com/marketplace/connectors-plugins
+• skills (opens in new tab): https://claude.com/skills
+• Google Docs, Sheets, and Slides connectors (opens in new tab): https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
+• Claude for Google Workspace (opens in new tab): https://claude.com/claude-for-google-workspace
+• Google Workspace Marketplace (opens in new tab): https://workspace.google.com/marketplace/app/claude/12459801340
+• The Help Center guide covers setup (opens in new tab): https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>156</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: How Cresta turned CX expertise into an agent builder on the Claude Agent SDK</title>

@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 107.17,
+   "title": "How people used Claude during the midterms"
+  },
+  {
+   "startTime": 194.18,
+   "title": "Political conversations peaked on Election Day"
+  },
+  {
+   "startTime": 319.47,
+   "title": "Most election conversations sought information"
+  },
+  {
+   "startTime": 604.52,
+   "title": "Our safeguards pointed people to reliable sources, and misuse remained rare"
+  },
+  {
+   "startTime": 768.28,
+   "title": "Looking ahead"
+  },
+  {
+   "startTime": 825.37,
+   "title": "Outro"
+  }
+ ]
+}
