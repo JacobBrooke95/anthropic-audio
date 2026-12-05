@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.232
+This is Anthropic, Read Aloud. Today: How Block orchestrates Claude Fable across thousands of pull requests.
+
+2
+00:00:10.532 --> 00:00:14.661
+How Block orchestrates Claude Fable across thousands of pull requests.
+
+3
+00:00:15.111 --> 00:00:23.701
+Bradley Axen, Head of A I Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.
+
+4
+00:00:24.151 --> 00:00:28.088
+From Claude Blog, published October 8, 2026.
+
+5
+00:00:29.088 --> 00:00:37.408
+Block builds tools that help businesses and individuals participate in the economy, including Square for sellers and Cash App for consumers.
+
+6
+00:00:37.528 --> 00:00:54.702
+Bradley Axen leads A I capabilities at Block, where his team builds end-to-end A I products, including Buzz, an open-source workspace for human-agent teams (opens in new tab), and partners with the Square and Cash App teams to build customer-facing A I features.
+
+7
+00:00:54.822 --> 00:01:12.356
+Brad spoke with Anthropic about how frontier models like Claude Opus 5 and Claude Fable 5 have transformed what it means to be an engineer, how Block applies agent orchestration patterns with Fable, and the role of safeguards when every employee has access to frontier models.
+
+8
+00:01:13.156 --> 00:01:20.516
+Frontier models have made meaningful progress in 2026. How has this technology impacted how you work?
+
+9
+00:01:20.966 --> 00:01:36.756
+The biggest impact A I has had on our work at Block is how we build things, and you couldn't overstate how impactful that is. We saw the beginning of it in 2025 with tools like Claude Code, which at the time, required a lot more manual intervention.
+
+10
+00:01:36.876 --> 00:01:49.943
+As models become more intelligent, design and engineering work has shifted toward designing the migrations themselves, reviewing agent behavior, and building more customer-facing features, which was always the goal.
+
+11
+00:01:50.393 --> 00:02:08.693
+The next phase is to bring these transformative technologies to our customers, through Block’s products. There's just as much value A I can bring to helping a small business handle the back-of-house operations it doesn't want to spend its time on, or to helping a Cash App customer manage their finances.
+
+12
+00:02:08.813 --> 00:02:26.895
+With Claude, we have a whole new lever in technology that can change what people expect software to do for them. Imagine if A I could respond to customer needs and build new interfaces on the fly? Increasingly, I think our products will be built on demand with A I to solve specific problems.
+
+13
+00:02:27.695 --> 00:02:32.814
+As frontier intelligence evolves, what can your team do now that it couldn't do a few months ago?
+
+14
+00:02:33.264 --> 00:02:51.270
+The biggest thing that has changed with Claude’s newer frontier models is the scale at which we can build software. Writing code is still the core component, but now we'll do company-wide migrations with A I. We've all had that dream for a long time, and in 2025 it rarely panned out.
+
+15
+00:02:51.390 --> 00:02:57.673
+Before Claude Fable 5, you had to have a particularly well-shaped problem for frontier models to really shine.
+
+16
+00:02:58.123 --> 00:03:19.860
+In 2026, A I is a major part of how we run all large-scale code migrations. For us, a migration might mean hundreds or thousands of individual pull requests across multiple repos and millions of lines of code. In the past, humans had to coordinate that work, and models could take on one or a few P Rs at a time.
+
+17
+00:03:19.980 --> 00:03:42.764
+With Fable, we're seeing it orchestrate the work across many sessions. A human engineer steers, and Fable focuses on the higher-level design work: data models, A P I specs, algorithms. It then directs up to dozens of smaller, more cost-effective models like Opus or Sonnet to do the individual tasks, such as making the actual file edits and running tests.
+
+18
+00:03:43.214 --> 00:04:05.647
+The economics work out well. Early results show the orchestrator using frontier tokens for complex, upfront planning before driving a higher percentage of tokens to smaller worker models, without a drop in quality. We run the whole setup on Buzz, our open source collaboration workspace where humans and A I agents work side by side in shared channels and threads.
+
+19
+00:04:05.767 --> 00:04:09.155
+It gives us great visibility into how the team is progressing.
+
+20
+00:04:09.605 --> 00:04:20.681
+In any given migration, we might merge a thousand pull requests orchestrated by Fable. That lets engineers focus on the hard design decisions instead of the mechanical work.
+
+21
+00:04:21.481 --> 00:04:24.347
+When do you use Claude Fable models over other options?
+
+22
+00:04:24.797 --> 00:04:43.752
+A lot of models have started to close the gap since, and Opus is very good too, but the moment Fable came out, it was a big step change in how large a problem you could take on at once. Teams at Block gravitated to that and started figuring out what it means to move up another level of abstraction, another level of scale.
+
+23
+00:04:44.202 --> 00:05:00.287
+Now, a lot of our conversation is about model efficiency. That's where model orchestration comes in: Fable’s frontier intelligence is most valuable when you're tackling a big problem with it, and then we look to smaller models to fill in a lot of the details on code changes.
+
+24
+00:05:00.407 --> 00:05:11.118
+It's literally the first time I can remember since we started using L L Ms for code where the answer wasn't just "use the most frontier model 100 percent of the time."
+
+25
+00:05:11.568 --> 00:05:28.261
+Model orchestration is a big part of how we build things today, and it means we need new tools. Some tools are very single-conversation focused, and the interface doesn't keep up with you having 45 agents working with you all the time. That's another place Buzz comes in.
+
+26
+00:05:28.381 --> 00:05:41.927
+We have multi-agent workflows in Buzz, and we really think the future is multiple people talking to many agents, with the organization picking the efficient models for routine tasks and frontier models for bigger problems.
+
+27
+00:05:42.727 --> 00:05:45.000
+What's the hardest problem you've thrown at Fable?
+
+28
+00:05:45.450 --> 00:05:54.099
+The first is large-scale migrations: multiple-thousand-P R migrations where Fable orchestrated the whole system that did the work.
+
+29
+00:05:54.549 --> 00:06:05.931
+The second is taking a large codebase, something in the neighborhood of a million lines of code, and making sure it's not growing tech debt every day. We are shipping more P Rs than ever before.
+
+30
+00:06:06.051 --> 00:06:25.853
+People are shipping a lot more features and a lot more changes, so our systems accumulate tech debt faster than ever, and we've been missing the corresponding thing that speeds up our ability to maintain them. That's finally happening. We have agents that do daily or weekly passes across a whole codebase asking, "How's it going in here?
+
+31
+00:06:25.973 --> 00:06:28.128
+What do we need to clean up and consolidate?"
+
+32
+00:06:28.928 --> 00:06:32.853
+With broad access, how do you drive efficient use of frontier models?
+
+33
+00:06:33.303 --> 00:06:42.641
+We give anyone in a technical role full access to the most frontier models, because a big part of our strategy is to always be working at the edge of what's possible.
+
+34
+00:06:43.091 --> 00:07:05.259
+Using Fable to fix a typo in a README is a very bad use of resources. So we needed better systems for suggesting which model to use for given tasks. To accomplish this, we’ve been building an auto-selector that helps employees choose which model to use, when. Our multi-agent systems powered by a mix of larger and smaller frontier models help too.
+
+35
+00:07:05.709 --> 00:07:22.148
+A big part of our goal as a company is to operate efficiently by default, and that's the skill we're building now. We've got a lot of great models to choose from. If everyone gets good at picking the right model for the right task, our cost effectiveness goes a lot further without slowing us down.
+
+36
+00:07:22.948 --> 00:07:26.949
+Do you advise specific optimization strategies, like effort levels?
+
+37
+00:07:27.399 --> 00:07:47.281
+Even as someone who works with L L Ms all day, I almost feel like a model at xhigh effort is a different model than the same model at medium. I don't think of effort levels as a spectrum you walk along. Fable on low might just be better than another model on xhigh. So I think of it as a bigger grid we need to optimize against.
+
+38
+00:07:47.401 --> 00:07:53.645
+Every single use case we benchmark, we check not just every model but every effort level of every model.
+
+39
+00:07:54.095 --> 00:08:10.659
+As someone working centrally on how we do A I, I want recommendations that are really clear, such as: "Use this model on high as the default for this kind of task." We have to make the tools do that automatically as much as possible, and then let experts explore when they want to.
+
+40
+00:08:11.459 --> 00:08:15.853
+How are you thinking about incorporating safeguards with today's frontier models?
+
+41
+00:08:16.303 --> 00:08:38.065
+Some things are so critical that you need guarantees, and we're not ready to let L L Ms loose on our codebase. We always leave merges to main and deploys to production up to people, along with related changes like feature flags. Agents can make code changes, but those changes have to pass our security checks, and then two humans have to approve the deploy.
+
+42
+00:08:38.185 --> 00:08:44.514
+That dual-approval layer makes it impossible for an L L M to push those kinds of changes on its own.
+
+43
+00:08:44.964 --> 00:08:57.892
+At a lower level, it's surprising how many things an employee can do on their laptop if they're not paying attention, things you assume humans won't do because they know not to. That pushes us in interesting directions.
+
+44
+00:08:58.012 --> 00:09:18.908
+I think a lot of the future of work is remote workstations, because they're easier to secure (and they help with other problems L L Ms have, like filling up disk space). A big part of our security story is building systems that are secure by default: a network allow list instead of a deny list, and things like that, which stop the worst kinds of problems.
+
+45
+00:09:19.358 --> 00:09:39.458
+We also try to get as much as possible out of the model loop. A lot of our security guardrails are really cheap, efficient checks that run without the model needing to be involved. We build those into the interfaces people use to do work. Sometimes it's even a regex. Increasingly, smaller classifiers are part of the picture too.
+
+46
+00:09:39.908 --> 00:09:56.624
+Then in the day to day, there's a whole class of things you want to enable to make people productive, where blocking isn't worth it. We intentionally let the model open P Rs, review code, and query our logging systems and analytical databases, all to help people move faster.
+
+47
+00:09:57.074 --> 00:10:18.447
+That's where the model's built-in safeguards are really critical. By that, I mean the way Fable and other frontier models are tuned to not take part in dangerous activities, plus Anthropic's own safety classifiers (opens in new tab). In our testing, even if someone asks Claude to "hack around" our dual-approval system, it refuses to try to bypass it.
+
+48
+00:10:18.567 --> 00:10:20.138
+It's something we benchmark, too.
+
+49
+00:10:20.938 --> 00:10:24.923
+Any advice for other engineering teams working with frontier models?
+
+50
+00:10:25.373 --> 00:10:45.174
+We have thousands of people working with A I who are pushing the frontier of what it can do. They're learning what works as individuals, and they're improving the systems around them. I've got a bunch of local skills on my laptop that make it possible for me to work in our Square web front end, for example, even though I’m not a front-end developer by trade.
+
+51
+00:10:45.294 --> 00:10:53.918
+Organizational maturity comes when all of this context and organizational knowledge is remembered at a system level, not an individual level.
+
+52
+00:10:54.368 --> 00:11:07.167
+Our goal is to document everything we're learning from people doing the work and put it into a system where everyone benefits, so every time you run an agent, you know it has the best context available to contribute to your work.
+
+53
+00:11:07.617 --> 00:11:11.968
+Get started with Claude Fable 5.1 (opens in new tab) today.
+
+54
+00:11:12.968 --> 00:11:31.006
+That was How Block orchestrates Claude Fable across thousands of pull requests, from Claude Blog, published October 8, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

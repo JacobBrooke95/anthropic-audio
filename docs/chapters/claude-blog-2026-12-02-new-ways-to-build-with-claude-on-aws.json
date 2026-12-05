@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 65.09,
+   "title": "New: Claude Managed Agents for Amazon Bedrock"
+  },
+  {
+   "startTime": 131.53,
+   "title": "New: Claude via A W S A I Factories"
+  },
+  {
+   "startTime": 191.69,
+   "title": "Enterprise Frontier Safeguards for A W S customers"
+  },
+  {
+   "startTime": 267.6,
+   "title": "Other ways to build with Claude and A W S"
+  },
+  {
+   "startTime": 348.69,
+   "title": "Outro"
+  }
+ ]
+}

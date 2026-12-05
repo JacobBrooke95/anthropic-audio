@@ -1,0 +1,156 @@
+{
+ "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-28-introducing-artifacts-for-legal-work",
+ "title": "Introducing artifacts for legal work",
+ "subtitle": "Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.",
+ "date": "2026-10-28T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Today, we’re introducing ready-to-use artifacts that legal professionals can adapt to how their teams work and share with colleagues across the business. Since we launched Claude for Legal in May , the most common requests from legal teams have been for simpler setup and easier ways to work with colleagues.",
+   "html": "Today, we’re introducing ready-to-use artifacts that legal professionals can adapt to how their teams work and share with colleagues across the business. Since we <a href=\"https://claude.com/resources/articles/claude-for-the-legal-industry\">launched Claude for Legal in May</a>, the most common requests from legal teams have been for simpler setup and easier ways to work with colleagues."
+  },
+  {
+   "type": "paragraph",
+   "text": "Artifacts are interactive tools, such as trackers and dashboards, that teams can use and share in Claude. Our new legal gallery includes artifacts for specific tasks, such as reviewing a stack of contracts, tracking regulatory changes, and taking in legal requests from the business. Each artifact opens with an example, so legal professionals can see how the work comes together before adding their own data and connectors. Each answer or output has a link to its source.",
+   "html": "Artifacts are interactive tools, such as trackers and dashboards, that teams can use and share in Claude. Our new legal gallery includes artifacts for specific tasks, such as reviewing a stack of contracts, tracking regulatory changes, and taking in legal requests from the business. Each artifact opens with an example, so legal professionals can see how the work comes together before adding their own data and connectors. Each answer or output has a link to its source."
+  },
+  {
+   "type": "paragraph",
+   "text": "We are also funding public interest groups building artifacts for access-to-justice work and legal education programs teaching tomorrow’s lawyers to build with Claude, and we are starting a Legal Ambassadors Program so legal professionals can learn from each other.",
+   "html": "We are also funding public interest groups building artifacts for access-to-justice work and legal education programs teaching tomorrow’s lawyers to build with Claude, and we are starting a Legal Ambassadors Program so legal professionals can learn from each other."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What’s in the gallery",
+   "html": "<strong>What’s in the gallery</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "With these artifacts, a legal professional brings their own documents and sources, Claude completes the first pass, and a lawyer applies their judgment to the results. They cover the work legal teams raised with us most often:",
+   "html": "With these artifacts, a legal professional brings their own documents and sources, Claude completes the first pass, and a lawyer applies their judgment to the results. They cover the work legal teams raised with us most often:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Cite check compares a legal document with its sources and flags quotes that don’t match, wrong page numbers, and sources that don’t support the claim.",
+     "html": "<strong>Cite check</strong> compares a legal document with its sources and flags quotes that don’t match, wrong page numbers, and sources that don’t support the claim."
+    },
+    {
+     "text": "Jurisdiction survey matrix compares a legal topic, such as data breach notice rules, across states or countries in one table, with links to the underlying law.",
+     "html": "<strong>Jurisdiction survey matrix</strong> compares a legal topic, such as data breach notice rules, across states or countries in one table, with links to the underlying law."
+    },
+    {
+     "text": "Matter board turns engagement letters, emails, or spreadsheets into one board of open matters, showing the owner, next step, and next deadline.",
+     "html": "<strong>Matter board</strong> turns engagement letters, emails, or spreadsheets into one board of open matters, showing the owner, next step, and next deadline."
+    },
+    {
+     "text": "Playbook deviation board compares contracts with your company’s standard terms, flags each clause that differs, and sends it to the person who approves exceptions.",
+     "html": "<strong>Playbook deviation board</strong> compares contracts with your company’s standard terms, flags each clause that differs, and sends it to the person who approves exceptions."
+    },
+    {
+     "text": "Regulatory horizon scan maps upcoming regulations on a timeline, based on your company’s business and where it operates, and ranks them by impact with links to the sources.",
+     "html": "<strong>Regulatory horizon scan</strong> maps upcoming regulations on a timeline, based on your company’s business and where it operates, and ranks them by impact with links to the sources."
+    },
+    {
+     "text": "Tabular review builds a table from a set of contracts, showing the terms you ask about, such as severance or non-competes, with links to the exact language.",
+     "html": "<strong>Tabular review</strong> builds a table from a set of contracts, showing the terms you ask about, such as severance or non-competes, with links to the exact language."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tailored to how teams work and shared with guardrails",
+   "html": "<strong>Tailored to how teams work and shared with guardrails</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Every legal team works differently and artifacts work best when they’re connected to the systems legal teams already use. Legal professionals can ask Claude to tailor artifacts to their team and use connectors to bring in their playbooks or research sources, so nobody has to upload documents manually.",
+   "html": "Every legal team works differently and artifacts work best when they’re connected to the systems legal teams already use. Legal professionals can ask Claude to tailor artifacts to their team and use connectors to bring in their playbooks or research sources, so nobody has to upload documents manually."
+  },
+  {
+   "type": "paragraph",
+   "text": "Since we launched Claude for Legal, we’ve added more than 60 legal connectors, including Bloomberg Law, Filevine, Ivo, Legora, and Patlytics. See our legal directory (opens in new tab) for the complete list.",
+   "html": "Since we launched Claude for Legal, we’ve added more than 60 legal connectors, including Bloomberg Law, Filevine, Ivo, Legora, and Patlytics. See our <a href=\"https://claude.ai/directory/legal\">legal directory (opens in new tab)</a> for the complete list."
+  },
+  {
+   "type": "paragraph",
+   "text": "Artifacts enable collaboration inside and outside the organization. A legal team can work on an artifact with colleagues across the business or with clients and partners, with sharing settings that ensure privacy and support ethical walls between teams.",
+   "html": "Artifacts enable collaboration inside and outside the organization. A legal team can work on an artifact with colleagues across the business or with clients and partners, with sharing settings that ensure privacy and support ethical walls between teams."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Opening the gallery to legal tech and law firms",
+   "html": "<strong>Opening the gallery to legal tech and law firms</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "We partnered with legal tech companies and law firms to build artifacts for legal professionals. Each artifact is in the gallery for legal professionals to discover, test, and adapt to their work:",
+   "html": "We partnered with legal tech companies and law firms to build artifacts for legal professionals. Each artifact is in the gallery for legal professionals to discover, test, and adapt to their work:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "AI Governance Benchmark built by Goodwin (opens in new tab) benchmarks a company's approach to AI governance to surface potential gaps.",
+     "html": "<strong>AI Governance Benchmark built by <a href=\"https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&amp;utm_source=external&amp;utm_campaign=aiprac26&amp;utm_content=anthropic_announcement\">Goodwin (opens in new tab)</a></strong> benchmarks a company&#x27;s approach to AI governance to surface potential gaps."
+    },
+    {
+     "text": "Harvey Intake built by Harvey (opens in new tab) gives business users one place in Claude to send legal questions and requests, answering routine ones from Legal’s own guidance in Harvey and routing the rest to a lawyer, whose reply comes back in Claude.",
+     "html": "<strong>Harvey Intake built by <a href=\"https://www.harvey.ai/\">Harvey (opens in new tab)</a></strong> gives business users one place in Claude to send legal questions and requests, answering routine ones from Legal’s own guidance in Harvey and routing the rest to a lawyer, whose reply comes back in Claude."
+    },
+    {
+     "text": "Obligations Checker built by Foley & Lardner (opens in new tab) reviews agreements for the obligations of both parties and helps validate expectations pre-closing and track expectations post-closing.",
+     "html": "<strong>Obligations Checker built by <a href=\"https://www.foley.com/\">Foley &amp; Lardner (opens in new tab)</a></strong> reviews agreements for the obligations of both parties and helps validate expectations pre-closing and track expectations post-closing."
+    },
+    {
+     "text": "Subpoena Response Tool built by PwC (opens in new tab) turns your team's precedents, standard objections and templates into automated, audit-ready first drafts so lawyers can focus on the complex issues while responding faster.",
+     "html": "<strong>Subpoena Response Tool built by <a href=\"https://www.pwc.com/\">PwC (opens in new tab)</a></strong> turns your team&#x27;s precedents, standard objections and templates into automated, audit-ready first drafts so lawyers can focus on the complex issues while responding faster."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We are excited to see legal tech companies, law firms, legal aid organizations create and share their own artifacts, and have more artifacts coming from Legora and Orrick.",
+   "html": "We are excited to see legal tech companies, law firms, legal aid organizations create and share their own artifacts, and have more artifacts coming from Legora and Orrick."
+  }
+ ],
+ "links": [
+  {
+   "text": "launched Claude for Legal in May",
+   "href": "https://claude.com/resources/articles/claude-for-the-legal-industry"
+  },
+  {
+   "text": "legal directory (opens in new tab)",
+   "href": "https://claude.ai/directory/legal"
+  },
+  {
+   "text": "Goodwin (opens in new tab)",
+   "href": "https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&utm_source=external&utm_campaign=aiprac26&utm_content=anthropic_announcement"
+  },
+  {
+   "text": "Harvey (opens in new tab)",
+   "href": "https://www.harvey.ai/"
+  },
+  {
+   "text": "Foley & Lardner (opens in new tab)",
+   "href": "https://www.foley.com/"
+  },
+  {
+   "text": "PwC (opens in new tab)",
+   "href": "https://www.pwc.com/"
+  }
+ ],
+ "word_count": 683,
+ "fetched_at": "2026-12-04T23:49:51+00:00"
+}

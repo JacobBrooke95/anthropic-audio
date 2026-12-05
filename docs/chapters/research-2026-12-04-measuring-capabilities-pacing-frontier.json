@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 243.35,
+   "title": "Loss and ECI trends over time"
+  },
+  {
+   "startTime": 368.53,
+   "title": "Advantages of loss as a pacing measure"
+  },
+  {
+   "startTime": 437.94,
+   "title": "Disadvantages of loss as a pacing measure"
+  },
+  {
+   "startTime": 476.27,
+   "title": "Disadvantage 1: Loss only includes pretraining progress"
+  },
+  {
+   "startTime": 613.18,
+   "title": "Disadvantage 2: Loss can be gamed or Goodharted"
+  },
+  {
+   "startTime": 866.19,
+   "title": "Disadvantage 3: A loss limit would push labs toward R L"
+  },
+  {
+   "startTime": 1247.26,
+   "title": "Our proposal"
+  },
+  {
+   "startTime": 1428.43,
+   "title": "Outro"
+  }
+ ]
+}

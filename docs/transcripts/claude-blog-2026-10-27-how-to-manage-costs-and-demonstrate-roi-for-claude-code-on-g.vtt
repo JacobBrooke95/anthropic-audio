@@ -1,0 +1,405 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.603
+This is Anthropic, Read Aloud. Today: Manage costs and demonstrate R O I for Claude Code on Google Cloud.
+
+2
+00:00:10.903 --> 00:00:15.505
+Manage costs and demonstrate R O I for Claude Code on Google Cloud.
+
+3
+00:00:15.955 --> 00:00:23.082
+Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud.
+
+4
+00:00:23.532 --> 00:00:27.893
+From Claude Blog, published October 27, 2026.
+
+5
+00:00:28.893 --> 00:00:38.530
+As organizations delegate more work to Claude Code, spend grows with it, and platform teams need a way to both control costs and understand impact.
+
+6
+00:00:38.650 --> 00:00:54.516
+Inspired by a recent webinar (opens in new tab) with Google Cloud, we share how organizations using Claude Code can better track and optimize these considerations on Google Cloud, including three core levers: control, track, and prove.
+
+7
+00:00:55.316 --> 00:00:57.716
+Controls for managing Claude Code spend.
+
+8
+00:00:58.166 --> 00:01:13.304
+Claude on Google Cloud has consumption-based pricing, so your bill is a readout of how much your developers are using Claude in your Google Cloud environment. Adoption drives usage; usage is what you pay for, and it’s also where the value shows up.
+
+9
+00:01:13.754 --> 00:01:26.823
+Your Claude Code bill is a product of how many tokens tasks consume and the models that handle them. Token consumption scales with task complexity and conversation length. Chat is a Q and A conversation.
+
+10
+00:01:26.943 --> 00:01:45.814
+An agentic tool like Claude Code spends more tokens per task relative to chat because it's doing multistep work: reading files, running tools, and reasoning across a whole task. Meanwhile each model has its own price per token, so matching the model to the task is the other major cost control.
+
+11
+00:01:46.264 --> 00:02:00.975
+Visibility into the tokens and model choices impacting your organization’s bill each month is available through the Claude apps gateway and Google Cloud services. You can govern the spend and manage costs via three independent levers:
+
+12
+00:02:01.425 --> 00:02:08.533
+Control. Creating guardrails that guide usage without over-restricting access and unintentionally blocking people.
+
+13
+00:02:08.773 --> 00:02:15.297
+Track. Granular oversight of where the spend is happening, and where it will continue to go, before the bill arrives.
+
+14
+00:02:15.537 --> 00:02:22.730
+Prove. Identifying the value your org is getting from spending these tokens and attributing exactly where it’s coming from.
+
+15
+00:02:23.180 --> 00:02:29.335
+Here’s how to apply this control -> track -> prove framework to your own Claude Code on Google Cloud deployment.
+
+16
+00:02:29.785 --> 00:02:34.893
+Figure 1: graphic showing control - track - prove categories and the tools used in each.
+
+17
+00:02:35.693 --> 00:02:37.029
+The governance toolbox.
+
+18
+00:02:37.479 --> 00:02:44.706
+Claude on Google Cloud comes with tools and capabilities for controlling, tracking, and proving the value of your spend.
+
+19
+00:02:45.156 --> 00:02:50.712
+Figure 2: Graphic showing Google Cloud native and Claude Code + Claude apps gateway add.
+
+20
+00:02:51.162 --> 00:02:57.892
+Google Cloud already gives you many native capabilities you can apply to tracking and controlling your Claude spend:
+
+21
+00:02:58.342 --> 00:03:05.141
+Per-project billing. Allows you to host a dedicated project for Claude Code as a clean way to track costs.
+
+22
+00:03:05.381 --> 00:03:13.051
+Billing budgets and alerts. Allows you to set budget alerts and get notified as actual spend crosses thresholds you define.
+
+23
+00:03:13.291 --> 00:03:21.376
+Spend caps (Preview). Allows you to enforce a service-level Google Cloud spend budget with the ability to manually lift the cap.
+
+24
+00:03:21.616 --> 00:03:26.793
+BigQuery exports. Lets you analyze Claude spend alongside the rest of your cloud costs.
+
+25
+00:03:27.033 --> 00:03:37.195
+Quotas. Claude models on Google Cloud have per-minute limits on requests, input tokens, and output tokens for each model family and endpoint location.
+
+26
+00:03:37.435 --> 00:03:42.555
+Provisioned throughput. Pay a fixed fee for reserved capacity instead of pay-as-you-go.
+
+27
+00:03:43.005 --> 00:03:59.901
+Claude Code and Claude apps gateway add their own tracking and control capabilities. The gateway is a self-hosted service, shipped in the same claude binary your developers already use, that runs in your Google Cloud project between Claude Code and Claude on Google Cloud.
+
+28
+00:04:00.021 --> 00:04:17.045
+Developers sign in through your identity provider, such as Google Workspace, so every request carries a verified identity. That lets you set model allowlists per IdP group, and spend caps per user, IdP group, or organization, by day, week, or month.
+
+29
+00:04:17.495 --> 00:04:28.130
+Here's how to choose and combine capabilities to manage the three levers measuring the cost and R O I behind your organization’s A I investments with Claude on Google Cloud:
+
+30
+00:04:28.930 --> 00:04:30.336
+Lever 1: Control.
+
+31
+00:04:30.786 --> 00:04:39.062
+The control lever is all about providing guardrails that guide developers in their Claude Code use, instead of restricting them with arbitrary caps.
+
+32
+00:04:39.512 --> 00:04:58.733
+Guiding rather than restricting is important because high cost sessions are not necessarily bad, in fact, they're often high value, especially in Claude Code. Those sessions are generally your power users that are at the forefront, using new workflows and getting a lot of value from Claude and getting a lot of work done.
+
+33
+00:04:59.183 --> 00:05:15.092
+Waste tends to sit in the long middle of heavy spenders. For example, they're using Fable for a daily routine that Sonnet can easily handle. Or maybe they have forgotten some scheduled task they no longer care about, but it keeps on running automatically anyway.
+
+34
+00:05:15.542 --> 00:05:20.569
+There are four features that give you the guardrails to guide your users instead of restricting them:
+
+35
+00:05:21.019 --> 00:05:38.131
+Spend limits (opens in new tab). The Claude apps gateway allows you to set spend caps per user, per IdP group, or organization-wide, by day, week, or month. Group and organization caps are per-developer defaults that each member inherits, not a shared pool.
+
+36
+00:05:38.371 --> 00:05:56.709
+Threshold alerts. When used with Claude apps gateway, Claude Code on Google Cloud warns developers as they approach their cap, first past 75 percent and again past 95 percent. These are in-C L I warnings for developers, whereas Google Cloud Billing alerts are meant for admins.
+
+37
+00:05:56.829 --> 00:06:08.068
+At the cap, the gateway returns 429 until the period resets or an admin raises the cap, and you can script cap increases through the gateway's admin A P I.
+
+38
+00:06:08.308 --> 00:06:29.605
+Model defaults and allowlists. Specify which models are available, per IdP group, via the Claude apps gateway which enforces the allowlist server-side on every request. We have found that setting a model default works really well, because most people will stick to the model default; if they want to switch models, they usually are switching for a reason.
+
+39
+00:06:29.725 --> 00:06:34.070
+You can use model defaults in addition to or instead of model allowlists.
+
+40
+00:06:34.310 --> 00:06:46.493
+Gateway Admin A P I. The gateway serves an admin A P I for spend limits (opens in new tab), so you can set and change caps programmatically, for example using a ticketing workflow.
+
+41
+00:06:46.943 --> 00:06:50.910
+Figure 3: Graphic showing the phases of a spend-cap lifecycle.
+
+42
+00:06:51.360 --> 00:07:07.531
+Combine these capabilities to control your overall bill, but remember that control is only the first lever. Price per token doesn't give you the full picture. The most important metric is the cost per task, which can be monitored and analyzed by tracking this usage.
+
+43
+00:07:08.331 --> 00:07:09.554
+Lever 2: Track.
+
+44
+00:07:10.004 --> 00:07:23.401
+This lever is all about seeing where spend is going and how it’s being used. The good news is that you can track Claude Code usage, costs, and tool activity across your organization. Primary tracking strategies include:
+
+45
+00:07:23.851 --> 00:07:37.531
+Usage and cost observability. Claude Code's OpenTelemetry metrics and events (opens in new tab) report usage and estimated cost, broken down by skill, plugin, agent, and M C P server.
+
+46
+00:07:37.651 --> 00:07:52.011
+Send them over OpenTelemetry Protocol (OTLP) to tools you already run, such as Google Cloud Monitoring, through an OpenTelemetry collector or relayed by the Claude apps gateway (for centralized OpenTelemetry config).
+
+47
+00:07:52.251 --> 00:07:59.752
+End-user usage view. Developers see their own spend and get usage warnings right in Claude Code before they hit a limit.
+
+48
+00:07:59.992 --> 00:08:21.180
+Data export to your existing systems. Google Cloud Billing exports to BigQuery let you filter to Claude SKUs by model and token type, putting Claude spend alongside the rest of your cloud and A I spend. OTel flows to your O11y stack, and the gateway Admin A P I can feed spend-limit status straight into your ticketing system.
+
+49
+00:08:21.630 --> 00:08:25.698
+Figure 4: Graphic showing Claude Code telemetry on Google Cloud.
+
+50
+00:08:26.148 --> 00:08:42.871
+Claude Code, whether running on developer machines or on cloud workstations, can export OpenTelemetry once you enable it, including sessions, active time, lines of code, commits, pull requests, tokens and cost, broken down by user, team, and model.
+
+51
+00:08:42.991 --> 00:09:01.454
+The most recent releases of Claude Code also break usage down by skill, plugin, agent, and M C P server so you can see not just overall Claude Code usage but also which of your org’s internal skills and plugins get adopted. With the Claude apps gateway, you don't need to configure each machine.
+
+52
+00:09:01.574 --> 00:09:17.044
+Set a telemetry destination on the gateway, and it turns telemetry on for signed-in developers. It also tags every export with the developer's verified email and IdP groups from their sign-in, rather than values configured on the client-side.
+
+53
+00:09:17.494 --> 00:09:35.852
+To attribute usage to your own cost centers and departments, set the OTEL RESOURCE ATTRIBUTES environment variable (for example, department=engineering,cost center=eng-123). Claude Code adds these tags to every metric and event, so you can filter and aggregate by them.
+
+54
+00:09:35.972 --> 00:09:44.010
+The metrics land in Google Cloud Monitoring (or other monitoring solutions like Grafana or Splunk) with those custom attributes.
+
+55
+00:09:44.460 --> 00:09:58.181
+Figure 5: A Claude Code usage dashboard in Cloud Monitoring, built from Claude Code's OpenTelemetry metrics. Illustrative recreation with sample data. Image description: A screenshot of a dashboard.
+
+56
+00:09:58.631 --> 00:10:19.364
+A typical adoption view shows active developers, number of sessions over the last 24 hours, and total tokens consumed. The orange box shows blocked requests when developers hit their gateway-enforced spend caps. That metric pairs well with your existing ticketing system as a workflow that allows developers to request an increase.
+
+57
+00:10:19.814 --> 00:10:41.335
+For a ready-made Cloud Monitoring dashboard, refer to the Claude Code Monitoring template (opens in new tab), which turns Claude Code’s OpenTelemetry metrics into a single view of adoption, coding activity, and token usage and estimated spend, so you can track usage and costs by user and model as you roll out Claude Code on Google Cloud.
+
+58
+00:10:41.455 --> 00:10:45.768
+You can copy this template directly from within the Cloud Monitoring console.
+
+59
+00:10:46.218 --> 00:11:03.103
+To set up custom Claude Code telemetry on Google Cloud, start with the Claude Code OTel quickstart (opens in new tab). Use it to configure Claude Code to export OpenTelemetry straight to Google Cloud Observability suite including Cloud Logging and Cloud Monitoring.
+
+60
+00:11:03.223 --> 00:11:24.250
+The quickstart also routes logs into partitioned BigQuery tables, one per event type (A P I requests, tool decisions, tool results, assistant responses, and completed hook executions), and ships sequel queries for spend per developer/model, tool success and latency, hook wait time, per-turn and per-session analytics.
+
+61
+00:11:25.050 --> 00:11:26.368
+Lever 3: Prove.
+
+62
+00:11:26.818 --> 00:11:39.288
+The control lever governs and apportions usage and costs; the track lever allows you to visualize that spend. The prove lever is how you map usage to R O I for Claude Code on Google Cloud.
+
+63
+00:11:39.738 --> 00:11:49.480
+The metrics that platform engineers care most about measuring in Claude Code are contained within three dimensions: usage, developer satisfaction, and impact.
+
+64
+00:11:49.930 --> 00:12:10.156
+Adoption and usage metrics measure how people are using Claude in your organization, including your activated users and their weekly and daily usage. These reveal information like depth of use, user retention over time, and who your Claude Code power users are. These metrics are all derived via Claude Code OTel data.
+
+65
+00:12:10.606 --> 00:12:29.441
+Satisfaction metrics monitor the user experience for your engineers, including their happiness with Claude Code, perceived time savings, confidence in output, and any friction they might experience. Satisfaction metrics come from a short survey run before and after rollout, followed by ongoing user check-ins.
+
+66
+00:12:29.891 --> 00:12:42.691
+Impact metrics assess how Claude is delivering measurable engineering outcomes, comparing throughput, cycle time, and review speed against a baseline, plus qualitative measurements on specific bodies of work.
+
+67
+00:12:43.491 --> 00:12:45.416
+A starting set of impact metrics.
+
+68
+00:12:45.866 --> 00:12:51.601
+Here's a starting set of impact metrics, grouped into three areas: time, effort, and volume.
+
+69
+00:12:52.051 --> 00:12:58.502
+Time measures how quickly work ships: P R cycle time from open -> merge, and code review turnaround.
+
+70
+00:12:58.952 --> 00:13:05.944
+Effort measures how much work each change takes: review iterations per P R, review comments and rework per P R.
+
+71
+00:13:06.394 --> 00:13:21.903
+Volume measures what the freed-up capacity delivers: P Rs per engineer, deployment frequency, and named bodies of work: the specific backlog items your teams shipped with the freed capacity. These add a qualitative view alongside the counts.
+
+72
+00:13:22.353 --> 00:13:36.049
+These are directional reference points, not rules, but a good starting point for measuring Claude Code's impact in your organization. The baseline you need already exists: your delivery history in source control and tickets.
+
+73
+00:13:36.849 --> 00:13:38.306
+Define your unit of work.
+
+74
+00:13:38.756 --> 00:14:02.808
+Most of these metrics count P Rs, but a typo fix and a feature release are both one P R. Therefore, count merged P Rs of a defined class instead: Claude opens the P R, and a person decides whether it ships. Labels such as hotfix or feature release, the ticket I D, and whether Claude was involved make those P Rs easy to find in the systems you already run.
+
+75
+00:14:02.928 --> 00:14:13.827
+Not every unit of work is a P R; a service cutover or an incident closed at its root cause are examples. The same rule applies: count one finished thing, where it lands.
+
+76
+00:14:14.627 --> 00:14:16.284
+Claude Code native telemetry.
+
+77
+00:14:16.734 --> 00:14:32.198
+After putting cost governance and usage tracking in place, the next step is to map those to R O I. Claude Code’s native telemetry helps you capture contribution and productivity metrics that document the value your organization is deriving.
+
+78
+00:14:32.648 --> 00:14:41.001
+Figure 6: Graphic showing Claude Code native telemetry with three columns: Usage, Cost, Contribution / Productivity.
+
+79
+00:14:41.451 --> 00:14:54.439
+Claude Code’s OTel metrics let you track or derive code suggestion accept rate, lines of code modified, commits created, P Rs created, cost per unit of output, and P Rs per user.
+
+80
+00:14:54.889 --> 00:15:09.543
+All of these native metrics offer useful and actionable information. This info becomes even more valuable when paired with logged events like user prompts and tool decisions, captured via Claude Code telemetry on the Google Cloud.
+
+81
+00:15:09.663 --> 00:15:27.130
+Logging user prompts, for example, is a good way to understand everything your user base is trying to build, because not every unit of work is necessarily a P R. Note that user prompts are not logged automatically due to potentially sensitive content; you have to specifically opt in.
+
+82
+00:15:27.580 --> 00:15:50.044
+One example would be using Claude Code to troubleshoot an incident if you’re an SRE or generate sample data for a live demo if you’re a sales engineer. Those sessions do not result in a P R, but they do accelerate those teams’ workflows. Keep in mind that Claude Code's P R metric counts the P Rs Claude Code creates, not what eventually merges.
+
+83
+00:15:50.164 --> 00:16:00.563
+Your source control and ticketing systems remain the record of what shipped, so correlate Claude Code telemetry with GitHub or GitLab and your ticket tracker for the full picture.
+
+84
+00:16:01.013 --> 00:16:07.060
+Here’s the measurable impact that some Claude on Google Cloud customers have achieved with Claude Code.
+
+85
+00:16:07.510 --> 00:16:19.673
+Delivery Hero (opens in new tab) had a team overhaul a design system across 100 U I components. Claude Code did in minutes what would normally take a week of an engineer's time.
+
+86
+00:16:19.913 --> 00:16:36.026
+Shopify (opens in new tab) engineers build faster with Claude Code, but non-engineers are also building internal tools in minutes instead of days. Claude Code is expanding who can build at Shopify, not just speeding up the people already building.
+
+87
+00:16:36.266 --> 00:16:49.672
+Fifth Dimension (opens in new tab) engineers universally use Claude Code on Google Cloud. Combined, they're writing over 300000 lines of code a month with a 98 percent acceptance rate.
+
+88
+00:16:50.472 --> 00:16:51.484
+Getting started.
+
+89
+00:16:51.934 --> 00:17:13.850
+The goal of this post is to help you feel comfortable with the tools and capabilities that exist to help you manage Claude Code on Google Cloud costs and demonstrate R O I. As platform engineers, the system serves not only to notice and observe behavior in your user base. It also gives you the knowledge necessary to dynamically adjust governance and settings.
+
+90
+00:17:14.300 --> 00:17:25.813
+It’s a continuous loop: start with reasonable defaults, such as an org-wide spend cap, a default model, and a model allowlist, then refine by role and team as usage data comes in.
+
+91
+00:17:25.933 --> 00:17:38.383
+By tracking actual use and correlating metrics to the value you’re getting from Claude Code, you can then deliver these to your stakeholders who need to analyze the R O I and business impact of using Claude Code.
+
+92
+00:17:38.833 --> 00:17:43.666
+Figure 7: Graphic showing a continuous loop for Control - Track - Prove framework.
+
+93
+00:17:44.116 --> 00:18:06.067
+How organizations use Claude Code on Google Cloud and the value derived from that usage will both evolve as the amount of work and the type of work we're delegating to Claude keep getting deeper and more diverse. The control to track to prove framework outlined here is a stable starting point for measuring every aspect and outcome of your Claude Code deployment.
+
+94
+00:18:06.517 --> 00:18:08.427
+Here are resources to get you started:
+
+95
+00:18:08.877 --> 00:18:11.815
+Manage costs effectively (opens in new tab).
+
+96
+00:18:12.055 --> 00:18:15.142
+Monitoring usage and costs (opens in new tab).
+
+97
+00:18:15.382 --> 00:18:18.306
+Claude apps gateway spend limits (opens in new tab).
+
+98
+00:18:18.546 --> 00:18:22.375
+Deploy Claude apps gateway on Google Cloud (opens in new tab).
+
+99
+00:18:22.615 --> 00:18:27.187
+Create, edit, or delete budgets and budget alerts (opens in new tab).
+
+100
+00:18:27.427 --> 00:18:31.239
+Manage spend cap budgets, Cloud Billing (opens in new tab).
+
+101
+00:18:32.239 --> 00:18:51.040
+That was Manage costs and demonstrate R O I for Claude Code on Google Cloud, from Claude Blog, published October 27, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -1,0 +1,113 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.904
+This is Anthropic, Read Aloud. Today: Introducing artifacts for legal work.
+
+2
+00:00:08.204 --> 00:00:10.332
+Introducing artifacts for legal work.
+
+3
+00:00:10.782 --> 00:00:16.258
+Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.
+
+4
+00:00:16.708 --> 00:00:20.946
+From Claude Blog, published October 28, 2026.
+
+5
+00:00:21.946 --> 00:00:39.457
+Today, we’re introducing ready-to-use artifacts that legal professionals can adapt to how their teams work and share with colleagues across the business. Since we launched Claude for Legal in May, the most common requests from legal teams have been for simpler setup and easier ways to work with colleagues.
+
+6
+00:00:39.907 --> 00:00:57.720
+Artifacts are interactive tools, such as trackers and dashboards, that teams can use and share in Claude. Our new legal gallery includes artifacts for specific tasks, such as reviewing a stack of contracts, tracking regulatory changes, and taking in legal requests from the business.
+
+7
+00:00:57.840 --> 00:01:09.541
+Each artifact opens with an example, so legal professionals can see how the work comes together before adding their own data and connectors. Each answer or output has a link to its source.
+
+8
+00:01:09.991 --> 00:01:25.292
+We are also funding public interest groups building artifacts for access-to-justice work and legal education programs teaching tomorrow’s lawyers to build with Claude, and we are starting a Legal Ambassadors Program so legal professionals can learn from each other.
+
+9
+00:01:26.092 --> 00:01:27.236
+What’s in the gallery.
+
+10
+00:01:27.686 --> 00:01:41.380
+With these artifacts, a legal professional brings their own documents and sources, Claude completes the first pass, and a lawyer applies their judgment to the results. They cover the work legal teams raised with us most often:
+
+11
+00:01:41.830 --> 00:01:50.715
+Cite check compares a legal document with its sources and flags quotes that don’t match, wrong page numbers, and sources that don’t support the claim.
+
+12
+00:01:50.955 --> 00:02:01.253
+Jurisdiction survey matrix compares a legal topic, such as data breach notice rules, across states or countries in one table, with links to the underlying law.
+
+13
+00:02:01.493 --> 00:02:10.101
+Matter board turns engagement letters, emails, or spreadsheets into one board of open matters, showing the owner, next step, and next deadline.
+
+14
+00:02:10.341 --> 00:02:19.874
+Playbook deviation board compares contracts with your company’s standard terms, flags each clause that differs, and sends it to the person who approves exceptions.
+
+15
+00:02:20.114 --> 00:02:31.058
+Regulatory horizon scan maps upcoming regulations on a timeline, based on your company’s business and where it operates, and ranks them by impact with links to the sources.
+
+16
+00:02:31.298 --> 00:02:40.493
+Tabular review builds a table from a set of contracts, showing the terms you ask about, such as severance or non-competes, with links to the exact language.
+
+17
+00:02:41.293 --> 00:02:44.194
+Tailored to how teams work and shared with guardrails.
+
+18
+00:02:44.644 --> 00:03:02.905
+Every legal team works differently and artifacts work best when they’re connected to the systems legal teams already use. Legal professionals can ask Claude to tailor artifacts to their team and use connectors to bring in their playbooks or research sources, so nobody has to upload documents manually.
+
+19
+00:03:03.355 --> 00:03:16.411
+Since we launched Claude for Legal, we’ve added more than 60 legal connectors, including Bloomberg Law, Filevine, Ivo, Legora, and Patlytics. See our legal directory (opens in new tab) for the complete list.
+
+20
+00:03:16.861 --> 00:03:33.138
+Artifacts enable collaboration inside and outside the organization. A legal team can work on an artifact with colleagues across the business or with clients and partners, with sharing settings that ensure privacy and support ethical walls between teams.
+
+21
+00:03:33.938 --> 00:03:36.690
+Opening the gallery to legal tech and law firms.
+
+22
+00:03:37.140 --> 00:03:48.931
+We partnered with legal tech companies and law firms to build artifacts for legal professionals. Each artifact is in the gallery for legal professionals to discover, test, and adapt to their work:
+
+23
+00:03:49.381 --> 00:03:57.909
+A I Governance Benchmark built by Goodwin (opens in new tab) benchmarks a company's approach to A I governance to surface potential gaps.
+
+24
+00:03:58.149 --> 00:04:13.970
+Harvey Intake built by Harvey (opens in new tab) gives business users one place in Claude to send legal questions and requests, answering routine ones from Legal’s own guidance in Harvey and routing the rest to a lawyer, whose reply comes back in Claude.
+
+25
+00:04:14.210 --> 00:04:27.596
+Obligations Checker built by Foley and Lardner (opens in new tab) reviews agreements for the obligations of both parties and helps validate expectations pre-closing and track expectations post-closing.
+
+26
+00:04:27.836 --> 00:04:43.524
+Subpoena Response Tool built by PwC (opens in new tab) turns your team's precedents, standard objections and templates into automated, audit-ready first drafts so lawyers can focus on the complex issues while responding faster.
+
+27
+00:04:43.974 --> 00:04:54.513
+We are excited to see legal tech companies, law firms, legal aid organizations create and share their own artifacts, and have more artifacts coming from Legora and Orrick.
+
+28
+00:04:55.513 --> 00:05:11.897
+That was Introducing artifacts for legal work, from Claude Blog, published October 28, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 73.16,
+   "title": "Frontier models have made meaningful progress in 2026. How has this technology impacted how you work?"
+  },
+  {
+   "startTime": 147.7,
+   "title": "As frontier intelligence evolves, what can your team do now that it couldn't do a few months ago?"
+  },
+  {
+   "startTime": 261.48,
+   "title": "When do you use Claude Fable models over other options?"
+  },
+  {
+   "startTime": 342.73,
+   "title": "What's the hardest problem you've thrown at Fable?"
+  },
+  {
+   "startTime": 388.93,
+   "title": "With broad access, how do you drive efficient use of frontier models?"
+  },
+  {
+   "startTime": 442.95,
+   "title": "Do you advise specific optimization strategies, like effort levels?"
+  },
+  {
+   "startTime": 491.46,
+   "title": "How are you thinking about incorporating safeguards with today's frontier models?"
+  },
+  {
+   "startTime": 620.94,
+   "title": "Any advice for other engineering teams working with frontier models?"
+  },
+  {
+   "startTime": 672.97,
+   "title": "Outro"
+  }
+ ]
+}

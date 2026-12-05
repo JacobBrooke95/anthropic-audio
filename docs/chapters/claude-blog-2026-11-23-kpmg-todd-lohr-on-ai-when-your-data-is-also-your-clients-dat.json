@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 78.94,
+   "title": "Why did KPMG decide to work with Anthropic?"
+  },
+  {
+   "startTime": 104.62,
+   "title": "What are frontier models changing about your business right now?"
+  },
+  {
+   "startTime": 167.52,
+   "title": "More capability means more value, but also more potential for misuse. How do you weigh the two?"
+  },
+  {
+   "startTime": 273.82,
+   "title": "KPMG had an early look at Enterprise Frontier Safeguards (opens in new tab). What was your reaction?"
+  },
+  {
+   "startTime": 320.11,
+   "title": "What will Enterprise Frontier Safeguards let you do that you couldn't before?"
+  },
+  {
+   "startTime": 354.89,
+   "title": "How will the automated misuse review in Enterprise Frontier Safeguards fit with KPMG's own Trusted A I program and risk processes?"
+  },
+  {
+   "startTime": 412.65,
+   "title": "What do you expect from A I vendors when it comes to safeguards?"
+  },
+  {
+   "startTime": 456.36,
+   "title": "What would you tell other leaders weighing frontier models right now?"
+  },
+  {
+   "startTime": 498.19,
+   "title": "What are you building with Claude next?"
+  },
+  {
+   "startTime": 556.7,
+   "title": "Outro"
+  }
+ ]
+}

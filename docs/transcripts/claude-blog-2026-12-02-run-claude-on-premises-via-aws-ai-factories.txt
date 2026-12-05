@@ -1,0 +1,17 @@
+Run Claude on premises via A W S A I Factories.
+
+Access Claude’s family of models in your own data center, on infrastructure built and operated by A W S.
+
+From Claude Blog, published December 2, 2026.
+
+Claude via A W S A I Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that A W S builds and operates. With A W S A I Factories, customers provide the data center space, power, and cooling, and A W S holds the deployment to the same security and operational standards as any A W S Region. Claude is served through Amazon Bedrock inside the A W S A I Factory, with inference running entirely on A I infrastructure in the customer's own data center, so inputs and outputs stay on premises.
+
+Built for regulated and sovereign workloads.
+
+Customers across industries want to run the most capable A I models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required A I infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
+
+Claude via A W S A I Factories removes these barriers, so you can:
+
+Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your A I Factory when they launch in A W S Regions, with the same Bedrock capabilities and A P Is. Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available. Let A W S handle the infrastructure: A W S deploys and operates your data center, and you and A W S jointly agree on operator nationality and security clearance. Once live, your A I Factory connects to the A W S services, tools, and data pipelines you already use.
+
+That was Run Claude on premises via A W S A I Factories, from Claude Blog, published December 2, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

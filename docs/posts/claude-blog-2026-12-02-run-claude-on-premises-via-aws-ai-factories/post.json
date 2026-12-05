@@ -1,0 +1,60 @@
+{
+ "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories",
+ "title": "Run Claude on premises via AWS AI Factories",
+ "subtitle": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+ "date": "2026-12-02T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.",
+   "html": "Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer&#x27;s own data center, so inputs and outputs stay on premises."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Built for regulated and sovereign workloads",
+   "html": "Built for regulated and sovereign workloads"
+  },
+  {
+   "type": "paragraph",
+   "text": "Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.",
+   "html": "Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude via AWS AI Factories removes these barriers, so you can:",
+   "html": "Claude via AWS AI Factories removes these barriers, so you can:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.",
+     "html": "<strong>Access Claude&#x27;s latest models: </strong>Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs."
+    },
+    {
+     "text": "Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.",
+     "html": "<strong>Keep sensitive data on premises: </strong>Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s <a href=\"https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards\">Enterprise Frontier Safeguards</a> (in public beta) will be available."
+    },
+    {
+     "text": "Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use.",
+     "html": "<strong>Let AWS handle the infrastructure: </strong>AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "text": "Enterprise Frontier Safeguards",
+   "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+  }
+ ],
+ "word_count": 315,
+ "fetched_at": "2026-12-05T00:13:35+00:00"
+}

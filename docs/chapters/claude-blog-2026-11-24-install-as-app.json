@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 93.78,
+   "title": "What installed apps can do"
+  },
+  {
+   "startTime": 154.42,
+   "title": "Permissions"
+  },
+  {
+   "startTime": 210.05,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 254.87,
+   "title": "Outro"
+  }
+ ]
+}

@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 01:30:17 +0000</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:17:09 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,68 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: Measuring model capabilities for pacing the frontier</title>
+      <itunes:title>Research: Measuring model capabilities for pacing the frontier</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-04-measuring-capabilities-pacing-frontier/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+
+Source: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+Published December 4, 2026 · Anthropic Research
+
+Links referenced in the post:
+• published OpenAI’s pretraining loss trend over time: https://openai.com/index/perplexity-and-intelligence/
+• Epoch Capabilities Index: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• Sam McCandlish noted: https://x.com/Sam_McCandlish/status/2128885908955160845
+• METR estimates: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+• Goodhart’s Law: https://en.wikipedia.org/wiki/Goodhart%27s_law
+• committed to embedded evaluators: https://darioamodei.com/post/we-must-pace-the-frontier
+• automated: https://www.anthropic.com/claude-haiku-5-5-system-card
+• audits: https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card
+• OpenAI has found: https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/
+• controlled its chain of thought: https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf
+• embedded evaluators: https://www.anthropic.com/news/an-update-on-independent-evaluators
+• Dario’s recent essay: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-04-measuring-capabilities-pacing-frontier/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a><br/><strong>Published:</strong> December 4, 2026 · Anthropic Research<br/><strong>Length:</strong> 3,528 words · 24 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://openai.com/index/perplexity-and-intelligence/">published OpenAI’s pretraining loss trend over time</a></li><li><a href="https://epoch.ai/eci?view=graph&amp;tab=release-date">Epoch Capabilities Index</a></li><li><a href="https://x.com/Sam_McCandlish/status/2128885908955160845">Sam McCandlish noted</a></li><li><a href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/">METR estimates</a></li><li><a href="https://en.wikipedia.org/wiki/Goodhart%27s_law">Goodhart’s Law</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier">committed to embedded evaluators</a></li><li><a href="https://www.anthropic.com/claude-haiku-5-5-system-card">automated</a></li><li><a href="https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card">audits</a></li><li><a href="https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/">OpenAI has found</a></li><li><a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf">controlled its chain of thought</a></li><li><a href="https://www.anthropic.com/news/an-update-on-independent-evaluators">embedded evaluators</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario’s recent essay</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-04-measuring-capabilities-pacing-frontier/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-04-measuring-capabilities-pacing-frontier.mp3" length="12462013" type="audio/mpeg"/>
+      <itunes:duration>1450</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-04-measuring-capabilities-pacing-frontier.jpg?v=04186e05"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-04-measuring-capabilities-pacing-frontier.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-04-measuring-capabilities-pacing-frontier.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</itunes:subtitle>
+      <itunes:summary>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+
+Source: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+Published December 4, 2026 · Anthropic Research
+
+Links referenced in the post:
+• published OpenAI’s pretraining loss trend over time: https://openai.com/index/perplexity-and-intelligence/
+• Epoch Capabilities Index: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• Sam McCandlish noted: https://x.com/Sam_McCandlish/status/2128885908955160845
+• METR estimates: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+• Goodhart’s Law: https://en.wikipedia.org/wiki/Goodhart%27s_law
+• committed to embedded evaluators: https://darioamodei.com/post/we-must-pace-the-frontier
+• automated: https://www.anthropic.com/claude-haiku-5-5-system-card
+• audits: https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card
+• OpenAI has found: https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/
+• controlled its chain of thought: https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf
+• embedded evaluators: https://www.anthropic.com/news/an-update-on-independent-evaluators
+• Dario’s recent essay: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-04-measuring-capabilities-pacing-frontier/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>164</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-04-measuring-capabilities-pacing-frontier.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-04-measuring-capabilities-pacing-frontier.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: Containing AI agents with honeytokens</title>
       <itunes:title>Research: Containing AI agents with honeytokens</itunes:title>
@@ -335,6 +397,90 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: New ways to build with Claude on AWS</title>
+      <itunes:title>Claude Blog: New ways to build with Claude on AWS</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.
+
+Source: https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Managed Agents for Amazon Bedrock (opens in new tab): https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+• Claude via AWS AI Factories (opens in new tab): https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+• Enterprise Frontier Safeguards: https://www.anthropic.com/news/enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws">https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</a><br/><strong>Published:</strong> December 2, 2026 · Claude Blog<br/><strong>Length:</strong> 735 words · 6 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">Claude Managed Agents for Amazon Bedrock (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">Claude via AWS AI Factories (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/enterprise-frontier-safeguards">Enterprise Frontier Safeguards</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.mp3" length="3698164" type="audio/mpeg"/>
+      <itunes:duration>369</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.jpg?v=e391d3f8"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.</itunes:subtitle>
+      <itunes:summary>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.
+
+Source: https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Managed Agents for Amazon Bedrock (opens in new tab): https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+• Claude via AWS AI Factories (opens in new tab): https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+• Enterprise Frontier Safeguards: https://www.anthropic.com/news/enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>172</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Run Claude on premises via AWS AI Factories</title>
+      <itunes:title>Claude Blog: Run Claude on premises via AWS AI Factories</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Source: https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Enterprise Frontier Safeguards: https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</a><br/><strong>Published:</strong> December 2, 2026 · Claude Blog<br/><strong>Length:</strong> 315 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards">Enterprise Frontier Safeguards</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.mp3" length="2269861" type="audio/mpeg"/>
+      <itunes:duration>188</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.jpg?v=0e2515ab"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.</itunes:subtitle>
+      <itunes:summary>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.
+
+Source: https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+Published December 2, 2026 · Claude Blog
+
+Links referenced in the post:
+• Enterprise Frontier Safeguards: https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>173</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: Finding and fixing an 18-year-old vulnerability in server firmware</title>
       <itunes:title>Research: Finding and fixing an 18-year-old vulnerability in server firmware</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-11-30-server-firmware-vulnerability/</link>
@@ -531,6 +677,56 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>120</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-25-migrating-api-to-rust.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-11-25-migrating-api-to-rust.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Turn artifacts into Mac and Windows apps</title>
+      <itunes:title>Claude Blog: Turn artifacts into Mac and Windows apps</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-24-install-as-app/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/install-as-app</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.
+
+Source: https://claude.com/resources/articles/install-as-app
+Published November 24, 2026 · Claude Blog
+
+Links referenced in the post:
+• Wryneck (opens in new tab): https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS
+• Phosphor (opens in new tab): https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx
+• Sift (opens in new tab): https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x
+• Tern (opens in new tab): https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy
+• Vitals (opens in new tab): https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc
+• here (opens in new tab): https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-24-install-as-app/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/install-as-app">https://claude.com/resources/articles/install-as-app</a><br/><strong>Published:</strong> November 24, 2026 · Claude Blog<br/><strong>Length:</strong> 621 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS">Wryneck (opens in new tab)</a></li><li><a href="https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx">Phosphor (opens in new tab)</a></li><li><a href="https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x">Sift (opens in new tab)</a></li><li><a href="https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy">Tern (opens in new tab)</a></li><li><a href="https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc">Vitals (opens in new tab)</a></li><li><a href="https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ">here (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-24-install-as-app/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-24-install-as-app.mp3" length="2963027" type="audio/mpeg"/>
+      <itunes:duration>276</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-24-install-as-app.jpg?v=bc729d8a"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-24-install-as-app.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-24-install-as-app.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.</itunes:subtitle>
+      <itunes:summary>Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.
+
+Source: https://claude.com/resources/articles/install-as-app
+Published November 24, 2026 · Claude Blog
+
+Links referenced in the post:
+• Wryneck (opens in new tab): https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS
+• Phosphor (opens in new tab): https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx
+• Sift (opens in new tab): https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x
+• Tern (opens in new tab): https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy
+• Vitals (opens in new tab): https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc
+• here (opens in new tab): https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-24-install-as-app/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>169</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-24-install-as-app.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-24-install-as-app.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Working with AI</title>
@@ -797,6 +993,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>143</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-introducing-claude-ship.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-introducing-claude-ship.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: KPMG's Todd Lohr on AI when your data is also your clients' data</title>
+      <itunes:title>Claude Blog: KPMG's Todd Lohr on AI when your data is also your clients' data</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
+
+Source: https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Digital Gateway (opens in new tab): https://kpmg.com/xx/en/our-insights/ai-and-technology/kpmg-digital-gateway.html
+• Digital Gateway Powered by Claude (opens in new tab): https://www.anthropic.com/news/anthropic-kpmg
+• Trusted AI framework (opens in new tab): https://kpmg.com/au/en/services/ai-services/trusted-ai-framework.html
+• Enterprise Frontier Safeguards (opens in new tab): https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients&#x27; most sensitive data.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data">https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</a><br/><strong>Published:</strong> November 23, 2026 · Claude Blog<br/><strong>Length:</strong> 1,332 words · 9 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://kpmg.com/xx/en/our-insights/ai-and-technology/kpmg-digital-gateway.html">Digital Gateway (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/anthropic-kpmg">Digital Gateway Powered by Claude (opens in new tab)</a></li><li><a href="https://kpmg.com/au/en/services/ai-services/trusted-ai-framework.html">Trusted AI framework (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards">Enterprise Frontier Safeguards (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.mp3" length="5409520" type="audio/mpeg"/>
+      <itunes:duration>579</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.jpg?v=500a99ad"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.</itunes:subtitle>
+      <itunes:summary>Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.
+
+Source: https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data
+Published November 23, 2026 · Claude Blog
+
+Links referenced in the post:
+• Digital Gateway (opens in new tab): https://kpmg.com/xx/en/our-insights/ai-and-technology/kpmg-digital-gateway.html
+• Digital Gateway Powered by Claude (opens in new tab): https://www.anthropic.com/news/anthropic-kpmg
+• Trusted AI framework (opens in new tab): https://kpmg.com/au/en/services/ai-services/trusted-ai-framework.html
+• Enterprise Frontier Safeguards (opens in new tab): https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>171</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
@@ -2731,6 +2973,96 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-10-28-ai-for-science-expands-foundations-research-institutions.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: IDC brings Quanta into Claude and adopts Claude across the company</title>
+      <itunes:title>Claude Blog: IDC brings Quanta into Claude and adopts Claude across the company</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
+
+Source: https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company
+Published October 28, 2026 · Claude Blog
+
+Links referenced in the post:
+• book a demo: https://idc.com/quanta/book-a-demo
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company">https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company</a><br/><strong>Published:</strong> October 28, 2026 · Claude Blog<br/><strong>Length:</strong> 876 words · 6 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://idc.com/quanta/book-a-demo">book a demo</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.mp3" length="4059710" type="audio/mpeg"/>
+      <itunes:duration>408</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.jpg?v=de4febfc"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business</itunes:subtitle>
+      <itunes:summary>IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business
+
+Source: https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company
+Published October 28, 2026 · Claude Blog
+
+Links referenced in the post:
+• book a demo: https://idc.com/quanta/book-a-demo
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>168</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing artifacts for legal work</title>
+      <itunes:title>Claude Blog: Introducing artifacts for legal work</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-introducing-artifacts-for-legal-work/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/introducing-artifacts-for-legal-work</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.
+
+Source: https://claude.com/resources/articles/introducing-artifacts-for-legal-work
+Published October 28, 2026 · Claude Blog
+
+Links referenced in the post:
+• launched Claude for Legal in May: https://claude.com/resources/articles/claude-for-the-legal-industry
+• legal directory (opens in new tab): https://claude.ai/directory/legal
+• Goodwin (opens in new tab): https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&amp;utm_source=external&amp;utm_campaign=aiprac26&amp;utm_content=anthropic_announcement
+• Harvey (opens in new tab): https://www.harvey.ai/
+• Foley &amp; Lardner (opens in new tab): https://www.foley.com/
+• PwC (opens in new tab): https://www.pwc.com/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-introducing-artifacts-for-legal-work/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Anthropic&#x27;s new legal artifacts and connectors help legal teams get work done with Claude.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/introducing-artifacts-for-legal-work">https://claude.com/resources/articles/introducing-artifacts-for-legal-work</a><br/><strong>Published:</strong> October 28, 2026 · Claude Blog<br/><strong>Length:</strong> 683 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/claude-for-the-legal-industry">launched Claude for Legal in May</a></li><li><a href="https://claude.ai/directory/legal">legal directory (opens in new tab)</a></li><li><a href="https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&amp;utm_source=external&amp;utm_campaign=aiprac26&amp;utm_content=anthropic_announcement">Goodwin (opens in new tab)</a></li><li><a href="https://www.harvey.ai/">Harvey (opens in new tab)</a></li><li><a href="https://www.foley.com/">Foley &amp; Lardner (opens in new tab)</a></li><li><a href="https://www.pwc.com/">PwC (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-introducing-artifacts-for-legal-work/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.mp3" length="3281534" type="audio/mpeg"/>
+      <itunes:duration>316</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.jpg?v=72df701d"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.</itunes:subtitle>
+      <itunes:summary>Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.
+
+Source: https://claude.com/resources/articles/introducing-artifacts-for-legal-work
+Published October 28, 2026 · Claude Blog
+
+Links referenced in the post:
+• launched Claude for Legal in May: https://claude.com/resources/articles/claude-for-the-legal-industry
+• legal directory (opens in new tab): https://claude.ai/directory/legal
+• Goodwin (opens in new tab): https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&amp;utm_source=external&amp;utm_campaign=aiprac26&amp;utm_content=anthropic_announcement
+• Harvey (opens in new tab): https://www.harvey.ai/
+• Foley &amp; Lardner (opens in new tab): https://www.foley.com/
+• PwC (opens in new tab): https://www.pwc.com/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-28-introducing-artifacts-for-legal-work/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>170</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-28-introducing-artifacts-for-legal-work.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Research: How AI agents shape experts’ judgment calls</title>
       <itunes:title>Research: How AI agents shape experts’ judgment calls</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-10-27-agents-judgment-calls/</link>
@@ -2955,6 +3287,70 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>104</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-10-27-early-progress-drug-development.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-10-27-early-progress-drug-development.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Manage costs and demonstrate ROI for Claude Code on Google Cloud</title>
+      <itunes:title>Claude Blog: Manage costs and demonstrate ROI for Claude Code on Google Cloud</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud.
+
+Source: https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud
+Published October 27, 2026 · Claude Blog
+
+Links referenced in the post:
+• a recent webinar (opens in new tab): https://www.anthropic.com/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud
+• matching the model to the task: https://claude.com/blog/claude-model-and-effort-level-in-claude-code
+• Claude apps gateway: https://claude.com/blog/introducing-the-claude-apps-gateway
+• Spend limits (opens in new tab): https://code.claude.com/docs/en/claude-apps-gateway-spend-limits
+• Claude Code's OpenTelemetry metrics and events (opens in new tab): https://code.claude.com/docs/en/monitoring-usage
+• Claude Code Monitoring template (opens in new tab): https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code
+• Claude Code OTel quickstart (opens in new tab): https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api
+• Delivery Hero (opens in new tab): https://claude.com/customers/delivery-hero
+• Shopify (opens in new tab): https://claude.com/customers/shopify
+• Fifth Dimension (opens in new tab): https://cloud.google.com/customers/fifth-dimension-anthropic
+• Manage costs effectively (opens in new tab): https://code.claude.com/docs/en/costs
+• Deploy Claude apps gateway on Google Cloud (opens in new tab): https://code.claude.com/docs/en/claude-apps-gateway-on-gcp
+• Manage spend cap budgets | Cloud Billing (opens in new tab): https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Best practices for managing costs and measuring return on investment for Anthropic&#x27;s Claude Code on Google Cloud.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud">https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud</a><br/><strong>Published:</strong> October 27, 2026 · Claude Blog<br/><strong>Length:</strong> 2,572 words · 18 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud">a recent webinar (opens in new tab)</a></li><li><a href="https://claude.com/blog/claude-model-and-effort-level-in-claude-code">matching the model to the task</a></li><li><a href="https://claude.com/blog/introducing-the-claude-apps-gateway">Claude apps gateway</a></li><li><a href="https://code.claude.com/docs/en/claude-apps-gateway-spend-limits">Spend limits (opens in new tab)</a></li><li><a href="https://code.claude.com/docs/en/monitoring-usage">Claude Code&#x27;s OpenTelemetry metrics and events (opens in new tab)</a></li><li><a href="https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code">Claude Code Monitoring template (opens in new tab)</a></li><li><a href="https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api">Claude Code OTel quickstart (opens in new tab)</a></li><li><a href="https://claude.com/customers/delivery-hero">Delivery Hero (opens in new tab)</a></li><li><a href="https://claude.com/customers/shopify">Shopify (opens in new tab)</a></li><li><a href="https://cloud.google.com/customers/fifth-dimension-anthropic">Fifth Dimension (opens in new tab)</a></li><li><a href="https://code.claude.com/docs/en/costs">Manage costs effectively (opens in new tab)</a></li><li><a href="https://code.claude.com/docs/en/claude-apps-gateway-on-gcp">Deploy Claude apps gateway on Google Cloud (opens in new tab)</a></li><li><a href="https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps">Manage spend cap budgets | Cloud Billing (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.mp3" length="9875682" type="audio/mpeg"/>
+      <itunes:duration>1135</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.jpg?v=6656c4f7"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud.</itunes:subtitle>
+      <itunes:summary>Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud.
+
+Source: https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud
+Published October 27, 2026 · Claude Blog
+
+Links referenced in the post:
+• a recent webinar (opens in new tab): https://www.anthropic.com/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud
+• matching the model to the task: https://claude.com/blog/claude-model-and-effort-level-in-claude-code
+• Claude apps gateway: https://claude.com/blog/introducing-the-claude-apps-gateway
+• Spend limits (opens in new tab): https://code.claude.com/docs/en/claude-apps-gateway-spend-limits
+• Claude Code's OpenTelemetry metrics and events (opens in new tab): https://code.claude.com/docs/en/monitoring-usage
+• Claude Code Monitoring template (opens in new tab): https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code
+• Claude Code OTel quickstart (opens in new tab): https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api
+• Delivery Hero (opens in new tab): https://claude.com/customers/delivery-hero
+• Shopify (opens in new tab): https://claude.com/customers/shopify
+• Fifth Dimension (opens in new tab): https://cloud.google.com/customers/fifth-dimension-anthropic
+• Manage costs effectively (opens in new tab): https://code.claude.com/docs/en/costs
+• Deploy Claude apps gateway on Google Cloud (opens in new tab): https://code.claude.com/docs/en/claude-apps-gateway-on-gcp
+• Manage spend cap budgets | Cloud Billing (opens in new tab): https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>167</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Anthropic files S-1 with the SEC for proposed initial public offering</title>
@@ -5011,6 +5407,50 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-dashboards-and-motion.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Claude Blog: How Block orchestrates Claude Fable across thousands of pull requests</title>
+      <itunes:title>Claude Blog: How Block orchestrates Claude Fable across thousands of pull requests</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.
+
+Source: https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests
+Published October 8, 2026 · Claude Blog
+
+Links referenced in the post:
+• human-agent teams (opens in new tab): https://claude.com/blog/building-effective-human-agent-teams
+• Anthropic's own safety classifiers (opens in new tab): https://www.anthropic.com/news/claude-fable-5-mythos-5
+• Claude Fable 5.1 (opens in new tab): https://www.anthropic.com/claude/fable
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests">https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests</a><br/><strong>Published:</strong> October 8, 2026 · Claude Blog<br/><strong>Length:</strong> 1,791 words · 11 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/blog/building-effective-human-agent-teams">human-agent teams (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/claude-fable-5-mythos-5">Anthropic&#x27;s own safety classifiers (opens in new tab)</a></li><li><a href="https://www.anthropic.com/claude/fable">Claude Fable 5.1 (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.mp3" length="6347219" type="audio/mpeg"/>
+      <itunes:duration>695</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.jpg?v=184f3e0e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.</itunes:subtitle>
+      <itunes:summary>Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.
+
+Source: https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests
+Published October 8, 2026 · Claude Blog
+
+Links referenced in the post:
+• human-agent teams (opens in new tab): https://claude.com/blog/building-effective-human-agent-teams
+• Anthropic's own safety classifiers (opens in new tab): https://www.anthropic.com/news/claude-fable-5-mythos-5
+• Claude Fable 5.1 (opens in new tab): https://www.anthropic.com/claude/fable
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>165</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>News: Claude Haiku 5.5</title>
       <itunes:title>News: Claude Haiku 5.5</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-10-07-claude-haiku-5-5/</link>
@@ -5169,6 +5609,48 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>156</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases</title>
+      <itunes:title>Claude Blog: How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.
+
+Source: https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases
+Published October 6, 2026 · Claude Blog
+
+Links referenced in the post:
+• Project Glasswing: https://www.anthropic.com/glasswing
+• Cyber Verification Program (CVP): https://www.anthropic.com/news/cyber-verification-program
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases">https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases</a><br/><strong>Published:</strong> October 6, 2026 · Claude Blog<br/><strong>Length:</strong> 1,167 words · 9 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/glasswing">Project Glasswing</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program (CVP)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.mp3" length="5301985" type="audio/mpeg"/>
+      <itunes:duration>563</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.jpg?v=81fc43a9"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.</itunes:subtitle>
+      <itunes:summary>Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.
+
+Source: https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases
+Published October 6, 2026 · Claude Blog
+
+Links referenced in the post:
+• Project Glasswing: https://www.anthropic.com/glasswing
+• Cyber Verification Program (CVP): https://www.anthropic.com/news/cyber-verification-program
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>166</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: How Cresta turned CX expertise into an agent builder on the Claude Agent SDK</title>

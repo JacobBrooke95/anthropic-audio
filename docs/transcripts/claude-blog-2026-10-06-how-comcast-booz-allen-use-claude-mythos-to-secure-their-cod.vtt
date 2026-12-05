@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:11.440
+This is Anthropic, Read Aloud. Today: How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases.
+
+2
+00:00:12.740 --> 00:00:18.905
+How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases.
+
+3
+00:00:19.355 --> 00:00:30.361
+Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.
+
+4
+00:00:30.811 --> 00:00:34.832
+From Claude Blog, published October 6, 2026.
+
+5
+00:00:35.832 --> 00:00:47.096
+Earlier this year, Anthropic launched Project Glasswing, a limited access program to give defenders of the world’s critical infrastructure a head start on securing their codebases.
+
+6
+00:00:47.216 --> 00:01:00.734
+This week, we launched a new, expanded version of our Cyber Verification Program (CVP) that makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.
+
+7
+00:01:01.184 --> 00:01:09.908
+As part of Project Glasswing, organizations defending critical infrastructure have put Claude Mythos models to work on the systems they defend.
+
+8
+00:01:10.028 --> 00:01:27.116
+Across these organizations, one theme emerged: while existing cybersecurity tools can identify single vulnerabilities in a silo, exploit chains, where an attacker links several individually minor weaknesses into a path to something serious, are much harder to trace.
+
+9
+00:01:27.236 --> 00:01:43.599
+Models like Claude Mythos help piece together code, configuration, and live application behavior so that organizations can catch both ordinary single-file bugs and the sophisticated cross-system vulnerabilities that only appear when components interact.
+
+10
+00:01:44.049 --> 00:01:57.404
+We spoke with security leaders from Comcast and Booz Allen who participated in the program about what Claude Mythos-class models found in their environments and how it’s changing the way their teams defend against attacks.
+
+11
+00:01:58.204 --> 00:02:02.044
+Comcast: Separating findings from exploitable vulnerabilities.
+
+12
+00:02:02.494 --> 00:02:21.318
+Comcast, a global media and technology company, used Claude Mythos Preview to identify a critical authentication vulnerability in a public-facing platform during an assessment covering 258 business-critical systems and approximately 170 million lines of code.
+
+13
+00:02:21.438 --> 00:02:29.601
+The issue could have allowed an attacker to bypass authentication controls and was remediated before any evidence of exploitation was observed.
+
+14
+00:02:30.051 --> 00:02:46.626
+“Discovery is becoming faster,” said Noopur Davis, EVP, Chief Information Security and Product Privacy Officer, Comcast. “Discovery is becoming easier. The volume of findings is enormous. Validation of these volumes of findings is the new bottleneck."
+
+15
+00:02:47.076 --> 00:03:10.689
+The finding emerged from Claude Mythos Preview's ability to reason across a complex software ecosystem rather than evaluating individual files or components in isolation. The vulnerability was not caused by a single defective component. Instead, it arose from the interaction of multiple systems and assumptions that appeared correct when reviewed independently.
+
+16
+00:03:10.809 --> 00:03:26.318
+By maintaining context across code, configuration, and application behavior, Claude Mythos Preview identified a security gap that emerged across multiple interacting components, making it difficult to detect through conventional approaches.
+
+17
+00:03:26.768 --> 00:03:44.710
+“Frontier A I models are making it much easier to generate findings at scale,” said Davis. “But a finding becomes a vulnerability only after validation confirms the underlying issue, and a vulnerability becomes exploitable only when it can actually be exploited in the target environment.”
+
+18
+00:03:45.160 --> 00:04:03.144
+Comcast engineers validated the finding against the running application and confirmed that the underlying security issue could be reached in practice. The team then traced the root cause, implemented remediation, and verified that the vulnerability had not been exploited prior to being fixed.
+
+19
+00:04:03.264 --> 00:04:18.837
+The finding was representative of a broader pattern observed: some of the highest-impact issues identified by Claude Mythos-class models emerged not from individual coding errors, but from subtle interactions across complex software environments.
+
+20
+00:04:19.287 --> 00:04:37.463
+“Early access probably accelerated our understanding of the security capabilities of frontier A I models by about a year,” Davis said. “We really appreciate the community that Anthropic has built around this program - it allows participants to share lessons learned, thus helping the wider ecosystem.”
+
+21
+00:04:38.263 --> 00:04:40.980
+Booz Allen: Piecing together exploit chains.
+
+22
+00:04:41.430 --> 00:05:03.105
+Booz Allen builds and deploys technology for defense, civil, national security, and commercial missions, and its cyber practice works to close the speed gap between A I-powered adversaries and traditional cyber defenses. This includes running red-team exercises and building defenses for customers facing A I-enabled adversaries.
+
+23
+00:05:03.555 --> 00:05:14.343
+Booz Allen’s security assessments run for a fixed period of time, and engineers can read only so much source code, configuration, and compiled software before they end.
+
+24
+00:05:14.463 --> 00:05:32.476
+Wider coverage alone wouldn't close that gap, because real attacks usually work by chaining small weaknesses across code, configuration, identity, and deployment settings, and tracing those connections by hand across a large software portfolio is slow even for a skilled operator.
+
+25
+00:05:32.926 --> 00:05:44.997
+Booz Allen used Claude Mythos Preview to review far more software than a short engagement window would normally allow, and to identify weaknesses that could be strung together into exploit chains.
+
+26
+00:05:45.447 --> 00:05:57.441
+“Mythos was surprising in its ability to reason across boundaries rather than only identify isolated code issues,” said Sahil Sanghvi, Vice President of A I Engineering at Booz Allen.
+
+27
+00:05:57.561 --> 00:06:19.001
+“It helped connect application behavior, configuration, identity, permissions, and deployment context into coherent security hypotheses.” The work also moved from discovery to remediation faster than his team expected, with the model helping to draft fixes and assemble evidence for the engineers who owned the affected systems.
+
+28
+00:06:19.451 --> 00:06:37.168
+In one case, a Claude Mythos-class model found a flaw in the code that runs when a device first powers on, before the operating system loads. That code decides whether the device should lock itself or erase its data, and it makes that call using a security key stored on the machine.
+
+29
+00:06:37.288 --> 00:06:57.426
+The key had been left unprotected, so the operating system it was meant to restrain could swap in a key an attacker controlled and then feed the machine instructions it would trust. An attacker could hold off the lock-or-erase step indefinitely, keeping a lost, stolen, or compromised device fully accessible when it should have shut itself down.
+
+30
+00:06:57.876 --> 00:07:16.296
+There were several opportunities for the system to lock the key, and each was missed. When the key was first saved, the setting that would have protected it was switched off. The code that wrote it to the hardware passed that setting along without correcting it. A separate safeguard that could have locked the key afterward was never turned on.
+
+31
+00:07:16.416 --> 00:07:26.380
+Claude found the vulnerability by following that one setting through two different programs written in two different languages, then confirming that nothing ever locked the key.
+
+32
+00:07:26.830 --> 00:07:47.608
+“Mythos can create a large candidate set quickly, but teams still need to validate findings, deduplicate systemic patterns, and route issues to the right owners,” said Brad Medairy, President of National Cybersecurity, Booz Allen. "One analyst reviewed eight production systems across 138 repositories in twelve days.
+
+33
+00:07:47.728 --> 00:07:53.358
+Without Mythos, a portfolio review at that scale would have taken us several months with a larger team."
+
+34
+00:07:53.808 --> 00:08:04.987
+For Booz Allen, that points to a different way of running security review, one where operators keep the judgment calls while the model extends how much of the portfolio they can keep under watch.
+
+35
+00:08:05.437 --> 00:08:19.019
+“Our research shows that frontier models have the ability to autonomously execute the full cyber kill chain,” Medairy said. “Organizations must operate continuous cyber security reviews and defenses to keep pace.”
+
+36
+00:08:19.819 --> 00:08:20.713
+What’s next.
+
+37
+00:08:21.163 --> 00:08:39.766
+As models with the capabilities of Claude Mythos become part of everyday security work, organizations can examine their own systems the way a skilled attacker would, tracing how code, configuration, and legacy components interact and closing the gaps between them before anyone else finds a way through.
+
+38
+00:08:39.886 --> 00:08:53.838
+We built Project Glasswing to give defenders that capability first, and we’ll keep expanding access via our new Cyber Verification Program (CVP) so that more of the organizations running critical software can put it to work.
+
+39
+00:08:54.288 --> 00:08:57.794
+Learn more about the Cyber Verification Program (CVP).
+
+40
+00:08:58.794 --> 00:09:18.618
+That was How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases, from Claude Blog, published October 6, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

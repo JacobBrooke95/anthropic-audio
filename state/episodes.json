@@ -5774,9 +5774,9 @@
     },
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
       "first_seen": "2026-12-03T17:22:13+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "updated": "2026-12-04T00:56:38+00:00",
+      "updated": "2026-12-04T22:52:45+00:00",
       "error": "article body too short (24 chars) — extraction probably failed"
     },
     "https://www.anthropic.com/claude-haiku-5-5": {
@@ -5930,6 +5930,93 @@
       "updated": "2026-12-04T01:30:16+00:00",
       "slug": "claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r",
       "episode": 163
+    },
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+      "first_seen": "2026-12-04T22:52:45+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T22:52:45+00:00",
+      "slug": "research-2026-12-04-measuring-capabilities-pacing-frontier",
+      "episode": 164
+    },
+    "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds": {
+      "first_seen": "2026-12-04T22:52:45+00:00",
+      "attempts": 0,
+      "status": "skipped",
+      "updated": "2026-12-04T22:52:45+00:00",
+      "reason": "published 2026-07-08 < baseline 2026-08-14"
+    },
+    "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests": {
+      "first_seen": "2026-12-04T23:05:27+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:05:27+00:00",
+      "slug": "claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull",
+      "episode": 165
+    },
+    "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases": {
+      "first_seen": "2026-12-04T23:15:37+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:15:37+00:00",
+      "slug": "claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod",
+      "episode": 166
+    },
+    "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud": {
+      "first_seen": "2026-12-04T23:36:53+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:36:53+00:00",
+      "slug": "claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g",
+      "episode": 167
+    },
+    "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company": {
+      "first_seen": "2026-12-04T23:44:26+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:44:26+00:00",
+      "slug": "claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c",
+      "episode": 168
+    },
+    "https://claude.com/resources/articles/install-as-app": {
+      "first_seen": "2026-12-04T23:49:50+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:49:50+00:00",
+      "slug": "claude-blog-2026-11-24-install-as-app",
+      "episode": 169
+    },
+    "https://claude.com/resources/articles/introducing-artifacts-for-legal-work": {
+      "first_seen": "2026-12-04T23:55:47+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-04T23:55:47+00:00",
+      "slug": "claude-blog-2026-10-28-introducing-artifacts-for-legal-work",
+      "episode": 170
+    },
+    "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
+      "first_seen": "2026-12-05T00:06:46+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-05T00:06:46+00:00",
+      "slug": "claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat",
+      "episode": 171
+    },
+    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+      "first_seen": "2026-12-05T00:13:34+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-05T00:13:34+00:00",
+      "slug": "claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws",
+      "episode": 172
+    },
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": {
+      "first_seen": "2026-12-05T00:17:08+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-05T00:17:08+00:00",
+      "slug": "claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories",
+      "episode": 173
     }
   },
   "episodes": [
@@ -10133,6 +10220,32 @@
       "hero": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod",
+      "url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+      "source": "claude-blog",
+      "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
+      "subtitle": "Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.",
+      "date": "2026-10-06T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Project Glasswing",
+          "href": "https://www.anthropic.com/glasswing"
+        },
+        {
+          "text": "Cyber Verification Program (CVP)",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        }
+      ],
+      "word_count": 1167,
+      "duration": 562.568458,
+      "bytes": 5301985,
+      "episode": 166,
+      "created": "2026-12-04T23:15:37+00:00",
+      "hero": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-06-cyber-verification-program",
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "source": "news",
@@ -10277,6 +10390,36 @@
       "episode": 160,
       "created": "2026-12-04T01:17:28+00:00",
       "hero": "https://claude.com/resources/articles/dashboards-and-motion/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull",
+      "url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
+      "source": "claude-blog",
+      "title": "How Block orchestrates Claude Fable across thousands of pull requests",
+      "subtitle": "Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.",
+      "date": "2026-10-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "human-agent teams (opens in new tab)",
+          "href": "https://claude.com/blog/building-effective-human-agent-teams"
+        },
+        {
+          "text": "Anthropic's own safety classifiers (opens in new tab)",
+          "href": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        },
+        {
+          "text": "Claude Fable 5.1 (opens in new tab)",
+          "href": "https://www.anthropic.com/claude/fable"
+        }
+      ],
+      "word_count": 1791,
+      "duration": 694.956168,
+      "bytes": 6347219,
+      "episode": 165,
+      "created": "2026-12-04T23:05:27+00:00",
+      "hero": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests/opengraph-image/og"
     },
     {
       "slug": "research-2026-10-08-the-missing-map-of-the-sky",
@@ -12449,6 +12592,76 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6a50f5ba4c0931f8d2c411f26d860955c1efeae7-1200x630.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g",
+      "url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+      "source": "claude-blog",
+      "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
+      "subtitle": "Best practices for managing costs and measuring return on investment for Anthropic's Claude Code on Google Cloud.",
+      "date": "2026-10-27T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "a recent webinar (opens in new tab)",
+          "href": "https://www.anthropic.com/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud"
+        },
+        {
+          "text": "matching the model to the task",
+          "href": "https://claude.com/blog/claude-model-and-effort-level-in-claude-code"
+        },
+        {
+          "text": "Claude apps gateway",
+          "href": "https://claude.com/blog/introducing-the-claude-apps-gateway"
+        },
+        {
+          "text": "Spend limits (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits"
+        },
+        {
+          "text": "Claude Code's OpenTelemetry metrics and events (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/monitoring-usage"
+        },
+        {
+          "text": "Claude Code Monitoring template (opens in new tab)",
+          "href": "https://github.com/GoogleCloudPlatform/monitoring-dashboard-samples/tree/master/dashboards/claude-code"
+        },
+        {
+          "text": "Claude Code OTel quickstart (opens in new tab)",
+          "href": "https://github.com/Google-Cloud-AI/partner-ai-anthropic/tree/main/01-quickstart/otlp-to-telemetry-api"
+        },
+        {
+          "text": "Delivery Hero (opens in new tab)",
+          "href": "https://claude.com/customers/delivery-hero"
+        },
+        {
+          "text": "Shopify (opens in new tab)",
+          "href": "https://claude.com/customers/shopify"
+        },
+        {
+          "text": "Fifth Dimension (opens in new tab)",
+          "href": "https://cloud.google.com/customers/fifth-dimension-anthropic"
+        },
+        {
+          "text": "Manage costs effectively (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/costs"
+        },
+        {
+          "text": "Deploy Claude apps gateway on Google Cloud (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp"
+        },
+        {
+          "text": "Manage spend cap budgets | Cloud Billing (opens in new tab)",
+          "href": "https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps"
+        }
+      ],
+      "word_count": 2572,
+      "duration": 1134.990431,
+      "bytes": 9875682,
+      "episode": 167,
+      "created": "2026-12-04T23:36:53+00:00",
+      "hero": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/opengraph-image/og"
+    },
+    {
       "slug": "news-2026-10-28-ai-for-science-expands-foundations-research-institutions",
       "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
       "source": "news",
@@ -12477,6 +12690,70 @@
       "episode": 105,
       "created": "2026-10-28T20:24:58+00:00",
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2c317246f4ac7eaf0667d90a76ac05a7a7b601fc-1200x630.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c",
+      "url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+      "source": "claude-blog",
+      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+      "subtitle": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
+      "date": "2026-10-28T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "book a demo",
+          "href": "https://idc.com/quanta/book-a-demo"
+        }
+      ],
+      "word_count": 876,
+      "duration": 408.031927,
+      "bytes": 4059710,
+      "episode": 168,
+      "created": "2026-12-04T23:44:26+00:00",
+      "hero": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-10-28-introducing-artifacts-for-legal-work",
+      "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+      "source": "claude-blog",
+      "title": "Introducing artifacts for legal work",
+      "subtitle": "Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.",
+      "date": "2026-10-28T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "launched Claude for Legal in May",
+          "href": "https://claude.com/resources/articles/claude-for-the-legal-industry"
+        },
+        {
+          "text": "legal directory (opens in new tab)",
+          "href": "https://claude.ai/directory/legal"
+        },
+        {
+          "text": "Goodwin (opens in new tab)",
+          "href": "https://www.goodwinlaw.com/en/resource/ai-governance?utm_medium=referral&utm_source=external&utm_campaign=aiprac26&utm_content=anthropic_announcement"
+        },
+        {
+          "text": "Harvey (opens in new tab)",
+          "href": "https://www.harvey.ai/"
+        },
+        {
+          "text": "Foley & Lardner (opens in new tab)",
+          "href": "https://www.foley.com/"
+        },
+        {
+          "text": "PwC (opens in new tab)",
+          "href": "https://www.pwc.com/"
+        }
+      ],
+      "word_count": 683,
+      "duration": 315.847596,
+      "bytes": 3281534,
+      "episode": 170,
+      "created": "2026-12-04T23:55:47+00:00",
+      "hero": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work/opengraph-image/og"
     },
     {
       "slug": "research-2026-11-02-provable-inference",
@@ -14816,6 +15093,82 @@
       "hero": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat",
+      "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "source": "claude-blog",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "subtitle": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+      "date": "2026-11-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Digital Gateway (opens in new tab)",
+          "href": "https://kpmg.com/xx/en/our-insights/ai-and-technology/kpmg-digital-gateway.html"
+        },
+        {
+          "text": "Digital Gateway Powered by Claude (opens in new tab)",
+          "href": "https://www.anthropic.com/news/anthropic-kpmg"
+        },
+        {
+          "text": "Trusted AI framework (opens in new tab)",
+          "href": "https://kpmg.com/au/en/services/ai-services/trusted-ai-framework.html"
+        },
+        {
+          "text": "Enterprise Frontier Safeguards (opens in new tab)",
+          "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 1332,
+      "duration": 579.438957,
+      "bytes": 5409520,
+      "episode": 171,
+      "created": "2026-12-05T00:06:46+00:00",
+      "hero": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-11-24-install-as-app",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "source": "claude-blog",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "subtitle": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
+      "date": "2026-11-24T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Wryneck (opens in new tab)",
+          "href": "https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS"
+        },
+        {
+          "text": "Phosphor (opens in new tab)",
+          "href": "https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx"
+        },
+        {
+          "text": "Sift (opens in new tab)",
+          "href": "https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x"
+        },
+        {
+          "text": "Tern (opens in new tab)",
+          "href": "https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy"
+        },
+        {
+          "text": "Vitals (opens in new tab)",
+          "href": "https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc"
+        },
+        {
+          "text": "here (opens in new tab)",
+          "href": "https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ"
+        }
+      ],
+      "word_count": 621,
+      "duration": 275.634671,
+      "bytes": 2963027,
+      "episode": 169,
+      "created": "2026-12-04T23:49:50+00:00",
+      "hero": "https://claude.com/resources/articles/install-as-app/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-25-migrating-api-to-rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "source": "research",
@@ -15229,6 +15582,58 @@
       "hero": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "source": "claude-blog",
+      "title": "New ways to build with Claude on AWS",
+      "subtitle": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
+      "date": "2026-12-02T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Managed Agents for Amazon Bedrock (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+        },
+        {
+          "text": "Claude via AWS AI Factories (opens in new tab)",
+          "href": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+        },
+        {
+          "text": "Enterprise Frontier Safeguards",
+          "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 735,
+      "duration": 368.979138,
+      "bytes": 3698164,
+      "episode": 172,
+      "created": "2026-12-05T00:13:34+00:00",
+      "hero": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "source": "claude-blog",
+      "title": "Run Claude on premises via AWS AI Factories",
+      "subtitle": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "date": "2026-12-02T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Enterprise Frontier Safeguards",
+          "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 315,
+      "duration": 188.060884,
+      "bytes": 2269861,
+      "episode": 173,
+      "created": "2026-12-05T00:17:08+00:00",
+      "hero": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-12-03-honeytokens",
       "url": "https://www.anthropic.com/research/honeytokens",
       "source": "research",
@@ -15307,8 +15712,74 @@
       "episode": 154,
       "created": "2026-12-04T01:03:00+00:00",
       "hero": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg"
+    },
+    {
+      "slug": "research-2026-12-04-measuring-capabilities-pacing-frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "research",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "subtitle": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "date": "2026-12-04T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "published OpenAI’s pretraining loss trend over time",
+          "href": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "text": "Epoch Capabilities Index",
+          "href": "https://epoch.ai/eci?view=graph&tab=release-date"
+        },
+        {
+          "text": "Sam McCandlish noted",
+          "href": "https://x.com/Sam_McCandlish/status/2128885908955160845"
+        },
+        {
+          "text": "METR estimates",
+          "href": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+        },
+        {
+          "text": "Goodhart’s Law",
+          "href": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+        },
+        {
+          "text": "committed to embedded evaluators",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "text": "automated",
+          "href": "https://www.anthropic.com/claude-haiku-5-5-system-card"
+        },
+        {
+          "text": "audits",
+          "href": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+        },
+        {
+          "text": "OpenAI has found",
+          "href": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/"
+        },
+        {
+          "text": "controlled its chain of thought",
+          "href": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
+        },
+        {
+          "text": "embedded evaluators",
+          "href": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+        },
+        {
+          "text": "Dario’s recent essay",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "word_count": 3528,
+      "duration": 1449.996009,
+      "bytes": 12462013,
+      "episode": 164,
+      "created": "2026-12-04T22:52:45+00:00",
+      "hero": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
     }
   ],
-  "next_episode": 164,
+  "next_episode": 174,
   "baseline_date": "2026-08-14"
 }

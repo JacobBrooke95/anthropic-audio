@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 55.32,
+   "title": "Controls for managing Claude Code spend"
+  },
+  {
+   "startTime": 155.69,
+   "title": "The governance toolbox"
+  },
+  {
+   "startTime": 268.93,
+   "title": "Lever 1: Control"
+  },
+  {
+   "startTime": 428.33,
+   "title": "Lever 2: Track"
+  },
+  {
+   "startTime": 685.05,
+   "title": "Lever 3: Prove"
+  },
+  {
+   "startTime": 763.49,
+   "title": "A starting set of impact metrics"
+  },
+  {
+   "startTime": 816.85,
+   "title": "Define your unit of work"
+  },
+  {
+   "startTime": 854.63,
+   "title": "Claude Code native telemetry"
+  },
+  {
+   "startTime": 1010.47,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 1112.24,
+   "title": "Outro"
+  }
+ ]
+}
