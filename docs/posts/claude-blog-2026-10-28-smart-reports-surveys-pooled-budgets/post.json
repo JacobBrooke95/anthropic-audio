@@ -1,0 +1,56 @@
+{
+ "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-28-smart-reports-surveys-pooled-budgets",
+ "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+ "subtitle": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
+ "date": "2026-10-28T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Smart reports show what that work is, and where that work is happening, in-app surveys capture their feedback about how Claude is enabling them to do new work, and pooled group budgets let admins set one shared budget per team. All three are now generally available for Claude Enterprise.",
+   "html": "Smart reports show what that work is, and where that work is happening, in-app surveys capture their feedback about how Claude is enabling them to do new work, and pooled group budgets let admins set one shared budget per team. All three are now generally available for Claude Enterprise."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Smart reports show how your teams work in Claude, and how to spread what’s working",
+   "html": "Smart reports show how your teams work in Claude, and how to spread what’s working"
+  },
+  {
+   "type": "paragraph",
+   "text": "Smart reports surface what a team gets done with Claude, and what that work costs. The reports show ambitious work your teams are doing with Claude, and how Claude made it possible. They then show how to turn that work into repeatable workflows, so the rest of your organization can do it too.",
+   "html": "<a href=\"https://support.claude.com/en/articles/16893491-get-started-with-smart-reports\">Smart reports</a> surface what a team gets done with Claude, and what that work costs. The reports show ambitious work your teams are doing with Claude, and how Claude made it possible. They then show how to turn that work into repeatable workflows, so the rest of your organization can do it too."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pick a team, a date range, and the products to include. Claude analyzes a sample of the team’s transcripts and groups the work into workstreams. See the spend for each one, the deliverables produced, and the most common points of friction, such as a missing connector or a failed tool call.",
+   "html": "Pick a team, a date range, and the products to include. Claude analyzes a sample of the team’s transcripts and groups the work into workstreams. See the spend for each one, the deliverables produced, and the most common points of friction, such as a missing connector or a failed tool call."
+  },
+  {
+   "type": "paragraph",
+   "text": "Each report has one consolidated list of recommendations, including recurring workflows to turn into skills and rules to add to your code repository. Share any finding as an artifact with the people who can act on it. Reports also answer custom questions about model usage and cost, and admins can save their questions and custom insights as templates to reuse in future reports. If a spend limit is holding someone back, admins with billing permission can raise it from the report.",
+   "html": "Each report has one consolidated list of recommendations, including recurring workflows to turn into skills and rules to add to your code repository. Share any finding as an artifact with the people who can act on it. Reports also answer custom questions about model usage and cost, and admins can save their questions and custom insights as templates to reuse in future reports. If <a href=\"https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend\">a spend limit</a> is holding someone back, admins with billing permission can raise it from the report."
+  },
+  {
+   "type": "paragraph",
+   "text": "Owners can let team leads who aren’t admins run reports for their own groups, so the people closest to the work act on the findings. Smart reports help admins understand adoption and inform investment planning, but they aren’t for evaluating individual performance or making employment decisions.",
+   "html": "Owners can let team leads who aren’t admins run reports for their own groups, so the people closest to the work act on the findings. Smart reports help admins understand adoption and inform investment planning, but they aren’t for evaluating individual performance or making employment decisions."
+  }
+ ],
+ "links": [
+  {
+   "text": "Smart reports",
+   "href": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports"
+  },
+  {
+   "text": "a spend limit",
+   "href": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend"
+  }
+ ],
+ "word_count": 295,
+ "fetched_at": "2026-12-09T03:10:53+00:00"
+}

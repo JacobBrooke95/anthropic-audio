@@ -1,0 +1,493 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.594
+This is Anthropic, Read Aloud. Today: Can coding agents accelerate social science?.
+
+2
+00:00:08.894 --> 00:00:11.503
+Can coding agents accelerate social science?
+
+3
+00:00:11.953 --> 00:00:24.942
+We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14 percent more empirical projects than a control group, but hadn’t submitted or posted more papers.
+
+4
+00:00:25.392 --> 00:00:29.870
+From Anthropic Research, published December 7, 2026.
+
+5
+00:00:30.870 --> 00:00:32.279
+Download the P D F.
+
+6
+00:00:32.729 --> 00:00:54.107
+Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code.
+
+7
+00:00:54.227 --> 00:01:04.105
+We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents.
+
+8
+00:01:04.555 --> 00:01:05.249
+We found:
+
+9
+00:01:05.699 --> 00:01:29.675
+Regular coding agent use among the quantitative social scientists we surveyed increased from 20 percent in March 2026 to 40 percent in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated L L M grader scored their work higher on quality.
+
+10
+00:01:29.915 --> 00:01:54.038
+Researchers randomly given two months of Claude Code were more likely than the control group to use A I for data cleaning (34 percent versus 25 percent), analysis (42 percent versus 35 percent), and robustness checks (39 percent versus 28 percent). After their free months ended, 31 percent paid for Claude Max, compared with 14 percent of the control group.
+
+11
+00:01:54.278 --> 00:02:10.878
+Researchers who received Claude Code started 14 percent more empirical research projects than the control group but, unlike early adopters, hadn’t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group.
+
+12
+00:02:11.118 --> 00:02:31.001
+These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.
+
+13
+00:02:31.801 --> 00:02:32.645
+Introduction.
+
+14
+00:02:33.095 --> 00:02:51.965
+Ambitious promises of A I benefits often hinge on whether A I can accelerate scientific discovery. Some parts of discovery are hard to speed up, like monitoring participants in a vaccine trial or waiting for responses to a survey. But much of science depends on careful data analysis.
+
+15
+00:02:52.085 --> 00:03:08.348
+As quantitative social scientists, we spent substantial time wrestling with programming syntax to clean data, run regressions, and tweak charts, until a year ago. When we tried coding agents for the first time, we realized that much of this work could be automated.
+
+16
+00:03:08.468 --> 00:03:17.975
+Beyond summarizing and drawing connections across existing research, as chatbots could do, coding agents could analyze data and produce new results.
+
+17
+00:03:18.425 --> 00:03:39.993
+At the time, many of our colleagues hadn’t yet tried these new tools. We saw an opportunity to study, in real time, changes in how science gets done. In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants.
+
+18
+00:03:40.113 --> 00:04:01.766
+Two coauthors (Wilmers and Lyttelton) started this investigation as an MIT research project, and the other author (Massenkoff) helped initiate a collaboration in which Anthropic provided accounts and tokens for research. We recruited participants over email, targeting quantitative social scientists actively engaged in research.
+
+19
+00:04:01.886 --> 00:04:24.656
+In total, 1208 respondents qualified for the study. Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys. Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group.
+
+20
+00:04:24.776 --> 00:04:30.578
+In May, we reported the findings of the baseline survey and described the initial sample in detail.
+
+21
+00:04:31.028 --> 00:04:54.248
+Here, we present the results of the trial, asking how access to Claude Code changed participants’ research over the six months. To our knowledge, this is the first randomized evaluation of how sustained access to an A I tool affects researchers’ ongoing work. 1 We preregistered our outcomes and model specifications. Our full analysis and write-up of the study is here.
+
+22
+00:04:55.048 --> 00:04:57.696
+Who is adopting coding agents, and how quickly?
+
+23
+00:04:58.146 --> 00:05:15.486
+We launched this experiment because we anticipated that researchers would rapidly adopt coding agents. By coding agents, we mean L L Ms with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code and perform computer commands.
+
+24
+00:05:15.606 --> 00:05:35.944
+When we planned the study, coding agents were accessed exclusively through command-line interfaces (CLIs) and were the only agentic harnesses widely accessible to academics. Coding agents were designed to write computer code and support software engineering, but can be used for a range of tasks beyond coding, as we discuss below.
+
+25
+00:05:36.394 --> 00:05:48.395
+Adoption was indeed swift among our survey respondents. In Figure 1, Panel A, we estimate the rate of diffusion among social scientists whose adoption was not due to our experiment.
+
+26
+00:05:48.515 --> 00:06:06.760
+To do this, we combine our two groups of untreated participants: control participants, who started the period with no regular coding agent use, plus early-adopter participants, who started the period as regular coding agent users and were therefore ineligible for randomization in the experiment.
+
+27
+00:06:06.880 --> 00:06:15.832
+In this combination, the nonadopter control group is smaller than it should be (because the treated group has been removed), so we upweight it to account for this.
+
+28
+00:06:16.282 --> 00:06:36.384
+Combining these two groups shows that regular coding agent use not driven by our experiment rose from 20 percent in March to 40 percent by early October. Note that we surveyed research-active academics in the U S and Canada and disclosed that we were recruiting for an experiment that included a Claude account.
+
+29
+00:06:36.504 --> 00:06:43.224
+So these numbers are likely higher than they would be in the overall population of quantitative social scientists.
+
+30
+00:06:43.674 --> 00:07:07.945
+Figure 1: Rising use of coding agents in the social sciences. “All untreated” is the overall adoption rate among control and early-adopter groups in 2026, which shows coding agent diffusion for the participants who did not receive free Claude Max treatment. We upweight the control participants among the untreated group to account for the removal of the treated participants.
+
+31
+00:07:08.065 --> 00:07:28.855
+The shaded area is the two-month period during which the treated participants received free Claude Max. During that period, we sent two brief pulse surveys only to the treated group. Baseline, three-month, and six-month surveys were sent to all respondents. Error bars show 95 percent confidence intervals (CIs) for the share estimates.
+
+32
+00:07:28.975 --> 00:07:52.075
+Survey participants persisted fairly evenly across waves, such that response rates for the six-month survey were 82 percent for treated participants, 79 percent for control, and 70 percent for early adopters. At baseline, we treated 400 social scientists, compared with 560 control respondents and 248 early adopters.
+
+33
+00:07:52.195 --> 00:08:09.896
+Image description: Two line charts of the share of researchers regularly using coding agents from March to October 2026. Panel A, untreated adoption: use rises from 20 percent in March to 28 percent in July and 40 percent in October.
+
+34
+00:08:10.016 --> 00:08:32.705
+Panel B, treated versus control: treated use climbs from near zero to 65 percent in April and 80 percent in late May, as the free Claude Max period ends, then falls to about 30 percent in July and recovers to 46 percent in October. Control use rises from zero to 16 percent in July and 27 percent in October.
+
+35
+00:08:33.155 --> 00:08:52.989
+How did usage develop among the treated participants? Figure 1, Panel B, shows that they started, like the control group, at zero coding agent use, as we included only nonusers in the experiment. During the two months after we gave them free access to Claude Max, their coding agent use rose to 80 percent.
+
+36
+00:08:53.109 --> 00:09:10.709
+By October, months after their free trial ended, 46 percent of the treated group were regularly using coding agents. This is nearly double the rate of the control group and suggests that early exposure to coding agents had an impact on researchers’ willingness to pay for coding agents.
+
+37
+00:09:10.829 --> 00:09:27.766
+Thirty-one percent of the treated group paid for a Claude Max plan after their study credits had been exhausted, compared with 14 percent of the control group. This suggests that, upon random exposure to these tools, researchers found them useful enough to subsequently pay for.
+
+38
+00:09:28.216 --> 00:09:52.197
+Early adopters of coding agents skewed toward economists, researchers at top universities, and researchers with typically male names. These differences persisted even as overall adoption rose over time. Figure 2 shows adoption among untreated participants (again, pooling control and early adopters) over time. Use steadily increased among nearly all subgroups we study.
+
+39
+00:09:52.317 --> 00:10:14.494
+Adoption remained highest among economists, rising from 39 percent to 72 percent. Adoption among other disciplines grew less. Early-career scholars continued to adopt at a higher rate than tenured faculty. The gaps between participants with typically male and female names and between the top-ranked universities and others also persisted.
+
+40
+00:10:14.614 --> 00:10:19.021
+Rapid diffusion hasn’t closed the gaps that appeared among early adopters.
+
+41
+00:10:19.471 --> 00:10:41.706
+Figure 2: Persistent adoption gaps over time. Plots show untreated respondents, combining control and early-adopter groups, to track diffusion of coding agents among those who did not receive free Claude Max. Groups are categorized as in our prior post and weighted as in Figure 1. Male and female categories are measured through name classification.
+
+42
+00:10:41.826 --> 00:10:56.737
+Top-25 universities are defined based on Nature Index Leading Institutions. Image description: Two bar charts of the share of untreated researchers regularly using a coding agent at baseline, three months, and six months.
+
+43
+00:10:56.857 --> 00:11:21.022
+Panel A: at six months, use is higher among PhD students (51 percent) than researchers 11 or more years past their PhD (22 percent), pre-tenure (47 percent) than tenured (26 percent), people with typically male names (47 percent) than typically female names (25 percent), and people at top-25 universities (47 percent) than elsewhere (37 percent).
+
+44
+00:11:21.142 --> 00:11:42.817
+Panel B: economics is highest at every wave, rising from 39 percent to 72 percent, followed at six months by political science (44 percent), sociology (38 percent), management sciences (35 percent), communication (29 percent), and psychology, public health, and education (21 percent).
+
+45
+00:11:43.267 --> 00:12:05.752
+If these gaps were due to differences in exposure to coding agents, then our experimental treatment should have erased them. Figure 3 compares treated and control groups at six months. Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted, and in some cases increased.
+
+46
+00:12:05.872 --> 00:12:24.706
+For example, six months after receiving Claude access, 66 percent of researchers at top-25 institutions were using a coding agent, compared with 41 percent outside of the top 25. These rates were 30 percent and 24 percent, respectively, in the control group.
+
+47
+00:12:24.826 --> 00:12:41.593
+Together, these results suggest that differences in exposure to coding agents were not the main reason for gaps in uptake across groups; the same groups that adopted more rapidly outside the experiment were also more likely to continue their use after trying coding agents.
+
+48
+00:12:42.043 --> 00:13:00.203
+Figure 3: Adoption by group for treated and control participants. Groups are categorized as in Figure 2. Image description: Two bar charts of the share of control and treated researchers regularly using a coding agent at six months. The treated share is higher in every group.
+
+49
+00:13:00.323 --> 00:13:24.149
+Panel A: PhD students, 33 percent of control and 61 percent of treated; tenured, 18 percent and 41 percent; typically male names, 32 percent and 51 percent; typically female names, 17 percent and 35 percent; top-25 universities, 30 percent and 66 percent; outside the top 25, 24 percent and 41 percent.
+
+50
+00:13:24.269 --> 00:13:48.013
+Panel B: economics, 56 percent and 65 percent; political science, 25 percent and 49 percent; sociology, 31 percent and 57 percent; management sciences, 25 percent and 33 percent; communication, 25 percent and 36 percent; psychology, public health, and education, 13 percent and 39 percent.
+
+51
+00:13:48.813 --> 00:13:50.501
+Changing the craft of research.
+
+52
+00:13:50.951 --> 00:14:12.974
+What do researchers use coding agents for? Figure 4 shows that participants rarely used A I for ideation or theory generation. Instead, their use was concentrated in data cleaning, analysis, robustness checks, writing, and revising. Early adopters used A I for such tasks around twice as much across the board as the control group.
+
+53
+00:14:13.094 --> 00:14:24.759
+Among early adopters, around two-thirds used A I for data cleaning, analysis, and robustness checks. This is consistent with patterns of Claude use observed across disciplines.
+
+54
+00:14:25.209 --> 00:14:42.957
+Figure 4: What social scientists use A I to do. These responses refer to all A I use, not coding agents specifically. To answer, participants described a specific recent paper they wrote and uploaded for the survey. Error bars show 95 percent CIs.
+
+55
+00:14:43.077 --> 00:15:01.944
+Image description: Dot plot of the share of papers on which an A I tool did each of 10 research steps, for control, treated, and early-adopter researchers. Early adopters are highest at every step, from about 10 percent for the idea or question to about 69 percent for analysis and coding.
+
+56
+00:15:02.064 --> 00:15:26.640
+Treated and control researchers are close on early steps such as the idea, literature review, and research design. Treated researchers are higher on data cleaning (34 percent versus 25 percent), analysis and coding (42 percent versus 35 percent), robustness checks (39 percent versus 28 percent), and revising (about 35 percent versus 24 percent).
+
+57
+00:15:27.090 --> 00:15:48.542
+Did the researchers given Claude Code start using A I the way early adopters did? For the most part, no. In the early stages of research, from ideation to data collection, there was no difference between treated and control participants. Treated researchers continued to come up with their own ideas and design their own studies mostly without A I.
+
+58
+00:15:48.992 --> 00:15:58.260
+Their A I use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising.
+
+59
+00:15:58.380 --> 00:16:19.207
+Compared with the control group, treated participants were 40 percent more likely to use A I for data cleaning (34 percent versus 25 percent), 20 percent more likely for analysis (42 percent versus 35 percent), and 40 percent more likely for running robustness checks (39 percent versus 28 percent).
+
+60
+00:16:19.327 --> 00:16:31.871
+Free Claude accounts changed researchers’ work, particularly in the empirical core of implementing and reporting on research. However, treatment didn’t push researchers into the use patterns of early adopters.
+
+61
+00:16:31.991 --> 00:16:50.228
+Indeed, it is possible that the C L I and coding agent interface actually narrowed treated researchers’ use of agentic A I to focus on coding, analysis, and data cleaning. Overall, treated participants used A I more similarly to the control group than to the early adopters.
+
+62
+00:16:51.028 --> 00:16:52.453
+More and better research?
+
+63
+00:16:52.903 --> 00:17:06.598
+To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal.
+
+64
+00:17:06.718 --> 00:17:24.698
+Treated participants started 14 percent more empirical projects than control participants, but they didn’t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups.
+
+65
+00:17:24.818 --> 00:17:38.101
+The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it’s possible that these researchers will submit or post more papers in later periods.
+
+66
+00:17:38.551 --> 00:18:00.348
+Figure 5: A I use and the quantity of research. Both panels show differences in outcomes at the six-month survey. Models and outcomes were preregistered. Models adjust for discipline, career stage, prior A I use, and the baseline value of each outcome. “Projects started” is the self-reported number of empirical projects started.
+
+67
+00:18:00.468 --> 00:18:24.019
+“Papers out” is the number of journal submissions, resubmissions, and working papers posted. Early adopters were not randomized; their estimates compare them with the control group using the same model as the treated comparison. Error bars show 95 percent CIs. Image description: Two dot plots of differences from the control group, with 95 percent confidence intervals.
+
+68
+00:18:24.139 --> 00:18:41.462
+Panel A, treated researchers: 14 percent more projects started, and 4 percent more papers out, with an interval that crosses zero. Panel B, early adopters: 24 percent more projects started and 27 percent more papers out, with both intervals above zero.
+
+69
+00:18:41.912 --> 00:19:01.744
+We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use.
+
+70
+00:19:01.864 --> 00:19:22.951
+However, in these comparisons we control for early adopters’ baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group.
+
+71
+00:19:23.071 --> 00:19:30.182
+Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers.
+
+72
+00:19:30.632 --> 00:19:47.583
+Are coding agent users churning out more low-quality projects, as one journal’s study of A I-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research.
+
+73
+00:19:47.703 --> 00:19:56.585
+An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an L L M.
+
+74
+00:19:56.705 --> 00:20:13.043
+For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence.
+
+75
+00:20:13.163 --> 00:20:36.065
+For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can’t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.
+
+76
+00:20:36.185 --> 00:20:56.559
+2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages.
+
+77
+00:20:57.009 --> 00:21:16.164
+Figure 6: A I use and the quality of research. Both panels show differences in L L M-graded paper quality and effort at the six-month survey. Models and outcomes were preregistered. Models adjust for discipline, career stage, prior A I use, and the baseline value of each outcome.
+
+78
+00:21:16.284 --> 00:21:36.103
+Early adopters were not randomized; their estimates compare them with the control group using the same model as the treated comparison. Error bars show 95 percent CIs. Image description: Two dot plots of differences from the control group in standard deviations, with 95 percent confidence intervals.
+
+79
+00:21:36.223 --> 00:21:55.415
+Panel A, treated researchers: paper quality +0.02 and paper effort +0.05, with both intervals crossing zero. Panel B, early adopters: paper quality +0.28 and paper effort +0.24, with both intervals above zero.
+
+80
+00:21:55.865 --> 00:22:17.813
+At six months, early adopters’ papers scored higher than the control group’s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group’s, suggesting that Claude Code access didn’t substantially raise the quality or effort of the research they pursued.
+
+81
+00:22:18.263 --> 00:22:31.475
+One possible explanation for this result is that social science research isn’t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data.
+
+82
+00:22:31.595 --> 00:22:39.698
+To assess this, we asked participants which areas of research were a major constraint on producing more and better research, specifically,
+
+83
+00:22:39.818 --> 00:22:57.290
+“How much does each of the following currently limit the quantity and quality of research you produce?” Figure 7 plots non-coding agent users’ responses to those questions against how much more the treated participants and early adopters used A I for each step in the research process.
+
+84
+00:22:57.740 --> 00:23:21.420
+Figure 7: Research bottlenecks and A I use. Plots array research steps based on how much of a constraint participants who didn’t use coding agents said the step was to producing more or better research. The y-axis shows how much treated participants and early-adopter researchers used A I for the step relative to the control group. Error bars show 95 percent CIs.
+
+85
+00:23:21.540 --> 00:23:44.623
+Image description: Two scatter plots of seven research steps. The horizontal axis is the share of researchers calling the step a major or moderate constraint on their output, and the vertical axis is A I use relative to the control group. Ideas are the least common constraint (about 15 percent) and finding or accessing data the most common (about 60 percent).
+
+86
+00:23:44.743 --> 00:24:05.585
+Panel A, treated researchers: A I use is clearly above control only for data cleaning and coding (about +8) and revising (about +9). Panel B, early adopters: A I use is above control at every step, from about +8 for ideas to about +22 for data cleaning and coding and for revising.
+
+87
+00:24:06.035 --> 00:24:28.455
+As Figure 4 showed, few researchers in the treated or control groups used A I to come up with ideas. But coming up with ideas wasn’t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used A I substantially more for that task.
+
+88
+00:24:28.575 --> 00:24:44.617
+However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their A I use, while early adopters reported substantially more A I use.
+
+89
+00:24:45.067 --> 00:24:53.733
+These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output.
+
+90
+00:24:53.853 --> 00:25:10.064
+But patterns of use among early adopters suggest that more thoroughly molding a research workflow around A I, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.
+
+91
+00:25:10.864 --> 00:25:13.503
+Researchers’ views of the implications of A I.
+
+92
+00:25:13.953 --> 00:25:27.912
+How did exposure to coding agents change researchers’ views of A I? We asked a suite of questions about what researchers predicted for the future. We didn’t preregister most of these questions, so we treat the results as exploratory.
+
+93
+00:25:28.362 --> 00:25:51.628
+Early adopters were more optimistic that A I would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about A I’s future impact.
+
+94
+00:25:52.078 --> 00:26:11.866
+We also asked whether participants expected A I to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected A I to match the best humans in data analysis (89 percent), data gathering (73 percent), and writing (70 percent).
+
+95
+00:26:11.986 --> 00:26:29.735
+Fewer expected A I capabilities to match humans in the full research cycle (36 percent) or in deriving breakthrough findings (29 percent). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups.
+
+96
+00:26:29.855 --> 00:26:40.981
+Taken together, the findings suggest that random exposure to coding agents, and by extension, use of A I, didn’t change researchers’ expectations of A I’s capabilities.
+
+97
+00:26:41.431 --> 00:27:06.323
+Figure 8: Researchers’ predictions about A I and institutional change. Bars show each group’s six-month mean, adjusted for discipline, career stage, and prior A I use (prior A I use is not adjusted for in the early-adopter comparison). Lines show 95 percent CIs. Stars mark differences from control: p < 0.05, p < 0.01, p < 0.001.
+
+98
+00:27:06.443 --> 00:27:29.012
+Image description: Four bar charts of responses from control, treated, and early-adopter researchers at six months. Views on A I, on a scale of 1 to 10: early adopters agree most that A I makes social scientists more productive (7.9 versus 7.1 for control) and will make the social sciences better (6.5 versus 5.3).
+
+99
+00:27:29.132 --> 00:27:52.698
+Likely coauthors on the next project: early adopters more often expect PhD students (69 percent versus 53 percent) and postdocs (45 percent versus 30 percent). A I as good as the best researchers by 2030: from 88 to 91 percent for data analysis down to 25 to 39 percent for a breakthrough finding.
+
+100
+00:27:52.818 --> 00:28:17.601
+Common in the field by 2030: from 89 to 95 percent for journals using A I to screen submissions down to 27 to 36 percent for hiring and tenure no longer treating publication counts as the main productivity signal. Treated and control responses differ significantly only on layoffs of research-focused, tenured professors (40 percent versus 48 percent).
+
+101
+00:28:18.051 --> 00:28:39.853
+What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers’ interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project.
+
+102
+00:28:40.303 --> 00:28:59.823
+Finally, we asked researchers how they expected A I to reshape their field as a whole. Most respondents expected that by 2030, A I would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities.
+
+103
+00:28:59.943 --> 00:29:05.066
+However, across these predictions, there were few differences by coding agent exposure.
+
+104
+00:29:05.516 --> 00:29:23.103
+Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs.
+
+105
+00:29:23.223 --> 00:29:30.762
+Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output.
+
+106
+00:29:31.212 --> 00:29:48.488
+Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view A I and think about the future. Researchers with ambitious expectations about the trajectory of A I capabilities selected into early adoption of coding agents.
+
+107
+00:29:48.608 --> 00:29:55.306
+But exposure to coding agents, at least in this sample, did little to change researchers’ views relative to controls.
+
+108
+00:29:56.106 --> 00:29:56.894
+Discussion.
+
+109
+00:29:57.344 --> 00:30:12.760
+This study evaluates the effect of coding agents on social scientists’ research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an L L M-based quality measure.
+
+110
+00:30:12.880 --> 00:30:29.627
+Randomly assigning access to coding agents increased A I use and the number of projects started, but it didn’t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls.
+
+111
+00:30:29.747 --> 00:30:40.022
+Treated participants primarily increased A I use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data.
+
+112
+00:30:40.472 --> 00:30:58.672
+Our findings suggest both challenges and potential for A I tools in accelerating science. To our knowledge, this is the first randomized controlled trial of sustained A I coding agent access on scientific output, so it could be informative for future work in other disciplines as well.
+
+113
+00:30:58.792 --> 00:31:19.976
+The treatment amounted to a relatively small subscription fee (200 dollarsfor the two months) that changed researchers’ A I use and allowed them to initiate more research. But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.
+
+114
+00:31:20.426 --> 00:31:39.861
+This study also provides a rare evaluation of the impact of A I coding agents on productivity in knowledge work other than software engineering. It showed that researchers randomly receiving A I access mainly used it to accelerate coding and analysis, but didn’t otherwise substantially change how they worked.
+
+115
+00:31:39.981 --> 00:31:58.129
+In contrast, early adopters of coding agents applied A I across a wider range of tasks. The workflows of these early adopters suggest that for coding agents to accelerate work other than software engineering, they may require broad and creative application to noncoding tasks.
+
+116
+00:31:58.929 --> 00:31:59.758
+References.
+
+117
+00:32:00.208 --> 00:32:24.387
+Brodeur, Abel, David Valenta, Alexandru Marcoci, and others 2026. “A I-Assisted Teams Outperform A I-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science.” PNAS 123 (22): e2524747123. doi dot org
+
+118
+00:32:24.837 --> 00:32:40.995
+Gartenberg, Claudine, Sharique Hasan, Alex Murray, and Lamar Pierce. 2026. “More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review.” Organization Science 37 (3). doi dot org
+
+119
+00:32:41.445 --> 00:32:59.822
+Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. “A I for Scientific Discovery: How Researchers Use Claude.” Anthropic. anthropic dot com
+
+120
+00:33:00.272 --> 00:33:10.893
+Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. “Coding Agents in the Social Sciences.” Anthropic. anthropic dot com
+
+121
+00:33:11.343 --> 00:33:19.798
+Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. nature dot com
+
+122
+00:33:20.248 --> 00:33:39.864
+Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-A I Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. arxiv dot org
+
+123
+00:33:40.864 --> 00:33:58.441
+That was Can coding agents accelerate social science?, from Anthropic Research, published December 7, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -1,0 +1,121 @@
+{
+ "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-03-understanding-the-business-value-of-claude-code",
+ "title": "Understanding the business value of Claude Code",
+ "subtitle": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
+ "date": "2026-12-03T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it.",
+   "html": "As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it."
+  },
+  {
+   "type": "paragraph",
+   "text": "To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimates its impact in developer time savings, software delivery speed, and code modernization.",
+   "html": "To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimates its impact in developer time savings, software delivery speed, and code modernization."
+  },
+  {
+   "type": "paragraph",
+   "text": "As part of the process, IDC interviewed engineering leaders at companies across financial services, manufacturing, healthcare, and professional services about how they use Claude Code, where in the SDLC they're seeing the most value, and how Claude Code is impacting the future of their teams' work. The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use.",
+   "html": "As part of the process, IDC interviewed engineering leaders at companies across financial services, manufacturing, healthcare, and professional services about how they use Claude Code, where in the SDLC they&#x27;re seeing the most value, and how Claude Code is impacting the future of their teams&#x27; work. The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use."
+  },
+  {
+   "type": "paragraph",
+   "text": "IDC found these enterprises were under sustained pressure to ship software faster, modernize aging systems, and do more with the engineers they have. Each redirected the freed capacity into work such as backlog, technical debt, modernization, and experimentation.",
+   "html": "IDC found these enterprises were under sustained pressure to ship software faster, modernize aging systems, and do more with the engineers they have. Each redirected the freed capacity into work such as backlog, technical debt, modernization, and experimentation."
+  },
+  {
+   "type": "paragraph",
+   "text": "According to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.7% across the four organizations, the equivalent of 18.7 hours of capacity per developer in a 40-hour week. The study reports the savings as spread across the software development life cycle, with time freed on tasks such as repetitive coding, design, debugging, and testing. The study also estimates that time is worth $49.6 million in developer staff-time value per organization per year, based on an average of 1,063 developers per organization.",
+   "html": "According to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.7% across the four organizations, the equivalent of 18.7 hours of capacity per developer in a 40-hour week. The study reports the savings as spread across the software development life cycle, with time freed on tasks such as repetitive coding, design, debugging, and testing. The study also estimates that time is worth $49.6 million in developer staff-time value per organization per year, based on an average of 1,063 developers per organization."
+  },
+  {
+   "type": "paragraph",
+   "text": "In this study, IDC shares:",
+   "html": "In this study, IDC shares:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "How developers redirect their time with Claude Code, with less spent on boilerplate and repetitive coding",
+     "html": "How developers redirect their time with Claude Code, with less spent on boilerplate and repetitive coding"
+    },
+    {
+     "text": "What changed in the software delivery process, including faster feature development and an increase in releases per application per year",
+     "html": "What changed in the software delivery process, including faster feature development and an increase in releases per application per year"
+    },
+    {
+     "text": "How onboarding to legacy or unfamiliar code became faster, with fewer escalations",
+     "html": "How onboarding to legacy or unfamiliar code became faster, with fewer escalations"
+    },
+    {
+     "text": "Where DevOps, platform, and site reliability engineering teams found the most time savings",
+     "html": "Where DevOps, platform, and site reliability engineering teams found the most time savings"
+    },
+    {
+     "text": "Why long-deferred migrations were now in reach, with code modernization and migration initiatives happening over 50 percent faster on average",
+     "html": "Why long-deferred migrations were now in reach, with code modernization and migration initiatives happening over 50 percent faster on average"
+    },
+    {
+     "text": "Where human judgment still matters most, including product direction, prioritization, and compliance",
+     "html": "Where human judgment still matters most, including product direction, prioritization, and compliance"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "The organizations in the IDC study gave Claude Code more of the routine SDLC work and kept product direction, prioritization, compliance decisions, and other critical work with their employees. This study was written for technology, engineering, and finance leaders deciding where agentic coding fits in their organization and what to measure as they adopt it.",
+   "html": "The organizations in the IDC study gave Claude Code more of the routine SDLC work and kept product direction, prioritization, compliance decisions, and other critical work with their employees. This study was written for technology, engineering, and finance leaders deciding where agentic coding fits in their organization and what to measure as they adopt it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Check out the full report, here (opens in new tab) , and a report snapshot, here. (opens in new tab)",
+   "html": "Check out the full report, <a href=\"http://claude.com/document/business-value-of-claude-code\">here (opens in new tab)</a>, and a report snapshot, <a href=\"http://claude.com/document/business-value-of-claude-code-snapshot\">here. (opens in new tab)</a>"
+  },
+  {
+   "type": "paragraph",
+   "text": "We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab) , contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab) .",
+   "html": "We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the <a href=\"https://support.claude.com/en/articles/12157520-claude-code-usage-analytics\">Claude Code analytics dashboard and its Value tab (opens in new tab)</a>, <a href=\"https://claude.com/blog/contribution-metrics\">contribution metrics (opens in new tab)</a> (in beta), and, for eligible Claude Enterprise customers, <a href=\"https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets\">smart reports (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "Get started with Claude Code for Enterprise (opens in new tab) today.",
+   "html": "<em>Get started with <a href=\"https://claude.com/product/claude-code/enterprise\">Claude Code for Enterprise (opens in new tab)</a> today. </em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "here (opens in new tab)",
+   "href": "http://claude.com/document/business-value-of-claude-code"
+  },
+  {
+   "text": "here. (opens in new tab)",
+   "href": "http://claude.com/document/business-value-of-claude-code-snapshot"
+  },
+  {
+   "text": "Claude Code analytics dashboard and its Value tab (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/12157520-claude-code-usage-analytics"
+  },
+  {
+   "text": "contribution metrics (opens in new tab)",
+   "href": "https://claude.com/blog/contribution-metrics"
+  },
+  {
+   "text": "smart reports (opens in new tab)",
+   "href": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+  },
+  {
+   "text": "Claude Code for Enterprise (opens in new tab)",
+   "href": "https://claude.com/product/claude-code/enterprise"
+  }
+ ],
+ "word_count": 528,
+ "fetched_at": "2026-12-09T03:21:37+00:00"
+}

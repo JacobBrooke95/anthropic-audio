@@ -1,0 +1,130 @@
+{
+ "url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-13-uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+ "title": "Uber's CISO on building an insider threat program for AI",
+ "subtitle": "The importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.",
+ "date": "2026-10-13T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Uber runs one of the world's largest real-time marketplaces, with over 40 million trips and delivery orders a day. Philip Martin, Uber's Chief Information Security Officer (CISO), leads the team that protects Uber's data and the riders, drivers, and couriers who use the platform in the real world. His team started working with Claude on threat modeling before Claude Code existed, assembling context by hand. Now, with Claude Fable, Claude gathers that context itself from code, design docs, and ticket history.",
+   "html": "Uber runs one of the world&#x27;s largest real-time marketplaces, with over 40 million trips and delivery orders a day. Philip Martin, Uber&#x27;s Chief Information Security Officer (CISO), leads the team that protects Uber&#x27;s data and the riders, drivers, and couriers who use the platform in the real world. His team started working with Claude on threat modeling before Claude Code existed, assembling context by hand. Now, with Claude Fable, Claude gathers that context itself from code, design docs, and ticket history."
+  },
+  {
+   "type": "paragraph",
+   "text": "Martin thinks AI agents need the same kind of insider threat program companies already run for their employees. We spoke with him about that idea, why he thinks so much about accidental misuse, and how Uber's open-source monitoring tools work alongside Enterprise Frontier Safeguards.",
+   "html": "Martin thinks AI agents need the same kind of insider threat program companies already run for their employees. We spoke with him about that idea, why he thinks so much about accidental misuse, and how Uber&#x27;s open-source monitoring tools work alongside Enterprise Frontier Safeguards."
+  },
+  {
+   "type": "paragraph",
+   "text": "How are frontier models changing your security team’s work?",
+   "html": "<strong>How are frontier models changing your security team’s work?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "The really big difference between prior models and today’s frontier models is their ability to incorporate additional context over long time horizons, and as a result, generate really specific outputs. When we're doing security reviews or threat modeling for a given service application, we can let the models consume a lot more context about the service, whether that's the code itself, design documents, issues in Jira, or historical context on what the service is supposed to do and what it interacts with.",
+   "html": "The really big difference between prior models and today’s frontier models is their ability to incorporate additional context over long time horizons, and as a result, generate really specific outputs. When we&#x27;re doing security reviews or threat modeling for a given service application, we can let the models consume a lot more context about the service, whether that&#x27;s the code itself, design documents, issues in Jira, or historical context on what the service is supposed to do and what it interacts with."
+  },
+  {
+   "type": "paragraph",
+   "text": "I see the same thing emerging with teams of agents. I can imagine a world in the not-too-distant future where each service has an agent associated with it that understands that service very well, and those agents can talk to each other, the same way the services might in production, about the threat model: this is my threat model, this is where my data comes from. That team-of-agents effect will take us to the next level of efficacy.",
+   "html": "I see the same thing emerging with teams of agents. I can imagine a world in the not-too-distant future where each service has an agent associated with it that understands that service very well, and those agents can talk to each other, the same way the services might in production, about the threat model: this is my threat model, this is where my data comes from. That team-of-agents effect will take us to the next level of efficacy."
+  },
+  {
+   "type": "paragraph",
+   "text": "Uber worked with our team Enterprise Frontier Safeguards. Why was this important for Uber?",
+   "html": "<strong>Uber worked with our team Enterprise Frontier Safeguards. Why was this important for Uber?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "One thing Anthropic and Uber have in common is a bone-deep focus on safety, albeit in very different contexts. When Uber thinks about safety, we think about rider safety, protecting personal data. Anthropic wants to prevent the misuse of its frontier models, but Uber needs to protect our customer data, our trade secrets, and any other proprietary information. Enterprise Frontier Safeguards allow us to strike this balance: the safeguards are in place, but our data is not accessible to Anthropic without our permission.",
+   "html": "One thing Anthropic and Uber have in common is a bone-deep focus on safety, albeit in very different contexts. When Uber thinks about safety, we think about rider safety, protecting personal data. Anthropic wants to prevent the misuse of its frontier models, but Uber needs to protect our customer data, our trade secrets, and any other proprietary information. Enterprise Frontier Safeguards allow us to strike this balance: the safeguards are in place, but our data is not accessible to Anthropic without our permission."
+  },
+  {
+   "type": "paragraph",
+   "text": "It gives us control of our data and control of the risk mitigation and the actions we decide to take after a safeguard is triggered. I think we share a responsibility to make sure these models are used safely and effectively in the world.",
+   "html": "It gives us control of our data and control of the risk mitigation and the actions we decide to take after a safeguard is triggered. I think we share a responsibility to make sure these models are used safely and effectively in the world."
+  },
+  {
+   "type": "paragraph",
+   "text": "When your team walked us through the design, it was clear that you heard our feedback. You put us in the driver's seat. This allows us to protect our data while still being responsible stewards of the capabilities of these models.",
+   "html": "When your team walked us through the design, it was clear that you heard our feedback. You put us in the driver&#x27;s seat. This allows us to protect our data while still being responsible stewards of the capabilities of these models."
+  },
+  {
+   "type": "paragraph",
+   "text": "How does Enterprise Frontier Safeguards fit with the safety monitoring you already run on AI deployments Uber?",
+   "html": "<strong>How does Enterprise Frontier Safeguards fit with the safety monitoring you already run on AI deployments Uber?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "We've done a ton of work since the very beginning on how we deploy AI safely within Uber. We recently open-sourced a product called AI Detection and Response (ADR) (opens in new tab) , designed to gather real-time telemetry and take real-time action in the agent harnesses we deploy.",
+   "html": "We&#x27;ve done a ton of work since the very beginning on how we deploy AI safely within Uber. We recently open-sourced a product called <a href=\"https://github.com/uber/ADR\">AI Detection and Response (ADR) (opens in new tab)</a>, designed to gather real-time telemetry and take real-time action in the agent harnesses we deploy."
+  },
+  {
+   "type": "paragraph",
+   "text": "It complements Anthropic's safeguards, because we now have access to enhanced data to detect when an agent is acting outside its bounds and respond in real time. We have our own view of what's going on, plus output from Anthropic's classifier, and we can integrate both into our overall detection environment, much like a traditional cybersecurity one. It's all about assembling context effectively to reach a decision as fast, and with as much certainty, as possible.",
+   "html": "It complements Anthropic&#x27;s safeguards, because we now have access to enhanced data to detect when an agent is acting outside its bounds and respond in real time. We have our own view of what&#x27;s going on, plus output from Anthropic&#x27;s classifier, and we can integrate both into our overall detection environment, much like a traditional cybersecurity one. It&#x27;s all about assembling context effectively to reach a decision as fast, and with as much certainty, as possible."
+  },
+  {
+   "type": "paragraph",
+   "text": "I think we'll see Enterprise Frontier Safeguards feed into ADR as a data source. Together with our LLM gateway, which builds a perimeter and controls how AI is used within Uber, those make up our overall AI security architecture.",
+   "html": "I think we&#x27;ll see Enterprise Frontier Safeguards feed into ADR as a data source. Together with our LLM gateway, which builds a perimeter and controls how AI is used within Uber, those make up our overall AI security architecture."
+  },
+  {
+   "type": "paragraph",
+   "text": "Where do you think defenders should prioritize their focus next when it comes to securing AI systems?",
+   "html": "<strong>Where do you think defenders should prioritize their focus next when it comes to securing AI systems?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Number one is real-time detection and intervention: getting as close as we can to the human entering a prompt in a harness, to be able to tell them, \"You probably don't want to do that,\" or \"The tool this model is about to call, the place it's about to connect to, is probably not something you want to happen.\"",
+   "html": "Number one is real-time detection and intervention: getting as close as we can to the human entering a prompt in a harness, to be able to tell them, &quot;You probably don&#x27;t want to do that,&quot; or &quot;The tool this model is about to call, the place it&#x27;s about to connect to, is probably not something you want to happen.&quot;"
+  },
+  {
+   "type": "paragraph",
+   "text": "Number two is better understanding emerging patterns. We look at trends in model behavior and detect new behaviors we didn't know were possible. That becomes a cycle. We look at the data, in many cases with the assistance of LLMs, discover these behaviors as they appear, and build safeguards against them back into the real-time platform. Then new behaviors emerge, because constraints create new behaviors, and we find those too.",
+   "html": "Number two is better understanding emerging patterns. We look at trends in model behavior and detect new behaviors we didn&#x27;t know were possible. That becomes a cycle. We look at the data, in many cases with the assistance of LLMs, discover these behaviors as they appear, and build safeguards against them back into the real-time platform. Then new behaviors emerge, because constraints create new behaviors, and we find those too."
+  },
+  {
+   "type": "paragraph",
+   "text": "What would you tell other leaders who are hesitant about the monitoring frontier models require?",
+   "html": "<strong>What would you tell other leaders who are hesitant about the monitoring frontier models require?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "AI adoption is a business imperative. It's coming whether we want it or not, and it's going to bring real benefits to businesses and people around the world. But there's also real potential for harm, and the stakes rise as models get more capable and take on more complex, autonomous work.",
+   "html": "AI adoption is a business imperative. It&#x27;s coming whether we want it or not, and it&#x27;s going to bring real benefits to businesses and people around the world. But there&#x27;s also real potential for harm, and the stakes rise as models get more capable and take on more complex, autonomous work."
+  },
+  {
+   "type": "paragraph",
+   "text": "Every company already runs an insider threat program for its people. Nobody argues about that. We accept the sometimes onerous data retention, and we monitor things we'd rather not monitor, because we know humans occasionally act outside the bounds of their role, for any number of reasons.",
+   "html": "Every company already runs an insider threat program for its people. Nobody argues about that. We accept the sometimes onerous data retention, and we monitor things we&#x27;d rather not monitor, because we know humans occasionally act outside the bounds of their role, for any number of reasons."
+  },
+  {
+   "type": "paragraph",
+   "text": "Frontier models introduce the same risk. These models may be directed to act outside the constraints we expect them to operate within. So we need the equivalent capability for AI. That insider threat program for models is going to be essential to rolling these systems out safely and securely.",
+   "html": "Frontier models introduce the same risk. These models may be directed to act outside the constraints we expect them to operate within. So we need the equivalent capability for AI. That insider threat program for models is going to be essential to rolling these systems out safely and securely."
+  },
+  {
+   "type": "paragraph",
+   "text": "Learn more about Enterprise Frontier Safeguards (opens in new tab) .",
+   "html": "<em>Learn more about <a href=\"https://www.anthropic.com/news/enterprise-frontier-safeguards\">Enterprise Frontier Safeguards (opens in new tab)</a>.</em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "AI Detection and Response (ADR) (opens in new tab)",
+   "href": "https://github.com/uber/ADR"
+  },
+  {
+   "text": "Enterprise Frontier Safeguards (opens in new tab)",
+   "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+  }
+ ],
+ "word_count": 976,
+ "fetched_at": "2026-12-09T03:13:58+00:00"
+}

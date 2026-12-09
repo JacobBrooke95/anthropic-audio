@@ -1,0 +1,207 @@
+{
+ "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-08-claude-tag-generally-available-in-slack",
+ "title": "Claude Tag is now generally available in Slack",
+ "subtitle": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+ "date": "2026-12-08T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/2d4ad15aee741526041fa24df17a825b7e721d37.png",
+   "alt": "Mila asks @Claude in Slack to sum up the week's feedback, and Claude replies with a finished checklist",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.",
+   "html": "Claude Tag is now generally available in Slack, so you can tag <strong>@Claude</strong> in a thread and hand it work where your team already chats."
+  },
+  {
+   "type": "paragraph",
+   "text": "When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.",
+   "html": "When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off."
+  },
+  {
+   "type": "paragraph",
+   "text": "Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab) . On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab) , in beta, to manage Claude Tag and its access.",
+   "html": "Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we&#x27;ve added since its initial <a href=\"https://www.anthropic.com/news/introducing-claude-tag\">beta (opens in new tab)</a> release in June. Users can let Claude use their <a href=\"https://claude.com/docs/claude-tag/concepts/personal-connectors\">personal connectors (opens in new tab)</a> for their own requests and add it to group DMs. Admins can now turn Claude Tag on in <a href=\"https://claude.com/changelog/claude-tag-slack-connect\">Slack Connect channels (opens in new tab)</a>. On Enterprise, admins also get delegated administration and the <a href=\"https://claude.com/changelog/claude-tag-api\">Claude Tag API (opens in new tab)</a>, in beta, to manage Claude Tag and its access."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What teams get done in a thread",
+   "html": "What teams get done in a thread"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab) . To turn that off, set the channel to Only when @-mentioned.",
+   "html": "Claude decides when to step in based on the channel&#x27;s recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to <a href=\"https://claude.com/changelog/claude-tag-reads-the-channel\">join in untagged (opens in new tab)</a>. To turn that off, set the channel to Only when @-mentioned."
+  },
+  {
+   "type": "paragraph",
+   "text": "With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab) . With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab) , the way our own teams do.",
+   "html": "With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and <a href=\"https://claude.com/resources/articles/claude-tag-guide-for-startups\">get a draft pull request back (opens in new tab)</a>. With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and <a href=\"https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions\">get a query and a chart (opens in new tab)</a>, the way our own teams do."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/c1d6c7c8e49ddc9d0a9ed0dd6c574e5eeb8608fd.png",
+   "alt": "Theo asks @Claude in Slack for weekly signups, and Claude replies with a bar chart up four weeks in a row",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.",
+   "html": "Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Once you set it up to watch your alerts (opens in new tab) , Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.",
+   "html": "Once you <a href=\"https://claude.com/docs/claude-tag/admins/setup-oncall\">set it up to watch your alerts (opens in new tab)</a>, Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.",
+   "html": "“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel <a href=\"https://claude.com/customers/carvana\">dropped 56% (opens in new tab)</a> as Claude helped teams address recurring root causes rather than clear the same alerts over and over."
+  },
+  {
+   "type": "paragraph",
+   "text": "When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.",
+   "html": "When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude <a href=\"https://claude.com/resources/articles/ai-ci-cd-on-call\">traced it to a feature flag (opens in new tab)</a> turned on that morning and confirmed the error rate was back to baseline once the team reverted it."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Roll it out with control and visibility",
+   "html": "Roll it out with control and visibility"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/22fa64d14946379153dbc4b5f754024ee181830a.png",
+   "alt": "Assign access table giving #eng-oncall and #incidents read-only monitoring access",
+   "caption": "",
+   "local": "img/03.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.",
+   "html": "Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under <a href=\"https://claude.com/resources/articles/agent-identity-access-model\">its own service accounts (opens in new tab)</a> that show in each tool&#x27;s audit log, and anything it does with a member&#x27;s own connectors is recorded under that member&#x27;s name."
+  },
+  {
+   "type": "paragraph",
+   "text": "Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.",
+   "html": "Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren&#x27;t placed in it. By default, Claude can search public channels it isn&#x27;t in. An Owner can limit that search access, and search doesn&#x27;t include private channels."
+  },
+  {
+   "type": "paragraph",
+   "text": "Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab) , and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.",
+   "html": "Anyone in the paired workspace can tag Claude until an Owner <a href=\"https://claude.com/docs/claude-tag/admins/restrict-access\">limits it (opens in new tab)</a>, and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take."
+  },
+  {
+   "type": "paragraph",
+   "text": "Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.",
+   "html": "Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under <a href=\"https://claude.ai/admin-settings/usage/claude-tag\">spend limits (opens in new tab)</a> where available. One-to-one DMs from a connected account bill to that person&#x27;s seat, outside those limits."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/b0c88c2a4f09b887f90cd69a92c7134ae23e1919.png",
+   "alt": "Spend against an org-wide limit and per-channel limits, with #eng-oncall near its limit",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.",
+   "html": "Claude Tag is available on Team and Enterprise plans. An Owner <a href=\"https://claude.ai/admin-settings/claude-tag\">sets up Claude Tag and turns it on (opens in new tab)</a> by pairing your workspace and setting a spend limit. Team plans buy usage credits first."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.",
+   "html": "Claude Tag isn&#x27;t available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn&#x27;t support data residency. It isn&#x27;t covered by the BAA, so it&#x27;s only for work that doesn&#x27;t involve protected health information. The <a href=\"https://support.claude.com/en/articles/15594475-what-is-claude-tag\">Help Center (opens in new tab)</a> and <a href=\"https://claude.com/docs/claude-tag/concepts/security-and-data\">security and data docs (opens in new tab)</a> cover the details."
+  },
+  {
+   "type": "paragraph",
+   "text": "Start with a busy triage or on-call channel: add Claude there and tag it on the next request.",
+   "html": "Start with a busy triage or on-call channel: add Claude there and tag it on the next request."
+  }
+ ],
+ "links": [
+  {
+   "text": "beta (opens in new tab)",
+   "href": "https://www.anthropic.com/news/introducing-claude-tag"
+  },
+  {
+   "text": "personal connectors (opens in new tab)",
+   "href": "https://claude.com/docs/claude-tag/concepts/personal-connectors"
+  },
+  {
+   "text": "Slack Connect channels (opens in new tab)",
+   "href": "https://claude.com/changelog/claude-tag-slack-connect"
+  },
+  {
+   "text": "Claude Tag API (opens in new tab)",
+   "href": "https://claude.com/changelog/claude-tag-api"
+  },
+  {
+   "text": "join in untagged (opens in new tab)",
+   "href": "https://claude.com/changelog/claude-tag-reads-the-channel"
+  },
+  {
+   "text": "get a draft pull request back (opens in new tab)",
+   "href": "https://claude.com/resources/articles/claude-tag-guide-for-startups"
+  },
+  {
+   "text": "get a query and a chart (opens in new tab)",
+   "href": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions"
+  },
+  {
+   "text": "set it up to watch your alerts (opens in new tab)",
+   "href": "https://claude.com/docs/claude-tag/admins/setup-oncall"
+  },
+  {
+   "text": "dropped 56% (opens in new tab)",
+   "href": "https://claude.com/customers/carvana"
+  },
+  {
+   "text": "traced it to a feature flag (opens in new tab)",
+   "href": "https://claude.com/resources/articles/ai-ci-cd-on-call"
+  },
+  {
+   "text": "its own service accounts (opens in new tab)",
+   "href": "https://claude.com/resources/articles/agent-identity-access-model"
+  },
+  {
+   "text": "limits it (opens in new tab)",
+   "href": "https://claude.com/docs/claude-tag/admins/restrict-access"
+  },
+  {
+   "text": "spend limits (opens in new tab)",
+   "href": "https://claude.ai/admin-settings/usage/claude-tag"
+  },
+  {
+   "text": "sets up Claude Tag and turns it on (opens in new tab)",
+   "href": "https://claude.ai/admin-settings/claude-tag"
+  },
+  {
+   "text": "Help Center (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/15594475-what-is-claude-tag"
+  },
+  {
+   "text": "security and data docs (opens in new tab)",
+   "href": "https://claude.com/docs/claude-tag/concepts/security-and-data"
+  }
+ ],
+ "word_count": 880,
+ "fetched_at": "2026-12-09T02:11:36+00:00"
+}

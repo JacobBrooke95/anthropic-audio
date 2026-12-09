@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 247.97,
+   "title": "Two searches in parallel"
+  },
+  {
+   "startTime": 410.25,
+   "title": "How Claude searched"
+  },
+  {
+   "startTime": 617.65,
+   "title": "One paper, two independent discoveries"
+  },
+  {
+   "startTime": 704.69,
+   "title": "What else is in the archives?"
+  },
+  {
+   "startTime": 787.97,
+   "title": "Outro"
+  }
+ ]
+}

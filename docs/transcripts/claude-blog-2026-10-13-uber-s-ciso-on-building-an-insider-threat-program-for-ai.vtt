@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.600
+This is Anthropic, Read Aloud. Today: Uber's CISO on building an insider threat program for A I.
+
+2
+00:00:09.900 --> 00:00:13.477
+Uber's CISO on building an insider threat program for A I.
+
+3
+00:00:13.927 --> 00:00:23.570
+The importance of monitoring and observability for A I agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.
+
+4
+00:00:24.020 --> 00:00:28.130
+From Claude Blog, published October 13, 2026.
+
+5
+00:00:29.130 --> 00:00:48.222
+Uber runs one of the world's largest real-time marketplaces, with over 40 million trips and delivery orders a day. Philip Martin, Uber's Chief Information Security Officer (CISO), leads the team that protects Uber's data and the riders, drivers, and couriers who use the platform in the real world.
+
+6
+00:00:48.342 --> 00:01:02.014
+His team started working with Claude on threat modeling before Claude Code existed, assembling context by hand. Now, with Claude Fable, Claude gathers that context itself from code, design docs, and ticket history.
+
+7
+00:01:02.464 --> 00:01:20.086
+Martin thinks A I agents need the same kind of insider threat program companies already run for their employees. We spoke with him about that idea, why he thinks so much about accidental misuse, and how Uber's open-source monitoring tools work alongside Enterprise Frontier Safeguards.
+
+8
+00:01:20.536 --> 00:01:23.831
+How are frontier models changing your security team’s work?
+
+9
+00:01:24.281 --> 00:01:37.081
+The really big difference between prior models and today’s frontier models is their ability to incorporate additional context over long time horizons, and as a result, generate really specific outputs.
+
+10
+00:01:37.201 --> 00:01:55.483
+When we're doing security reviews or threat modeling for a given service application, we can let the models consume a lot more context about the service, whether that's the code itself, design documents, issues in Jira, or historical context on what the service is supposed to do and what it interacts with.
+
+11
+00:01:55.933 --> 00:02:17.408
+I see the same thing emerging with teams of agents. I can imagine a world in the not-too-distant future where each service has an agent associated with it that understands that service very well, and those agents can talk to each other, the same way the services might in production, about the threat model: this is my threat model, this is where my data comes from.
+
+12
+00:02:17.528 --> 00:02:21.341
+That team-of-agents effect will take us to the next level of efficacy.
+
+13
+00:02:21.791 --> 00:02:27.007
+Uber worked with our team Enterprise Frontier Safeguards. Why was this important for Uber?
+
+14
+00:02:27.457 --> 00:02:49.523
+One thing Anthropic and Uber have in common is a bone-deep focus on safety, albeit in very different contexts. When Uber thinks about safety, we think about rider safety, protecting personal data. Anthropic wants to prevent the misuse of its frontier models, but Uber needs to protect our customer data, our trade secrets, and any other proprietary information.
+
+15
+00:02:49.643 --> 00:02:59.141
+Enterprise Frontier Safeguards allow us to strike this balance: the safeguards are in place, but our data is not accessible to Anthropic without our permission.
+
+16
+00:02:59.591 --> 00:03:13.774
+It gives us control of our data and control of the risk mitigation and the actions we decide to take after a safeguard is triggered. I think we share a responsibility to make sure these models are used safely and effectively in the world.
+
+17
+00:03:14.224 --> 00:03:26.875
+When your team walked us through the design, it was clear that you heard our feedback. You put us in the driver's seat. This allows us to protect our data while still being responsible stewards of the capabilities of these models.
+
+18
+00:03:27.325 --> 00:03:33.803
+How does Enterprise Frontier Safeguards fit with the safety monitoring you already run on A I deployments Uber?
+
+19
+00:03:34.253 --> 00:03:52.351
+We've done a ton of work since the very beginning on how we deploy A I safely within Uber. We recently open-sourced a product called A I Detection and Response (ADR) (opens in new tab), designed to gather real-time telemetry and take real-time action in the agent harnesses we deploy.
+
+20
+00:03:52.801 --> 00:04:14.517
+It complements Anthropic's safeguards, because we now have access to enhanced data to detect when an agent is acting outside its bounds and respond in real time. We have our own view of what's going on, plus output from Anthropic's classifier, and we can integrate both into our overall detection environment, much like a traditional cybersecurity one.
+
+21
+00:04:14.637 --> 00:04:21.412
+It's all about assembling context effectively to reach a decision as fast, and with as much certainty, as possible.
+
+22
+00:04:21.862 --> 00:04:37.253
+I think we'll see Enterprise Frontier Safeguards feed into ADR as a data source. Together with our L L M gateway, which builds a perimeter and controls how A I is used within Uber, those make up our overall A I security architecture.
+
+23
+00:04:37.703 --> 00:04:43.611
+Where do you think defenders should prioritize their focus next when it comes to securing A I systems?
+
+24
+00:04:44.061 --> 00:05:02.079
+Number one is real-time detection and intervention: getting as close as we can to the human entering a prompt in a harness, to be able to tell them, "You probably don't want to do that," or "The tool this model is about to call, the place it's about to connect to, is probably not something you want to happen."
+
+25
+00:05:02.529 --> 00:05:23.513
+Number two is better understanding emerging patterns. We look at trends in model behavior and detect new behaviors we didn't know were possible. That becomes a cycle. We look at the data, in many cases with the assistance of L L Ms, discover these behaviors as they appear, and build safeguards against them back into the real-time platform.
+
+26
+00:05:23.633 --> 00:05:29.084
+Then new behaviors emerge, because constraints create new behaviors, and we find those too.
+
+27
+00:05:29.534 --> 00:05:34.616
+What would you tell other leaders who are hesitant about the monitoring frontier models require?
+
+28
+00:05:35.066 --> 00:05:53.093
+A I adoption is a business imperative. It's coming whether we want it or not, and it's going to bring real benefits to businesses and people around the world. But there's also real potential for harm, and the stakes rise as models get more capable and take on more complex, autonomous work.
+
+29
+00:05:53.543 --> 00:06:10.951
+Every company already runs an insider threat program for its people. Nobody argues about that. We accept the sometimes onerous data retention, and we monitor things we'd rather not monitor, because we know humans occasionally act outside the bounds of their role, for any number of reasons.
+
+30
+00:06:11.401 --> 00:06:30.022
+Frontier models introduce the same risk. These models may be directed to act outside the constraints we expect them to operate within. So we need the equivalent capability for A I. That insider threat program for models is going to be essential to rolling these systems out safely and securely.
+
+31
+00:06:30.472 --> 00:06:34.473
+Learn more about Enterprise Frontier Safeguards (opens in new tab).
+
+32
+00:06:35.473 --> 00:06:53.261
+That was Uber's CISO on building an insider threat program for A I, from Claude Blog, published October 13, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

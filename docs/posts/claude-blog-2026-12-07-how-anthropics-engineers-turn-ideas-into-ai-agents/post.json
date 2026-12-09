@@ -1,0 +1,1169 @@
+{
+ "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-07-how-anthropics-engineers-turn-ideas-into-ai-agents",
+ "title": "How Anthropic's engineers turn ideas into AI agents",
+ "subtitle": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+ "date": "2026-12-07T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.",
+   "html": "<em>In our <a href=\"https://claude.com/resources/collections/notes-from-the-field\">Notes from the Field</a> series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process</em> <em>we run with customers to take a single agent from an idea to production. Our goal is to enable</em> <em>enterprises to run this process</em> <em>with their own technical and business teams.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:",
+   "html": "Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Access to the systems the agent reads from and writes to;",
+     "html": "Access to the systems the agent reads from and writes to;"
+    },
+    {
+     "text": "Time from subject matter experts to review whether its outputs are right; and",
+     "html": "Time from subject matter experts to review whether its outputs are right; and"
+    },
+    {
+     "text": "Sign-off from the risk and compliance stakeholders who own the outcome if something goes wrong.",
+     "html": "Sign-off from the risk and compliance stakeholders who own the outcome if something goes wrong."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Without a clear methodology, that path can feel daunting.",
+   "html": "Without a clear methodology, that path can feel daunting."
+  },
+  {
+   "type": "paragraph",
+   "text": "Stakeholder groups across the organization often have different expectations of what the agent needs to do and what evidence they need before it goes live. As a result, the working team tends to face repeated setbacks as issues surface late. These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live. A repeatable playbook lets the team anticipate those steps and keep momentum toward production.",
+   "html": "Stakeholder groups across the organization often have different expectations of what the agent needs to do and what evidence they need before it goes live. As a result, the working team tends to face repeated setbacks as issues surface late. These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live. A repeatable playbook lets the team anticipate those steps and keep momentum toward production."
+  },
+  {
+   "type": "paragraph",
+   "text": "Building agents is a new discipline, and many enterprises are still building this operational muscle. The goal of this post is to share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production.",
+   "html": "Building agents is a new discipline, and many enterprises are still building this operational muscle. The goal of this post is to share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production."
+  },
+  {
+   "type": "paragraph",
+   "text": "The methodology has five phases and 13 steps. The phases are:",
+   "html": "The methodology has five phases and 13 steps. The phases are:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Phase 1: Prioritize the use case: decide whether the work is agent-shaped, whether it is worth building, and whether the organization is ready to build it.",
+     "html": "<strong>Phase 1: Prioritize the use case:</strong> decide whether the work is agent-shaped, whether it is worth building, and whether the organization is ready to build it."
+    },
+    {
+     "text": "Phase 2: Discover and design: run discovery on how the work is done today. Design the agent architecture, the agent platform, and the acceptance criteria.",
+     "html": "<strong>Phase 2: Discover and</strong> <strong>design:</strong> run discovery on how the work is done today. Design the agent architecture, the agent platform, and the acceptance criteria."
+    },
+    {
+     "text": "Phase 3: Build, evaluate, and prove it in production: build an agent prototype, create the evals, and hillclimb the agent against them. Set up production and run the agent in production shadow mode alongside the team that does the work today.",
+     "html": "<strong>Phase 3: Build, evaluate, and prove it in production:</strong> build an agent prototype, create the evals, and hillclimb the agent against them. Set up production and run the agent in production shadow mode alongside the team that does the work today."
+    },
+    {
+     "text": "Phase 4: Go live: make the go/no-go decision based on the evidence and finalize go-live sign-off.",
+     "html": "<strong>Phase 4: Go live:</strong> make the go/no-go decision based on the evidence and finalize go-live sign-off."
+    },
+    {
+     "text": "Phase 5: Sustain: roll the agent out, reduce human review as it earns trust, and name an owner who keeps measuring it.",
+     "html": "<strong>Phase 5: Sustain:</strong> roll the agent out, reduce human review as it earns trust, and name an owner who keeps measuring it."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/dee3f4ced60c1544e840c51ae276f76814f047d7.gif",
+   "alt": "The build loop of 13 steps, with a use case moving through it and out to Sustain. Each new use case starts again at Step 1 on the same platform.",
+   "caption": "Figure 1: The build loop, from idea to go-live and ongoing maintenance.",
+   "local": "img/01.gif"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Phase 1: Prioritize",
+   "html": "Phase 1: Prioritize"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before prioritizing use cases, a company needs to define its AI strategy and its expected place in the AI ecosystem. Successful agent programs start with a clear ambition and alignment between company leadership and the transformation office: how far and how fast do you want to go, and how will you prepare your organization for that type of transformation?",
+   "html": "Before prioritizing use cases, a company needs to define its AI strategy and its expected place in the AI ecosystem. Successful agent programs start with a clear ambition and alignment between company leadership and the transformation office: how far and how fast do you want to go, and how will you prepare your organization for that type of transformation?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Your ambition shapes the use cases you prioritize and how close to the frontier they are. Your pace shapes your approach: you can transform the organization piece by piece, run transformation in multiple places at once, or even spin up a mirror of the organization, built from the ground up in an AI-native way.",
+   "html": "<strong>Your ambition</strong> shapes the use cases you prioritize and how close to the frontier they are. <strong>Your pace</strong> shapes your approach: you can transform the organization piece by piece, run transformation in multiple places at once, or even spin up a mirror of the organization, built from the ground up in an AI-native way."
+  },
+  {
+   "type": "paragraph",
+   "text": "In this article, we focus mostly on what happens after ambition and strategy are defined.",
+   "html": "In this article, we focus mostly on what happens after ambition and strategy are defined."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "01 Prioritize the use case",
+   "html": "01 Prioritize the use case"
+  },
+  {
+   "type": "paragraph",
+   "text": "Most enterprises we work with have anywhere from tens to hundreds of proposed agentic use cases, and our FDE team's first job is to help them narrow that backlog down to the use cases that are high value and ready to build.",
+   "html": "Most enterprises we work with have anywhere from tens to hundreds of proposed agentic use cases, and our FDE team&#x27;s first job is to help them narrow that backlog down to the use cases that are high value and ready to build."
+  },
+  {
+   "type": "paragraph",
+   "text": "We put each use case through two checkpoints. Checkpoint 1 asks whether it is agent-shaped, through both a technical and a commercial lens. Checkpoint 2 asks whether it is ready to build.",
+   "html": "We put each use case through two checkpoints. Checkpoint 1 asks whether it is agent-shaped, through both a technical and a commercial lens. Checkpoint 2 asks whether it is ready to build."
+  },
+  {
+   "type": "paragraph",
+   "text": "Based on the two answers, we sort the use case into one of four buckets, one of which advances the use case to the next phase, Discover and design (Figure 2).",
+   "html": "Based on the two answers, we sort the use case into one of four buckets, one of which advances the use case to the next phase, Discover and design (Figure 2)."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/8bd64984ee5a0a83df915a863d8f6de3f2059ff7.png",
+   "alt": "The two prioritization checkpoints: a candidate use case passes the agent-shaped checkpoint and the readiness checkpoint to Build, or routes to Delay, Redirect or Backlog",
+   "caption": "Figure 2: The two prioritization checkpoints and the four routes out.",
+   "local": "img/02.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Checkpoint: is this use case agent-shaped?",
+   "html": "Checkpoint: is this use case agent-shaped?"
+  },
+  {
+   "type": "paragraph",
+   "text": "A good agent-shaped use case is one that both leverages the reasoning capabilities of models and provides the business with real impact.",
+   "html": "A good agent-shaped use case is one that both leverages the reasoning capabilities of models and provides the business with real impact."
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "Rule out the other solutions first",
+   "html": "Rule out the other solutions first"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before scoping an agent, we ask whether another solution would handle the work better. For example, if an existing Claude product already covers the task, we suggest starting there.",
+   "html": "Before scoping an agent, we ask whether another solution would handle the work better. For example, if an existing Claude product already covers the task, we suggest starting there."
+  },
+  {
+   "type": "paragraph",
+   "text": "Or a non-AI tool may be better for the job. An ML model is often better for prediction, an OR solver for optimization, plain code for fully deterministic workflows, and a single API call for a one-pass classification or summarization task.",
+   "html": "Or a non-AI tool may be better for the job. An ML model is often better for prediction, an OR solver for optimization, plain code for fully deterministic workflows, and a single API call for a one-pass classification or summarization task."
+  },
+  {
+   "type": "paragraph",
+   "text": "Most real processes use a mix of solution types. A claim review, for example, usually has deterministic steps, a few judgment calls, and a lot of fetching and formatting in between.",
+   "html": "Most real processes use a mix of solution types. A claim review, for example, usually has deterministic steps, a few judgment calls, and a lot of fetching and formatting in between."
+  },
+  {
+   "type": "paragraph",
+   "text": "So we judge the process step by step. Where deterministic rules are enough, we recommend writing code (Figure 3). A common failure is building an agent for work that turns out to be fully deterministic once someone writes the rules down.",
+   "html": "So we judge the process step by step. Where deterministic rules are enough, we recommend writing code (Figure 3). A common failure is building an agent for work that turns out to be fully deterministic once someone writes the rules down."
+  },
+  {
+   "type": "paragraph",
+   "text": "Once simpler options are ruled out, we move on to the checklist.",
+   "html": "Once simpler options are ruled out, we move on to the checklist."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/8bfb3bd142364ece8854019d833a6fec5f0872a9.png",
+   "alt": "Deterministic workflow versus high-judgment agent",
+   "caption": "Figure 3: A deterministic workflow compared with a high-judgment agent.",
+   "local": "img/03.png"
+  },
+  {
+   "type": "heading",
+   "level": 4,
+   "text": "The \"should this be an agent?\" checklist",
+   "html": "The &quot;should this be an agent?&quot; checklist"
+  },
+  {
+   "type": "paragraph",
+   "text": "If the answer is yes, or mostly yes, across this checklist, we advise an agent build.",
+   "html": "If the answer is yes, or mostly yes, across this checklist, we advise an agent build."
+  },
+  {
+   "type": "paragraph",
+   "text": "Technical shape: can an agent do this work well?",
+   "html": "Technical shape: can an agent do this work well?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Orchestration: Does the work span multiple steps and systems, with reasoning needed between them?",
+   "html": "<strong>Orchestration:</strong> Does the work span multiple steps and systems, with reasoning needed between them?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Judgment: Does each case need interpretation of context, ambiguity, or policy? Or does it follow fixed rules?",
+   "html": "<strong>Judgment:</strong> Does each case need interpretation of context, ambiguity, or policy? Or does it follow fixed rules?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Steerability: Is there a written SOP, policy, or template to steer the agent? If not, could someone write one in days?",
+   "html": "<strong>Steerability:</strong> Is there a written SOP, policy, or template to steer the agent? If not, could someone write one in days?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Verifiable output: Is the output structured and checkable, such as a report, filing, extraction, or decision memo?",
+   "html": "<strong>Verifiable output:</strong> Is the output structured and checkable, such as a report, filing, extraction, or decision memo?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Definability: In one sentence each, can you name the trigger, the inputs, and what done looks like?",
+   "html": "<strong>Definability:</strong> In one sentence each, can you name the trigger, the inputs, and what done looks like?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Commercial shape: should we build it?",
+   "html": "Commercial shape: should we build it?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Business value: Is there a measurable outcome the business cares about, such as cost, cycle time, capacity, revenue generation, or risk reduction?",
+   "html": "<strong>Business value:</strong> Is there a measurable outcome the business cares about, such as cost, cycle time, capacity, revenue generation, or risk reduction?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Volume and frequency: Are volume and frequency high enough that automation clears an ROI bar once cost per case is included?",
+   "html": "<strong>Volume and frequency:</strong> Are volume and frequency high enough that automation clears an ROI bar once cost per case is included?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Error tolerance: Can the workflow tolerate the agent's error mode and risk profile? If not, what human review and controls would it need?",
+   "html": "<strong>Error tolerance:</strong> Can the workflow tolerate the agent&#x27;s error mode and risk profile? If not, what human review and controls would it need?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Compensating controls: Are controls layered (for example, a human maker-checker process, reconciliations, attestations), so that one missed check does not always lead to an agent error reaching the final output?",
+   "html": "<strong>Compensating controls:</strong> Are controls layered (for example, a human maker-checker process, reconciliations, attestations), so that one missed check does not always lead to an agent error reaching the final output?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Durability: Will this still be worth having in a year, or are new model capabilities likely to make it unnecessary in the short term?",
+   "html": "<strong>Durability:</strong> Will this still be worth having in a year, or are new model capabilities likely to make it unnecessary in the short term?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Together, the two halves of the checklist place a use case on the grid in Figure 4.",
+   "html": "Together, the two halves of the checklist place a use case on the grid in Figure 4."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/4f0ca309353c4b211184e931b139c28ae3718531.png",
+   "alt": "Technical fit and commercial fit grid",
+   "caption": "Figure 4: How a use case fits technical and commercial criteria for agent development.",
+   "local": "img/04.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Checkpoint: is the use case ready to build?",
+   "html": "Checkpoint: is the use case ready to build?"
+  },
+  {
+   "type": "paragraph",
+   "text": "A use case can be agent-shaped and valuable, but still not ready to build. This checkpoint looks at what the build will require and asks whether each of the items below is in place or has a firm date. Only then is a dedicated team assigned:",
+   "html": "A use case can be agent-shaped and valuable, but still not ready to build. This checkpoint looks at what the build will require and asks whether each of the items below is in place or has a firm date. Only then is a dedicated team assigned:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Systems and environments: source systems and APIs named, credentials and network paths confirmed, and a test environment that mirrors production, so neither the MCP servers nor the prod environment is blocked later.",
+     "html": "<strong>Systems and environments:</strong> source systems and APIs named, credentials and network paths confirmed, and a test environment that mirrors production, so neither the MCP servers nor the prod environment is blocked later."
+    },
+    {
+     "text": "Process knowledge: current standard operating procedures (SOPs), documented decision logic, and the edge cases experienced people handle by instinct.",
+     "html": "<strong>Process knowledge:</strong> current standard operating procedures (SOPs), documented decision logic, and the edge cases experienced people handle by instinct."
+    },
+    {
+     "text": "Data access: read access to live production data, ideally with a way to snapshot it. This lets the team build evals from snapshots of live systems rather than hand-picked historical cases, and reach production shadow mode sooner.",
+     "html": "<strong>Data access:</strong> read access to live production data, ideally with a way to snapshot it. This lets the team build evals from snapshots of live systems rather than hand-picked historical cases, and reach production shadow mode sooner."
+    },
+    {
+     "text": "People: a business DRI with the authority to settle disputed cases, SMEs with dedicated weekly time for review, an engineer who can build and deploy the connectors, an executive sponsor who can unblock, and teams that are ready to adopt the new ways of working. Even a strong agent will have little impact if the organization is not ready to change its ways of working.",
+     "html": "<strong>People:</strong> a business DRI with the authority to settle disputed cases, SMEs with dedicated weekly time for review, an engineer who can build and deploy the connectors, an executive sponsor who can unblock, and teams that are ready to adopt the new ways of working. Even a strong agent will have little impact if the organization is not ready to change its ways of working."
+    },
+    {
+     "text": "Security and compliance: the review path identified and started early enough to run in parallel with the build, rather than at go-live.",
+     "html": "<strong>Security and compliance:</strong> the review path identified and started early enough to run in parallel with the build, rather than at go-live."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "In our experience, most of the schedule risk in a build sits in this list. We suggest starting access requests, environment provisioning, and security and architecture reviews on day one, since they often depend on other teams and can take longer than the build itself.",
+   "html": "In our experience, most of the schedule risk in a build sits in this list. We suggest starting access requests, environment provisioning, and security and architecture reviews on day one, since they often depend on other teams and can take longer than the build itself."
+  },
+  {
+   "type": "paragraph",
+   "text": "A use case that is agent-shaped but not yet ready goes to Delay (Figure 2), with a short list of what needs to change. Use cases that pass both checkpoints get a dedicated team and move on to Phase 2: Discover and design.",
+   "html": "A use case that is agent-shaped but not yet ready goes to Delay (Figure 2), with a short list of what needs to change. Use cases that pass both checkpoints get a dedicated team and move on to Phase 2: Discover and design."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Phase 2: Discover and design",
+   "html": "Phase 2: Discover and design"
+  },
+  {
+   "type": "paragraph",
+   "text": "Once a use case has passed prioritization, the next phase is discovery and design. Discovery and design run together because each sharpens the other.",
+   "html": "Once a use case has passed prioritization, the next phase is discovery and design. Discovery and design run together because each sharpens the other."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "02 Discover the use case",
+   "html": "02 Discover the use case"
+  },
+  {
+   "type": "paragraph",
+   "text": "The reality is that in most enterprises, the knowledge of how the work is done today is not written down, and where it is, it is often out of date. It sits with the time-constrained people who do the work, so discovery needs to use their time well.",
+   "html": "The reality is that in most enterprises, the knowledge of how the work is done today is not written down, and where it is, it is often out of date. It sits with the time-constrained people who do the work, so discovery needs to use their time well."
+  },
+  {
+   "type": "paragraph",
+   "text": "Discovery moves fastest when you have:",
+   "html": "Discovery moves fastest when you have:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Well-defined SOPs;",
+     "html": "Well-defined SOPs;"
+    },
+    {
+     "text": "Clearly articulated edge cases;",
+     "html": "Clearly articulated edge cases;"
+    },
+    {
+     "text": "One business DRI who settles conflicting information;",
+     "html": "One business DRI who settles conflicting information;"
+    },
+    {
+     "text": "SMEs with dedicated review time; and",
+     "html": "SMEs with dedicated review time; and"
+    },
+    {
+     "text": "Recordings of discovery sessions for Claude to analyze.",
+     "html": "Recordings of discovery sessions for Claude to analyze."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We suggest running discovery as a series of deep-dive sessions with business subject matter experts (SMEs) and engineers. In these sessions, we observe the workflow end to end, capturing each step as well as the systems and tools used.",
+   "html": "We suggest running discovery as a series of deep-dive sessions with business subject matter experts (SMEs) and engineers. In these sessions, we observe the workflow end to end, capturing each step as well as the systems and tools used."
+  },
+  {
+   "type": "paragraph",
+   "text": "We also recommend recording baseline metrics (volume, cycle time, error rate, and whatever quality measure the team uses), which become the value baseline for the use case.",
+   "html": "We also recommend recording baseline metrics (volume, cycle time, error rate, and whatever quality measure the team uses), which become the value baseline for the use case."
+  },
+  {
+   "type": "paragraph",
+   "text": "These sessions produce an Agent Requirement Document (ARD), similar to a product requirement document. It covers:",
+   "html": "These sessions produce an Agent Requirement Document (ARD), similar to a product requirement document. It covers:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Business problem and impact",
+     "html": "Business problem and impact"
+    },
+    {
+     "text": "Current-state workflow",
+     "html": "Current-state workflow"
+    },
+    {
+     "text": "Proposed agent scope",
+     "html": "Proposed agent scope"
+    },
+    {
+     "text": "Guardrails and human review",
+     "html": "Guardrails and human review"
+    },
+    {
+     "text": "Evaluation and success criteria",
+     "html": "Evaluation and success criteria"
+    },
+    {
+     "text": "Security and governance",
+     "html": "Security and governance"
+    },
+    {
+     "text": "Roles, risks, and timeline",
+     "html": "Roles, risks, and timeline"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Surfacing the risks and dependencies in each of these sections during discovery gives each one an owner and time to resolve it alongside the build. The same issues found the week before go-live are the unwelcome surprises that typically push the timeline out.",
+   "html": "Surfacing the risks and dependencies in each of these sections during discovery gives each one an owner and time to resolve it alongside the build. The same issues found the week before go-live are the unwelcome surprises that typically push the timeline out."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "We suggest starting the ARD on day one of discovery, before most sections can be filled in. The gaps in the draft set the agenda for each deep-dive session, which is a far better use of an expert's hour than an open-ended interview.",
+   "html": "We suggest starting the ARD on day one of discovery, before most sections can be filled in. The gaps in the draft set the agenda for each deep-dive session, which is a far better use of an expert&#x27;s hour than an open-ended interview."
+  },
+  {
+   "type": "paragraph",
+   "text": "The draft is also an early indication of whether the scope is too narrow to scale or too wide to be technically feasible. By the end of discovery, the ARD is the working document the agent design starts from.",
+   "html": "The draft is also an early indication of whether the scope is too narrow to scale or too wide to be technically feasible. By the end of discovery, the ARD is the working document the agent design starts from."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "03 Design the agent architecture",
+   "html": "03 Design the agent architecture"
+  },
+  {
+   "type": "paragraph",
+   "text": "The agent architecture design starts from the current-state process captured in discovery.",
+   "html": "The agent architecture design starts from the current-state process captured in discovery."
+  },
+  {
+   "type": "paragraph",
+   "text": "Before designing the agent, we suggest reimagining the process: what should the end-to-end workflow look like with an agent in it? Some steps will go away, some will be added, and the flow itself may change.",
+   "html": "Before designing the agent, we suggest reimagining the process: what should the end-to-end workflow look like with an agent in it? Some steps will go away, some will be added, and the flow itself may change."
+  },
+  {
+   "type": "paragraph",
+   "text": "It helps to plan early how the new process will fit with the related workflows that depend on it. The target state then sets out which steps the agent takes, which stay with people, what those people will do differently, where a person reviews the agent's work, and what happens to a case the agent cannot handle.",
+   "html": "It helps to plan early how the new process will fit with the related workflows that depend on it. The target state then sets out which steps the agent takes, which stay with people, what those people will do differently, where a person reviews the agent&#x27;s work, and what happens to a case the agent cannot handle."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "Write it at the same level of detail as the current state, so SMEs can lay the two side by side and confirm nothing they do today has been dropped.",
+   "html": "Write it at the same level of detail as the current state, so SMEs can lay the two side by side and confirm nothing they do today has been dropped."
+  },
+  {
+   "type": "paragraph",
+   "text": "Then design the agent architecture for that workflow: the triggers, the tools, the decision points, the escalation paths, and how the work splits into sub-agents and tools. Building effective agents lists the composable patterns we reach for first.",
+   "html": "Then design the agent architecture for that workflow: the triggers, the tools, the decision points, the escalation paths, and how the work splits into sub-agents and tools. <a href=\"https://www.anthropic.com/engineering/building-effective-agents\">Building effective agents</a> lists the composable patterns we reach for first."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "04 Design the agent platform",
+   "html": "04 Design the agent platform"
+  },
+  {
+   "type": "paragraph",
+   "text": "Next, we design the agent platform, which includes the MCP servers that connect the agent to the company's systems, the runtime the agent runs in, and the supporting infrastructure around them.",
+   "html": "Next, we design the agent platform, which includes the MCP servers that connect the agent to the company&#x27;s systems, the runtime the agent runs in, and the supporting infrastructure around them."
+  },
+  {
+   "type": "paragraph",
+   "text": "On a first build, we typically design these platform components alongside the use case, because they are hard to get right in the abstract. After that, the platform should carry over, so each new agent in the same business unit builds on it rather than redesigning it.",
+   "html": "On a first build, we typically design these platform components alongside the use case, because they are hard to get right in the abstract. After that, the platform should carry over, so each new agent in the same business unit builds on it rather than redesigning it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "Designing a centralized agent platform, such as a shared agent runtime and MCP gateway, lets agent-building teams significantly reduce the time they spend on this step. In our experience, one platform per enterprise or business unit works well; a new platform for each use case does not.",
+   "html": "Designing a centralized agent platform, such as a shared agent runtime and MCP gateway, lets agent-building teams significantly reduce the time they spend on this step. In our experience, one platform per enterprise or business unit works well; a new platform for each use case does not."
+  },
+  {
+   "type": "paragraph",
+   "text": "MCP servers. We decide how each tool in the architecture connects to the company's systems, which in practice means designing the MCP servers . List the reads and writes each step needs, group them into servers (usually one per source system), and design tools around the agent's tasks rather than mirroring every API endpoint. Writing effective tools for agents goes deeper on tool design.",
+   "html": "<strong>MCP servers.</strong> We decide how each tool in the architecture connects to the company&#x27;s systems, which in practice means <a href=\"https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp\">designing the MCP servers</a>. List the reads and writes each step needs, group them into servers (usually one per source system), and design tools around the agent&#x27;s tasks rather than mirroring every API endpoint. <a href=\"https://www.anthropic.com/engineering/writing-tools-for-agents\">Writing effective tools for agents</a> goes deeper on tool design."
+  },
+  {
+   "type": "paragraph",
+   "text": "Agent runtime. The agent runtime is the sandboxed environment where the agent runs and its tools execute, and its design must account for isolation, credential handling, and network access. Securely deploying AI agents goes deeper on sandboxing options.",
+   "html": "<strong>Agent runtime.</strong> The agent runtime is the sandboxed environment where the agent runs and its tools execute, and its design must account for isolation, credential handling, and network access. <a href=\"https://code.claude.com/docs/en/agent-sdk/secure-deployment\">Securely deploying AI agents</a> goes deeper on sandboxing options."
+  },
+  {
+   "type": "paragraph",
+   "text": "Supporting infrastructure. Alongside the runtime, the platform must cover container lifecycle management, session state storage, and observability. Investing time in setting up these components early will reduce time spent on production setup later.",
+   "html": "<strong>Supporting infrastructure.</strong> Alongside the runtime, the platform must cover container lifecycle management, session state storage, and observability. Investing time in setting up these components early will reduce time spent on production setup later."
+  },
+  {
+   "type": "paragraph",
+   "text": "The runtime and infrastructure can be hosted by Anthropic (see Claude Managed Agents in public beta), a third-party provider, or inside your own infrastructure (see Self-hosted Claude Managed Agents , which keeps the managed harness while the agent runs on premises).",
+   "html": "The runtime and infrastructure can be hosted by Anthropic (see <a href=\"https://www.anthropic.com/engineering/managed-agents\">Claude Managed Agents</a> in public beta), a third-party provider, or inside your own infrastructure (see <a href=\"https://platform.claude.com/docs/en/managed-agents/self-hosted\">Self-hosted Claude Managed Agents</a>, which keeps the managed harness while the agent runs on premises)."
+  },
+  {
+   "type": "paragraph",
+   "text": "In our experience, teams usually decide based on existing constraints such as where the data can go, what the platform team already operates, and who will maintain the agent after handover, rather than on the agent itself. They also weigh how much infrastructure they want to manage, and have the capacity to manage, themselves.",
+   "html": "In our experience, teams usually decide based on existing constraints such as where the data can go, what the platform team already operates, and who will maintain the agent after handover, rather than on the agent itself. They also weigh how much infrastructure they want to manage, and have the capacity to manage, themselves."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "05 Design the acceptance criteria",
+   "html": "05 Design the acceptance criteria"
+  },
+  {
+   "type": "paragraph",
+   "text": "This is everything the approvers will judge the agent on. It includes the most critical components that define the agent's value, risk, and functionality. The criteria cover:",
+   "html": "This is everything the approvers will judge the agent on. It includes the most critical components that define the agent&#x27;s value, risk, and functionality. The criteria cover:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Accuracy targets: how they are measured, including sampling coverage and the approach to regression testing.",
+     "html": "<strong>Accuracy targets:</strong> how they are measured, including sampling coverage and the approach to regression testing."
+    },
+    {
+     "text": "Critical errors: a short list of mistakes, agreed upon with risk and compliance, that the agent must never make or that must always be caught. Tiering types of risk allows the team to set accuracy targets per risk tier.",
+     "html": "<strong>Critical errors:</strong> a short list of mistakes, agreed upon with risk and compliance, that the agent must never make or that must always be caught. Tiering types of risk allows the team to set accuracy targets per risk tier."
+    },
+    {
+     "text": "Human-in-the-loop checkpoints : guardrails on high-risk or irreversible actions.",
+     "html": "<strong>Human-in-the-loop checkpoints</strong>: guardrails on high-risk or irreversible actions."
+    },
+    {
+     "text": "Entitlements: which systems and data the agent can read, which it can write to, and what stays human-only.",
+     "html": "<strong>Entitlements:</strong> which systems and data the agent can read, which it can write to, and what stays human-only."
+    },
+    {
+     "text": "Interaction: how the agent is triggered, where users see its output, and how they escalate or override it.",
+     "html": "<strong>Interaction:</strong> how the agent is triggered, where users see its output, and how they escalate or override it."
+    },
+    {
+     "text": "Business metrics: the leading and lagging measures, and how each will be baselined.",
+     "html": "<strong>Business metrics:</strong> the leading and lagging measures, and how each will be baselined."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We recommend agreeing to these criteria in writing, with the teams who will sign off on them, before the build starts. Treat specific quality targets as a starting point, and adjust them once you have run real experiments with real data, since it is often hard to know what is achievable before then. Then lock the targets before production testing, because a bar that keeps moving is a common reason a go-live is delayed (Figure 5). The agreed bar is a gate for go-live, not a ceiling: the team can continue improving the agent after it is live.",
+   "html": "We recommend agreeing to these criteria in writing, with the teams who will sign off on them, before the build starts. Treat specific quality targets as a starting point, and adjust them once you have run real experiments with real data, since it is often hard to know what is achievable before then. Then lock the targets before production testing, because a bar that keeps moving is a common reason a go-live is delayed (Figure 5). The agreed bar is a gate for go-live, not a ceiling: the team can continue improving the agent after it is live."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/d1be236761a1aad73031d9e9dad1f93236c5e967.gif",
+   "alt": "A bar set after the results keeps moving, while a bar agreed at design time turns go-live into a go/no-go decision",
+   "caption": "Figure 5: An acceptance bar set after the results compared with one agreed at design time.",
+   "local": "img/05.gif"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Phase 3: Build, evaluate, and prove it in production",
+   "html": "Phase 3: Build, evaluate, and prove it in production"
+  },
+  {
+   "type": "paragraph",
+   "text": "A team building agents typically runs the build in five steps:",
+   "html": "A team building agents typically runs the build in five steps:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Build a prototype of the agent;",
+     "html": "Build a prototype of the agent;"
+    },
+    {
+     "text": "Create the evals that define what good looks like;",
+     "html": "Create the evals that define what good looks like;"
+    },
+    {
+     "text": "Hillclimb the agent against those evals;",
+     "html": "Hillclimb the agent against those evals;"
+    },
+    {
+     "text": "Set up production; and",
+     "html": "Set up production; and"
+    },
+    {
+     "text": "Run the agent in production shadow mode alongside the team that does the work today.",
+     "html": "Run the agent in production shadow mode alongside the team that does the work today."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "In practice, the steps overlap, as we keep adding to the evals and hillclimbing through production shadow mode, but we find it useful to start them in this order.",
+   "html": "In practice, the steps overlap, as we keep adding to the evals and <a href=\"https://claude.dev/blog/automating-eval-design-and-hillclimbing/\">hillclimbing</a> through production shadow mode, but we find it useful to start them in this order."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "06 Build the agent prototype",
+   "html": "06 Build the agent prototype"
+  },
+  {
+   "type": "paragraph",
+   "text": "Here we build the day zero prototype, using the SOP and the ARD as the basis of the first agent spec. The prototype brings together the agent's core building blocks: the system prompt, the skills that capture how the work is done , the tools it uses to reach company systems, and the knowledge it draws on. These are the same pieces the team will refine during hillclimbing.",
+   "html": "Here we build the day zero prototype, using the SOP and the ARD as the basis of the first agent spec. The prototype brings together the agent&#x27;s core building blocks: the system prompt, <a href=\"https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work\">the skills that capture how the work is done</a>, the tools it uses to reach company systems, and the knowledge it draws on. These are the same pieces the team will refine during hillclimbing."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "SMEs give feedback on a prototype much faster than on a written spec, and the sponsor sees progress early.",
+   "html": "SMEs give feedback on a prototype much faster than on a written spec, and the sponsor sees progress early."
+  },
+  {
+   "type": "paragraph",
+   "text": "Once the SMEs have reacted to the demo, we build the first working version of the agent on the chosen runtime.",
+   "html": "Once the SMEs have reacted to the demo, we build the first working version of the agent on the chosen runtime."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "07 Create the evals",
+   "html": "07 Create the evals"
+  },
+  {
+   "type": "paragraph",
+   "text": "We measure the agent against a golden dataset: a set of real cases, with the inputs the agent sees and the outputs the work should produce.",
+   "html": "We measure the agent against a golden dataset: a set of real cases, with the inputs the agent sees and the outputs the work should produce."
+  },
+  {
+   "type": "paragraph",
+   "text": "The closer the eval data is to production, the better. An agent improves by learning from the work it will actually do, and the longer it is built on data that differs from production, the longer its performance will remain suboptimal. The best starting point is a snapshot of every production system the agent reads, for all cases in a period, rather than a set of past cases that SMEs pick and export by hand.",
+   "html": "The closer the eval data is to production, the better. An agent improves by learning from the work it will actually do, and the longer it is built on data that differs from production, the longer its performance will remain suboptimal. The best starting point is a snapshot of every production system the agent reads, for all cases in a period, rather than a set of past cases that SMEs pick and export by hand."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "Build evals from snapshots of the production systems the agent will use, served through mock MCP servers that match their production equivalents. When the eval data and the mocks are faithful to the shape of production, there are far fewer surprises when the agent is promoted to production and goes live.",
+   "html": "Build evals from snapshots of the production systems the agent will use, served through mock MCP servers that match their production equivalents. When the eval data and the mocks are faithful to the shape of production, there are far fewer surprises when the agent is promoted to production and goes live."
+  },
+  {
+   "type": "paragraph",
+   "text": "Using production data has two benefits. First, it removes an intermediate step: the team does not need to hillclimb on historical offline data first and then rework the agent once it meets live data. Second, it front-loads the work of setting up the prod environment before the build rather than after it.",
+   "html": "Using production data has two benefits. First, it removes an intermediate step: the team does not need to hillclimb on historical offline data first and then rework the agent once it meets live data. Second, it front-loads the work of setting up the prod environment before the build rather than after it."
+  },
+  {
+   "type": "paragraph",
+   "text": "This approach avoids asking SMEs to craft test cases and instead keeps their bandwidth for reviewing the agent's output, marking where it went wrong, and giving plain-text feedback on what it should have done.",
+   "html": "This approach avoids asking SMEs to craft test cases and instead keeps their bandwidth for reviewing the agent&#x27;s output, marking where it went wrong, and giving plain-text feedback on what it should have done."
+  },
+  {
+   "type": "paragraph",
+   "text": "We usually recommend building a simple review UI so SMEs can do this without touching code. Behind it sits an evaluation harness: one command runs every test case through the agent, grades the results, and reports a score, so each round of feedback can be compared with the last.",
+   "html": "We usually recommend building a simple review UI so SMEs can do this without touching code. Behind it sits an evaluation harness: one command runs every test case through the agent, grades the results, and reports a score, so each round of feedback can be compared with the last."
+  },
+  {
+   "type": "paragraph",
+   "text": "An agent turns that feedback into proposed prompt or skill changes for an engineer to review, and each correction becomes a new eval case.",
+   "html": "An agent turns that feedback into proposed prompt or skill changes for an engineer to review, and each correction becomes a new eval case."
+  },
+  {
+   "type": "paragraph",
+   "text": "If read access to live data is not available early, the team can start from historical cases, with SMEs annotating the reasoning behind each outcome. This gets the build moving, but usually creates more work in production shadow mode, because historical records lean toward the common paths and rarely include the reasoning.",
+   "html": "If read access to live data is not available early, the team can start from historical cases, with SMEs annotating the reasoning behind each outcome. This gets the build moving, but usually creates more work in production shadow mode, because historical records lean toward the common paths and rarely include the reasoning."
+  },
+  {
+   "type": "paragraph",
+   "text": "Synthetic data can also sound like a good workaround, but we advise against relying on it beyond first prototypes, since it is hard to reach good eval quality with it. A better option is sanitized and masked historical data that keeps the structure and messiness the agent will actually face.",
+   "html": "Synthetic data can also sound like a good workaround, but we advise against relying on it beyond first prototypes, since it is hard to reach good eval quality with it. A better option is sanitized and masked historical data that keeps the structure and messiness the agent will actually face."
+  },
+  {
+   "type": "paragraph",
+   "text": "Whichever source the team uses to create evals, a few rules hold:",
+   "html": "Whichever source the team uses to create evals, a few rules hold:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Freeze inputs as the agent sees them. No pre-cleaning or cherry-picking: if production data is messy, the eval data should be messy too.",
+     "html": "<strong>Freeze inputs as the agent sees them.</strong> No pre-cleaning or cherry-picking: if production data is messy, the eval data should be messy too."
+    },
+    {
+     "text": "Match production proportions. Cover common paths, edge cases, and known hard variants in roughly the same mix the team sees today.",
+     "html": "<strong>Match production proportions.</strong> Cover common paths, edge cases, and known hard variants in roughly the same mix the team sees today."
+    },
+    {
+     "text": "Keep the rationale, not just the label. A pass or fail with no reasoning tells you the agent is wrong, but gives no context to help fix the issue.",
+     "html": "<strong>Keep the rationale, not just the label.</strong> A pass or fail with no reasoning tells you the agent is wrong, but gives no context to help fix the issue."
+    },
+    {
+     "text": "Version and lock the set. Hillclimb against a frozen version and add new cases to the next one. Sometimes a case turns out to be wrong and needs to be removed or corrected, especially when the set is small. When that happens, account for it before comparing two agent runs to ensure that a score change reflects a change in agent performance and not the eval set.",
+     "html": "<strong>Version and lock the set.</strong> Hillclimb against a frozen version and add new cases to the next one. Sometimes a case turns out to be wrong and needs to be removed or corrected, especially when the set is small. When that happens, account for it before comparing two agent runs to ensure that a score change reflects a change in agent performance and not the eval set."
+    },
+    {
+     "text": "Keep a held-out set. Repeated changes to prompts and skills can tune the agent to the eval set rather than the task. Keep a set of cases the team does not use for hillclimbing and check against it before each release.",
+     "html": "<strong>Keep a held-out set.</strong> Repeated changes to prompts and skills can tune the agent to the eval set rather than the task. Keep a set of cases the team does not use for hillclimbing and check against it before each release."
+    },
+    {
+     "text": "Agree on sensitive data handling. Settle how sensitive data is handled before any of it moves.",
+     "html": "<strong>Agree on sensitive data handling.</strong> Settle how sensitive data is handled before any of it moves."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Next, we recommend turning the acceptance criteria from Phase 2 into graders. These are either code-based checks where an answer can be matched, or a model score against an SME-drafted rubric for judgment calls (with SMEs reviewing a sample).",
+   "html": "Next, we recommend turning the acceptance criteria from Phase 2 into graders. These are either code-based checks where an answer can be matched, or a model score against an SME-drafted rubric for judgment calls (with SMEs reviewing a sample)."
+  },
+  {
+   "type": "paragraph",
+   "text": "We typically weight the graders by what an error costs. In most regulated workflows, a missed error matters far more than a false alarm. Demystifying evals for AI agents is the reference we work from.",
+   "html": "We typically weight the graders by what an error costs. In most regulated workflows, a missed error matters far more than a false alarm. <a href=\"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents\">Demystifying evals for AI agents</a> is the reference we work from."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "08 Hillclimb on the evals",
+   "html": "08 Hillclimb on the evals"
+  },
+  {
+   "type": "paragraph",
+   "text": "We refer to hillclimbing as the iterative process of refining agent instructions to improve task performance on a benchmark until it meets the acceptance criteria. The team typically leverages Claude Code-based workflows to review agent runs, identify failure modes, and propose improvements. A typical hillclimbing iteration looks like:",
+   "html": "We refer to hillclimbing as the iterative process of refining agent instructions to improve task performance on a benchmark until it meets the acceptance criteria. The team typically leverages Claude Code-based workflows to review agent runs, identify failure modes, and propose improvements. A typical hillclimbing iteration looks like:"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "Run the full set. Run every case, ideally with several trials each.",
+     "html": "<strong>Run the full set.</strong> Run every case, ideally with several trials each."
+    },
+    {
+     "text": "Read the traces. Have SMEs look at the output and the full transcript (the tool calls, reasoning, and intermediate results) to identify the positive and negative steps the agent takes.",
+     "html": "<strong>Read the traces.</strong> Have SMEs look at the output and the full transcript (the tool calls, reasoning, and intermediate results) to identify the positive and negative steps the agent takes."
+    },
+    {
+     "text": "Cluster the failures. The team uses Claude Code to parse large numbers of agent trajectories and SME feedback. This helps identify root causes and report clusters of failure modes, such as stopping before verifying the output or choosing the wrong tool. We typically fix the most common mode first, rather than the most recent case. Clustering before patching is what keeps the agent tuned to the end-to-end workflow rather than to individual cases.",
+     "html": "<strong>Cluster the failures.</strong> The team uses Claude Code to parse large numbers of agent trajectories and SME feedback. This helps identify root causes and report clusters of failure modes, such as stopping before verifying the output or choosing the wrong tool. We typically fix the most common mode first, rather than the most recent case. Clustering before patching is what keeps the agent tuned to the end-to-end workflow rather than to individual cases."
+    },
+    {
+     "text": "Patch the primitives. Change the system prompt, tools, or skills to close that failure mode, then rerun the full set to confirm it improved and that nothing else regressed.",
+     "html": "<strong>Patch the primitives.</strong> Change the system prompt, tools, or skills to close that failure mode, then rerun the full set to confirm it improved and that nothing else regressed."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We often fix the ground truth as well as the agent. For example, a claims reviewer might have labeled a case \"approve,\" while the agent correctly denied it because the policy was updated last quarter.",
+   "html": "We often fix the ground truth as well as the agent. For example, a claims reviewer might have labeled a case &quot;approve,&quot; while the agent correctly denied it because the policy was updated last quarter."
+  },
+  {
+   "type": "paragraph",
+   "text": "We also recommend shipping versioned releases so there is a clear record of which version produced which result, and continuing until the agent meets the acceptance criteria on the golden dataset.",
+   "html": "We also recommend shipping versioned releases so there is a clear record of which version produced which result, and continuing until the agent meets the acceptance criteria on the golden dataset."
+  },
+  {
+   "type": "paragraph",
+   "text": "Before starting, teams may set a budget and a stop rule for hillclimbing, since each round runs every case along with the graders, and the cost of long agent runs can add up quickly. Teams can use a smaller subset of cases for quick checks outside of the hillclimb loop, and save full runs for changes worth confirming.",
+   "html": "Before starting, teams may set a budget and a stop rule for hillclimbing, since each round runs every case along with the graders, and the cost of long agent runs can add up quickly. Teams can use a smaller subset of cases for quick checks outside of the hillclimb loop, and save full runs for changes worth confirming."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/4bc22d4badb3f1caa942eec16fba52e65434e7ec.gif",
+   "alt": "The hillclimb loop of four steps, next to versioned releases rising toward the acceptance bar",
+   "caption": "Figure 6: The hillclimb loop and versioned releases toward the acceptance bar. Figures are illustrative.",
+   "local": "img/06.gif"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "09 Set up the prod environment",
+   "html": "09 Set up the prod environment"
+  },
+  {
+   "type": "paragraph",
+   "text": "Once the agent clears the bar on the golden dataset, we promote the stack into the production environment. The internal build team:",
+   "html": "Once the agent clears the bar on the golden dataset, we promote the stack into the production environment. The internal build team:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Deploys the MCP servers, containers, and agent runtime from the test environment into production;",
+     "html": "Deploys the MCP servers, containers, and agent runtime from the test environment into production;"
+    },
+    {
+     "text": "Repoints each tool at the production systems of record with production credentials;",
+     "html": "Repoints each tool at the production systems of record with production credentials;"
+    },
+    {
+     "text": "Integrates the agent with the surrounding systems it reads from and writes back to, such as case management, ticketing, or document stores;",
+     "html": "Integrates the agent with the surrounding systems it reads from and writes back to, such as case management, ticketing, or document stores;"
+    },
+    {
+     "text": "Implements the trigger workflow that starts the agent, such as a schedule, an event from an upstream system, or a user request;",
+     "html": "Implements the trigger workflow that starts the agent, such as a schedule, an event from an upstream system, or a user request;"
+    },
+    {
+     "text": "Deploys the agent UI where users and reviewers see its output and act on it; and",
+     "html": "Deploys the agent UI where users and reviewers see its output and act on it; and"
+    },
+    {
+     "text": "Implements the agent identity, access controls, and entitlements agreed in the acceptance criteria.",
+     "html": "Implements the agent identity, access controls, and entitlements agreed in the acceptance criteria."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Once the environment is set up, we recommend running a production smoke test to confirm the agent reaches every tool and can complete a case.",
+   "html": "Once the environment is set up, we recommend running a production smoke test to confirm the agent reaches every tool and can complete a case."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "10 Run in production shadow mode",
+   "html": "10 Run in production shadow mode"
+  },
+  {
+   "type": "paragraph",
+   "text": "With the production stack in place, we run the agent on live cases alongside the current process, without acting on its outputs. SMEs grade the agent and the current process on the same rubric.",
+   "html": "With the production stack in place, we run the agent on live cases alongside the current process, without acting on its outputs. SMEs grade the agent and the current process on the same rubric."
+  },
+  {
+   "type": "paragraph",
+   "text": "Any agent errors found through this process are added to the golden dataset, and the team continues hillclimbing. Shadow mode also builds confidence in the agent before go-live, measures cost and latency, and surfaces the integration problems that never appear in a test environment.",
+   "html": "Any agent errors found through this process are added to the golden dataset, and the team continues hillclimbing. Shadow mode also builds confidence in the agent before go-live, measures cost and latency, and surfaces the integration problems that never appear in a test environment."
+  },
+  {
+   "type": "paragraph",
+   "text": "Pro tip",
+   "html": "Pro tip"
+  },
+  {
+   "type": "paragraph",
+   "text": "Get the agent into production shadow mode as early as possible. Hillclimbing can continue here, which reduces or removes the need to hillclimb on snapshots. The team can keep snapshotting live cases into the static eval set while the agent runs on real work.",
+   "html": "Get the agent into production shadow mode as early as possible. Hillclimbing can continue here, which reduces or removes the need to hillclimb on snapshots. The team can keep snapshotting live cases into the static eval set while the agent runs on real work."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Phase 4: Go live",
+   "html": "Phase 4: Go live"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "11 Finalize go-live sign-off",
+   "html": "11 Finalize go-live sign-off"
+  },
+  {
+   "type": "paragraph",
+   "text": "By this point, the go-live decision should be close to mechanical: stakeholder teams have already agreed to the criteria set in Phase 2. Evidence against those criteria has already been gathered in Phase 3.",
+   "html": "By this point, the go-live decision should be close to mechanical: stakeholder teams have already agreed to the criteria set in Phase 2. Evidence against those criteria has already been gathered in Phase 3."
+  },
+  {
+   "type": "paragraph",
+   "text": "The team records the go/no-go decision with the evidence and finalizes sign-off from the business sponsor as well as any required governance stakeholders.",
+   "html": "The team records the go/no-go decision with the evidence and finalizes sign-off from the business sponsor as well as any required governance stakeholders."
+  },
+  {
+   "type": "paragraph",
+   "text": "Two failure modes are still common at this phase:",
+   "html": "Two failure modes are still common at this phase:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "No single decision owner. Several stakeholders each hold part of the decision, so go/no-go stalls with no one able to make the call.",
+     "html": "<strong>No single decision owner.</strong> Several stakeholders each hold part of the decision, so go/no-go stalls with no one able to make the call."
+    },
+    {
+     "text": "Operations are not ready. There is no named owner, rollback trigger, or trained team yet. In regulated settings, the governance documents may not reflect the new process.",
+     "html": "<strong>Operations are not ready.</strong> There is no named owner, rollback trigger, or trained team yet. In regulated settings, the governance documents may not reflect the new process."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "This is where agreeing acceptance criteria early, with the right stakeholders, pays off. The approvers are confirming a bar they set with evidence they asked for.",
+   "html": "This is where agreeing acceptance criteria early, with the right stakeholders, pays off. The approvers are confirming a bar they set with evidence they asked for."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Phase 5: Sustain",
+   "html": "Phase 5: Sustain"
+  },
+  {
+   "type": "paragraph",
+   "text": "Once the agent is signed off, the last phase is to roll it out and keep it working. Unlike Phases 1 to 4, this phase does not end until the agent is retired.",
+   "html": "Once the agent is signed off, the last phase is to roll it out and keep it working. Unlike Phases 1 to 4, this phase does not end until the agent is retired."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "12 Plan the rollout",
+   "html": "12 Plan the rollout"
+  },
+  {
+   "type": "paragraph",
+   "text": "Teams need to decide whether to roll an agent out all at once, for certain case types first, or through a time-boxed pilot. In a phased rollout, the team starts with the case types where the agent did best in production shadow mode and then widens the scope.",
+   "html": "Teams need to decide whether to roll an agent out all at once, for certain case types first, or through a time-boxed pilot. In a phased rollout, the team starts with the case types where the agent did best in production shadow mode and then widens the scope."
+  },
+  {
+   "type": "paragraph",
+   "text": "Human review comes down the same way. Most agents in regulated work launch with a person checking some or all of their output, along with an agreement with the business and risk teams on the evidence that lets them move to reviewing smaller samples.",
+   "html": "Human review comes down the same way. Most agents in regulated work launch with a person checking some or all of their output, along with an agreement with the business and risk teams on the evidence that lets them move to reviewing smaller samples."
+  },
+  {
+   "type": "paragraph",
+   "text": "We also recommend planning the cutover before go-live, including cases already in flight, and defining a rollback trigger specific enough for whoever is on call to act on without a meeting.",
+   "html": "We also recommend planning the cutover before go-live, including cases already in flight, and defining a rollback trigger specific enough for whoever is on call to act on without a meeting."
+  },
+  {
+   "type": "paragraph",
+   "text": "The team also trains the people who will work with the agent. They need to know what it does, what it does not do, how to escalate, and how to override it. And they need to know that overriding it is expected rather than a sign that something has gone wrong.",
+   "html": "The team also trains the people who will work with the agent. They need to know what it does, what it does not do, how to escalate, and how to override it. And they need to know that overriding it is expected rather than a sign that something has gone wrong."
+  },
+  {
+   "type": "paragraph",
+   "text": "Training is not enough on its own, so plan for change management too. Explaining how the agent works often does not change how people work. For each group of users, explain why they should use it: what gets easier for them, what changes in their day, and what stays with them.",
+   "html": "Training is not enough on its own, so plan for change management too. Explaining how the agent works often does not change how people work. For each group of users, explain why they should use it: what gets easier for them, what changes in their day, and what stays with them."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "13 Maintain the agent",
+   "html": "13 Maintain the agent"
+  },
+  {
+   "type": "paragraph",
+   "text": "We recommend naming an owner for the agent before it goes live, usually the tech lead for the use case along with the SME lead. The owner keeps the runbooks, eval suite, prompts, and rollback procedure current. This allows people other than the original build team to run and change the agent.",
+   "html": "We recommend naming an owner for the agent before it goes live, usually the tech lead for the use case along with the SME lead. The owner keeps the runbooks, eval suite, prompts, and rollback procedure current. This allows people other than the original build team to run and change the agent."
+  },
+  {
+   "type": "paragraph",
+   "text": "We also help the owner bring the agent into the company's existing release process, so that changes to prompts, tools, or the model are reviewed, tested against the eval suite, and rolled out in stages, as they would be for any other production system. In some cases, we review these release processes and governance frameworks ahead of the build and recommend changes to adapt them for agent building.",
+   "html": "We also help the owner bring the agent into the company&#x27;s existing release process, so that changes to prompts, tools, or the model are reviewed, tested against the eval suite, and rolled out in stages, as they would be for any other production system. In some cases, we review these release processes and governance frameworks ahead of the build and recommend changes to adapt them for agent building."
+  },
+  {
+   "type": "paragraph",
+   "text": "Once the agent is live, the owners are responsible for two key things:",
+   "html": "Once the agent is live, the owners are responsible for two key things:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Measuring the agent. They should run sampled QA on live output and regression evals on every change, including model upgrades, and set alerts on drift and on cost per case. When reviewers find a case the agent got wrong, add it to the golden dataset so the next change is tested against it. With the eval suite in place, the team can treat a model upgrade as a routine change rather than a project.",
+     "html": "<strong>Measuring the agent.</strong> They should run sampled QA on live output and regression evals on every change, including model upgrades, and set alerts on drift and on cost per case. When reviewers find a case the agent got wrong, add it to the golden dataset so the next change is tested against it. With the eval suite in place, the team can treat a model upgrade as a routine change rather than a project."
+    },
+    {
+     "text": "Keeping the agent and the SOP in step. When a procedure changes, update the agent's instructions at the same time, so the agent is not working from old and new guidance side by side. The same applies in reverse: each decision SMEs make during the build goes back into the SOP, so the enterprise ends up with sharper procedures for its people as well as for its agent.",
+     "html": "<strong>Keeping the agent and the SOP in step.</strong> When a procedure changes, update the agent&#x27;s instructions at the same time, so the agent is not working from old and new guidance side by side. The same applies in reverse: each decision SMEs make during the build goes back into the SOP, so the enterprise ends up with sharper procedures for its people as well as for its agent."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "A repeatable process is as valuable an output as the agent",
+   "html": "A repeatable process is as valuable an output as the agent"
+  },
+  {
+   "type": "paragraph",
+   "text": "The production agent is just one output. The others are:",
+   "html": "The production agent is just one output. The others are:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Use case prioritization checkpoints",
+     "html": "Use case prioritization checkpoints"
+    },
+    {
+     "text": "MCP servers",
+     "html": "MCP servers"
+    },
+    {
+     "text": "Agent runtime",
+     "html": "Agent runtime"
+    },
+    {
+     "text": "Eval suite",
+     "html": "Eval suite"
+    },
+    {
+     "text": "Acceptance criteria framework",
+     "html": "Acceptance criteria framework"
+    },
+    {
+     "text": "Runbooks",
+     "html": "Runbooks"
+    },
+    {
+     "text": "A team that has now been through the loop once and has a deeper understanding of the agent build methodology",
+     "html": "A team that has now been through the loop once and has a deeper understanding of the agent build methodology"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We are often asked how long this takes. In our experience, the build itself is rarely the long pole. Environment setup, system access, expert availability, scope definition, and sign-off are.",
+   "html": "We are often asked how long this takes. In our experience, the build itself is rarely the long pole. Environment setup, system access, expert availability, scope definition, and sign-off are."
+  },
+  {
+   "type": "paragraph",
+   "text": "Teams shorten this long pole by checking technical readiness before kickoff, naming SMEs with time actually allocated, and agreeing acceptance criteria with the approvers up front.",
+   "html": "Teams shorten this long pole by checking technical readiness before kickoff, naming SMEs with time actually allocated, and agreeing acceptance criteria with the approvers up front."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Additional resources",
+   "html": "Additional resources"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Building effective agents : workflows versus agents, and the patterns between them.",
+     "html": "<a href=\"https://www.anthropic.com/research/building-effective-agents\">Building effective agents</a>: workflows versus agents, and the patterns between them."
+    },
+    {
+     "text": "Scaling Managed Agents: Decoupling the brain from the hands",
+     "html": "<a href=\"https://www.anthropic.com/engineering/managed-agents\">Scaling Managed Agents: Decoupling the brain from the hands</a>"
+    },
+    {
+     "text": "Self-hosted Claude Managed Agents : how to run Claude Managed Agents on your own infrastructure.",
+     "html": "<a href=\"https://platform.claude.com/docs/en/managed-agents/self-hosted\">Self-hosted Claude Managed Agents</a>: how to run Claude Managed Agents on your own infrastructure."
+    },
+    {
+     "text": "Claude Agent SDK overview",
+     "html": "<a href=\"https://docs.claude.com/en/docs/agent-sdk/overview\">Claude Agent SDK overview</a>"
+    },
+    {
+     "text": "Securely deploying AI agents : how to sandbox agents, manage credentials, and control network access.",
+     "html": "<a href=\"https://code.claude.com/docs/en/agent-sdk/secure-deployment\">Securely deploying AI agents</a>: how to sandbox agents, manage credentials, and control network access."
+    },
+    {
+     "text": "Writing effective tools for agents : how to design tools an agent can use well.",
+     "html": "<a href=\"https://www.anthropic.com/engineering/writing-tools-for-agents\">Writing effective tools for agents</a>: how to design tools an agent can use well."
+    },
+    {
+     "text": "Define success criteria and build evaluations : how to turn acceptance criteria into evals you can measure against.",
+     "html": "<a href=\"https://docs.anthropic.com/en/docs/test-and-evaluate/define-success\">Define success criteria and build evaluations</a>: how to turn acceptance criteria into evals you can measure against."
+    },
+    {
+     "text": "Demystifying evals for AI agents",
+     "html": "<a href=\"https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents\">Demystifying evals for AI agents</a>"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Acknowledgements",
+   "html": "Acknowledgements"
+  },
+  {
+   "type": "paragraph",
+   "text": "Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team.",
+   "html": "Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic&#x27;s FDE team."
+  }
+ ],
+ "links": [
+  {
+   "text": "Notes from the Field",
+   "href": "https://claude.com/resources/collections/notes-from-the-field"
+  },
+  {
+   "text": "Building effective agents",
+   "href": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "text": "designing the MCP servers",
+   "href": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp"
+  },
+  {
+   "text": "Writing effective tools for agents",
+   "href": "https://www.anthropic.com/engineering/writing-tools-for-agents"
+  },
+  {
+   "text": "Securely deploying AI agents",
+   "href": "https://code.claude.com/docs/en/agent-sdk/secure-deployment"
+  },
+  {
+   "text": "Claude Managed Agents",
+   "href": "https://www.anthropic.com/engineering/managed-agents"
+  },
+  {
+   "text": "Self-hosted Claude Managed Agents",
+   "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+  },
+  {
+   "text": "hillclimbing",
+   "href": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+  },
+  {
+   "text": "the skills that capture how the work is done",
+   "href": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work"
+  },
+  {
+   "text": "Demystifying evals for AI agents",
+   "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+  },
+  {
+   "text": "Building effective agents",
+   "href": "https://www.anthropic.com/research/building-effective-agents"
+  },
+  {
+   "text": "Claude Agent SDK overview",
+   "href": "https://docs.claude.com/en/docs/agent-sdk/overview"
+  },
+  {
+   "text": "Define success criteria and build evaluations",
+   "href": "https://docs.anthropic.com/en/docs/test-and-evaluate/define-success"
+  }
+ ],
+ "word_count": 4991,
+ "fetched_at": "2026-12-09T02:18:51+00:00"
+}

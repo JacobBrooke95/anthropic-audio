@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 99.61,
+   "title": "What teams get done in a thread"
+  },
+  {
+   "startTime": 226.98,
+   "title": "Roll it out with control and visibility"
+  },
+  {
+   "startTime": 326.01,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 373.68,
+   "title": "Outro"
+  }
+ ]
+}

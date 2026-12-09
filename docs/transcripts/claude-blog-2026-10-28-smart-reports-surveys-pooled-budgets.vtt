@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.180
+This is Anthropic, Read Aloud. Today: Smart reports, surveys, and pooled group budgets for Claude Enterprise.
+
+2
+00:00:10.480 --> 00:00:14.722
+Smart reports, surveys, and pooled group budgets for Claude Enterprise.
+
+3
+00:00:15.172 --> 00:00:23.351
+Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.
+
+4
+00:00:23.801 --> 00:00:28.038
+From Claude Blog, published October 28, 2026.
+
+5
+00:00:29.038 --> 00:00:45.956
+Smart reports show what that work is, and where that work is happening, in-app surveys capture their feedback about how Claude is enabling them to do new work, and pooled group budgets let admins set one shared budget per team. All three are now generally available for Claude Enterprise.
+
+6
+00:00:46.756 --> 00:00:51.165
+Smart reports show how your teams work in Claude, and how to spread what’s working.
+
+7
+00:00:51.615 --> 00:01:08.460
+Smart reports surface what a team gets done with Claude, and what that work costs. The reports show ambitious work your teams are doing with Claude, and how Claude made it possible. They then show how to turn that work into repeatable workflows, so the rest of your organization can do it too.
+
+8
+00:01:08.910 --> 00:01:25.823
+Pick a team, a date range, and the products to include. Claude analyzes a sample of the team’s transcripts and groups the work into workstreams. See the spend for each one, the deliverables produced, and the most common points of friction, such as a missing connector or a failed tool call.
+
+9
+00:01:26.273 --> 00:01:50.166
+Each report has one consolidated list of recommendations, including recurring workflows to turn into skills and rules to add to your code repository. Share any finding as an artifact with the people who can act on it. Reports also answer custom questions about model usage and cost, and admins can save their questions and custom insights as templates to reuse in future reports.
+
+10
+00:01:50.286 --> 00:01:56.152
+If a spend limit is holding someone back, admins with billing permission can raise it from the report.
+
+11
+00:01:56.602 --> 00:02:14.818
+Owners can let team leads who aren’t admins run reports for their own groups, so the people closest to the work act on the findings. Smart reports help admins understand adoption and inform investment planning, but they aren’t for evaluating individual performance or making employment decisions.
+
+12
+00:02:15.818 --> 00:02:34.056
+That was Smart reports, surveys, and pooled group budgets for Claude Enterprise, from Claude Blog, published October 28, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

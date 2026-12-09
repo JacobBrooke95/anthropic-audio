@@ -1,0 +1,113 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 207.47,
+   "title": "Phase 1: Prioritize"
+  },
+  {
+   "startTime": 258.33,
+   "title": "01 Prioritize the use case"
+  },
+  {
+   "startTime": 316.67,
+   "title": "Checkpoint: is this use case agent-shaped?"
+  },
+  {
+   "startTime": 328.71,
+   "title": "Rule out the other solutions first"
+  },
+  {
+   "startTime": 401.64,
+   "title": "The \"should this be an agent?\" checklist"
+  },
+  {
+   "startTime": 517.57,
+   "title": "Checkpoint: is the use case ready to build?"
+  },
+  {
+   "startTime": 639.76,
+   "title": "Phase 2: Discover and design"
+  },
+  {
+   "startTime": 652.42,
+   "title": "02 Discover the use case"
+  },
+  {
+   "startTime": 780.71,
+   "title": "03 Design the agent architecture"
+  },
+  {
+   "startTime": 847.12,
+   "title": "04 Design the agent platform"
+  },
+  {
+   "startTime": 996.4,
+   "title": "05 Design the acceptance criteria"
+  },
+  {
+   "startTime": 1106.32,
+   "title": "Phase 3: Build, evaluate, and prove it in production"
+  },
+  {
+   "startTime": 1138.53,
+   "title": "06 Build the agent prototype"
+  },
+  {
+   "startTime": 1180.36,
+   "title": "07 Create the evals"
+  },
+  {
+   "startTime": 1439.72,
+   "title": "08 Hillclimb on the evals"
+  },
+  {
+   "startTime": 1583.52,
+   "title": "09 Set up the prod environment"
+  },
+  {
+   "startTime": 1644.29,
+   "title": "10 Run in production shadow mode"
+  },
+  {
+   "startTime": 1695.73,
+   "title": "Phase 4: Go live"
+  },
+  {
+   "startTime": 1697.94,
+   "title": "11 Finalize go-live sign-off"
+  },
+  {
+   "startTime": 1757.91,
+   "title": "Phase 5: Sustain"
+  },
+  {
+   "startTime": 1770.68,
+   "title": "12 Plan the rollout"
+  },
+  {
+   "startTime": 1849.07,
+   "title": "13 Maintain the agent"
+  },
+  {
+   "startTime": 1947.89,
+   "title": "A repeatable process is as valuable an output as the agent"
+  },
+  {
+   "startTime": 1997.42,
+   "title": "Additional resources"
+  },
+  {
+   "startTime": 2040.29,
+   "title": "Acknowledgements"
+  },
+  {
+   "startTime": 2053.73,
+   "title": "Outro"
+  }
+ ]
+}

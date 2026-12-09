@@ -6017,6 +6017,86 @@
       "updated": "2026-12-05T00:17:08+00:00",
       "slug": "claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories",
       "episode": 173
+    },
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+      "first_seen": "2026-12-09T01:32:08+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T01:32:08+00:00",
+      "slug": "research-2026-12-08-new-dwarf-planet-hidden-in-public-data",
+      "episode": 174
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "first_seen": "2026-12-09T02:08:01+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T02:08:01+00:00",
+      "slug": "research-2026-12-07-social-science-rct",
+      "episode": 175
+    },
+    "https://www.anthropic.com/news/joint-statement-cryptography": {
+      "first_seen": "2026-12-09T02:11:35+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T02:11:35+00:00",
+      "slug": "news-2026-12-05-joint-statement-cryptography",
+      "episode": 176
+    },
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+      "first_seen": "2026-12-09T02:18:51+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T02:18:51+00:00",
+      "slug": "claude-blog-2026-12-08-claude-tag-generally-available-in-slack",
+      "episode": 177
+    },
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+      "first_seen": "2026-12-09T02:58:04+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T02:58:04+00:00",
+      "slug": "claude-blog-2026-12-07-how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "episode": 178
+    },
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+      "first_seen": "2026-12-09T03:02:42+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T03:02:42+00:00",
+      "slug": "claude-blog-2026-12-08-intuit-quickbooks-in-claude",
+      "episode": 179
+    },
+    "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more": {
+      "first_seen": "2026-12-09T03:10:52+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T03:10:52+00:00",
+      "slug": "claude-blog-2026-11-24-skills-over-mcp-tasks-and-more",
+      "episode": 180
+    },
+    "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets": {
+      "first_seen": "2026-12-09T03:13:57+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T03:13:57+00:00",
+      "slug": "claude-blog-2026-10-28-smart-reports-surveys-pooled-budgets",
+      "episode": 181
+    },
+    "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai": {
+      "first_seen": "2026-12-09T03:21:36+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T03:21:36+00:00",
+      "slug": "claude-blog-2026-10-13-uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "episode": 182
+    },
+    "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
+      "first_seen": "2026-12-09T03:26:51+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-09T03:26:51+00:00",
+      "slug": "claude-blog-2026-12-03-understanding-the-business-value-of-claude-code",
+      "episode": 183
     }
   },
   "episodes": [
@@ -11013,6 +11093,32 @@
       "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f51d635fde176783a022c74b185a4dea2a54e8a0-1200x630.jpg"
     },
     {
+      "slug": "claude-blog-2026-10-13-uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "source": "claude-blog",
+      "title": "Uber's CISO on building an insider threat program for AI",
+      "subtitle": "The importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.",
+      "date": "2026-10-13T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "AI Detection and Response (ADR) (opens in new tab)",
+          "href": "https://github.com/uber/ADR"
+        },
+        {
+          "text": "Enterprise Frontier Safeguards (opens in new tab)",
+          "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 976,
+      "duration": 417.21093,
+      "bytes": 4110020,
+      "episode": 182,
+      "created": "2026-12-09T03:21:36+00:00",
+      "hero": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai/opengraph-image/og"
+    },
+    {
       "slug": "claude-blog-2026-10-14-agent-observability-on-the-claude-platform",
       "url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
       "source": "claude-blog",
@@ -12754,6 +12860,32 @@
       "episode": 170,
       "created": "2026-12-04T23:55:47+00:00",
       "hero": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-10-28-smart-reports-surveys-pooled-budgets",
+      "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+      "source": "claude-blog",
+      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+      "subtitle": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
+      "date": "2026-10-28T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Smart reports",
+          "href": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports"
+        },
+        {
+          "text": "a spend limit",
+          "href": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend"
+        }
+      ],
+      "word_count": 295,
+      "duration": 158.005873,
+      "bytes": 2065170,
+      "episode": 181,
+      "created": "2026-12-09T03:13:57+00:00",
+      "hero": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets/opengraph-image/og"
     },
     {
       "slug": "research-2026-11-02-provable-inference",
@@ -15169,6 +15301,116 @@
       "hero": "https://claude.com/resources/articles/install-as-app/opengraph-image/og"
     },
     {
+      "slug": "claude-blog-2026-11-24-skills-over-mcp-tasks-and-more",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "source": "claude-blog",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "subtitle": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
+      "date": "2026-11-24T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "launched the Model Context Protocol (MCP)",
+          "href": "https://www.anthropic.com/news/model-context-protocol"
+        },
+        {
+          "text": "Skills over MCP",
+          "href": "https://modelcontextprotocol.io/extensions/skills/overview"
+        },
+        {
+          "text": "Shopify",
+          "href": "https://claude.com/marketplace/connectors/shopify"
+        },
+        {
+          "text": "HubSpot",
+          "href": "https://claude.com/marketplace/connectors/hubspot"
+        },
+        {
+          "text": "Atlassian",
+          "href": "https://claude.com/marketplace/connectors/atlassian"
+        },
+        {
+          "text": "Carta",
+          "href": "https://claude.com/marketplace/connectors/carta"
+        },
+        {
+          "text": "Tasks",
+          "href": "https://modelcontextprotocol.io/extensions/tasks/overview"
+        },
+        {
+          "text": "ZoomInfo",
+          "href": "https://claude.com/marketplace/connectors/zoominfo"
+        },
+        {
+          "text": "Elicitation",
+          "href": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation"
+        },
+        {
+          "text": "Supabase",
+          "href": "https://claude.com/marketplace/connectors/supabase"
+        },
+        {
+          "text": "Railway",
+          "href": "https://claude.com/marketplace/connectors/railway"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://claude.com/marketplace/plugins/github"
+        },
+        {
+          "text": "File Uploads",
+          "href": "https://github.com/modelcontextprotocol/experimental-ext-file-uploads"
+        },
+        {
+          "text": "Skills over MCP",
+          "href": "https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers"
+        },
+        {
+          "text": "Tasks",
+          "href": "https://code.claude.com/docs/en/mcp#mcp-tasks-for-server-authors"
+        },
+        {
+          "text": "Elicitation",
+          "href": "https://code.claude.com/docs/en/mcp#respond-to-mcp-elicitation-requests"
+        },
+        {
+          "text": "File Uploads",
+          "href": "https://claude.com/docs/connectors/building/files?open_in_browser=1"
+        },
+        {
+          "text": "Tool search",
+          "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool"
+        },
+        {
+          "text": "latest MCP spec",
+          "href": "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude"
+        },
+        {
+          "text": "Enterprise Managed Auth",
+          "href": "https://claude.com/docs/connectors/building/enterprise-managed-auth"
+        },
+        {
+          "text": "MCP Apps",
+          "href": "https://claude.com/docs/connectors/building/mcp-apps/quickstart"
+        },
+        {
+          "text": "Agentic AI Foundation",
+          "href": "https://aaif.io/"
+        },
+        {
+          "text": "Two years of progress",
+          "href": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two"
+        }
+      ],
+      "word_count": 856,
+      "duration": 437.61059,
+      "bytes": 4293262,
+      "episode": 180,
+      "created": "2026-12-09T03:10:52+00:00",
+      "hero": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-11-25-migrating-api-to-rust",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "source": "research",
@@ -15714,6 +15956,48 @@
       "hero": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg"
     },
     {
+      "slug": "claude-blog-2026-12-03-understanding-the-business-value-of-claude-code",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "source": "claude-blog",
+      "title": "Understanding the business value of Claude Code",
+      "subtitle": "Learn how four organizations measure the value of Claude Code across the software development lifecycle, with findings on time savings, delivery, and code modernization.",
+      "date": "2026-12-03T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "here (opens in new tab)",
+          "href": "http://claude.com/document/business-value-of-claude-code"
+        },
+        {
+          "text": "here. (opens in new tab)",
+          "href": "http://claude.com/document/business-value-of-claude-code-snapshot"
+        },
+        {
+          "text": "Claude Code analytics dashboard and its Value tab (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/12157520-claude-code-usage-analytics"
+        },
+        {
+          "text": "contribution metrics (opens in new tab)",
+          "href": "https://claude.com/blog/contribution-metrics"
+        },
+        {
+          "text": "smart reports (opens in new tab)",
+          "href": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+        },
+        {
+          "text": "Claude Code for Enterprise (opens in new tab)",
+          "href": "https://claude.com/product/claude-code/enterprise"
+        }
+      ],
+      "word_count": 528,
+      "duration": 276.0161,
+      "bytes": 2966126,
+      "episode": 183,
+      "created": "2026-12-09T03:26:51+00:00",
+      "hero": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og"
+    },
+    {
       "slug": "research-2026-12-04-measuring-capabilities-pacing-frontier",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "research",
@@ -15778,8 +16062,320 @@
       "episode": 164,
       "created": "2026-12-04T22:52:45+00:00",
       "hero": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
+    },
+    {
+      "slug": "news-2026-12-05-joint-statement-cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "news",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "subtitle": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "date": "2026-12-05T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "its December 2 announcement",
+          "href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "text": "government’s call",
+          "href": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        },
+        {
+          "text": "Anthropic’s recent papers on lattice cryptography",
+          "href": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "text": "wrote this week",
+          "href": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk"
+        }
+      ],
+      "word_count": 313,
+      "duration": 183.850862,
+      "bytes": 2219361,
+      "episode": 176,
+      "created": "2026-12-09T02:11:35+00:00",
+      "hero": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg"
+    },
+    {
+      "slug": "research-2026-12-07-social-science-rct",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "research",
+      "title": "Can coding agents accelerate social science?",
+      "subtitle": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "date": "2026-12-07T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "PDF",
+          "href": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf"
+        },
+        {
+          "text": "the findings of the baseline survey",
+          "href": "https://www.anthropic.com/research/coding-agents-social-sciences"
+        },
+        {
+          "text": "here",
+          "href": "https://www.anthropic.com/research/working-papers/2026-03"
+        },
+        {
+          "text": "patterns of Claude use observed across disciplines",
+          "href": "https://www.anthropic.com/research/how-researchers-use-claude"
+        },
+        {
+          "text": "study",
+          "href": "https://doi.org/10.1287/orsc.2026.ed.v37.n3"
+        },
+        {
+          "text": "https://doi.org/10.1073/pnas.2524747123",
+          "href": "https://doi.org/10.1073/pnas.2524747123"
+        },
+        {
+          "text": "https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global",
+          "href": "https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global"
+        },
+        {
+          "text": "https://arxiv.org/abs/2605.24180",
+          "href": "https://arxiv.org/abs/2605.24180"
+        }
+      ],
+      "word_count": 3162,
+      "duration": 2042.391088,
+      "bytes": 17177690,
+      "episode": 175,
+      "created": "2026-12-09T02:08:01+00:00",
+      "hero": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-12-07-how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "source": "claude-blog",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "subtitle": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "date": "2026-12-07T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Notes from the Field",
+          "href": "https://claude.com/resources/collections/notes-from-the-field"
+        },
+        {
+          "text": "Building effective agents",
+          "href": "https://www.anthropic.com/engineering/building-effective-agents"
+        },
+        {
+          "text": "designing the MCP servers",
+          "href": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp"
+        },
+        {
+          "text": "Writing effective tools for agents",
+          "href": "https://www.anthropic.com/engineering/writing-tools-for-agents"
+        },
+        {
+          "text": "Securely deploying AI agents",
+          "href": "https://code.claude.com/docs/en/agent-sdk/secure-deployment"
+        },
+        {
+          "text": "Claude Managed Agents",
+          "href": "https://www.anthropic.com/engineering/managed-agents"
+        },
+        {
+          "text": "Self-hosted Claude Managed Agents",
+          "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+        },
+        {
+          "text": "hillclimbing",
+          "href": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+        },
+        {
+          "text": "the skills that capture how the work is done",
+          "href": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work"
+        },
+        {
+          "text": "Demystifying evals for AI agents",
+          "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+        },
+        {
+          "text": "Building effective agents",
+          "href": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "text": "Claude Agent SDK overview",
+          "href": "https://docs.claude.com/en/docs/agent-sdk/overview"
+        },
+        {
+          "text": "Define success criteria and build evaluations",
+          "href": "https://docs.anthropic.com/en/docs/test-and-evaluate/define-success"
+        }
+      ],
+      "word_count": 4991,
+      "duration": 2075.125669,
+      "bytes": 17380133,
+      "episode": 178,
+      "created": "2026-12-09T02:58:04+00:00",
+      "hero": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og"
+    },
+    {
+      "slug": "research-2026-12-08-new-dwarf-planet-hidden-in-public-data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "source": "research",
+      "title": "A new dwarf planet, hidden in public data",
+      "subtitle": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Han et al., 2026a",
+          "href": "https://arxiv.org/abs/2610.40106"
+        },
+        {
+          "text": "https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates",
+          "href": "https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates"
+        },
+        {
+          "text": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
+          "href": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops"
+        },
+        {
+          "text": "Rice and Laughlin (2020)",
+          "href": "https://iopscience.iop.org/article/10.3847/PSJ/abc42c"
+        },
+        {
+          "text": "Han et al., 2026b",
+          "href": "https://arxiv.org/abs/2611.18452"
+        },
+        {
+          "text": "Claude",
+          "href": "https://www.nature.com/articles/d41586-026-03790-w"
+        },
+        {
+          "text": "OpenAI’s models",
+          "href": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+        },
+        {
+          "text": "a separate dwarf planet candidate",
+          "href": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+        }
+      ],
+      "word_count": 1825,
+      "duration": 809.030748,
+      "bytes": 7155900,
+      "episode": 174,
+      "created": "2026-12-09T01:32:08+00:00",
+      "hero": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg"
+    },
+    {
+      "slug": "claude-blog-2026-12-08-claude-tag-generally-available-in-slack",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "source": "claude-blog",
+      "title": "Claude Tag is now generally available in Slack",
+      "subtitle": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "beta (opens in new tab)",
+          "href": "https://www.anthropic.com/news/introducing-claude-tag"
+        },
+        {
+          "text": "personal connectors (opens in new tab)",
+          "href": "https://claude.com/docs/claude-tag/concepts/personal-connectors"
+        },
+        {
+          "text": "Slack Connect channels (opens in new tab)",
+          "href": "https://claude.com/changelog/claude-tag-slack-connect"
+        },
+        {
+          "text": "Claude Tag API (opens in new tab)",
+          "href": "https://claude.com/changelog/claude-tag-api"
+        },
+        {
+          "text": "join in untagged (opens in new tab)",
+          "href": "https://claude.com/changelog/claude-tag-reads-the-channel"
+        },
+        {
+          "text": "get a draft pull request back (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-tag-guide-for-startups"
+        },
+        {
+          "text": "get a query and a chart (opens in new tab)",
+          "href": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions"
+        },
+        {
+          "text": "set it up to watch your alerts (opens in new tab)",
+          "href": "https://claude.com/docs/claude-tag/admins/setup-oncall"
+        },
+        {
+          "text": "dropped 56% (opens in new tab)",
+          "href": "https://claude.com/customers/carvana"
+        },
+        {
+          "text": "traced it to a feature flag (opens in new tab)",
+          "href": "https://claude.com/resources/articles/ai-ci-cd-on-call"
+        },
+        {
+          "text": "its own service accounts (opens in new tab)",
+          "href": "https://claude.com/resources/articles/agent-identity-access-model"
+        },
+        {
+          "text": "limits it (opens in new tab)",
+          "href": "https://claude.com/docs/claude-tag/admins/restrict-access"
+        },
+        {
+          "text": "spend limits (opens in new tab)",
+          "href": "https://claude.ai/admin-settings/usage/claude-tag"
+        },
+        {
+          "text": "sets up Claude Tag and turns it on (opens in new tab)",
+          "href": "https://claude.ai/admin-settings/claude-tag"
+        },
+        {
+          "text": "Help Center (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/15594475-what-is-claude-tag"
+        },
+        {
+          "text": "security and data docs (opens in new tab)",
+          "href": "https://claude.com/docs/claude-tag/concepts/security-and-data"
+        }
+      ],
+      "word_count": 880,
+      "duration": 394.495011,
+      "bytes": 3917543,
+      "episode": 177,
+      "created": "2026-12-09T02:18:51+00:00",
+      "hero": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og"
+    },
+    {
+      "slug": "claude-blog-2026-12-08-intuit-quickbooks-in-claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "source": "claude-blog",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "subtitle": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "QuickBooks in Claude (opens in new tab)",
+          "href": "https://claude.ai/plugins/id/0be2c5a5-bebd-4f0d-b854-4637f5d25f16%40anthropic-plugin-directory"
+        },
+        {
+          "text": "Intuit Accountant Suite (opens in new tab)",
+          "href": "https://claude.ai/plugins/id/6e25549e-5a3e-491e-88c5-2ea0e502a4b1%40anthropic-plugin-directory"
+        }
+      ],
+      "word_count": 549,
+      "duration": 249.016961,
+      "bytes": 2759447,
+      "episode": 179,
+      "created": "2026-12-09T03:02:42+00:00",
+      "hero": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og"
     }
   ],
-  "next_episode": 174,
+  "next_episode": 184,
   "baseline_date": "2026-08-14"
 }

@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:10.400
+This is Anthropic, Read Aloud. Today: Joint statement from Anthropic and OpenAI on recent advances in cryptography.
+
+2
+00:00:11.700 --> 00:00:17.226
+Joint statement from Anthropic and OpenAI on recent advances in cryptography.
+
+3
+00:00:17.676 --> 00:00:25.420
+Anthropic is an A I safety and research company that's working to build reliable, interpretable, and steerable A I systems.
+
+4
+00:00:25.870 --> 00:00:30.255
+From Anthropic Newsroom, published December 5, 2026.
+
+5
+00:00:31.255 --> 00:00:52.572
+In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
+
+6
+00:00:53.022 --> 00:01:10.867
+We promptly reported these weaknesses to the U S government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.
+
+7
+00:01:11.317 --> 00:01:28.015
+We strongly support the government’s call to speed up the move to post-quantum cryptography, the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.
+
+8
+00:01:28.465 --> 00:01:51.733
+A I is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.
+
+9
+00:01:52.183 --> 00:02:08.415
+We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them.
+
+10
+00:02:08.535 --> 00:02:28.503
+As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.
+
+11
+00:02:28.623 --> 00:02:38.774
+Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.
+
+12
+00:02:39.774 --> 00:02:59.900
+That was Joint statement from Anthropic and OpenAI on recent advances in cryptography, from Anthropic Newsroom, published December 5, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

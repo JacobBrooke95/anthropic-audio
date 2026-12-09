@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.235
+This is Anthropic, Read Aloud. Today: M C P servers can now ship skills, run tasks, and more with Claude.
+
+2
+00:00:10.535 --> 00:00:14.887
+M C P servers can now ship skills, run tasks, and more with Claude.
+
+3
+00:00:15.337 --> 00:00:28.843
+Skills over M C P is in public beta in Claude, so M C P servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.
+
+4
+00:00:29.293 --> 00:00:33.704
+From Claude Blog, published November 24, 2026.
+
+5
+00:00:34.704 --> 00:00:53.510
+Skills over M C P is now in public beta in Claude, so M C P servers can ship skills alongside their tools. We're also giving servers ways to handle longer, more interactive work with Claude: Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.
+
+6
+00:00:53.960 --> 00:01:13.075
+Two years ago, Anthropic launched the Model Context Protocol (M C P) as a new standard for connecting A I agents to the systems where data lives. The spec has kept evolving to meet the connectivity needs of agents in production, and is becoming foundational for agentic messaging and orchestration.
+
+7
+00:01:13.525 --> 00:01:23.616
+With today’s updates, Claude can work with a server more like it works with another agent: learning from it, delegating to it, and exchanging input and files along the way.
+
+8
+00:01:24.416 --> 00:01:28.188
+Ship expertise alongside tools with Skills over M C P.
+
+9
+00:01:28.638 --> 00:01:47.815
+Tool names and descriptions tell Claude what a server can do, but don't cover how to handle specific use cases. With Skills over M C P, servers can publish skills alongside their tools to help Claude take on longer, multi-step work. Claude loads a skill only when it's needed, keeping context use low.
+
+10
+00:01:47.935 --> 00:01:55.197
+Skills update with the server, so developers can ship tools and guidance together and users have nothing separate to install.
+
+11
+00:01:55.647 --> 00:02:05.911
+Skills can cover best practices, step-by-step workflows, or even playbooks tailored to a user's account or organization. Using Skills over M C P:
+
+12
+00:02:06.361 --> 00:02:11.234
+Shopify helps Claude design and update a merchant's online store end to end.
+
+13
+00:02:11.474 --> 00:02:15.143
+HubSpot onboards customers and gets them set up in Claude.
+
+14
+00:02:15.383 --> 00:02:21.245
+Atlassian helps Claude draw on deep organizational context for insights and work analysis.
+
+15
+00:02:21.485 --> 00:02:26.373
+Carta will help Claude draft and issue equity from an uploaded document (coming soon).
+
+16
+00:02:26.823 --> 00:02:40.626
+Skills over M C P is in public beta in Claude and Claude Code, on by default for Pro, Max, and Ultra plans and available to Team plans once an admin enables it. Coming soon to Enterprise.
+
+17
+00:02:41.076 --> 00:02:59.819
+Figure 1: Skills over M C P (beta): an M C P server ships three layers to Claude. Skills carry domain knowledge tailored to each user or org, tools are actions Claude can take, and resources are context Claude can pull in. Skills load only when needed and update with the server.
+
+18
+00:03:00.619 --> 00:03:05.396
+M C P servers can now take on long-running, interactive work with Claude.
+
+19
+00:03:05.846 --> 00:03:17.222
+Agents in production are taking on longer, more consequential jobs. Servers can now support that work by running it in the background, checking in with users, and receiving files from Claude.
+
+20
+00:03:17.672 --> 00:03:39.130
+Hand off long-running work with Tasks. Tool calls used to have to finish before Claude could move on. With Tasks, servers can run operations that take time, or even full agent loops, while Claude keeps working and picks up the result when it's ready. Using Tasks, ZoomInfo runs deeper accounts and contact research that previously took several prompts.
+
+21
+00:03:39.580 --> 00:03:47.796
+Figure 2: Tasks: Claude hands off a long-running job to an M C P server, keeps working, and picks up the result when it's ready.
+
+22
+00:03:48.246 --> 00:04:05.094
+Ask for input mid-call with Elicitation. Some actions need a user’s sign-off, like spending money or deleting data. With Elicitation, a server can pause to ask the user for input through a form or link, then continue where it left off. Using Elicitation:
+
+23
+00:04:05.544 --> 00:04:10.989
+Supabase confirms costs before creating a paid project and before running destructive sequel.
+
+24
+00:04:11.229 --> 00:04:16.327
+Railway asks before making potentially destructive changes, like removing a service.
+
+25
+00:04:16.567 --> 00:04:21.046
+GitHub has users enter a repository's name before an agent deletes it.
+
+26
+00:04:21.496 --> 00:04:32.011
+Tasks and Elicitation are now generally available in Claude and Claude Code for Pro, Max, and Ultra plans, and rolling out to Team and Enterprise organizations.
+
+27
+00:04:32.461 --> 00:04:48.735
+Send and receive files with File Uploads. Claude will be able to pass files to M C P servers, not just text. The File Uploads extension sends P D Fs, spreadsheets, and images to a server without passing them through the context window.
+
+28
+00:04:49.185 --> 00:04:57.172
+File Uploads is rolling out soon in Claude and Claude Code to Pro, Max, Ultra, and eligible Team and Enterprise plans.
+
+29
+00:04:57.972 --> 00:04:59.777
+Add support to your plugins today.
+
+30
+00:05:00.227 --> 00:05:16.160
+These features are part of the open M C P spec and its extensions, so a server that supports them works in any compatible client, not just Claude. To add support, see the docs for Skills over M C P, Tasks, Elicitation, and File Uploads.
+
+31
+00:05:16.960 --> 00:05:20.801
+Built on stronger foundations for connecting agents in production.
+
+32
+00:05:21.251 --> 00:05:41.113
+Thanks to contributions from across the A I ecosystem, M C P now sees over 700 million monthly S D K downloads, and there are over 10000 M C P connectors for Claude. We've worked with the M C P community to improve how M C P works in Claude. Over the past year, it has become:
+
+33
+00:05:41.563 --> 00:05:51.909
+More token efficient: Tool search loads tool definitions only when needed, which can cut the context they use by over 85 percent in multi-server setups.
+
+34
+00:05:52.149 --> 00:06:03.170
+Easier to scale: The latest M C P spec is stateless and supported across Claude products, making it easier to build servers and maintain their reliability as they grow.
+
+35
+00:06:03.410 --> 00:06:12.430
+Simpler to authorize: The Enterprise Managed Auth extension lets admins authorize supported servers once, so users connect automatically.
+
+36
+00:06:12.670 --> 00:06:20.714
+More interactive: The M C P Apps extension brings full interfaces into Claude, beside the conversation or full screen.
+
+37
+00:06:21.164 --> 00:06:30.808
+Together, these improvements make M C P easier to build on and adopt, and give the standard a strong base to continue evolving for the needs of agents in production.
+
+38
+00:06:31.608 --> 00:06:33.601
+Thank you to the M C P community.
+
+39
+00:06:34.051 --> 00:06:54.111
+M C P is an open standard, hosted by the Agentic A I Foundation and shaped by the people who build on it. Two years of progress came from the maintainers, contributors, and developers who wrote the spec, built the S D Ks, shipped servers, and added client support. Thank you for making M C P what it is today.
+
+40
+00:06:55.111 --> 00:07:13.661
+That was M C P servers can now ship skills, run tasks, and more with Claude, from Claude Blog, published November 24, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 84.42,
+   "title": "Ship expertise alongside tools with Skills over M C P"
+  },
+  {
+   "startTime": 180.62,
+   "title": "M C P servers can now take on long-running, interactive work with Claude"
+  },
+  {
+   "startTime": 297.97,
+   "title": "Add support to your plugins today"
+  },
+  {
+   "startTime": 316.96,
+   "title": "Built on stronger foundations for connecting agents in production"
+  },
+  {
+   "startTime": 391.61,
+   "title": "Thank you to the M C P community"
+  },
+  {
+   "startTime": 415.11,
+   "title": "Outro"
+  }
+ ]
+}

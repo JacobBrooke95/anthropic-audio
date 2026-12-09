@@ -1,0 +1,889 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.635
+This is Anthropic, Read Aloud. Today: How Anthropic's engineers turn ideas into A I agents.
+
+2
+00:00:09.935 --> 00:00:13.498
+How Anthropic's engineers turn ideas into A I agents.
+
+3
+00:00:13.948 --> 00:00:24.039
+The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.
+
+4
+00:00:24.489 --> 00:00:28.470
+From Claude Blog, published December 7, 2026.
+
+5
+00:00:29.470 --> 00:00:51.697
+In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.
+
+6
+00:00:52.147 --> 00:01:11.021
+Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:
+
+7
+00:01:11.471 --> 00:01:14.862
+Access to the systems the agent reads from and writes to.
+
+8
+00:01:15.102 --> 00:01:19.743
+Time from subject matter experts to review whether its outputs are right; and.
+
+9
+00:01:19.983 --> 00:01:25.213
+Sign-off from the risk and compliance stakeholders who own the outcome if something goes wrong.
+
+10
+00:01:25.663 --> 00:01:28.777
+Without a clear methodology, that path can feel daunting.
+
+11
+00:01:29.227 --> 00:01:51.121
+Stakeholder groups across the organization often have different expectations of what the agent needs to do and what evidence they need before it goes live. As a result, the working team tends to face repeated setbacks as issues surface late. These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live.
+
+12
+00:01:51.241 --> 00:01:57.086
+A repeatable playbook lets the team anticipate those steps and keep momentum toward production.
+
+13
+00:01:57.536 --> 00:02:14.480
+Building agents is a new discipline, and many enterprises are still building this operational muscle. The goal of this post is to share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production.
+
+14
+00:02:14.930 --> 00:02:19.105
+The methodology has five phases and 13 steps. The phases are:
+
+15
+00:02:19.555 --> 00:02:28.730
+Phase 1: Prioritize the use case: decide whether the work is agent-shaped, whether it is worth building, and whether the organization is ready to build it.
+
+16
+00:02:28.970 --> 00:02:39.392
+Phase 2: Discover and design: run discovery on how the work is done today. Design the agent architecture, the agent platform, and the acceptance criteria.
+
+17
+00:02:39.632 --> 00:02:55.028
+Phase 3: Build, evaluate, and prove it in production: build an agent prototype, create the evals, and hillclimb the agent against them. Set up production and run the agent in production shadow mode alongside the team that does the work today.
+
+18
+00:02:55.268 --> 00:03:02.151
+Phase 4: Go live: make the go/no-go decision based on the evidence and finalize go-live sign-off.
+
+19
+00:03:02.391 --> 00:03:09.986
+Phase 5: Sustain: roll the agent out, reduce human review as it earns trust, and name an owner who keeps measuring it.
+
+20
+00:03:10.436 --> 00:03:26.667
+Figure 1: Figure 1: The build loop, from idea to go-live and ongoing maintenance. Image description: The build loop of 13 steps, with a use case moving through it and out to Sustain. Each new use case starts again at Step 1 on the same platform.
+
+21
+00:03:27.467 --> 00:03:29.197
+Phase 1: Prioritize.
+
+22
+00:03:29.647 --> 00:03:51.817
+Before prioritizing use cases, a company needs to define its A I strategy and its expected place in the A I ecosystem. Successful agent programs start with a clear ambition and alignment between company leadership and the transformation office: how far and how fast do you want to go, and how will you prepare your organization for that type of transformation?
+
+23
+00:03:52.267 --> 00:04:11.727
+Your ambition shapes the use cases you prioritize and how close to the frontier they are. Your pace shapes your approach: you can transform the organization piece by piece, run transformation in multiple places at once, or even spin up a mirror of the organization, built from the ground up in an A I-native way.
+
+24
+00:04:12.177 --> 00:04:17.529
+In this article, we focus mostly on what happens after ambition and strategy are defined.
+
+25
+00:04:18.329 --> 00:04:20.633
+01 Prioritize the use case.
+
+26
+00:04:21.083 --> 00:04:35.543
+Most enterprises we work with have anywhere from tens to hundreds of proposed agentic use cases, and our FDE team's first job is to help them narrow that backlog down to the use cases that are high value and ready to build.
+
+27
+00:04:35.993 --> 00:04:47.454
+We put each use case through two checkpoints. Checkpoint 1 asks whether it is agent-shaped, through both a technical and a commercial lens. Checkpoint 2 asks whether it is ready to build.
+
+28
+00:04:47.904 --> 00:04:57.733
+Based on the two answers, we sort the use case into one of four buckets, one of which advances the use case to the next phase, Discover and design (Figure 2).
+
+29
+00:04:58.183 --> 00:05:15.866
+Figure 2: Figure 2: The two prioritization checkpoints and the four routes out. Image description: The two prioritization checkpoints: a candidate use case passes the agent-shaped checkpoint and the readiness checkpoint to Build, or routes to Delay, Redirect or Backlog.
+
+30
+00:05:16.666 --> 00:05:19.003
+Checkpoint: is this use case agent-shaped?
+
+31
+00:05:19.453 --> 00:05:27.911
+A good agent-shaped use case is one that both leverages the reasoning capabilities of models and provides the business with real impact.
+
+32
+00:05:28.711 --> 00:05:30.570
+Rule out the other solutions first.
+
+33
+00:05:31.020 --> 00:05:41.714
+Before scoping an agent, we ask whether another solution would handle the work better. For example, if an existing Claude product already covers the task, we suggest starting there.
+
+34
+00:05:42.164 --> 00:05:59.039
+Or a non-A I tool may be better for the job. An M L model is often better for prediction, an OR solver for optimization, plain code for fully deterministic workflows, and a single A P I call for a one-pass classification or summarization task.
+
+35
+00:05:59.489 --> 00:06:11.082
+Most real processes use a mix of solution types. A claim review, for example, usually has deterministic steps, a few judgment calls, and a lot of fetching and formatting in between.
+
+36
+00:06:11.532 --> 00:06:26.243
+So we judge the process step by step. Where deterministic rules are enough, we recommend writing code (Figure 3). A common failure is building an agent for work that turns out to be fully deterministic once someone writes the rules down.
+
+37
+00:06:26.693 --> 00:06:30.182
+Once simpler options are ruled out, we move on to the checklist.
+
+38
+00:06:30.632 --> 00:06:40.837
+Figure 3: Figure 3: A deterministic workflow compared with a high-judgment agent. Image description: Deterministic workflow versus high-judgment agent.
+
+39
+00:06:41.637 --> 00:06:43.856
+The "should this be an agent?" checklist.
+
+40
+00:06:44.306 --> 00:06:49.556
+If the answer is yes, or mostly yes, across this checklist, we advise an agent build.
+
+41
+00:06:50.006 --> 00:06:52.711
+Technical shape: can an agent do this work well?
+
+42
+00:06:53.161 --> 00:06:58.975
+Orchestration: Does the work span multiple steps and systems, with reasoning needed between them?
+
+43
+00:06:59.425 --> 00:07:06.604
+Judgment: Does each case need interpretation of context, ambiguity, or policy? Or does it follow fixed rules?
+
+44
+00:07:07.054 --> 00:07:14.542
+Steerability: Is there a written SOP, policy, or template to steer the agent? If not, could someone write one in days?
+
+45
+00:07:14.992 --> 00:07:22.482
+Verifiable output: Is the output structured and checkable, such as a report, filing, extraction, or decision memo?
+
+46
+00:07:22.932 --> 00:07:28.425
+Definability: In one sentence each, can you name the trigger, the inputs, and what done looks like?
+
+47
+00:07:28.875 --> 00:07:30.758
+Commercial shape: should we build it?
+
+48
+00:07:31.208 --> 00:07:40.556
+Business value: Is there a measurable outcome the business cares about, such as cost, cycle time, capacity, revenue generation, or risk reduction?
+
+49
+00:07:41.006 --> 00:07:49.580
+Volume and frequency: Are volume and frequency high enough that automation clears an R O I bar once cost per case is included?
+
+50
+00:07:50.030 --> 00:07:58.422
+Error tolerance: Can the workflow tolerate the agent's error mode and risk profile? If not, what human review and controls would it need?
+
+51
+00:07:58.872 --> 00:08:12.458
+Compensating controls: Are controls layered (for example, a human maker-checker process, reconciliations, attestations), so that one missed check does not always lead to an agent error reaching the final output?
+
+52
+00:08:12.908 --> 00:08:20.872
+Durability: Will this still be worth having in a year, or are new model capabilities likely to make it unnecessary in the short term?
+
+53
+00:08:21.322 --> 00:08:25.828
+Together, the two halves of the checklist place a use case on the grid in Figure 4.
+
+54
+00:08:26.278 --> 00:08:36.772
+Figure 4: Figure 4: How a use case fits technical and commercial criteria for agent development. Image description: Technical fit and commercial fit grid.
+
+55
+00:08:37.572 --> 00:08:39.888
+Checkpoint: is the use case ready to build?
+
+56
+00:08:40.338 --> 00:08:55.088
+A use case can be agent-shaped and valuable, but still not ready to build. This checkpoint looks at what the build will require and asks whether each of the items below is in place or has a firm date. Only then is a dedicated team assigned:
+
+57
+00:08:55.538 --> 00:09:10.035
+Systems and environments: source systems and A P Is named, credentials and network paths confirmed, and a test environment that mirrors production, so neither the M C P servers nor the prod environment is blocked later.
+
+58
+00:09:10.275 --> 00:09:20.233
+Process knowledge: current standard operating procedures (SOPs), documented decision logic, and the edge cases experienced people handle by instinct.
+
+59
+00:09:20.473 --> 00:09:35.405
+Data access: read access to live production data, ideally with a way to snapshot it. This lets the team build evals from snapshots of live systems rather than hand-picked historical cases, and reach production shadow mode sooner.
+
+60
+00:09:35.645 --> 00:09:59.137
+People: a business DRI with the authority to settle disputed cases, SMEs with dedicated weekly time for review, an engineer who can build and deploy the connectors, an executive sponsor who can unblock, and teams that are ready to adopt the new ways of working. Even a strong agent will have little impact if the organization is not ready to change its ways of working.
+
+61
+00:09:59.377 --> 00:10:07.607
+Security and compliance: the review path identified and started early enough to run in parallel with the build, rather than at go-live.
+
+62
+00:10:08.057 --> 00:10:24.111
+In our experience, most of the schedule risk in a build sits in this list. We suggest starting access requests, environment provisioning, and security and architecture reviews on day one, since they often depend on other teams and can take longer than the build itself.
+
+63
+00:10:24.561 --> 00:10:38.961
+A use case that is agent-shaped but not yet ready goes to Delay (Figure 2), with a short list of what needs to change. Use cases that pass both checkpoints get a dedicated team and move on to Phase 2: Discover and design.
+
+64
+00:10:39.761 --> 00:10:41.790
+Phase 2: Discover and design.
+
+65
+00:10:42.240 --> 00:10:51.623
+Once a use case has passed prioritization, the next phase is discovery and design. Discovery and design run together because each sharpens the other.
+
+66
+00:10:52.423 --> 00:10:54.541
+02 Discover the use case.
+
+67
+00:10:54.991 --> 00:11:09.646
+The reality is that in most enterprises, the knowledge of how the work is done today is not written down, and where it is, it is often out of date. It sits with the time-constrained people who do the work, so discovery needs to use their time well.
+
+68
+00:11:10.096 --> 00:11:12.089
+Discovery moves fastest when you have:
+
+69
+00:11:12.539 --> 00:11:14.071
+Well-defined SOPs.
+
+70
+00:11:14.311 --> 00:11:16.267
+Clearly articulated edge cases.
+
+71
+00:11:16.507 --> 00:11:19.972
+One business DRI who settles conflicting information.
+
+72
+00:11:20.212 --> 00:11:22.753
+SMEs with dedicated review time; and.
+
+73
+00:11:22.993 --> 00:11:26.215
+Recordings of discovery sessions for Claude to analyze.
+
+74
+00:11:26.665 --> 00:11:41.699
+We suggest running discovery as a series of deep-dive sessions with business subject matter experts (SMEs) and engineers. In these sessions, we observe the workflow end to end, capturing each step as well as the systems and tools used.
+
+75
+00:11:42.149 --> 00:11:53.406
+We also recommend recording baseline metrics (volume, cycle time, error rate, and whatever quality measure the team uses), which become the value baseline for the use case.
+
+76
+00:11:53.856 --> 00:12:00.885
+These sessions produce an Agent Requirement Document (ARD), similar to a product requirement document. It covers:
+
+77
+00:12:01.335 --> 00:12:02.935
+Business problem and impact.
+
+78
+00:12:03.175 --> 00:12:04.405
+Current-state workflow.
+
+79
+00:12:04.645 --> 00:12:06.005
+Proposed agent scope.
+
+80
+00:12:06.245 --> 00:12:08.088
+Guardrails and human review.
+
+81
+00:12:08.328 --> 00:12:10.591
+Evaluation and success criteria.
+
+82
+00:12:10.831 --> 00:12:12.292
+Security and governance.
+
+83
+00:12:12.532 --> 00:12:14.298
+Roles, risks, and timeline.
+
+84
+00:12:14.748 --> 00:12:30.603
+Surfacing the risks and dependencies in each of these sections during discovery gives each one an owner and time to resolve it alongside the build. The same issues found the week before go-live are the unwelcome surprises that typically push the timeline out.
+
+85
+00:12:31.053 --> 00:12:31.797
+Pro tip
+
+86
+00:12:32.247 --> 00:12:46.333
+We suggest starting the ARD on day one of discovery, before most sections can be filled in. The gaps in the draft set the agenda for each deep-dive session, which is a far better use of an expert's hour than an open-ended interview.
+
+87
+00:12:46.783 --> 00:12:59.914
+The draft is also an early indication of whether the scope is too narrow to scale or too wide to be technically feasible. By the end of discovery, the ARD is the working document the agent design starts from.
+
+88
+00:13:00.714 --> 00:13:03.487
+03 Design the agent architecture.
+
+89
+00:13:03.937 --> 00:13:09.253
+The agent architecture design starts from the current-state process captured in discovery.
+
+90
+00:13:09.703 --> 00:13:21.732
+Before designing the agent, we suggest reimagining the process: what should the end-to-end workflow look like with an agent in it? Some steps will go away, some will be added, and the flow itself may change.
+
+91
+00:13:22.182 --> 00:13:39.862
+It helps to plan early how the new process will fit with the related workflows that depend on it. The target state then sets out which steps the agent takes, which stay with people, what those people will do differently, where a person reviews the agent's work, and what happens to a case the agent cannot handle.
+
+92
+00:13:40.312 --> 00:13:41.056
+Pro tip
+
+93
+00:13:41.506 --> 00:13:50.482
+Write it at the same level of detail as the current state, so SMEs can lay the two side by side and confirm nothing they do today has been dropped.
+
+94
+00:13:50.932 --> 00:14:06.323
+Then design the agent architecture for that workflow: the triggers, the tools, the decision points, the escalation paths, and how the work splits into sub-agents and tools. Building effective agents lists the composable patterns we reach for first.
+
+95
+00:14:07.123 --> 00:14:09.400
+04 Design the agent platform.
+
+96
+00:14:09.850 --> 00:14:21.797
+Next, we design the agent platform, which includes the M C P servers that connect the agent to the company's systems, the runtime the agent runs in, and the supporting infrastructure around them.
+
+97
+00:14:22.247 --> 00:14:37.898
+On a first build, we typically design these platform components alongside the use case, because they are hard to get right in the abstract. After that, the platform should carry over, so each new agent in the same business unit builds on it rather than redesigning it.
+
+98
+00:14:38.348 --> 00:14:39.092
+Pro tip
+
+99
+00:14:39.542 --> 00:14:58.443
+Designing a centralized agent platform, such as a shared agent runtime and M C P gateway, lets agent-building teams significantly reduce the time they spend on this step. In our experience, one platform per enterprise or business unit works well; a new platform for each use case does not.
+
+100
+00:14:58.893 --> 00:15:19.795
+M C P servers. We decide how each tool in the architecture connects to the company's systems, which in practice means designing the M C P servers. List the reads and writes each step needs, group them into servers (usually one per source system), and design tools around the agent's tasks rather than mirroring every A P I endpoint.
+
+101
+00:15:19.915 --> 00:15:23.927
+Writing effective tools for agents goes deeper on tool design.
+
+102
+00:15:24.377 --> 00:15:41.622
+Agent runtime. The agent runtime is the sandboxed environment where the agent runs and its tools execute, and its design must account for isolation, credential handling, and network access. Securely deploying A I agents goes deeper on sandboxing options.
+
+103
+00:15:42.072 --> 00:15:57.815
+Supporting infrastructure. Alongside the runtime, the platform must cover container lifecycle management, session state storage, and observability. Investing time in setting up these components early will reduce time spent on production setup later.
+
+104
+00:15:58.265 --> 00:16:15.567
+The runtime and infrastructure can be hosted by Anthropic (see Claude Managed Agents in public beta), a third-party provider, or inside your own infrastructure (see Self-hosted Claude Managed Agents, which keeps the managed harness while the agent runs on premises).
+
+105
+00:16:16.017 --> 00:16:35.601
+In our experience, teams usually decide based on existing constraints such as where the data can go, what the platform team already operates, and who will maintain the agent after handover, rather than on the agent itself. They also weigh how much infrastructure they want to manage, and have the capacity to manage, themselves.
+
+106
+00:16:36.401 --> 00:16:39.268
+05 Design the acceptance criteria.
+
+107
+00:16:39.718 --> 00:16:50.421
+This is everything the approvers will judge the agent on. It includes the most critical components that define the agent's value, risk, and functionality. The criteria cover:
+
+108
+00:16:50.871 --> 00:16:57.038
+Accuracy targets: how they are measured, including sampling coverage and the approach to regression testing.
+
+109
+00:16:57.278 --> 00:17:10.968
+Critical errors: a short list of mistakes, agreed upon with risk and compliance, that the agent must never make or that must always be caught. Tiering types of risk allows the team to set accuracy targets per risk tier.
+
+110
+00:17:11.208 --> 00:17:15.838
+Human-in-the-loop checkpoints: guardrails on high-risk or irreversible actions.
+
+111
+00:17:16.078 --> 00:17:22.789
+Entitlements: which systems and data the agent can read, which it can write to, and what stays human-only.
+
+112
+00:17:23.029 --> 00:17:29.322
+Interaction: how the agent is triggered, where users see its output, and how they escalate or override it.
+
+113
+00:17:29.562 --> 00:17:33.946
+Business metrics: the leading and lagging measures, and how each will be baselined.
+
+114
+00:17:34.396 --> 00:17:51.960
+We recommend agreeing to these criteria in writing, with the teams who will sign off on them, before the build starts. Treat specific quality targets as a starting point, and adjust them once you have run real experiments with real data, since it is often hard to know what is achievable before then.
+
+115
+00:17:52.080 --> 00:18:08.016
+Then lock the targets before production testing, because a bar that keeps moving is a common reason a go-live is delayed (Figure 5). The agreed bar is a gate for go-live, not a ceiling: the team can continue improving the agent after it is live.
+
+116
+00:18:08.466 --> 00:18:25.523
+Figure 5: Figure 5: An acceptance bar set after the results compared with one agreed at design time. Image description: A bar set after the results keeps moving, while a bar agreed at design time turns go-live into a go/no-go decision.
+
+117
+00:18:26.323 --> 00:18:29.594
+Phase 3: Build, evaluate, and prove it in production.
+
+118
+00:18:30.044 --> 00:18:33.555
+A team building agents typically runs the build in five steps:
+
+119
+00:18:34.005 --> 00:18:35.827
+Build a prototype of the agent.
+
+120
+00:18:36.067 --> 00:18:38.776
+Create the evals that define what good looks like.
+
+121
+00:18:39.016 --> 00:18:41.490
+Hillclimb the agent against those evals.
+
+122
+00:18:41.730 --> 00:18:43.102
+Set up production; and.
+
+123
+00:18:43.342 --> 00:18:48.255
+Run the agent in production shadow mode alongside the team that does the work today.
+
+124
+00:18:48.705 --> 00:18:57.731
+In practice, the steps overlap, as we keep adding to the evals and hillclimbing through production shadow mode, but we find it useful to start them in this order.
+
+125
+00:18:58.531 --> 00:19:01.044
+06 Build the agent prototype.
+
+126
+00:19:01.494 --> 00:19:24.426
+Here we build the day zero prototype, using the SOP and the ARD as the basis of the first agent spec. The prototype brings together the agent's core building blocks: the system prompt, the skills that capture how the work is done, the tools it uses to reach company systems, and the knowledge it draws on. These are the same pieces the team will refine during hillclimbing.
+
+127
+00:19:24.876 --> 00:19:25.620
+Pro tip
+
+128
+00:19:26.070 --> 00:19:32.593
+SMEs give feedback on a prototype much faster than on a written spec, and the sponsor sees progress early.
+
+129
+00:19:33.043 --> 00:19:39.557
+Once the SMEs have reacted to the demo, we build the first working version of the agent on the chosen runtime.
+
+130
+00:19:40.357 --> 00:19:42.362
+07 Create the evals.
+
+131
+00:19:42.812 --> 00:19:51.549
+We measure the agent against a golden dataset: a set of real cases, with the inputs the agent sees and the outputs the work should produce.
+
+132
+00:19:51.999 --> 00:20:05.870
+The closer the eval data is to production, the better. An agent improves by learning from the work it will actually do, and the longer it is built on data that differs from production, the longer its performance will remain suboptimal.
+
+133
+00:20:05.990 --> 00:20:17.190
+The best starting point is a snapshot of every production system the agent reads, for all cases in a period, rather than a set of past cases that SMEs pick and export by hand.
+
+134
+00:20:17.640 --> 00:20:18.385
+Pro tip
+
+135
+00:20:18.835 --> 00:20:37.523
+Build evals from snapshots of the production systems the agent will use, served through mock M C P servers that match their production equivalents. When the eval data and the mocks are faithful to the shape of production, there are far fewer surprises when the agent is promoted to production and goes live.
+
+136
+00:20:37.973 --> 00:20:57.053
+Using production data has two benefits. First, it removes an intermediate step: the team does not need to hillclimb on historical offline data first and then rework the agent once it meets live data. Second, it front-loads the work of setting up the prod environment before the build rather than after it.
+
+137
+00:20:57.503 --> 00:21:09.243
+This approach avoids asking SMEs to craft test cases and instead keeps their bandwidth for reviewing the agent's output, marking where it went wrong, and giving plain-text feedback on what it should have done.
+
+138
+00:21:09.693 --> 00:21:27.784
+We usually recommend building a simple review U I so SMEs can do this without touching code. Behind it sits an evaluation harness: one command runs every test case through the agent, grades the results, and reports a score, so each round of feedback can be compared with the last.
+
+139
+00:21:28.234 --> 00:21:36.865
+An agent turns that feedback into proposed prompt or skill changes for an engineer to review, and each correction becomes a new eval case.
+
+140
+00:21:37.315 --> 00:21:57.536
+If read access to live data is not available early, the team can start from historical cases, with SMEs annotating the reasoning behind each outcome. This gets the build moving, but usually creates more work in production shadow mode, because historical records lean toward the common paths and rarely include the reasoning.
+
+141
+00:21:57.986 --> 00:22:16.098
+Synthetic data can also sound like a good workaround, but we advise against relying on it beyond first prototypes, since it is hard to reach good eval quality with it. A better option is sanitized and masked historical data that keeps the structure and messiness the agent will actually face.
+
+142
+00:22:16.548 --> 00:22:20.446
+Whichever source the team uses to create evals, a few rules hold:
+
+143
+00:22:20.896 --> 00:22:29.676
+Freeze inputs as the agent sees them. No pre-cleaning or cherry-picking: if production data is messy, the eval data should be messy too.
+
+144
+00:22:29.916 --> 00:22:38.104
+Match production proportions. Cover common paths, edge cases, and known hard variants in roughly the same mix the team sees today.
+
+145
+00:22:38.344 --> 00:22:47.185
+Keep the rationale, not just the label. A pass or fail with no reasoning tells you the agent is wrong, but gives no context to help fix the issue.
+
+146
+00:22:47.425 --> 00:23:10.206
+Version and lock the set. Hillclimb against a frozen version and add new cases to the next one. Sometimes a case turns out to be wrong and needs to be removed or corrected, especially when the set is small. When that happens, account for it before comparing two agent runs to ensure that a score change reflects a change in agent performance and not the eval set.
+
+147
+00:23:10.446 --> 00:23:24.005
+Keep a held-out set. Repeated changes to prompts and skills can tune the agent to the eval set rather than the task. Keep a set of cases the team does not use for hillclimbing and check against it before each release.
+
+148
+00:23:24.245 --> 00:23:29.908
+Agree on sensitive data handling. Settle how sensitive data is handled before any of it moves.
+
+149
+00:23:30.358 --> 00:23:45.910
+Next, we recommend turning the acceptance criteria from Phase 2 into graders. These are either code-based checks where an answer can be matched, or a model score against an SME-drafted rubric for judgment calls (with SMEs reviewing a sample).
+
+150
+00:23:46.360 --> 00:23:58.923
+We typically weight the graders by what an error costs. In most regulated workflows, a missed error matters far more than a false alarm. Demystifying evals for A I agents is the reference we work from.
+
+151
+00:23:59.723 --> 00:24:01.899
+08 Hillclimb on the evals.
+
+152
+00:24:02.349 --> 00:24:23.960
+We refer to hillclimbing as the iterative process of refining agent instructions to improve task performance on a benchmark until it meets the acceptance criteria. The team typically leverages Claude Code-based workflows to review agent runs, identify failure modes, and propose improvements. A typical hillclimbing iteration looks like:
+
+153
+00:24:24.410 --> 00:24:29.082
+1. Run the full set. Run every case, ideally with several trials each.
+
+154
+00:24:29.322 --> 00:24:42.008
+2. Read the traces. Have SMEs look at the output and the full transcript (the tool calls, reasoning, and intermediate results) to identify the positive and negative steps the agent takes.
+
+155
+00:24:42.248 --> 00:25:04.128
+3. Cluster the failures. The team uses Claude Code to parse large numbers of agent trajectories and SME feedback. This helps identify root causes and report clusters of failure modes, such as stopping before verifying the output or choosing the wrong tool. We typically fix the most common mode first, rather than the most recent case.
+
+156
+00:25:04.248 --> 00:25:11.160
+Clustering before patching is what keeps the agent tuned to the end-to-end workflow rather than to individual cases.
+
+157
+00:25:11.400 --> 00:25:22.408
+4. Patch the primitives. Change the system prompt, tools, or skills to close that failure mode, then rerun the full set to confirm it improved and that nothing else regressed.
+
+158
+00:25:22.858 --> 00:25:34.980
+We often fix the ground truth as well as the agent. For example, a claims reviewer might have labeled a case "approve," while the agent correctly denied it because the policy was updated last quarter.
+
+159
+00:25:35.430 --> 00:25:47.700
+We also recommend shipping versioned releases so there is a clear record of which version produced which result, and continuing until the agent meets the acceptance criteria on the golden dataset.
+
+160
+00:25:48.150 --> 00:26:07.412
+Before starting, teams may set a budget and a stop rule for hillclimbing, since each round runs every case along with the graders, and the cost of long agent runs can add up quickly. Teams can use a smaller subset of cases for quick checks outside of the hillclimb loop, and save full runs for changes worth confirming.
+
+161
+00:26:07.862 --> 00:26:22.721
+Figure 6: Figure 6: The hillclimb loop and versioned releases toward the acceptance bar. Figures are illustrative. Image description: The hillclimb loop of four steps, next to versioned releases rising toward the acceptance bar.
+
+162
+00:26:23.521 --> 00:26:25.962
+09 Set up the prod environment.
+
+163
+00:26:26.412 --> 00:26:33.978
+Once the agent clears the bar on the golden dataset, we promote the stack into the production environment. The internal build team:
+
+164
+00:26:34.428 --> 00:26:41.120
+Deploys the M C P servers, containers, and agent runtime from the test environment into production.
+
+165
+00:26:41.360 --> 00:26:46.136
+Repoints each tool at the production systems of record with production credentials.
+
+166
+00:26:46.376 --> 00:26:54.481
+Integrates the agent with the surrounding systems it reads from and writes back to, such as case management, ticketing, or document stores.
+
+167
+00:26:54.721 --> 00:27:02.134
+Implements the trigger workflow that starts the agent, such as a schedule, an event from an upstream system, or a user request.
+
+168
+00:27:02.374 --> 00:27:07.789
+Deploys the agent U I where users and reviewers see its output and act on it; and.
+
+169
+00:27:08.029 --> 00:27:14.592
+Implements the agent identity, access controls, and entitlements agreed in the acceptance criteria.
+
+170
+00:27:15.042 --> 00:27:23.490
+Once the environment is set up, we recommend running a production smoke test to confirm the agent reaches every tool and can complete a case.
+
+171
+00:27:24.290 --> 00:27:26.189
+10 Run in production shadow mode.
+
+172
+00:27:26.639 --> 00:27:38.625
+With the production stack in place, we run the agent on live cases alongside the current process, without acting on its outputs. SMEs grade the agent and the current process on the same rubric.
+
+173
+00:27:39.075 --> 00:27:56.877
+Any agent errors found through this process are added to the golden dataset, and the team continues hillclimbing. Shadow mode also builds confidence in the agent before go-live, measures cost and latency, and surfaces the integration problems that never appear in a test environment.
+
+174
+00:27:57.327 --> 00:27:58.071
+Pro tip
+
+175
+00:27:58.521 --> 00:28:14.925
+Get the agent into production shadow mode as early as possible. Hillclimbing can continue here, which reduces or removes the need to hillclimb on snapshots. The team can keep snapshotting live cases into the static eval set while the agent runs on real work.
+
+176
+00:28:15.725 --> 00:28:17.141
+Phase 4: Go live.
+
+177
+00:28:17.941 --> 00:28:20.067
+11 Finalize go-live sign-off.
+
+178
+00:28:20.517 --> 00:28:33.606
+By this point, the go-live decision should be close to mechanical: stakeholder teams have already agreed to the criteria set in Phase 2. Evidence against those criteria has already been gathered in Phase 3.
+
+179
+00:28:34.056 --> 00:28:43.929
+The team records the go/no-go decision with the evidence and finalizes sign-off from the business sponsor as well as any required governance stakeholders.
+
+180
+00:28:44.379 --> 00:28:46.977
+Two failure modes are still common at this phase:
+
+181
+00:28:47.427 --> 00:28:55.990
+No single decision owner. Several stakeholders each hold part of the decision, so go/no-go stalls with no one able to make the call.
+
+182
+00:28:56.230 --> 00:29:06.918
+Operations are not ready. There is no named owner, rollback trigger, or trained team yet. In regulated settings, the governance documents may not reflect the new process.
+
+183
+00:29:07.368 --> 00:29:17.110
+This is where agreeing acceptance criteria early, with the right stakeholders, pays off. The approvers are confirming a bar they set with evidence they asked for.
+
+184
+00:29:17.910 --> 00:29:19.445
+Phase 5: Sustain.
+
+185
+00:29:19.895 --> 00:29:29.879
+Once the agent is signed off, the last phase is to roll it out and keep it working. Unlike Phases 1 to 4, this phase does not end until the agent is retired.
+
+186
+00:29:30.679 --> 00:29:31.989
+12 Plan the rollout.
+
+187
+00:29:32.439 --> 00:29:48.326
+Teams need to decide whether to roll an agent out all at once, for certain case types first, or through a time-boxed pilot. In a phased rollout, the team starts with the case types where the agent did best in production shadow mode and then widens the scope.
+
+188
+00:29:48.776 --> 00:30:04.051
+Human review comes down the same way. Most agents in regulated work launch with a person checking some or all of their output, along with an agreement with the business and risk teams on the evidence that lets them move to reviewing smaller samples.
+
+189
+00:30:04.501 --> 00:30:15.795
+We also recommend planning the cutover before go-live, including cases already in flight, and defining a rollback trigger specific enough for whoever is on call to act on without a meeting.
+
+190
+00:30:16.245 --> 00:30:31.155
+The team also trains the people who will work with the agent. They need to know what it does, what it does not do, how to escalate, and how to override it. And they need to know that overriding it is expected rather than a sign that something has gone wrong.
+
+191
+00:30:31.605 --> 00:30:48.267
+Training is not enough on its own, so plan for change management too. Explaining how the agent works often does not change how people work. For each group of users, explain why they should use it: what gets easier for them, what changes in their day, and what stays with them.
+
+192
+00:30:49.067 --> 00:30:50.735
+13 Maintain the agent.
+
+193
+00:30:51.185 --> 00:31:09.236
+We recommend naming an owner for the agent before it goes live, usually the tech lead for the use case along with the SME lead. The owner keeps the runbooks, eval suite, prompts, and rollback procedure current. This allows people other than the original build team to run and change the agent.
+
+194
+00:31:09.686 --> 00:31:24.937
+We also help the owner bring the agent into the company's existing release process, so that changes to prompts, tools, or the model are reviewed, tested against the eval suite, and rolled out in stages, as they would be for any other production system.
+
+195
+00:31:25.057 --> 00:31:33.993
+In some cases, we review these release processes and governance frameworks ahead of the build and recommend changes to adapt them for agent building.
+
+196
+00:31:34.443 --> 00:31:38.560
+Once the agent is live, the owners are responsible for two key things:
+
+197
+00:31:39.010 --> 00:31:56.830
+Measuring the agent. They should run sampled Q A on live output and regression evals on every change, including model upgrades, and set alerts on drift and on cost per case. When reviewers find a case the agent got wrong, add it to the golden dataset so the next change is tested against it.
+
+198
+00:31:56.950 --> 00:32:03.426
+With the eval suite in place, the team can treat a model upgrade as a routine change rather than a project.
+
+199
+00:32:03.666 --> 00:32:27.085
+Keeping the agent and the SOP in step. When a procedure changes, update the agent's instructions at the same time, so the agent is not working from old and new guidance side by side. The same applies in reverse: each decision SMEs make during the build goes back into the SOP, so the enterprise ends up with sharper procedures for its people as well as for its agent.
+
+200
+00:32:27.885 --> 00:32:31.786
+A repeatable process is as valuable an output as the agent.
+
+201
+00:32:32.236 --> 00:32:35.527
+The production agent is just one output. The others are:
+
+202
+00:32:35.977 --> 00:32:38.117
+Use case prioritization checkpoints.
+
+203
+00:32:38.357 --> 00:32:39.742
+M C P servers.
+
+204
+00:32:39.982 --> 00:32:41.060
+Agent runtime.
+
+205
+00:32:41.300 --> 00:32:42.201
+Eval suite.
+
+206
+00:32:42.441 --> 00:32:44.302
+Acceptance criteria framework.
+
+207
+00:32:44.542 --> 00:32:45.285
+Runbooks.
+
+208
+00:32:45.525 --> 00:32:51.665
+A team that has now been through the loop once and has a deeper understanding of the agent build methodology.
+
+209
+00:32:52.115 --> 00:33:04.453
+We are often asked how long this takes. In our experience, the build itself is rarely the long pole. Environment setup, system access, expert availability, scope definition, and sign-off are.
+
+210
+00:33:04.903 --> 00:33:16.615
+Teams shorten this long pole by checking technical readiness before kickoff, naming SMEs with time actually allocated, and agreeing acceptance criteria with the approvers up front.
+
+211
+00:33:17.415 --> 00:33:18.729
+Additional resources.
+
+212
+00:33:19.179 --> 00:33:24.071
+Building effective agents: workflows versus agents, and the patterns between them.
+
+213
+00:33:24.311 --> 00:33:27.821
+Scaling Managed Agents: Decoupling the brain from the hands.
+
+214
+00:33:28.061 --> 00:33:34.071
+Self-hosted Claude Managed Agents: how to run Claude Managed Agents on your own infrastructure.
+
+215
+00:33:34.311 --> 00:33:36.377
+Claude Agent S D K overview.
+
+216
+00:33:36.617 --> 00:33:43.700
+Securely deploying A I agents: how to sandbox agents, manage credentials, and control network access.
+
+217
+00:33:43.940 --> 00:33:48.795
+Writing effective tools for agents: how to design tools an agent can use well.
+
+218
+00:33:49.035 --> 00:33:56.927
+Define success criteria and build evaluations: how to turn acceptance criteria into evals you can measure against.
+
+219
+00:33:57.167 --> 00:33:59.485
+Demystifying evals for A I agents.
+
+220
+00:34:00.285 --> 00:34:01.262
+Acknowledgements.
+
+221
+00:34:01.712 --> 00:34:12.725
+Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team.
+
+222
+00:34:13.725 --> 00:34:31.176
+That was How Anthropic's engineers turn ideas into A I agents, from Claude Blog, published December 7, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
