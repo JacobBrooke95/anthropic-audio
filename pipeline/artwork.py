@@ -20,7 +20,8 @@ from .util import http_get, log
 
 SIZE = 3000
 MARGIN = int(SIZE * 0.07)
-PALETTE = {"research": (31, 64, 59), "news": (122, 52, 35), "claude-blog": (45, 52, 96)}  # fallback bg per source
+PALETTE = {"research": (31, 64, 59), "news": (122, 52, 35), "claude-blog": (45, 52, 96),
+           "institute": (86, 68, 34)}  # fallback bg per source
 CREAM = (244, 239, 230)
 INK = (28, 26, 22)
 ACCENT = (204, 120, 92)         # Anthropic "book cloth" rust

@@ -1,7 +1,7 @@
 # Anthropic, Read Aloud — unofficial audio editions of Anthropic's posts
 
-An automated pipeline that watches **anthropic.com/research**, **anthropic.com/news**, and
-**claude.com/blog** once an hour during Pacific business hours, turns each new post into a
+An automated pipeline that watches **anthropic.com/research**, **anthropic.com/news**,
+**anthropic.com/institute** (with the Institute's working papers) and **claude.com/blog** once an hour during Pacific business hours, turns each new post into a
 complete spoken-word MP3 (Kokoro TTS), builds square episode artwork from the post's hero
 image, writes show notes with the source link and every link referenced in the post, and
 publishes everything — audio, artwork, transcripts, a full-text copy of each post, and an
@@ -50,6 +50,25 @@ episodes made before the move keep their `/blog/` URL as GUID, and a post seen u
 counts as seen under both (`legacy_prefixes` in `pipeline/config.py`). Big launches on anthropic.com
 sometimes live at the site root (e.g. `anthropic.com/claude-fable-and-mythos-5-2`) rather than under
 `/news/`; those are picked up from the news listing page (`root_posts`).
+
+The Anthropic Institute is covered in two ways (added December 2026):
+
+- **Institute pages** (`anthropic.com/institute/<slug>`) are their own source, `institute`. They are
+  one-off designed pages rather than posts from a template, so the adapter reads `<main>` after
+  clearing charts, chart keys and buttons, and takes each page's date from the Institute landing
+  page, which is the only place it is shown.
+- **Working papers** (`anthropic.com/research/working-papers/<year>-<nn>`) come in under `research`
+  (`extra_prefixes`). The paper itself is a PDF, which the pipeline does not read. When the landing
+  page links a Markdown edition, `pipeline/paper.py` turns that into a full reading: prose as
+  written, inline math put into spoken words, short display equations read and long ones
+  announced, footnotes gathered at the end, and the reference list, appendices and supplementary
+  material left out with a spoken note. With no Markdown edition (or a paper past
+  `MAX_PAPER_WORDS`), the episode reads the abstract, is titled "(abstract)" and says so; each run
+  rechecks recent abstract-only papers and re-renders one in place when a Markdown edition appears.
+  A paper prepared by hand (2026-04, voiced from its PDF before these adapters existed) is left alone.
+
+Both start from their own date in `BASELINES` instead of the feed-wide baseline, and
+`MAX_WORDS_PER_RUN` keeps one run from taking on more reading than the job timeout allows.
 
 ## Run locally
 

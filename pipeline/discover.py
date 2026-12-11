@@ -12,11 +12,22 @@ def _clean(url: str) -> str:
     return f"{p.scheme}://{p.netloc}{p.path.rstrip('/')}"
 
 
+def _prefixes(src: dict) -> list[str]:
+    return [src["prefix"], *src.get("extra_prefixes", [])]
+
+
+_INDEX_PAGES = {p.rstrip("/") for s in SOURCES.values() for p in _prefixes(s)}
+
+
 def _is_post(url: str, prefix: str) -> bool:
-    if not url.startswith(prefix):
+    if not url.startswith(prefix) or url in _INDEX_PAGES:      # e.g. /research/working-papers is an index
         return False
     rest = url[len(prefix):]
     return bool(rest) and "/" not in rest and "?" not in rest and "#" not in rest and not rest.startswith("page")
+
+
+def _is_post_of(url: str, src: dict) -> bool:
+    return any(_is_post(url, p) for p in _prefixes(src))
 
 
 def aliases(url: str) -> list[str]:
@@ -59,7 +70,7 @@ def discover() -> dict[str, dict]:
                 if not loc:
                     continue
                 url = _clean(loc.group(1))
-                if _is_post(url, src["prefix"]):
+                if _is_post_of(url, src):
                     lm = re.search(r"<lastmod>\s*([^<\s]+)\s*</lastmod>", block)
                     found.setdefault(url, {"source": key, "lastmod": lm.group(1) if lm else None, "via": "sitemap"})
         except Exception as e:  # sitemap outage must not stop listing crawl
@@ -70,12 +81,20 @@ def discover() -> dict[str, dict]:
             soup = BeautifulSoup(html, "lxml")
             for a in soup.find_all("a", href=True):
                 url = _clean(urljoin(src["listing"], a["href"]))
-                if _is_post(url, src["prefix"]):
+                if _is_post_of(url, src):
                     found.setdefault(url, {"source": key, "lastmod": None, "via": "listing"})
             if src.get("root_posts"):
                 for url in _root_posts(html, src["root_posts"]):
                     found.setdefault(url, {"source": key, "lastmod": None, "via": "listing-root"})
         except Exception as e:
             log.warning("listing %s failed: %s", src["listing"], e)
+        for listing in src.get("extra_listings", []):
+            try:
+                for a in BeautifulSoup(http_get(listing), "lxml").find_all("a", href=True):
+                    url = _clean(urljoin(listing, a["href"]))
+                    if _is_post_of(url, src):
+                        found.setdefault(url, {"source": key, "lastmod": None, "via": "listing"})
+            except Exception as e:
+                log.warning("listing %s failed: %s", listing, e)
     log.info("discover: %d candidate urls", len(found))
     return found

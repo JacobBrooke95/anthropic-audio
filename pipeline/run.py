@@ -11,7 +11,7 @@ from __future__ import annotations
 import argparse, logging, sys, time, traceback
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from .config import DOCS, SOURCES, MAX_PER_RUN, MAX_RETRIES, PODCAST, TTS
+from .config import DOCS, SOURCES, MAX_PER_RUN, MAX_RETRIES, PODCAST, TTS, BASELINES, MAX_WORDS_PER_RUN
 from .util import log, parse_iso, iso_now
 from .state import State
 from .discover import discover, aliases
@@ -35,6 +35,39 @@ def source_for(url: str) -> str | None:
         if root and url.startswith(root) and url[len(root):] and "/" not in url[len(root):]:
             return k
     return None
+
+
+def baseline_for(url: str, default: str) -> str:
+    """Earliest publish date to include for this URL: its source's own start date if it has
+    one (config.BASELINES), else the feed-wide baseline."""
+    for prefix, date in BASELINES.items():
+        if url.startswith(prefix):
+            return date
+    return default
+
+
+def upgrade_abstracts(st: "State", budget: int) -> int:
+    """A working paper whose episode reads only the abstract gets a full reading once Anthropic
+    posts a text edition of it. Returns the number of episodes re-rendered (same GUID and slug)."""
+    from .extract import PAPER_ABSTRACT, PAPER_FULL
+    from .util import http_get
+    done = 0
+    recent = (datetime.now(timezone.utc) - timedelta(days=180)).isoformat()
+    for ep in [e for e in st.episodes if e.get("category") == PAPER_ABSTRACT and e["date"] >= recent]:
+        try:
+            html = http_get(ep["url"])
+            if ".md\"" not in html and ".md'" not in html:
+                continue
+            post = extract(ep["url"], ep["source"], html)
+            if post.category != PAPER_FULL or post.word_count > budget:
+                continue
+            log.info("text edition found for %s; replacing the abstract with a full reading", ep["url"])
+            process(ep["url"], ep["source"], st)
+            done += 1
+            budget -= post.word_count
+        except Exception as e:
+            log.warning("abstract upgrade check failed for %s: %s", ep["url"], e)
+    return done
 
 
 def seen_status(st: "State", url: str) -> str | None:
@@ -139,10 +172,13 @@ def cmd_run(args):
     new.sort(key=lambda x: x[1].get("lastmod") or "", reverse=True)
     log.info("%d unseen candidate(s)", len(new))
     done = 0
+    words = 0            # words voiced so far this run (see MAX_WORDS_PER_RUN)
+    default_baseline = baseline
     for url, meta in new:
         if done >= args.max:
             log.info("max per run (%d) reached; remaining candidates wait for the next run", args.max)
             break
+        baseline = args.since or baseline_for(url, default_baseline)
         # cheap pre-filter: sitemap lastmod older than baseline → certainly old; skip without fetching
         lm = meta.get("lastmod")
         if lm and lm[:10] < baseline:
@@ -162,13 +198,19 @@ def cmd_run(args):
                 st.mark(url, "skipped", reason=f"published {post_date} < baseline {baseline}")
                 st.save()
                 continue
+            if done and words + post.word_count > MAX_WORDS_PER_RUN:
+                log.info("%s (%d words) waits for the next run: this run has voiced %d words", url, post.word_count, words)
+                continue
             process(url, meta["source"], st)
             done += 1
+            words += post.word_count
         except Exception as e:
             log.error("✖ %s: %s", url, e)
             log.debug(traceback.format_exc())
             st.mark(url, "failed", error=str(e)[:300])
             st.save()
+    if not args.dry_run and done < args.max:
+        done += upgrade_abstracts(st, MAX_WORDS_PER_RUN - words)
     if not args.dry_run and done:
         rebuild(st)          # only touch the site/feeds when something new was published
     st.save()

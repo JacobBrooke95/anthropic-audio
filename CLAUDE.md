@@ -1,6 +1,7 @@
 # CLAUDE.md — anthropic-audio
 
-Automated podcast: every new post on anthropic.com/research, anthropic.com/news and claude.com/blog
+Automated podcast: every new post on anthropic.com/research (incl. Institute working papers),
+anthropic.com/news, anthropic.com/institute and claude.com/blog
 → full-length Kokoro-TTS MP3 + episode art + show notes + transcript + full-text copy → GitHub Pages
 (`docs/`) + Apple-ready RSS (`docs/feed.xml`). Hourly GitHub Actions cron (PT business hours).
 Read README.md for the architecture and commands.

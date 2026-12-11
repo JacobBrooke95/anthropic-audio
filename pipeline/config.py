@@ -17,12 +17,14 @@ FEED_URL = f"{SITE_URL}/feed.xml"
 # ---- Podcast metadata -----------------------------------------------------
 PODCAST = {
     "title": "Anthropic, Read Aloud",
-    "subtitle": "Unofficial audio editions of Anthropic's research, news, and Claude blog posts",
+    "subtitle": "Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts",
     "description": (
         "Unofficial, automatically generated audio versions of posts from Anthropic's "
-        "research blog (anthropic.com/research), newsroom (anthropic.com/news), and the "
-        "Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one "
-        "post, published within an hour of the original during Pacific business hours. "
+        "research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic "
+        "Institute (anthropic.com/institute) and its working papers, and the Claude blog "
+        "(claude.com/blog). Each episode is a complete, faithful reading of one post, published "
+        "soon after the original during Pacific business hours. A working paper is read in full "
+        "when Anthropic posts a text edition of it; otherwise the episode reads its abstract. "
         "Show notes carry the source link and every link referenced in the post. "
         "Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC."
     ),
@@ -39,6 +41,8 @@ PODCAST = {
 }
 
 # ---- Sources ----------------------------------------------------------------
+WORKING_PAPERS = "https://www.anthropic.com/research/working-papers/"
+
 SOURCES = {
     "research": {
         "label": "Research",
@@ -48,6 +52,22 @@ SOURCES = {
         "prefix": "https://www.anthropic.com/research/",
         "listing": "https://www.anthropic.com/research",
         "site": "anthropic",
+        # The Anthropic Institute's working papers sit one level down, at
+        # /research/working-papers/<year>-<nn>: a landing page with the abstract and a PDF,
+        # sometimes a Markdown edition too (see pipeline/paper.py).
+        "extra_prefixes": [WORKING_PAPERS],
+        "extra_listings": ["https://www.anthropic.com/research/working-papers"],
+    },
+    "institute": {
+        # Reports the Institute publishes as custom pages at /institute/<slug>. Its ordinary
+        # research posts live under /research/ and arrive through the source above.
+        "label": "Institute",
+        "name": "The Anthropic Institute",
+        "home": "https://www.anthropic.com/institute",
+        "sitemap": "https://www.anthropic.com/sitemap.xml",
+        "prefix": "https://www.anthropic.com/institute/",
+        "listing": "https://www.anthropic.com/institute",
+        "site": "institute",
     },
     "news": {
         "label": "News",
@@ -109,3 +129,16 @@ MUSIC = {
 # ---- Run policy ---------------------------------------------------------------
 MAX_PER_RUN = 3          # safety valve: episodes generated per invocation
 MAX_RETRIES = 3          # failed posts are retried on later runs up to this many times
+# One run voices at roughly real time on a GitHub runner and commits only at the end, so a run
+# that takes on too much loses everything to the job timeout. Once a run has made an episode,
+# a candidate that would push its total past this many words waits for the next run.
+MAX_WORDS_PER_RUN = 30000
+# A working paper longer than this is not read in full (GitHub rejects files over 100 MB,
+# about 3.4 hours at 64 kbit/s); its episode reads the abstract instead.
+MAX_PAPER_WORDS = 26000
+# The state file's baseline_date keeps a first run from voicing years of archive. Sources added
+# later start from their own date instead: URL prefix -> earliest publish date to include.
+BASELINES = {
+    "https://www.anthropic.com/institute/": "2026-01-01",
+    WORKING_PAPERS: "2026-01-01",
+}
