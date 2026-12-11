@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 28.9,
+   "title": "Abstract"
+  },
+  {
+   "startTime": 588.83,
+   "title": "1. Coding agent use"
+  },
+  {
+   "startTime": 891.64,
+   "title": "2. Productivity"
+  },
+  {
+   "startTime": 1201.55,
+   "title": "3. Bottlenecks"
+  },
+  {
+   "startTime": 1540.2,
+   "title": "4. Restructured workflows"
+  },
+  {
+   "startTime": 1970.39,
+   "title": "5. Discussion"
+  },
+  {
+   "startTime": 2190.83,
+   "title": "Competing interests"
+  },
+  {
+   "startTime": 2203.77,
+   "title": "Authors’ note"
+  },
+  {
+   "startTime": 2248.41,
+   "title": "References and supplementary materials"
+  },
+  {
+   "startTime": 2264.36,
+   "title": "Footnotes"
+  },
+  {
+   "startTime": 2295.27,
+   "title": "Outro"
+  }
+ ]
+}

@@ -4,15 +4,15 @@
     <title>Anthropic, Read Aloud</title>
     <link>https://jacobbrooke95.github.io/anthropic-audio/</link>
     <atom:link href="https://jacobbrooke95.github.io/anthropic-audio/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
+    <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 01:43:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:25:09 +0000</lastBuildDate>
     <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
-    <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, and Claude blog posts</itunes:subtitle>
-    <itunes:summary>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</itunes:summary>
+    <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
+    <itunes:summary>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</itunes:summary>
     <itunes:owner>
       <itunes:name>Jacob Brooke</itunes:name>
       <itunes:email>jacob.brooke95@gmail.com</itunes:email>
@@ -235,6 +235,48 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>179</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-08-intuit-quickbooks-in-claude.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-08-intuit-quickbooks-in-claude.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Coding agents in the social sciences</title>
+      <itunes:title>Research: Coding agents in the social sciences</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-07-coding-agents-in-the-social-sciences/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-papers/2026-03</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
+      <description>How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…
+
+Source: https://www.anthropic.com/research/working-papers/2026-03
+Published December 7, 2026 · Anthropic Research · by Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-07-coding-agents-in-the-social-sciences/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/working-papers/2026-03">https://www.anthropic.com/research/working-papers/2026-03</a><br/><strong>Published:</strong> December 7, 2026 · Anthropic Research<br/><strong>Authors:</strong> Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers<br/><strong>Category:</strong> Working paper<br/><strong>Length:</strong> 4,979 words · 38 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf">Download the paper (PDF)</a></li><li><a href="https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md">Markdown edition of the paper</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-07-coding-agents-in-the-social-sciences/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-07-coding-agents-in-the-social-sciences.mp3" length="19306408" type="audio/mpeg"/>
+      <itunes:duration>2316</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-07-coding-agents-in-the-social-sciences.jpg?v=ce65f04e"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-07-coding-agents-in-the-social-sciences.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-07-coding-agents-in-the-social-sciences.json" type="application/json+chapters"/>
+      <itunes:author>Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers</itunes:author>
+      <itunes:subtitle>How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…</itunes:subtitle>
+      <itunes:summary>How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…
+
+Source: https://www.anthropic.com/research/working-papers/2026-03
+Published December 7, 2026 · Anthropic Research · by Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-07-coding-agents-in-the-social-sciences/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>189</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-07-coding-agents-in-the-social-sciences.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-07-coding-agents-in-the-social-sciences.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: Can coding agents accelerate social science?</title>
@@ -7797,6 +7839,62 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-09-17-working-at-the-frontier-how-balyasny-asset-management-evalua.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Institute: Measurements for understanding the pace of AI development inside frontier labs</title>
+      <itunes:title>Institute: Measurements for understanding the pace of AI development inside frontier labs</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-17-measuring-pace-of-ai-development/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/institute/measuring-pace-of-ai-development</guid>
+      <pubDate>Thu, 17 Sep 2026 16:00:00 +0000</pubDate>
+      <description>Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.
+
+Source: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+Published September 17, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• automate more: https://www.anthropic.com/institute/recursive-self-improvement
+• slowing the pace of frontier AI development: https://darioamodei.com/post/we-must-pace-the-frontier
+• Responsible Scaling Policy: https://www.anthropic.com/responsible-scaling-policy
+• Advanced AI Framework (AAIF): https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf
+• automation rating scale: https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d
+• risk report: https://www.anthropic.com/aug-2026-risk-report
+• independently red-teamed our offline monitoring platform: https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf
+• auditing a model’s “thoughts”: https://www.anthropic.com/research/natural-language-autoencoders
+• training model organisms to study misalignment: https://www.anthropic.com/research/emergent-misalignment-reward-hacking
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-17-measuring-pace-of-ai-development/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">https://www.anthropic.com/institute/measuring-pace-of-ai-development</a><br/><strong>Published:</strong> September 17, 2026 · The Anthropic Institute<br/><strong>Category:</strong> Institute report<br/><strong>Length:</strong> 4,058 words · 29 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">automate more</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier">slowing the pace of frontier AI development</a></li><li><a href="https://www.anthropic.com/responsible-scaling-policy">Responsible Scaling Policy</a></li><li><a href="https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf">Advanced AI Framework (AAIF)</a></li><li><a href="https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d">automation rating scale</a></li><li><a href="https://www.anthropic.com/aug-2026-risk-report">risk report</a></li><li><a href="https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf">independently red-teamed our offline monitoring platform</a></li><li><a href="https://www.anthropic.com/research/natural-language-autoencoders">auditing a model’s “thoughts”</a></li><li><a href="https://www.anthropic.com/research/emergent-misalignment-reward-hacking">training model organisms to study misalignment</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-17-measuring-pace-of-ai-development/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/institute-2026-09-17-measuring-pace-of-ai-development.mp3" length="14990219" type="audio/mpeg"/>
+      <itunes:duration>1772</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/institute-2026-09-17-measuring-pace-of-ai-development.jpg?v=c2090ae4"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-17-measuring-pace-of-ai-development.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/institute-2026-09-17-measuring-pace-of-ai-development.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.</itunes:subtitle>
+      <itunes:summary>Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.
+
+Source: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+Published September 17, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• automate more: https://www.anthropic.com/institute/recursive-self-improvement
+• slowing the pace of frontier AI development: https://darioamodei.com/post/we-must-pace-the-frontier
+• Responsible Scaling Policy: https://www.anthropic.com/responsible-scaling-policy
+• Advanced AI Framework (AAIF): https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf
+• automation rating scale: https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d
+• risk report: https://www.anthropic.com/aug-2026-risk-report
+• independently red-teamed our offline monitoring platform: https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf
+• auditing a model’s “thoughts”: https://www.anthropic.com/research/natural-language-autoencoders
+• training model organisms to study misalignment: https://www.anthropic.com/research/emergent-misalignment-reward-hacking
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-17-measuring-pace-of-ai-development/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>188</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-17-measuring-pace-of-ai-development.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-17-measuring-pace-of-ai-development.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Claude Blog: Claude Cowork and chat are now one Claude</title>
       <itunes:title>Claude Blog: Claude Cowork and chat are now one Claude</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-09-16-cowork-is-now-claude/</link>
@@ -8423,6 +8521,54 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>33</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-09-09-alignment-assessment-cybersecurity-incidents.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-09-09-alignment-assessment-cybersecurity-incidents.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Institute: What will our economic future look like?</title>
+      <itunes:title>Institute: What will our economic future look like?</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-09-econ-scenarios/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/institute/econ-scenarios</guid>
+      <pubDate>Wed, 09 Sep 2026 16:00:00 +0000</pubDate>
+      <description>The Anthropic Economics Team models the effects of AI on the economy of 2030.
+
+Source: https://www.anthropic.com/institute/econ-scenarios
+Published September 9, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• we can take steps: https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf
+• Economic Index: https://www.anthropic.com/economic-index
+• Economic Scenarios for Transformative AI: https://www.anthropic.com/research/working-papers/2026-02
+• recursively self-improving AI systems: https://www.anthropic.com/institute/recursive-self-improvement
+• the research Anthropic funds: https://www.anthropic.com/economic-futures
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-09-econ-scenarios/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>The Anthropic Economics Team models the effects of AI on the economy of 2030.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/institute/econ-scenarios">https://www.anthropic.com/institute/econ-scenarios</a><br/><strong>Published:</strong> September 9, 2026 · The Anthropic Institute<br/><strong>Category:</strong> Institute report<br/><strong>Length:</strong> 2,866 words · 20 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf">we can take steps</a></li><li><a href="https://www.anthropic.com/economic-index">Economic Index</a></li><li><a href="https://www.anthropic.com/research/working-papers/2026-02">Economic Scenarios for Transformative AI</a></li><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">recursively self-improving AI systems</a></li><li><a href="https://www.anthropic.com/economic-futures">the research Anthropic funds</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-09-econ-scenarios/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/institute-2026-09-09-econ-scenarios.mp3" length="10492838" type="audio/mpeg"/>
+      <itunes:duration>1216</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/institute-2026-09-09-econ-scenarios.jpg?v=20755baa"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-09-econ-scenarios.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/institute-2026-09-09-econ-scenarios.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>The Anthropic Economics Team models the effects of AI on the economy of 2030.</itunes:subtitle>
+      <itunes:summary>The Anthropic Economics Team models the effects of AI on the economy of 2030.
+
+Source: https://www.anthropic.com/institute/econ-scenarios
+Published September 9, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• we can take steps: https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf
+• Economic Index: https://www.anthropic.com/economic-index
+• Economic Scenarios for Transformative AI: https://www.anthropic.com/research/working-papers/2026-02
+• recursively self-improving AI systems: https://www.anthropic.com/institute/recursive-self-improvement
+• the research Anthropic funds: https://www.anthropic.com/economic-futures
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-09-09-econ-scenarios/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>187</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-09-econ-scenarios.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-09-econ-scenarios.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: Reducing cost and improving performance with Claude Platform</title>
@@ -10181,6 +10327,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-08-14-maximizing-the-value-of-your-claude-code-sessions.txt" type="text/plain" language="en"/>
     </item>
     <item>
+      <title>Research: An evidence review of worker retraining (abstract)</title>
+      <itunes:title>Research: An evidence review of worker retraining (abstract)</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-08-12-an-evidence-review-of-worker-retraining/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-papers/2026-01</guid>
+      <pubDate>Wed, 12 Aug 2026 16:00:00 +0000</pubDate>
+      <description>Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.
+
+Source: https://www.anthropic.com/research/working-papers/2026-01
+Published August 12, 2026 · Anthropic Research · by David Roodman, Maxim Massenkoff
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-01/an-evidence-review-of-worker-retraining.pdf
+• The report that goes with this paper: https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs
+• Code and data: https://github.com/droodman/job-training-meta-analysis
+• Interactive meta-analysis results: https://droodman.github.io/job-training-meta-analysis
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-08-12-an-evidence-review-of-worker-retraining/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/working-papers/2026-01">https://www.anthropic.com/research/working-papers/2026-01</a><br/><strong>Published:</strong> August 12, 2026 · Anthropic Research<br/><strong>Authors:</strong> David Roodman, Maxim Massenkoff<br/><strong>Category:</strong> Working paper abstract<br/><strong>Length:</strong> 272 words · 2 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-papers/2026-01/an-evidence-review-of-worker-retraining.pdf">Download the paper (PDF)</a></li><li><a href="https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs">The report that goes with this paper</a></li><li><a href="https://github.com/droodman/job-training-meta-analysis">Code and data</a></li><li><a href="https://droodman.github.io/job-training-meta-analysis">Interactive meta-analysis results</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-08-12-an-evidence-review-of-worker-retraining/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-08-12-an-evidence-review-of-worker-retraining.mp3" length="2182223" type="audio/mpeg"/>
+      <itunes:duration>176</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-08-12-an-evidence-review-of-worker-retraining.jpg?v=994550a1"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-08-12-an-evidence-review-of-worker-retraining.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-08-12-an-evidence-review-of-worker-retraining.json" type="application/json+chapters"/>
+      <itunes:author>David Roodman, Maxim Massenkoff</itunes:author>
+      <itunes:subtitle>Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.</itunes:subtitle>
+      <itunes:summary>Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.
+
+Source: https://www.anthropic.com/research/working-papers/2026-01
+Published August 12, 2026 · Anthropic Research · by David Roodman, Maxim Massenkoff
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-01/an-evidence-review-of-worker-retraining.pdf
+• The report that goes with this paper: https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs
+• Code and data: https://github.com/droodman/job-training-meta-analysis
+• Interactive meta-analysis results: https://droodman.github.io/job-training-meta-analysis
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-08-12-an-evidence-review-of-worker-retraining/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>185</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-08-12-an-evidence-review-of-worker-retraining.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-08-12-an-evidence-review-of-worker-retraining.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
       <title>Claude Blog: Claude Code now supports artifacts</title>
       <itunes:title>Claude Blog: Claude Code now supports artifacts</itunes:title>
       <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-06-18-artifacts-in-claude-code/</link>
@@ -10219,6 +10411,94 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>2</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-06-18-artifacts-in-claude-code.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-06-18-artifacts-in-claude-code.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Institute: When AI builds itself</title>
+      <itunes:title>Institute: When AI builds itself</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-06-04-recursive-self-improvement/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/institute/recursive-self-improvement</guid>
+      <pubDate>Thu, 04 Jun 2026 16:00:00 +0000</pubDate>
+      <description>Our progress toward recursive self-improvement, and its implications.
+
+Source: https://www.anthropic.com/institute/recursive-self-improvement
+Published June 4, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• The Anthropic Institute: https://www.anthropic.com/institute
+• enormous good for the world: https://www.darioamodei.com/essay/machines-of-loving-grace
+• risks: https://www.darioamodei.com/essay/the-adolescence-of-technology
+• reliably complete on their own: https://metr.org/time-horizons/
+• doubling: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+• SWE-bench: https://www.swebench.com/
+• CORE-Bench: https://arxiv.org/abs/2409.11363
+• found: https://x.com/METR_Evals/status/2052896621760004602
+• claude.ai: http://claude.ai
+• Claude Opus 4: https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf
+• Claude Mythos Preview: https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf
+• published: https://alignment.anthropic.com/2026/automated-w2s-researcher/
+• Transformer architecture: https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+• Project Glasswing: https://www.anthropic.com/glasswing
+• Amdahl’s law: https://en.wikipedia.org/wiki/Amdahl%27s_law#:~:text=In%20computer%20architecture%2C%20Amdahl's%20law,the%20concept%20of%20diminishing%20returns.
+• the alignment problem: https://www.anthropic.com/research/team/alignment
+• Machines of Loving Grace: https://darioamodei.com/essay/machines-of-loving-grace
+• catch up: https://www.anthropic.com/research/2028-ai-leadership
+• research: https://www.anthropic.com/research/anthropic-institute-agenda
+• much more challenging: https://www.cambridge.org/core/journals/international-organization/article/dual-use-deception-how-technology-shapes-cooperation-in-international-relations/C3BC65F4B54B509440632BD62D074031
+• benchmarks often saturate below 100%: https://arxiv.org/pdf/2601.19532
+• estimated: https://www.businessinsider.com/anthropic-cfo-white-collar-jobs-changed-execution-oversight-2026-5
+• said: https://x.com/kdaigle/status/2040164759836778878
+• Claude Opus 4.7 System Card: https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf
+• recent research by METR: https://arxiv.org/pdf/2507.09089
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-06-04-recursive-self-improvement/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Our progress toward recursive self-improvement, and its implications.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/institute/recursive-self-improvement">https://www.anthropic.com/institute/recursive-self-improvement</a><br/><strong>Published:</strong> June 4, 2026 · The Anthropic Institute<br/><strong>Category:</strong> Institute report<br/><strong>Length:</strong> 4,714 words · 37 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/institute">The Anthropic Institute</a></li><li><a href="https://www.darioamodei.com/essay/machines-of-loving-grace">enormous good for the world</a></li><li><a href="https://www.darioamodei.com/essay/the-adolescence-of-technology">risks</a></li><li><a href="https://metr.org/time-horizons/">reliably complete on their own</a></li><li><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">doubling</a></li><li><a href="https://www.swebench.com/">SWE-bench</a></li><li><a href="https://arxiv.org/abs/2409.11363">CORE-Bench</a></li><li><a href="https://x.com/METR_Evals/status/2052896621760004602">found</a></li><li><a href="http://claude.ai">claude.ai</a></li><li><a href="https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf">Claude Opus 4</a></li><li><a href="https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf">Claude Mythos Preview</a></li><li><a href="https://alignment.anthropic.com/2026/automated-w2s-researcher/">published</a></li><li><a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf">Transformer architecture</a></li><li><a href="https://www.anthropic.com/glasswing">Project Glasswing</a></li><li><a href="https://en.wikipedia.org/wiki/Amdahl%27s_law#:~:text=In%20computer%20architecture%2C%20Amdahl&#x27;s%20law,the%20concept%20of%20diminishing%20returns.">Amdahl’s law</a></li><li><a href="https://www.anthropic.com/research/team/alignment">the alignment problem</a></li><li><a href="https://darioamodei.com/essay/machines-of-loving-grace">Machines of Loving Grace</a></li><li><a href="https://www.anthropic.com/research/2028-ai-leadership">catch up</a></li><li><a href="https://www.anthropic.com/research/anthropic-institute-agenda">research</a></li><li><a href="https://www.cambridge.org/core/journals/international-organization/article/dual-use-deception-how-technology-shapes-cooperation-in-international-relations/C3BC65F4B54B509440632BD62D074031">much more challenging</a></li><li><a href="https://arxiv.org/pdf/2601.19532">benchmarks often saturate below 100%</a></li><li><a href="https://www.businessinsider.com/anthropic-cfo-white-collar-jobs-changed-execution-oversight-2026-5">estimated</a></li><li><a href="https://x.com/kdaigle/status/2040164759836778878">said</a></li><li><a href="https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf">Claude Opus 4.7 System Card</a></li><li><a href="https://arxiv.org/pdf/2507.09089">recent research by METR</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-06-04-recursive-self-improvement/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/institute-2026-06-04-recursive-self-improvement.mp3" length="18680630" type="audio/mpeg"/>
+      <itunes:duration>2242</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/institute-2026-06-04-recursive-self-improvement.jpg?v=90126516"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-06-04-recursive-self-improvement.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/institute-2026-06-04-recursive-self-improvement.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Our progress toward recursive self-improvement, and its implications.</itunes:subtitle>
+      <itunes:summary>Our progress toward recursive self-improvement, and its implications.
+
+Source: https://www.anthropic.com/institute/recursive-self-improvement
+Published June 4, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• The Anthropic Institute: https://www.anthropic.com/institute
+• enormous good for the world: https://www.darioamodei.com/essay/machines-of-loving-grace
+• risks: https://www.darioamodei.com/essay/the-adolescence-of-technology
+• reliably complete on their own: https://metr.org/time-horizons/
+• doubling: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+• SWE-bench: https://www.swebench.com/
+• CORE-Bench: https://arxiv.org/abs/2409.11363
+• found: https://x.com/METR_Evals/status/2052896621760004602
+• claude.ai: http://claude.ai
+• Claude Opus 4: https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf
+• Claude Mythos Preview: https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf
+• published: https://alignment.anthropic.com/2026/automated-w2s-researcher/
+• Transformer architecture: https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+• Project Glasswing: https://www.anthropic.com/glasswing
+• Amdahl’s law: https://en.wikipedia.org/wiki/Amdahl%27s_law#:~:text=In%20computer%20architecture%2C%20Amdahl's%20law,the%20concept%20of%20diminishing%20returns.
+• the alignment problem: https://www.anthropic.com/research/team/alignment
+• Machines of Loving Grace: https://darioamodei.com/essay/machines-of-loving-grace
+• catch up: https://www.anthropic.com/research/2028-ai-leadership
+• research: https://www.anthropic.com/research/anthropic-institute-agenda
+• much more challenging: https://www.cambridge.org/core/journals/international-organization/article/dual-use-deception-how-technology-shapes-cooperation-in-international-relations/C3BC65F4B54B509440632BD62D074031
+• benchmarks often saturate below 100%: https://arxiv.org/pdf/2601.19532
+• estimated: https://www.businessinsider.com/anthropic-cfo-white-collar-jobs-changed-execution-oversight-2026-5
+• said: https://x.com/kdaigle/status/2040164759836778878
+• Claude Opus 4.7 System Card: https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf
+• recent research by METR: https://arxiv.org/pdf/2507.09089
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-06-04-recursive-self-improvement/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>186</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-06-04-recursive-self-improvement.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-06-04-recursive-self-improvement.txt" type="text/plain" language="en"/>
     </item>
   </channel>
 </rss>

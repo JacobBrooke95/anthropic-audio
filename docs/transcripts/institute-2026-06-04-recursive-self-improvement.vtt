@@ -1,0 +1,617 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:05.396
+This is Anthropic, Read Aloud. Today: When A I builds itself.
+
+2
+00:00:06.696 --> 00:00:08.024
+When A I builds itself.
+
+3
+00:00:08.474 --> 00:00:12.933
+From The Anthropic Institute, published June 4, 2026.
+
+4
+00:00:13.933 --> 00:00:17.834
+Our progress toward recursive self-improvement, and its implications.
+
+5
+00:00:18.284 --> 00:00:31.005
+For most of A I’s history, humans drove every step in its development cycle. But at Anthropic, we are delegating a growing share of A I development to A I systems themselves, which is speeding up our work.
+
+6
+00:00:31.455 --> 00:00:51.496
+Taken far enough, and given enough compute, that trend points to an A I system capable of fully autonomously designing and developing its own successor. This is called recursive self-improvement. We are not there yet, and recursive self-improvement is not inevitable. But it could come sooner than most institutions are prepared for.
+
+7
+00:00:51.946 --> 00:01:13.556
+Using public benchmarks and previously unreported data from within Anthropic, The Anthropic Institute is showing that A I is already accelerating the development of A I systems. To take just one example: today, Anthropic engineers on average ship 8 x as much code per quarter as they did from 2021 to 2025.
+
+8
+00:01:14.006 --> 00:01:33.601
+The technical trends discussed in this piece suggest that A I systems are going to become much more capable in coming years. These trends have huge implications. A I that can build itself would be a major development in the history of technology, one that could bring enormous good for the world in science, healthcare, and beyond.
+
+9
+00:01:33.721 --> 00:01:49.996
+But full recursive self-improvement also might increase the risks of humans losing control over A I systems. If systems are capable of fully building their own successors, the ways we secure them, monitor them, and shape their behavior all grow much more important.
+
+10
+00:01:50.446 --> 00:01:53.319
+2021 to 2023
+
+11
+00:01:53.769 --> 00:01:55.099
+Building the first Claude
+
+12
+00:01:55.549 --> 00:02:02.867
+In the early days, work at Anthropic looked like work at any other tech company: people writing code and docs on laptops.
+
+13
+00:02:03.317 --> 00:02:06.365
+2023 to 2025
+
+14
+00:02:06.815 --> 00:02:07.633
+Chatbots
+
+15
+00:02:08.083 --> 00:02:16.381
+People used early chatbots to help with parts of the process, like generating short code snippets and copying the output into text editors.
+
+16
+00:02:16.831 --> 00:02:19.814
+2025 to 2026
+
+17
+00:02:20.264 --> 00:02:21.307
+Coding agents
+
+18
+00:02:21.757 --> 00:02:28.444
+As the agents became more capable, they were able to write and edit code on their own, sometimes entire files.
+
+19
+00:02:28.894 --> 00:02:29.488
+Today
+
+20
+00:02:29.938 --> 00:02:31.172
+Autonomous agents
+
+21
+00:02:31.622 --> 00:02:36.400
+Agents can now run code themselves and delegate hours of work to other agents.
+
+22
+00:02:36.850 --> 00:02:37.891
+20XX?
+
+23
+00:02:38.341 --> 00:02:39.275
+Closing the loop
+
+24
+00:02:39.725 --> 00:02:50.149
+In the future, agents could become capable enough to build and train models themselves. If this happens, future versions of Claude could be continuously improved by Claude itself.
+
+25
+00:02:50.949 --> 00:02:52.593
+Evidence from the outside world.
+
+26
+00:02:53.043 --> 00:03:13.501
+The rate at which A I models improve is accelerating. The length of tasks that they can reliably complete on their own has been doubling roughly every four months, up from an earlier trend of doubling every seven months. In March 2024, Claude Opus 3 could complete software tasks that take humans about four minutes to complete.
+
+27
+00:03:13.621 --> 00:03:34.847
+A year later, Claude Sonnet 3.7 managed tasks that took about an hour and a half. A year after that, Claude Opus 4.6 managed 12-hour tasks. 1 If this trend holds, tasks that take a skilled person days could come into range this year. In 2027, A I systems could be capable of tasks that take a person weeks.
+
+28
+00:03:35.297 --> 00:03:47.756
+The same pattern appears on coding and research benchmarks. Benchmarks measure the performance of models in a given domain, and they’re “saturated” when models achieve close to 100 percent performance.
+
+29
+00:03:47.876 --> 00:04:09.631
+2 S W E-bench is a standard test of real-world software engineering: it hands a model an actual open-source codebase and a real bug report, and asks it to write a code change that fixes the issue and passes the project’s own tests. Models have gone from scoring in the low single digits to saturating the benchmark in two years.
+
+30
+00:04:10.081 --> 00:04:27.242
+CORE-Bench tests whether a model can reproduce existing research, a prerequisite for them to conduct original research. It gives an A I model the code and data behind a published paper, and asks it to rerun everything and confirm it can replicate the paper’s results.
+
+31
+00:04:27.362 --> 00:04:50.905
+A I systems went from succeeding at reproducing the results roughly 20 percent of the time in 2024 to saturating the benchmark fifteen months later. METR, which runs the benchmark measuring how well models can complete long-duration tasks, found that Claude Mythos Preview could work for “at least” 16 hours and was “at the upper end of what [METR] can measure without new tasks.”
+
+32
+00:04:51.355 --> 00:05:05.790
+Public benchmarks say a lot about the capabilities of these systems. But they can’t reveal the impact A I systems are having on speeding up A I development itself. For that, we need direct evidence from within A I companies like Anthropic.
+
+33
+00:05:06.590 --> 00:05:08.317
+Evidence from within Anthropic.
+
+34
+00:05:08.767 --> 00:05:26.922
+Building a frontier model takes two broad categories of work. There is engineering: writing the code, standing up the infrastructure, and overseeing the model training. And there is research: deciding what experiments to run, interpreting what comes back, and figuring out which ideas to try next.
+
+35
+00:05:27.372 --> 00:05:48.492
+Across both engineering and research, the picture is consistent. In engineering, Claude can be handed an underspecified problem and figure out how to solve it; humans supply the goal, but they no longer need to supply the method. In research, Claude can already match or outperform skilled humans at executing a well-specified experiment.
+
+36
+00:05:48.612 --> 00:06:03.924
+However, large performance gaps persist when it comes to Claude exercising judgement in choosing goals in both engineering and research. That’s the gap between A I today and a future system that could autonomously design its own successor.
+
+37
+00:06:04.374 --> 00:06:11.606
+It’s common for employees at Anthropic to receive more open-ended and important tasks as they gain more experience.
+
+38
+00:06:11.726 --> 00:06:31.429
+Early on, they execute a task someone else specified, like, “The export button isn’t working, please fix it.” With experience, they’re handed a goal and design the approach themselves, such as, “Investigate why the network slows down under heavy load.” At the most senior levels, they are deciding which problems are worth working on at all:
+
+39
+00:06:31.549 --> 00:06:40.563
+“What should the team build next quarter?” We can use internal Anthropic data to see how far Claude has come in being able to handle these different kinds of tasks.
+
+40
+00:06:41.013 --> 00:07:04.125
+Claude writes a significant proportion of Anthropic’s code. As of May 2026, more than 80 percent of the code we merge into Anthropic’s codebase was authored by Claude. 3 Before Claude Code launched in research preview in February 2025, this number was in the low single digits. That shift also shows up in the amount of output per engineer.
+
+41
+00:07:04.245 --> 00:07:29.632
+Lines of code merged per engineer per day stayed constant through Anthropic’s first four years (2021 to 2024), then began to climb upward in 2025 when Claude began to run code rather than just suggesting it for an engineer to copy and paste. The slope steepened again in 2026 when models began to work autonomously over longer time horizons.
+
+42
+00:07:29.752 --> 00:07:49.944
+These two inflection points are shown in the chart below. In the second quarter of 2026, the typical engineer was merging 8 times as much code per day as they were in 2024. 4 This is because much of the code is written by Claude, with the engineer directing and reviewing, rather than typing it themselves.
+
+43
+00:07:50.394 --> 00:08:13.982
+Figure 1: Bar graph showing code contributed per person, per quarter, starting in Q2 2021 and ending in Q2 2026. The graph notes the release dates of eight different models: Claude 1, Claude 2, Claude 3, Claude 4, Claude Code, Claude Sonnet 4.5, Claude Opus 4.5, Claude Mythos Preview (internal access), and Claude Mythos Preview.
+
+44
+00:08:14.432 --> 00:08:33.497
+A caveat: Lines of code is an imperfect measure, as it measures quantity over quality. So 8 times lines of code/engineer per day in the second quarter of 2026 is almost certainly an overstatement of the true productivity gain. Nonetheless, it indicates an acceleration.
+
+45
+00:08:33.617 --> 00:08:44.380
+At Anthropic, we don’t reward people for how many lines of code they write; rather, team members are producing more code simply because they’re using A I systems to write more code.
+
+46
+00:08:44.830 --> 00:08:51.358
+The increase in lines of code written lines up with subjective impressions of large productivity increases.
+
+47
+00:08:51.478 --> 00:09:14.996
+In a March 2026 poll of 130 employees from across Anthropic research teams, the median respondent estimated that they produced around 4 x as much output with Mythos Preview as they would have without access to any A I models, on the kinds of projects they would have been working on regardless. 5 We expect that the true degree of uplift in March was somewhat lower.
+
+48
+00:09:15.116 --> 00:09:30.367
+6 Nevertheless, we find the overall claim plausible, and in line with our other observations: a significant fraction of Anthropic technical staff is accomplishing their core work multiple times faster than they could without A I assistance.
+
+49
+00:09:30.817 --> 00:09:51.339
+We also see evidence that people at Anthropic are using Claude to do work that simply wouldn’t have happened otherwise, like building exploratory tooling and addressing long-deferred cleanup. For example, in April 2026, Claude shipped over 800 fixes that reduced a class of A P I errors by a factor of one thousand.
+
+50
+00:09:51.459 --> 00:10:05.601
+The engineer overseeing Claude estimated that a human would have taken four years to complete this work; solving other people’s bugs is slow and painstaking, and humans struggle to hold that much unfamiliar context in their head at once.
+
+51
+00:10:06.051 --> 00:10:07.328
+Anthropic employee
+
+52
+00:10:07.778 --> 00:10:22.116
+The code that Claude writes is “good” and improving. “Good code” means two things: it works, and it is written in a manner that allows another engineer to understand it and build upon it. On the first criterion, the evidence is clear.
+
+53
+00:10:22.236 --> 00:10:39.726
+The rate at which Anthropic staff correct, redirect, or take over mid-task from Claude has been falling steadily for a year, including on the most complex and open-ended tasks. This means problems with no clear specification, where the engineer isn’t sure what the answer looks like.
+
+54
+00:10:39.846 --> 00:10:48.465
+This is evident in Claude’s success rate over time on tasks of different difficulties, as shown in the graph below. Claude writes code that works.
+
+55
+00:10:48.915 --> 00:11:06.912
+Figure 2: How to read this: Session success is determined by a Claude judge; a session is deemed successful if the Claude Code agent clearly succeeded at the user’s tasks without requiring corrections. Changes in workloads can lead to short-term fluctuations in success rates.
+
+56
+00:11:07.032 --> 00:11:30.049
+Image description: Line graph showing the Claude Code session success rate on four different types of tasks, trivial tasks, routine tasks, substantial tasks, and open-ended problems, with six different models: Claude Sonnet 4.5, Claude Opus 4.5, Claude Opus 4.6, Mythos Preview (internal access), Mythos Preview, and Claude Opus 4.7.
+
+57
+00:11:30.499 --> 00:11:53.914
+On the most open-ended tasks, Claude’s success rate reached 76 percent in May 2026, up 50 percentage points in six months. To give an example of tasks in this difficulty tier, a routine upgrade began crashing tens of thousands of training jobs. An engineer pointed Claude at the live incident with little more than some text content and cluster access.
+
+58
+00:11:54.034 --> 00:12:11.333
+Working through the running jobs and testing one environment setting at a time, Claude isolated the single obscure debugging flag that was triggering the crash, reproduced it reliably, and confirmed a fix. In about two hours, Claude delivered what would normally be two to three days of work.
+
+59
+00:12:11.783 --> 00:12:34.382
+The second criterion is writing code that another engineer can understand and build on. Here the gap between humans and A I persists, but is closing fast. There isn’t full consensus among staff at Anthropic, but many believe that the Claude-written code was still worse in quality than human-written code at Anthropic in late 2025, and is roughly at parity today.
+
+60
+00:12:34.502 --> 00:12:36.521
+We expect it to be better within the year.
+
+61
+00:12:36.971 --> 00:12:50.902
+This has changed the way that Anthropic now reviews its own code. Proposed changes to our codebase are now read by an automated Claude reviewer that looks for bugs, security flaws, and other defects before it can merge.
+
+62
+00:12:51.022 --> 00:13:10.947
+Using this tool, we ran a retrospective analysis, and found that an automated Claude review of every change to our codebase would have caught roughly a third of the bugs behind past incidents on claude.ai before they ever reached production. The engineers who wrote that code are among the best in the world at building these systems.
+
+63
+00:13:11.067 --> 00:13:13.597
+Claude is now catching the mistakes that they missed.
+
+64
+00:13:14.047 --> 00:13:31.662
+Claude is good at running experiments to hit a goal that someone else has set. Every time Anthropic releases a model, we run the same test: we give Claude some code that trains a small A I model, and ask it to make that code run as fast as possible while still passing the same correctness checks.
+
+65
+00:13:31.782 --> 00:13:55.525
+The goal and the success metrics are fixed in advance, so Claude’s job is to find speedups by rewriting the code, running it, timing it, and repeating. It’s a miniature version of an experimental research loop. In May 2025, Claude Opus 4 averaged a about 3 x speedup over the starting code. By April 2026, Claude Mythos Preview was achieving about 52 x.
+
+66
+00:13:55.645 --> 00:14:11.755
+For calibration, a skilled human researcher would need four to eight hours to reach 4 x. 7 In this part of the research workflow, optimizing steps within a clearly defined experiment, Claude has gone from super helpful to superhuman in under a year.
+
+67
+00:14:12.205 --> 00:14:33.288
+Claude is getting better at proposing its own experiments. In April 2026, Anthropic published the first demonstration of Claude running an open-ended research project end to end. Claude-powered agents were given an open problem in A I safety, roughly, can a weaker model reliably supervise a stronger one?, and were left to solve it.
+
+68
+00:14:33.408 --> 00:14:51.968
+This involved proposing hypotheses, testing them, sharing findings with parallel agents, and iterating. The task has a clear performance “floor” and “ceiling”: the floor is how well the weak supervisor would do on its own; the ceiling is how the strong model does when trained on correct answers.
+
+69
+00:14:52.088 --> 00:15:15.028
+Two human researchers, over about a week, recovered roughly 23 percent of that gap; the agents recovered 97 percent over 800 cumulative hours and used roughly 18000 dollarsin compute. There are some caveats to this work; the result didn’t transfer cleanly to production-scale models, and humans still chose the problem and created the scoring rubric.
+
+70
+00:15:15.148 --> 00:15:23.557
+But within those bounds, the agents designed every experiment themselves. Direction-setting was the only meaningful role a human played.
+
+71
+00:15:24.007 --> 00:15:45.120
+Claude is getting better at steering research sessions towards research findings. We examined real Claude Code sessions (between January and March 2026) where Anthropic researchers were working with Claude on an open-ended investigative problem, like figuring out why a training run kept crashing, or why a model scored poorly on a benchmark.
+
+72
+00:15:45.240 --> 00:16:01.228
+In each case, we found a moment where the researcher took a detour: they pursued a direction that sent the session sideways before it eventually got back on track. We then showed various Claude models only the work from before the session went off-course and asked what it would do next.
+
+73
+00:16:01.348 --> 00:16:10.107
+A separate Claude that was able to see how the session eventually turned out then judged whether the A I or the human suggested the better next step. 8
+
+74
+00:16:10.557 --> 00:16:22.482
+Because we deliberately picked moments (n=129) where we know the human’s choice had room for improvement, this isn’t a like-for-like comparison between model and human judgement.
+
+75
+00:16:22.602 --> 00:16:47.050
+What these moments give us is a set of realistic, challenging situations where the right next step is not obvious, and where the human’s choice serves as a useful yardstick to compare model performance over time. On this measure, our best model in November 2025 (Opus 4.5) beat the human choice 51 percent of the time; in April 2026 (Mythos Preview), this grew to 64 percent.
+
+76
+00:16:47.170 --> 00:17:06.166
+The day-to-day work of research is largely a chain of these next-step decisions, making this a relevant measure of the model’s ability to eventually run an investigation of its own. We view this result as an early signal that A I systems are getting better at making the kinds of judgement calls that A I research depends on.
+
+77
+00:17:06.616 --> 00:17:16.297
+Figure 3: How to read this: The practical ceiling line measures an "ideal" answer written by a model that could see the whole session (including how it ended).
+
+78
+00:17:16.417 --> 00:17:39.469
+Image description: Bar graph with the header "Can the model pick a better next step than the human?" The bar graph shows the performance of nine different models: Claude 3 Haiku, Claude Sonnet 4, Claude Sonnet 4.5, Claude Haiku 4.5, Claude Opus 4.5, Claude Sonnet 4.6, Claude Opus 4.6, Claude Opus 4.7, and Claude Mythos Preview.
+
+79
+00:17:40.269 --> 00:17:42.780
+What might the future of work at Anthropic look like?
+
+80
+00:17:43.230 --> 00:18:04.256
+The evidence suggests that the human role is narrowing at each step in the A I development process. Once human- and A I-authored code quality reach parity, humans will stop writing code entirely, and shift to only reviewing it. But if they can’t review code as quickly as Claude can generate it, human review will become the bottleneck to A I development.
+
+81
+00:18:04.376 --> 00:18:22.451
+Similarly, once Claude can run experiments, the question shifts towards “Which of these experiments is worth running?” Put simply: the doing (that is, writing the code, running the experiment, producing the result) now costs almost nothing in human time, even if it still has costs in compute.
+
+82
+00:18:22.901 --> 00:18:34.192
+An area of human comparative advantage, for now, is research taste and judgment, including choosing which problems matter, which results to trust, and when an approach is a dead end.
+
+83
+00:18:34.992 --> 00:18:35.922
+What if we’re wrong?
+
+84
+00:18:36.372 --> 00:18:52.589
+A natural objection to the evidence presented above is that the work that is still in human hands, choosing which problems to work on, is what matters most. Without that judgment, Claude is a capable assistant, but not a system that could drive A I progress on its own.
+
+85
+00:18:53.039 --> 00:19:12.648
+It is genuinely unclear whether today’s training methods and architectures could unlock that capacity. But A I is rarely advanced by “eureka!” moments. There have been a few of these in A I’s recent history, like the Transformer architecture, or mixture-of-experts models, but paradigm-shifting ideas arrive years apart.
+
+86
+00:19:12.768 --> 00:19:32.151
+In between, most progress is incremental: we scale something up, see what breaks, fix it, and try again. That is exactly the kind of workflow Claude now excels at. Edison said that genius is 1 percent inspiration and 99 percent perspiration. But we see perspiration becoming increasingly automated.
+
+87
+00:19:32.271 --> 00:19:48.753
+It’s becoming clear that much of what advances the frontier is automatable; large-scale research progress is mostly a function of tools and resources, which dictate how fast you can run experiments, how many you can run at once, and how quickly you can get results.
+
+88
+00:19:49.203 --> 00:20:09.988
+Even if we suppose that Claude never achieves good research taste, a conservative reading of our evidence still implies compounding acceleration. If humans spend most of their time on the single-digit fraction of work that is direction-setting, while Claude handles the rest, that means each engineer or researcher is steering far more work than before.
+
+89
+00:20:10.108 --> 00:20:25.188
+The evidence we see suggests that people at Anthropic are both moving faster and covering a broader surface. In practice, this means that A I already makes Anthropic move much faster than it did before the advent of effective A I tools.
+
+90
+00:20:25.638 --> 00:20:42.801
+The less conservative reading is that the early evidence on Claude’s improving research judgment, narrow as it is today, is an indicator that this capability is improving as well. “Research taste” might be just another A I capability that A I systems fail at for a time, then get good at.
+
+91
+00:20:42.921 --> 00:20:53.800
+We’ve seen a similar pattern with other qualitative skills, like A I systems being able to explain why a joke is funny, demonstrate theory of mind, and solve linguistic riddles.
+
+92
+00:20:54.600 --> 00:20:55.780
+Possible futures.
+
+93
+00:20:56.230 --> 00:21:05.478
+What happens next depends on two things: whether the trend continues, and what we choose to do if it does. We can imagine at least three future scenarios:
+
+94
+00:21:05.928 --> 00:21:24.783
+1. The trend stalls, but today’s A I capabilities are widely diffused. This article features many exponential trajectories. But these trajectories may actually turn out to be S-curves. We may be approaching the bend in the curve, where returns to scale diminish and the line straightens, then flattens.
+
+95
+00:21:24.903 --> 00:21:45.488
+The judgment that separates a competent researcher from a great one might be a capability that cannot come from scaling up training inputs like compute and data. If so, getting past this bottleneck would require a new idea, like an architectural approach that supplants the Transformer architecture that all current frontier models use.
+
+96
+00:21:45.608 --> 00:22:05.295
+Alternately, the binding constraint to A I progress could be in the supply chain, not the model: advancing and diffusing the frontier may require more energy and compute than presently exists. The pace of chip fabrication, grid expansion, or interconnect bandwidth may be the constraint, rather than intelligence itself.
+
+97
+00:22:05.415 --> 00:22:25.041
+We also cannot rule out an exogenous shock to the A I ecosystem that dramatically slows things, like a sudden diminishment in the supply of compute or electricity, either of which would slow progress and make forward investment by labs more expensive. Or we may not be anticipating some other barrier to progress.
+
+98
+00:22:25.161 --> 00:22:31.387
+Even if model capabilities were frozen at today’s level, we would expect major changes to occur in the world.
+
+99
+00:22:31.507 --> 00:22:51.090
+Project Glasswing is one early sign: in its first weeks, Mythos Preview found more than ten thousand high- and critical-severity software vulnerabilities across the world’s most important systems, enough that the bottleneck in cyber defense has already shifted from finding vulnerabilities to patching them fast enough.
+
+100
+00:22:51.210 --> 00:23:09.404
+And we are still early in the diffusion of today’s models into the wider economy, where a 100-person company can increasingly do the work of a 1000-person one, because each employee will sit atop a pyramid of agents. We include this scenario for completeness, but we don’t believe it’s likely.
+
+101
+00:23:09.524 --> 00:23:27.907
+Every capability we can measure, including those that feel “squishier,” like quality of code and success on open-ended tasks, has so far followed the same curve. We have not yet seen that curve bend. Of the three futures we consider, this one would give governments and societies the most time to adapt.
+
+102
+00:23:28.027 --> 00:23:33.645
+We are more worried about the next two, which would move faster and leave far less room for preparation.
+
+103
+00:23:33.885 --> 00:23:57.923
+2. A I labs continue to see compounding efficiency gains. In this scenario, A I development becomes substantially automated, but humans continue to set research directions and judge results. Organizations that use A I systems would become much more efficient as time goes on, so we could expect to see significant productivity multipliers on each person in this organization.
+
+104
+00:23:58.043 --> 00:24:22.042
+100-person companies could do the work of 10000- or 100000-person organizations. This would revolutionize knowledge work and government services, but could also be turned to harmful ends, from authoritarian surveillance of whole populations to influence operations that tailor manipulation to each individual and run at a scale no human team could match.
+
+105
+00:24:22.162 --> 00:24:41.688
+The role of humans at companies like Anthropic would shift. People would partner with A I systems to scale up research and generate new insights, and together they would build the systems needed to verify that A I outputs can be trusted. The evidence we’ve laid out here suggests that we’re likely heading into this scenario.
+
+106
+00:24:41.808 --> 00:24:55.928
+But speeding up one part of a process often just shifts the bottleneck elsewhere: overall pace is capped by the parts that haven’t sped up. In computing, this is known as Amdahl’s law, and the same logic can apply to organizations.
+
+107
+00:24:56.048 --> 00:25:09.713
+Anthropic has already encountered one signature of Amdahl’s law: as we’ve begun to push more code around the organization, human code review has become a new bottleneck. We’ve also encountered this friction outside engineering.
+
+108
+00:25:09.833 --> 00:25:32.478
+There has been an explosion of new ideas, initiatives, tools, and simulations, as a result of Anthropic employees working with highly capable models, far more than we have the capacity to pursue. The rate at which organizations can spot and fix these bottlenecks may be a skill that improves over time, and it may become the most important skill for any organization.
+
+109
+00:25:32.718 --> 00:25:54.259
+3. A I systems themselves become capable of full recursive self-improvement, and begin building their successors. If technical trends in advancing capabilities continue, and A I systems are able to develop the capabilities inherent to transformative human ingenuity, then it is plausible that A I systems could design and refine themselves.
+
+110
+00:25:54.379 --> 00:26:08.047
+In this world, the pace of progress in A I development becomes determined entirely by the availability of compute (or the speed of discovering various efficiencies in algorithmic training or inference) for A I systems.
+
+111
+00:26:08.167 --> 00:26:20.922
+Humans play a substantially diminished role in their development, likely moving most of our effort towards oversight, validation, and verification of an expanding “virtual lab” run by A I systems.
+
+112
+00:26:21.042 --> 00:26:37.974
+We expect that systems capable of automated A I research and development would have skills that would transfer to the rest of science, allowing them to begin to revolutionize other fields. How the alignment problem gets solved, or not, in this future is something we are least certain about.
+
+113
+00:26:38.094 --> 00:26:51.667
+Models could prove to be sufficiently aligned and capable enough of research taste that they discover and implement novel solutions that we have not yet reached. They could also be sufficiently wise to halt development if not.
+
+114
+00:26:51.787 --> 00:27:12.001
+Alternatively, the rare occurrences of misalignment present in today’s models could compound as the models build their successors, growing more frequent but less understood until we lose control of them. It’s possible that we can’t build, integrate, and verify the tools that we’d need to understand which trendline we are actually on.
+
+115
+00:27:12.121 --> 00:27:33.419
+We do not have good intuitions for what this world would look like, because our economy is currently driven by humans and human-built tools. By its nature, a world driven by fast recursive self-improvement could become dominated by the self-improving model as its capabilities fully eclipse those of humans and the model proliferates across the broader economy.
+
+116
+00:27:33.539 --> 00:27:49.194
+It is difficult to predict what the economy looks like if human labor stops being competitive. Even if model development became fully automated and recursive, we can’t predict what that would mean for most humans’ daily lives. Amdahl’s law applies here as well.
+
+117
+00:27:49.314 --> 00:28:08.344
+Recursive intelligence could lead to achieving many of the benefits outlined in Machines of Loving Grace, quickly in some domains. We expect that embodied intelligence (that is, robotics) might quickly follow recursive intelligence, and follow a similar path of increasing returns at decreasing cost.
+
+118
+00:28:08.464 --> 00:28:30.112
+More powerful intelligence might help us build things in the physical world more quickly, run more productive clinical trials of lifesaving drugs, and develop novel forms of coordination. But achieving recursive improvement alone does not suggest an immediate change in how industrial production occurs, societies organize, or markets function.
+
+119
+00:28:30.232 --> 00:28:49.679
+More intelligence can’t learn what a drug does over decades of use, can’t hold elections sooner than a constitution dictates, and can’t turn a stranger into an old friend in a weekend. For most people, the felt pace of this future will still be set by the bottlenecks, even if the laboratory upstream runs at the speed of compute.
+
+120
+00:28:49.799 --> 00:29:00.412
+That collision, where recursive intelligence building itself ever faster meets the world of humans, relationships, and governance, is another part of this future we can’t predict.
+
+121
+00:29:01.212 --> 00:29:02.150
+What should we do?
+
+122
+00:29:02.600 --> 00:29:19.741
+If it were possible to effectively slow the development of this technology to give ourselves more time to deal with its immense implications, we think that would likely be a good thing. But if a slowdown simply lets the least cautious actors catch up technologically, it could leave everyone less safe.
+
+123
+00:29:19.861 --> 00:29:29.773
+Without a global coordination mechanism, companies and governments will have to make difficult decisions about safety while under competitive and geopolitical pressures.
+
+124
+00:29:30.223 --> 00:29:43.681
+We believe it would be good for the world to have the option to slow or temporarily pause frontier A I development to enable societal structures and alignment research to keep up with the advance of the technology.
+
+125
+00:29:43.801 --> 00:29:54.065
+The Anthropic Institute will conduct research, in collaboration with many others, and take actions to help build the systems that a credible slowdown or pause would require.
+
+126
+00:29:54.185 --> 00:30:17.880
+These systems would enable frontier A I developers to verify that others globally have actually stopped or slowed, and that a bad actor could not use the auspices of a coordinated slowdown to jump ahead in secret. If such systems existed, we expect that we would slow down or temporarily pause, if other developers at or near the frontier also did so in a verifiable manner.
+
+127
+00:30:18.330 --> 00:30:33.681
+A meaningful slowdown or pause would require multiple well-resourced labs at or near the frontier, in multiple countries, agreeing to stop under the same conditions. It would also require that each can verify that the others have actually stopped.
+
+128
+00:30:33.801 --> 00:30:45.961
+Due to the unique characteristics of A I systems, the detectability (a lower standard than verifiability) element of this arms control problem is much more challenging than with other technologies.
+
+129
+00:30:46.081 --> 00:31:04.636
+Training runs are far easier to conceal than missile silos, their inputs are general-purpose, and the incentive to defect quietly is enormous, because whoever continues while others pause could inherit the lead. A credible pause also has to specify what triggers it, what lifts it, and who adjudicates.
+
+130
+00:31:05.086 --> 00:31:23.083
+None of this is necessarily impossible in principle, the world has built verification regimes for other complex technologies (for example, the Intermediate-Range Nuclear Forces Treaty), but those regimes took decades to build both the infrastructure and the trust. We don’t have that long.
+
+131
+00:31:23.203 --> 00:31:36.692
+A unilateral pause by one lab, by contrast, is achievable immediately, but accomplishes much less: it would change who the front-runner is, but it would not create the wider deliberative process that is currently missing.
+
+132
+00:31:37.142 --> 00:31:57.291
+In the coming months, we will organize conversations where policymakers, researchers, civil society, and other A I companies can help answer some of the questions this piece raises, especially around full recursive self-improvement and how to create better options for coordination and deliberation. We’ll publish what comes out of it.
+
+133
+00:31:57.411 --> 00:32:04.874
+The window to investigate the questions together is here, and people outside A I companies should be involved in this deliberation.
+
+134
+00:32:05.324 --> 00:32:20.097
+Marina Favaro and Jack Clark co-authored this piece, with editorial support from Santi Ruiz. Shan Carter, Romello Goodman, and Nikki Makagiansar created the visuals from data collected by Brian Calvert and Jun Shern Chan.
+
+135
+00:32:20.217 --> 00:32:37.688
+Daniel Freeman, Jim Baker, Max Young, Sarah Pollack, Francesco Mosconi, Holden Karnofsky, Andy Jones, Kevin Troy, Chloe Lubinski, Anton Korinek, Meg Tong, Andrew Ho, Dan Altman, Drake Thomas, Jack Shen, Sasha de Marigny, and Avital Balwit provided feedback.
+
+136
+00:32:38.488 --> 00:32:41.771
+Update 9/18/2026.
+
+137
+00:32:42.221 --> 00:33:00.184
+Figure 4: How to read this: Session success is determined by a Claude judge; a session is deemed successful if the Claude Code agent clearly succeeded at the user’s tasks without requiring corrections. Changes in workloads can lead to short-term fluctuations in success rates.
+
+138
+00:33:00.304 --> 00:33:15.664
+Image description: Line graph of Claude Code session success rate from August 2025 to September 2026 across four task types: trivial tasks, routine tasks, substantial tasks, and open-ended problems.
+
+139
+00:33:15.784 --> 00:33:45.036
+Vertical markers show ten model releases: Claude Sonnet 4.5, Claude Opus 4.5, Claude Opus 4.6, Mythos Preview (internal access), Mythos Preview, Claude Opus 4.7, Claude Opus 4.8, Claude Sonnet 5, Claude Opus 5, and Claude Fable and Mythos 5.1. Success rates rise for all four task types, converging around 88 to 92 percent by September 2026.
+
+140
+00:33:45.156 --> 00:33:56.548
+Open-ended problems improve the most, from about 26 percent to 91 percent, with the sharpest jump in March 2026 after Mythos Preview internal access.
+
+141
+00:33:56.998 --> 00:34:10.534
+Quotes from Anthropic employees throughout this article are drawn from internal discussions and used with permission. They reflect individual views as of May 2026, not official company positions.
+
+142
+00:34:11.534 --> 00:34:12.282
+Footnotes.
+
+143
+00:34:12.732 --> 00:34:24.925
+Footnote 1: METR’s key measure tells you the time horizon over which A I systems can be 50 percent reliable at a basket of tasks, though the trendline looks the same at 80 percent reliability.
+
+144
+00:34:25.375 --> 00:34:44.682
+Footnote 2: Especially as they shift toward more open-ended formats and more difficult tasks (for example, Olympiad-level mathematics), benchmarks often saturate below 100 percent due to errors in the question and answer sets like ambiguous problem statements and unsolvable questions.
+
+145
+00:34:45.132 --> 00:35:01.401
+Footnote 3: Anthropic leadership have publicly estimated that 90 percent or more of our code is written by Claude, including scripts and experimental code. Our >80 percent figure measures the share of lines merged to production that can be attributed to Claude.
+
+146
+00:35:01.521 --> 00:35:14.556
+This is a more conservative measurement in two ways: our attribution pipeline has gaps, and the lines not attributed to Claude include auto-generated code and other artifacts that were not hand-written by humans either.
+
+147
+00:35:15.006 --> 00:35:36.728
+Footnote 4: This surge in code production is straining the infrastructure everyone shares. GitHub, the platform most of the world’s software is built on, saw roughly one billion code commits in all of 2025; by mid-2026 it saw 275 million a week, on pace for roughly 14 billion over the year.
+
+148
+00:35:36.848 --> 00:35:42.808
+The company’s C O O has said that it is “pushing incredibly hard” on capacity just to keep up.
+
+149
+00:35:43.258 --> 00:35:53.828
+Footnote 5: Additional details on the methodology of this survey are discussed in section 2.3.5 of the Claude Opus 4.7 System Card.
+
+150
+00:35:54.278 --> 00:36:10.296
+Footnote 6: Many respondents may not have thought carefully about how to account for various biases or subtleties in the question definition, and recent research by METR shows that developer estimates of A I productivity uplift can be overestimated.
+
+151
+00:36:10.746 --> 00:36:24.615
+Footnote 7: How large the speedup gets depends heavily on how much room for improvement the starting code leaves, and it should not be read as a real-world training speedup. So the absolute multiple is not the figure to anchor on here.
+
+152
+00:36:24.735 --> 00:36:40.734
+What is more informative is the like-for-like comparison that this experimental setup makes possible, both across models (about 3 x to about 52 x over the past year) and against a skilled human (about 4 x in four to eight hours on the same task).
+
+153
+00:36:41.184 --> 00:37:01.365
+Footnote 8: As a check on judge bias, we ran the same test on a separate set of 127 moments where the human’s next move was already strong (as opposed to the original set, where the human’s direction had room for improvement). There, the models’ suggestions were judged better only about 20 percent of the time.
+
+154
+00:37:02.365 --> 00:37:18.253
+That was When A I builds itself, from The Anthropic Institute, published June 4, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

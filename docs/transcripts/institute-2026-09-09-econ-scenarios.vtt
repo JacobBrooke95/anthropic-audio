@@ -1,0 +1,489 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.905
+This is Anthropic, Read Aloud. Today: What will our economic future look like?.
+
+2
+00:00:08.205 --> 00:00:10.177
+What will our economic future look like?
+
+3
+00:00:10.627 --> 00:00:16.475
+The Anthropic Economics Team models the effects of A I on the economy of 2030.
+
+4
+00:00:16.925 --> 00:00:21.682
+From The Anthropic Institute, published September 9, 2026.
+
+5
+00:00:22.682 --> 00:00:32.371
+We don’t know yet how A I will reshape the economy. Will it lead to unprecedented growth? Widespread unemployment? Neither, or something else? How can we tell?
+
+6
+00:00:32.821 --> 00:00:49.073
+Anthropic’s Economics team built a model of how A I might affect jobs, growth, and unemployment in the U S in coming years. Read about possible economic futures and make your own predictions about A I capabilities to see the economy they imply.
+
+7
+00:00:49.523 --> 00:01:06.043
+We study how A I is reshaping the economy because we’re committed to ensuring that this transition is beneficial for society, including workers. By providing better visibility into our possible economic future, we can take steps to make sure that everyone benefits from it.
+
+8
+00:01:06.493 --> 00:01:29.169
+While our Economic Index measures how A I is being used across the economy right now, this scenario explorer is about looking ahead. Based on our technical report, Economic Scenarios for Transformative A I (Korinek and others, 2026), this explorer gives you a chance to find out what the economy might look like as A I continues to get more capable.
+
+9
+00:01:29.620 --> 00:01:53.598
+In scenarios ranging from business as usual to an economy where A I increases growth to about twice the normal rate, unemployment stays within the historical range and wages remain flat or rise depending on the industry. But in scenarios where growth is faster than anything in economic history, there are adverse impacts on wages and job prospects for knowledge workers.
+
+10
+00:01:53.718 --> 00:02:00.296
+In those scenarios, society is far wealthier, so the challenge is making sure that the gains are broadly shared.
+
+11
+00:02:00.746 --> 00:02:22.070
+As you scroll down, you’ll see an overview of how A I affects the economy. Then, you can plug in your expectations for how capable A I will be, and how extensively it will be used across the economy in the future. The model will show you what the economy in 2030 might look like if your predictions come true, and how your predictions compare to others.
+
+12
+00:02:22.520 --> 00:02:23.639
+A nurse’s tasks
+
+13
+00:02:24.439 --> 00:02:26.478
+The economy is made out of tasks.
+
+14
+00:02:26.928 --> 00:02:41.434
+This model represents all the jobs people do in the economy as bundles of tasks. A I can help people do a given task better or faster. It can automate the task. It might not affect the task at all. And it can lead to new tasks.
+
+15
+00:02:41.884 --> 00:02:43.700
+Think of a day in the life of a nurse
+
+16
+00:02:44.150 --> 00:02:59.190
+You can think of any job as a bundle of tasks that someone does. She does rounds to check on a sick patient. She draws blood. She triages incoming patients, charts patients’ vitals, and orders supplies for the ward. That’s just the start of the list.
+
+17
+00:02:59.640 --> 00:03:07.213
+Each of the tasks listed are based on the U S Department of Labor’s ONET taxonomy, listing the tasks for each occupation.
+
+18
+00:03:07.663 --> 00:03:09.108
+Jobs change over time
+
+19
+00:03:09.558 --> 00:03:23.630
+Tasks leave the bundle (hardly anyone hand-writes paper charts anymore) and new tasks arrive (30 years ago, no one monitored patients remotely). The bundle of tasks isn’t static, and the job changes as tasks change.
+
+20
+00:03:24.080 --> 00:03:25.811
+Only humans can do some tasks
+
+21
+00:03:26.261 --> 00:03:28.533
+For instance, A I can’t bathe a patient.
+
+22
+00:03:28.983 --> 00:03:30.643
+Some tasks will get augmented
+
+23
+00:03:31.093 --> 00:03:40.793
+A I helps a human do them better, or faster. A I helps the nurse draft discharge instructions, monitor patients remotely, and plan the shift’s care schedule.
+
+24
+00:03:41.243 --> 00:03:43.213
+Some tasks may get fully automated
+
+25
+00:03:43.663 --> 00:03:48.136
+For instance, A I may chart a patient’s vitals, or order the ward’s supplies.
+
+26
+00:03:48.586 --> 00:03:49.939
+And new tasks will appear
+
+27
+00:03:50.389 --> 00:04:01.726
+Historically, new technologies have also created new tasks for workers. For a nurse, that might be checking how well an A I triages patients, or reviewing an A I-proposed care plan.
+
+28
+00:04:02.176 --> 00:04:04.491
+The result: the nurse’s job changes
+
+29
+00:04:04.941 --> 00:04:17.826
+As the nurse incorporates A I into her job, the nurse is able to oversee and accomplish more. She can spend more time talking with patients and helping them understand diagnoses. Productivity increases.
+
+30
+00:04:18.276 --> 00:04:22.089
+Every task happens millions of times every day, across the country
+
+31
+00:04:22.539 --> 00:04:33.138
+Nurses are doing their work on every ward and on every shift. As more nurses use A I, A I supports a higher percentage of these millions of instances of each task.
+
+32
+00:04:33.588 --> 00:04:35.073
+From tasks to the economy
+
+33
+00:04:35.523 --> 00:04:52.472
+Today, if you add up every single instance of tasks performed in the U S, by people and by the machines and software they work with, you get the U S economy: over 30 dollarstrillion of value created over the past year. So how will A I shape the economy of the future?
+
+34
+00:04:52.922 --> 00:05:10.753
+The answer depends on how A I affects all the tasks that make up the economy, the new tasks it creates, and how fast A I takes on this work. Will A I lead to more task augmentation or automation? How much more productive will it make us? How quickly will it be adopted by workers and companies?
+
+35
+00:05:10.873 --> 00:05:18.809
+The answers to these questions have direct effects on GDP, the labor market, and the share of the pie taken home by workers.
+
+36
+00:05:19.609 --> 00:05:23.492
+There are many possible futures, but we’re highlighting three scenarios.
+
+37
+00:05:23.942 --> 00:05:34.818
+The future will depend on how A I’s capabilities advance, and how industries and workers adopt those capabilities. The three scenarios we share capture distinct kinds of impact.
+
+38
+00:05:35.268 --> 00:05:49.485
+In the modest scenario, it’s hard to see the effect of A I in macroeconomic data: its economic impact is something like the internet’s. In the substantial scenario, A I makes a bigger impact than the internet, or the railroad.
+
+39
+00:05:49.605 --> 00:06:01.723
+And in the extreme scenario, A I drives a completely transformed, unprecedented economy, likely driven by recursively self-improving A I systems and a faster rate of A I adoption.
+
+40
+00:06:02.173 --> 00:06:03.689
+Small economic gains
+
+41
+00:06:04.139 --> 00:06:16.990
+In the modest scenario, A I has roughly the same kind of impact as the internet did. It drives real economic gains, but they’re within the historical norm for new technologies, and they arrive gradually.
+
+42
+00:06:17.440 --> 00:06:19.113
+A revolution in knowledge work
+
+43
+00:06:19.563 --> 00:06:40.534
+In the substantial scenario, A I is capable of doing half of all knowledge work by 2030, the majority of it autonomously, but it’s not adopted for all of that work: most knowledge work tasks are still done without A I. The economy grows at twice its normal rate. Wages for knowledge workers don’t rise, but other workers see gains.
+
+44
+00:06:40.984 --> 00:06:43.067
+A profound economic transformation
+
+45
+00:06:43.517 --> 00:07:02.795
+In the extreme scenario, A I is more productive than humans at the vast majority of knowledge-work tasks. It does nearly all of them autonomously, and it creates essentially no new knowledge tasks for people. This scenario would likely require recursively self-improving A I, adopted quickly for knowledge work.
+
+46
+00:07:03.245 --> 00:07:22.872
+As A I diffuses, annual GDP growth rates reach 15 percent a year, leading the economy to double in size every 4.5 years. As a society, we’re far richer than we’ve ever been, but many fewer workers have jobs in knowledge work, and unemployment has risen beyond typical recessionary levels.
+
+47
+00:07:23.672 --> 00:07:25.915
+How might powerful A I change the economy?
+
+48
+00:07:26.365 --> 00:07:38.475
+How do you think A I development will go over the next few years? And what would that path mean for the economy? We invite you to consider these questions, and explore potential answers with our scenario explorer.
+
+49
+00:07:39.275 --> 00:07:42.914
+People’s expectations about future A I capabilities vary.
+
+50
+00:07:43.364 --> 00:07:55.112
+In August, we surveyed more than 10000 Americans about their views on present and future A I capabilities, adoption, and the ease of finding new work if they have to change occupations.
+
+51
+00:07:55.562 --> 00:08:15.658
+The typical respondent’s answers imply outcomes close to the “substantial change” scenario: GDP is 10 percent higher by 2030 than it would be without A I, and the overall unemployment rate has risen to around 5 percent. Around 10 percent of respondents have views in line with the extreme scenario.
+
+52
+00:08:16.108 --> 00:08:20.524
+How people answered the five questions (share of respondents at each answers)
+
+53
+00:08:20.974 --> 00:08:23.237
+Capabilities. What tasks can A I do?.
+
+54
+00:08:23.477 --> 00:08:25.781
+Adoption. How much do people use A I?.
+
+55
+00:08:26.021 --> 00:08:28.622
+Autonomy. How much does A I do by itself?.
+
+56
+00:08:28.862 --> 00:08:32.234
+Productivity. How much more productive does A I make people?.
+
+57
+00:08:32.474 --> 00:08:35.694
+Adjustment. How long does it take people to find a new job?.
+
+58
+00:08:36.494 --> 00:08:41.668
+You predicted one possible future for the economy. Here’s what that future could look like.
+
+59
+00:08:42.468 --> 00:08:48.774
+Finding 1: GDP growth. A I grows the economy in every scenario, but some more than others.
+
+60
+00:08:49.224 --> 00:08:55.903
+A I drives GDP growth in all scenarios, although the scale varies enormously depending on the scenario.
+
+61
+00:08:56.353 --> 00:09:01.942
+U S GDP in 2030, by scenario (measured in trillions of dollars)
+
+62
+00:09:02.392 --> 00:09:03.490
+Modest scenario
+
+63
+00:09:03.940 --> 00:09:05.278
+Substantial scenario
+
+64
+00:09:05.728 --> 00:09:06.878
+Extreme scenario
+
+65
+00:09:07.328 --> 00:09:11.394
+GDP is calculated at 2025 price levels
+
+66
+00:09:11.844 --> 00:09:24.195
+But growth isn’t the only economic dynamic we care about. What would these potential futures mean for how much of this growth workers receive in their paychecks, or how many people have to find new jobs?
+
+67
+00:09:24.645 --> 00:09:43.700
+This model isn’t a complete map of reality, but it shows us some interesting findings. The country’s GDP will grow, but a larger share of that prosperity might go to the resources and technology used to create more wealth (capital) compared to workers, even if society as a whole is much wealthier.
+
+68
+00:09:44.150 --> 00:10:00.406
+And in most scenarios, job reallocation and unemployment both stay within ranges history has seen before, with one exception. In the extreme scenario, if we see recursive self-improvement and rapid adoption, unemployment could spike to historic levels.
+
+69
+00:10:01.206 --> 00:10:10.838
+Finding 2: Job reallocation. In more transformative scenarios, more workers have to change occupations. That may mean higher unemployment.
+
+70
+00:10:11.288 --> 00:10:26.841
+There is always some churn in the job market, people losing jobs and finding new ones. In normal times, this process can be painful, but works relatively well from a macroeconomic perspective. Most job seekers find new jobs fairly quickly.
+
+71
+00:10:27.291 --> 00:10:43.942
+In our substantial and extreme scenarios, knowledge workers may see a lot of automation and displacement. At the individual level, it means coders and call service center agents may have to switch to jobs like electrician and nurse, which are less exposed to A I.
+
+72
+00:10:44.392 --> 00:10:55.763
+But changing occupations entirely is hard, and it takes many people a long time to land a new job. The more of this switching a scenario requires, the more people will be between jobs.
+
+73
+00:10:56.213 --> 00:10:59.648
+Where workers are in 2030 (percent of all workers)
+
+74
+00:11:00.098 --> 00:11:13.748
+As we progress from 2026 to 2030, the number of jobs available in occupations A I affects (knowledge work) decreases, while the jobs available in occupations A I doesn’t affect increase.
+
+75
+00:11:14.198 --> 00:11:35.268
+Switching to a new occupation is difficult for a few reasons: workers may not want to change occupations. They may need to learn new skills. And even when they do, it’s not easy to get a new job. In the extreme scenario, as large swathes of knowledge work are automated more quickly, affected workers may be unemployed for a prolonged period.
+
+76
+00:11:35.718 --> 00:11:40.022
+Unemployment in knowledge work rises; in other occupations, it falls
+
+77
+00:11:40.472 --> 00:11:41.569
+modest scenario
+
+78
+00:11:42.019 --> 00:11:43.357
+substantial scenario
+
+79
+00:11:43.807 --> 00:11:44.957
+extreme scenario
+
+80
+00:11:45.757 --> 00:11:55.773
+Finding 3: Wages. Across the three scenarios, average wages rise, but this increase is concentrated in occupations outside of knowledge work.
+
+81
+00:11:56.223 --> 00:12:15.338
+That’s because it takes time for workers to switch to occupations where demand is rising. If there’s less demand for human knowledge work, that puts downward pressure on wages. Meanwhile, as A I increases productivity within knowledge work, the demand for manual work that benefits from that productivity will increase.
+
+82
+00:12:15.458 --> 00:12:38.529
+For example, more quickly producing designs and permitting for physical infrastructure could increase the number of construction projects, resulting in rising demand for construction workers, which pushes those wages higher. In the substantial scenario, wages for knowledge workers are essentially flat. In the extreme scenario, they fall by more than 10 percent by 2030.
+
+83
+00:12:38.979 --> 00:12:43.079
+Pay by occupation group, percent above the same economy without A I
+
+84
+00:12:43.529 --> 00:12:44.627
+modest scenario
+
+85
+00:12:45.077 --> 00:12:46.414
+substantial scenario
+
+86
+00:12:46.864 --> 00:12:48.014
+extreme scenario
+
+87
+00:12:48.814 --> 00:12:55.083
+Finding 4: Labor versus capital share. The pie will grow, but a larger share might go to capital.
+
+88
+00:12:55.533 --> 00:13:18.525
+Today, of each dollar the economy produces, about 60¢ goes to workers and 40¢ go to capital. If the economy grows, but A I automates more tasks, more of each dollar might go to capital. This can happen even when wages for all workers rise substantially. If capital becomes more useful for more things, it will be in higher demand, which raises its price.
+
+89
+00:13:18.645 --> 00:13:23.322
+In that world, more of the gains from a growing economy flow to owners of capital.
+
+90
+00:13:23.772 --> 00:13:41.021
+We find that the labor share falls noticeably in the substantial and extreme scenarios, and the capital share rises. Average wages rise, non-knowledge workers are paid much more, but wages for knowledge workers stagnate or decline alongside worsening unemployment.
+
+91
+00:13:41.471 --> 00:14:00.223
+In the extreme scenario, the gains from a rapidly expanding economy are unevenly distributed. Most knowledge workers face either lower wages or unemployment, and workers overall get a smaller fraction of the larger pie. Total labor income is barely changed by 2030.
+
+92
+00:14:00.673 --> 00:14:10.144
+In this scenario, the main challenge is not achieving economic growth, but making sure the benefits are broadly shared and the costs aren’t unequally dispersed.
+
+93
+00:14:10.594 --> 00:14:13.593
+How GDP is shared between workers and capital
+
+94
+00:14:14.043 --> 00:14:15.140
+Modest scenario
+
+95
+00:14:15.590 --> 00:14:18.018
+34 dollars.1T GDP
+
+96
+00:14:18.468 --> 00:14:24.841
+59.4 percent to labor 40.6 percent to capital (up 0.6 points)
+
+97
+00:14:25.291 --> 00:14:26.628
+Substantial scenario
+
+98
+00:14:27.078 --> 00:14:29.609
+36 dollars.3T GDP
+
+99
+00:14:30.059 --> 00:14:36.395
+56.1 percent to labor 43.9 percent to capital (up 3.9 points)
+
+100
+00:14:36.845 --> 00:14:37.995
+Extreme scenario
+
+101
+00:14:38.445 --> 00:14:40.874
+44 dollars.4T GDP
+
+102
+00:14:41.324 --> 00:14:47.951
+45.2 percent to labor 54.8 percent to capital (up 14.8 points)
+
+103
+00:14:48.401 --> 00:15:06.564
+With each scenario, the total economy grows (measured in GDP). But more of the growth goes to capital, compared to the amount people receive in their wages. Some professions see their wages increase significantly, but overall, wages make up a smaller share of the country’s economic growth.
+
+104
+00:15:07.014 --> 00:15:08.901
+The future is not predetermined.
+
+105
+00:15:09.351 --> 00:15:23.655
+Ultimately, what the economy looks like in 2030 depends on many factors, like what A I can do, and how companies and workers choose to adopt it. It also depends on how the financial benefit of this technology is shared.
+
+106
+00:15:24.105 --> 00:15:39.102
+Like any economic model, this one has limits. For example, we did not include scenarios where humanity develops hyper-capable robots. The model draws on our research and external review, and we’ll keep adding to it as the evidence develops.
+
+107
+00:15:39.552 --> 00:16:01.369
+This model, alongside our full research portfolio, will inform the research Anthropic funds to identify effective interventions for labor market disruptions. It’ll also inform the policy ideas we propose, with the goal of ensuring that the economic benefits of A I are broadly shared across society, both in the U S and around the world.
+
+108
+00:16:01.819 --> 00:16:09.520
+Disclaimer and thanks to reviewers v1.0 of the Econ Scenario Explorer, September 2026
+
+109
+00:16:09.970 --> 00:16:25.832
+The economic scenario explorer is currently Version 1.0. Like every model, it is a stark simplification of a complex reality: it isolates a few key forces and omits many others that may become relevant and important in the coming years.
+
+110
+00:16:25.952 --> 00:16:45.899
+For example, it leaves out policy responses, business cycles, potential aggregate demand or financial market disruptions, and possible catastrophic risks. The scenario explorer is a work in progress, and we expect it to evolve both as we invest more time and as economic research itself develops.
+
+111
+00:16:46.349 --> 00:17:08.851
+We are grateful to the economists who read an early draft of the technical report that lays out the framework behind the explorer, Economic Scenarios for Transformative A I, and gave us detailed comments: Daron Acemoglu, Lukas Althoff, David Autor, Tom Cunningham, Lukas Freund, Joe Hazell, Ben Jones, Pete Klenow, Danial Lashkari, Kurt Mitman, Ben Moll, Emi Nakamura,
+
+112
+00:17:08.971 --> 00:17:15.136
+Pascual Restrepo, David Romer, Jón Steinsson, Chris Tonetti, Ludo Visschers, and David Wiczer.
+
+113
+00:17:15.256 --> 00:17:37.827
+Their feedback was generous and candid, and it has already improved our model. Two examples: several reviewers noted that advances in A I may raise the returns to capital, so that more of the gains flow to the owners of capital; and several noted that the wages of workers in the occupations A I affects most may diverge from those in occupations it barely affects.
+
+114
+00:17:37.947 --> 00:17:46.352
+Both channels are now part of the scenarios. External reviewers were not asked to endorse our conclusions, and any remaining errors are ours.
+
+115
+00:17:46.802 --> 00:18:06.119
+Other criticisms are still open, and we plan to address many of them in future versions. Reviewers pointed out that the model does not follow individual workers, so it can only paint a very coarse picture of the costs of job displacement. Some questioned whether occupations exposed to A I will shrink at all rather than grow.
+
+116
+00:18:06.239 --> 00:18:24.093
+Some felt the most extreme scenario is better read as a thought experiment than a scenario, while others felt the most modest one understates what is already visible in the data. Several asked us to be clearer that the model does not include the aggregate demand effects driven by the data center buildout.
+
+117
+00:18:24.213 --> 00:18:45.799
+And more than one reviewer argued that we may be underestimating how much A I could accelerate technological progress itself. We agree that many of these are limitations of the current model. The scenario explorer should be viewed as a tool for thinking about what different technological developments would imply for the economy, actual outcomes may differ materially.
+
+118
+00:18:46.249 --> 00:19:02.842
+Anton Korinek, Chad Jones, Szymon Sacher, Tess Cotter, and Peter McCrory developed the economic model and co-authored the companion technical report. Santi Ruiz wrote this piece with them, with editorial support from Sarah Pollack and Adam Farina.
+
+119
+00:19:02.962 --> 00:19:26.456
+Kelsey Nanan designed and built the interactive experience, with visual design and art direction by Nikki Makagiansar and Monika Tuchowska; Kyle Turman and Szymon Sacher built the scenario explorer and led the translation of the model into interactive form; Fayaz Ashraf and Ryan Heller contributed engineering, and Kim Withee and Maria Gonzalez supported production.
+
+120
+00:19:26.576 --> 00:19:48.556
+Szymon Sacher and Tess Cotter designed and fielded the accompanying surveys with Morning Consult, with support from Ben Fowler. Peter McCrory, Anton Korinek, and Charles Yang coordinated the project, and Jack Clark provided direction throughout. Miriam Chaum, Jack Clark, Saffron Huang, Maxim Massenkoff, and Peter McCrory helped originate this effort.
+
+121
+00:19:48.676 --> 00:19:54.394
+Jim Baker, Shan Carter, Johannes Hermle, Zoë Hitzig, and Eva Lyubich provided feedback.
+
+122
+00:19:55.394 --> 00:20:12.332
+That was What will our economic future look like?, from The Anthropic Institute, published September 9, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

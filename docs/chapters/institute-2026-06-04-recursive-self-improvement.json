@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 170.95,
+   "title": "Evidence from the outside world"
+  },
+  {
+   "startTime": 306.59,
+   "title": "Evidence from within Anthropic"
+  },
+  {
+   "startTime": 1060.27,
+   "title": "What might the future of work at Anthropic look like?"
+  },
+  {
+   "startTime": 1114.99,
+   "title": "What if we’re wrong?"
+  },
+  {
+   "startTime": 1254.6,
+   "title": "Possible futures"
+  },
+  {
+   "startTime": 1741.21,
+   "title": "What should we do?"
+  },
+  {
+   "startTime": 1958.49,
+   "title": "Update 9/18/2026"
+  },
+  {
+   "startTime": 2051.53,
+   "title": "Footnotes"
+  },
+  {
+   "startTime": 2222.36,
+   "title": "Outro"
+  }
+ ]
+}

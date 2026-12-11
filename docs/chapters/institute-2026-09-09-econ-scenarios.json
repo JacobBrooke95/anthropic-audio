@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 144.44,
+   "title": "The economy is made out of tasks"
+  },
+  {
+   "startTime": 319.61,
+   "title": "There are many possible futures, but we’re highlighting three scenarios"
+  },
+  {
+   "startTime": 443.67,
+   "title": "How might powerful A I change the economy?"
+  },
+  {
+   "startTime": 459.28,
+   "title": "People’s expectations about future A I capabilities vary"
+  },
+  {
+   "startTime": 516.49,
+   "title": "You predicted one possible future for the economy. Here’s what that future could look like"
+  },
+  {
+   "startTime": 522.47,
+   "title": "Finding 1: GDP growth. A I grows the economy in every scenario, but some more than others"
+  },
+  {
+   "startTime": 601.21,
+   "title": "Finding 2: Job reallocation. In more transformative scenarios, more workers have to change occupations. That may mean higher unemployment"
+  },
+  {
+   "startTime": 705.76,
+   "title": "Finding 3: Wages. Across the three scenarios, average wages rise, but this increase is concentrated in occupations outside of knowledge work"
+  },
+  {
+   "startTime": 768.81,
+   "title": "Finding 4: Labor versus capital share. The pie will grow, but a larger share might go to capital"
+  },
+  {
+   "startTime": 1195.39,
+   "title": "Outro"
+  }
+ ]
+}

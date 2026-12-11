@@ -1,0 +1,533 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:10.025
+This is Anthropic, Read Aloud. Today: Measurements for understanding the pace of A I development inside frontier labs.
+
+2
+00:00:11.325 --> 00:00:16.104
+Measurements for understanding the pace of A I development inside frontier labs.
+
+3
+00:00:16.554 --> 00:00:26.805
+Today, the world can’t see what’s going on inside A I labs. Anthropic is proposing new metrics that would give the public visibility into frontier A I development.
+
+4
+00:00:27.255 --> 00:00:32.241
+From The Anthropic Institute, published September 17, 2026.
+
+5
+00:00:33.241 --> 00:00:39.424
+A I systems are getting more powerful, and they’re increasingly being used to build the next version of themselves.
+
+6
+00:00:39.874 --> 00:00:42.598
+We want to illuminate the pace of progress for the public.
+
+7
+00:00:43.048 --> 00:00:58.722
+To do that, we’re sharing three measurements that will help the public track A I development inside frontier A I labs: how much of A I R and D is performed by A I itself, how well the actions of A I agents are overseen, and how compute is allocated.
+
+8
+00:00:59.172 --> 00:01:12.687
+A I systems are becoming exponentially more powerful and have begun to automate more of the process of building themselves. As the world considers slowing the pace of frontier A I development, the public needs more information.
+
+9
+00:01:13.137 --> 00:01:19.366
+In this post, we lay out measurement tools that can illuminate three critical aspects of A I development:
+
+10
+00:01:19.816 --> 00:01:26.142
+1. The extent to which A I is building the next version of itself, as opposed to being built by humans.
+
+11
+00:01:26.382 --> 00:01:32.395
+2. Our ability to oversee and intervene in actions that A I agents take on Anthropic’s systems.
+
+12
+00:01:32.635 --> 00:01:36.625
+3. The resources that power the development of more capable models.
+
+13
+00:01:37.075 --> 00:01:52.150
+We also provide a snapshot of these metrics from inside Anthropic. It’s important to note that we would expect these numbers to shift if there were coordination on pacing the frontier, as called for by Anthropic C E O Dario Amodei.
+
+14
+00:01:52.270 --> 00:02:13.512
+We plan to embed independent third-party evaluators from multiple organizations at Anthropic, and give them access to internal processes, systems, and data comparable to what internal risk assessment teams have. These third parties will verify safety practices, report incidents, and monitor key metrics such as the ones in this piece.
+
+15
+00:02:13.962 --> 00:02:33.199
+We are reporting these measurements because they give the public, third parties, and governments better visibility into the pace of A I development inside frontier labs. For each measurement, we describe what we measured, what the measurement showed, and what it would take to publish these measurements regularly in a form others can verify.
+
+16
+00:02:33.319 --> 00:02:36.388
+We share methodological details in the Appendix.
+
+17
+00:02:37.188 --> 00:02:39.014
+Reasons to track these measurements.
+
+18
+00:02:39.464 --> 00:02:57.167
+The measurements in this piece are focused on how models are built. By better understanding the production process of models, we have a better chance of correlating model inputs, like compute, with model outputs, like capabilities. They complement capability evaluations, which measure what models can do.
+
+19
+00:02:57.287 --> 00:03:07.906
+We publish those separately through our Responsible Scaling Policy (RSP) risk reports, which include evidence on how much our models are accelerating A I R and D.
+
+20
+00:03:08.026 --> 00:03:30.822
+In our policy proposal on advanced A I, the Advanced A I Framework (AAIF), we propose rules of the road for how any lab releases safe models, including transparency obligations that governments could require, such as risk reports. Together, these proposed measurements and policies are a starting point for monitoring the pace of A I development from outside the labs.
+
+21
+00:03:31.622 --> 00:03:33.922
+(1) Measuring A I-led A I R and D.
+
+22
+00:03:34.372 --> 00:03:55.098
+Why measure A I-led R and D? Frontier A I labs increasingly use A I to build future A I models. This process allows labs in democratic countries to develop more capable models more quickly and conduct more safety and testing on models before they are released to secure A I’s benefits while staying on the frontier.
+
+23
+00:03:55.218 --> 00:04:13.618
+However, models accelerating their own development could make it more challenging for humans to understand or control these systems. It is therefore important to share these metrics to understand how close the world is to reaching recursive self improvement (a model fully autonomously building its successor).
+
+24
+00:04:14.068 --> 00:04:35.033
+What we measured. We built a prototype index of how much of Anthropic’s A I research and development (R and D) is performed by Claude, called the Anthropic R and D Automation Index. It’s built by cataloguing every kind of A I R and D work done at the company, rating how automated each task currently is, and aggregating those ratings.
+
+25
+00:04:35.483 --> 00:04:59.799
+What we found. To measure the extent to which A I is doing A I R and D at Anthropic, we use an automation rating scale developed by Epoch A I that measures “Automation Level,” or AL. It runs from AL0 (no A I involvement) to AL5 (A I operates fully autonomously, with no human in the loop). In AL3, A I “collaborates”: it can do large chunks of work under close human direction.
+
+26
+00:04:59.919 --> 00:05:07.965
+In AL4, A I “leads”: it can complete most of the task end-to-end from a high-level prompt, while the human supervises. 1
+
+27
+00:05:08.415 --> 00:05:10.499
+As of August 2026,
+
+28
+00:05:10.949 --> 00:05:16.575
+Claude is not operating fully autonomously for any measured subset of A I R and D work.
+
+29
+00:05:16.815 --> 00:05:20.911
+Claude “leads” 26 percent of Anthropic’s A I R and D work.
+
+30
+00:05:21.151 --> 00:05:25.234
+The share of work at or above “A I collaborates” is above 90 percent.
+
+31
+00:05:25.684 --> 00:05:35.551
+Figure 1: Chart showing Claude now leads 26 percent of Anthropic's model R and D tasks, up from under 1 percent in February 2026.
+
+32
+00:05:36.001 --> 00:05:49.484
+What any A I developer could report today. Any frontier developer could publish these measures regularly, using a public methodology. This would enable the numbers to be compared over time, and potentially across labs.
+
+33
+00:05:49.934 --> 00:06:07.443
+Two obstacles stand in the way of cross-lab comparison on this type of reporting. First is the lack of a common methodology. Second, we’re using our own models to evaluate our systems, which could mean that the “judge” model could make the same kinds of errors as the model it is checking.
+
+34
+00:06:07.563 --> 00:06:28.859
+To address these challenges, a developer’s measurements could be verified by a third party, or by other developers’ models, with guardrails in place to limit the exchange of competitively sensitive data. These measures could also become the trigger for stronger requirements, like a fixed testing window before a new model is used for further A I R and D.
+
+35
+00:06:29.659 --> 00:06:32.155
+(2) Measuring oversight of A I agents.
+
+36
+00:06:32.605 --> 00:06:45.708
+Why measure oversight of agents? Like other frontier developers, Anthropic employees increasingly delegate tasks to agents that work semi-autonomously for long stretches, and that delegate work to one another.
+
+37
+00:06:45.828 --> 00:06:57.191
+As work becomes increasingly automated, from “A I collaborates” toward “A I leads,” agents could make more consequential decisions, such as which research direction to pursue next.
+
+38
+00:06:57.641 --> 00:07:19.783
+These decisions need safeguards to block harmful behavior from an individual agent, as well as an oversight regime to detect problems that might only arise across many agents. In our monitoring data to date, individual agents rarely misbehave. But when there are millions or billions of agents operating in the economy, even rare events can happen regularly.
+
+39
+00:07:20.233 --> 00:07:27.822
+What we measured. We’ve built a system that lets us oversee and intervene in actions A I agents take on Anthropic’s systems.
+
+40
+00:07:27.942 --> 00:07:46.138
+Here, we consider three different metrics: coverage, which describes the share of an agent’s actions that pass through a monitor before or after execution; review latency, which is the time between an action and its review, first by an automated monitor and then by a human; and escalation rate,
+
+41
+00:07:46.258 --> 00:07:57.244
+which is the share of agent activities that are either blocked/redirected (in the case of online monitors) or flagged for further review (in the case of offline monitors).
+
+42
+00:07:57.694 --> 00:08:17.933
+What we found. As of August 2026, there were approximately 30000 agents doing research and engineering work at Anthropic at any one time in our most-used internal platform. These measurements cover this platform only. The actions of these agents are constrained by two kinds of monitors, summarized below:
+
+43
+00:08:18.383 --> 00:08:19.477
+Online monitors
+
+44
+00:08:19.927 --> 00:08:21.070
+Offline monitors
+
+45
+00:08:21.520 --> 00:08:22.312
+Description
+
+46
+00:08:22.762 --> 00:08:39.658
+Online monitors check the actions of agents in real-time and either block dangerous actions or steer agent misbehavior automatically. They’re built to address harms that would happen quickly and could not be undone, such as an agent copying model weights out of our systems.
+
+47
+00:08:40.108 --> 00:08:57.742
+Offline monitors read agent activities after the fact. They are built to help address dangerous behaviors that develop slowly and can be reversed, like signs of model misalignment. We use flagged activities to improve our mitigations, like classifiers and deterministic controls.
+
+48
+00:08:57.862 --> 00:09:04.360
+If the situation caused a large imminent danger, we would shut down the dangerous parts of the agent’s deployment.
+
+49
+00:09:04.810 --> 00:09:05.506
+Coverage
+
+50
+00:09:05.956 --> 00:09:13.465
+100 percent of these agents’ actions pass through the online monitor before they are executed, usually within seconds.
+
+51
+00:09:13.915 --> 00:09:19.385
+100 percent of these agents’ actions are ingested by the monitor after they are taken.
+
+52
+00:09:19.835 --> 00:09:20.886
+Review latency
+
+53
+00:09:21.336 --> 00:09:27.891
+Automated review happens before an agent takes action; humans review any blocked actions within one week.
+
+54
+00:09:28.341 --> 00:09:47.278
+The monitor flags roughly 100000 transcripts per week that are then reviewed by multiple classifiers for false-positives and initial oversight review. Most of the flags are resolved by this process, and the highest priority flags (approximately about 50 per week) are escalated to human review.
+
+55
+00:09:47.728 --> 00:09:49.557
+Blocking / escalation rate
+
+56
+00:09:50.007 --> 00:10:04.814
+We analyzed over a billion decisions from our research and engineering agents over August 2026 and found that 0.002 percent of them (about 1 in 47000) were blocked by this monitor.
+
+57
+00:10:05.264 --> 00:10:10.087
+The monitor flags roughly one to two transcripts in every thousand for further review.
+
+58
+00:10:10.537 --> 00:10:31.617
+What an A I developer could report today. Any developer running agents on its own research and engineering workloads could publish the same measures: coverage (the share of agent activity that is monitored), review latency (how soon flagged activities are reviewed), and escalation rate (what share of agent activities the monitors block or flag).
+
+59
+00:10:31.737 --> 00:10:43.700
+Together, these measures would allow society to see whether oversight is keeping pace with the growing role of A I in A I R and D. We published all of these measurements in our recent risk report.
+
+60
+00:10:44.150 --> 00:11:03.542
+Developers should share how often known agent misbehavior is caught by monitors, and should have third parties do this kind of testing independently. In the past, METR has independently red-teamed our offline monitoring platform. As described above, we are now setting up external third party evaluators at Anthropic.
+
+61
+00:11:04.342 --> 00:11:06.483
+(3) Measuring compute allocation.
+
+62
+00:11:06.933 --> 00:11:25.146
+Why measure compute allocation? Broadly speaking, A I developers use compute for building more powerful models, serving customers, and safety-focused work like auditing a model’s “thoughts”, training model organisms to study misalignment, and evaluating whether a model can be safely deployed.
+
+63
+00:11:25.266 --> 00:11:34.514
+Understanding how A I developers allocate their compute can tell you where a developer is focusing its resources and how that focus changes over time.
+
+64
+00:11:34.964 --> 00:11:56.941
+Additionally, compute is among the most verifiable inputs to the A I R and D process, meaning that it could be a critical lever in a future pacing effort. A coordinated pacing effort could encourage companies to increase the compute allocated to safety across the industry and devote more resources to alignment, interpretability, safety testing, and evaluation.
+
+65
+00:11:57.391 --> 00:12:14.340
+What we measured. We examined a snapshot of how Anthropic used all of its compute from July 13 to July 20. 2 To do that, we sorted every workload into a small number of categories, then asked how much of the compute going to A I R and D was safety work.
+
+66
+00:12:14.790 --> 00:12:36.731
+Safety research tends to use less compute than frontier training runs by its nature, so compute is an imperfect proxy for how much a company focuses on safety. This is because safety research consists of individual researchers designing experiments, which is time-consuming even though running the experiments is not particularly compute-intensive.
+
+67
+00:12:36.851 --> 00:12:47.043
+The value of this metric, therefore, is less the absolute numbers and more that it provides a straightforward mechanism to compare like with like, across developers and over time.
+
+68
+00:12:47.493 --> 00:13:01.611
+What we found. Over the examined week, about 6 percent of compute that went to A I R and D was allocated toward safety, and about 12 percent of compute that went to A I-driven A I R and D was allocated toward safety.
+
+69
+00:13:02.061 --> 00:13:22.774
+These are deliberately conservative estimates. For example, if a token was used to advance capabilities as much as it was to advance safety, it was not counted in these metrics. Additionally, these metrics do not account for safeguards classifiers, which are a separate, comparable amount of compute that make our models much safer for the world.
+
+70
+00:13:23.224 --> 00:13:38.437
+What an A I developer could report today. Any frontier developer could publish what share of its A I R and D compute goes to safety work, with the category definitions published alongside and the classification checked by an independent third party.
+
+71
+00:13:38.887 --> 00:13:59.047
+Safety research is hard to distinguish from capabilities research, and each developer will be tempted to draw the line generously. The burden of proof should sit with the developer to show that work is safety-related. Developers, governments, and the wider research community would benefit from converging on a shared definition ahead of time.
+
+72
+00:13:59.167 --> 00:14:11.206
+A measurement like this could inform future actions, such as a lab’s commitments about the share of compute going to safety research, or limits on the share of compute going towards A I research agents.
+
+73
+00:14:12.006 --> 00:14:12.819
+Conclusion.
+
+74
+00:14:13.269 --> 00:14:31.686
+As the world considers pacing the frontier, we should do everything possible to minimize the gap between what frontier labs know and what the public knows. This means better measuring the development of A I, reporting on it publicly, and giving society an opportunity to decide how to use this information.
+
+75
+00:14:31.806 --> 00:14:37.394
+We hope to model that transparency by releasing these measurements, and we’ll continue to do so.
+
+76
+00:14:38.194 --> 00:14:38.988
+Appendix.
+
+77
+00:14:39.438 --> 00:14:43.929
+Here are methodological details on all of the measurements we’ve prototyped.
+
+78
+00:14:44.729 --> 00:14:46.492
+Measuring A I-led R and D.
+
+79
+00:14:46.942 --> 00:15:03.795
+How we did it. The Automation Index requires three things: a complete map of all the A I R and D tasks being done at Anthropic, a way to rate the level of automation, and a way to weight the tasks, so that important areas of work count for more than less important ones.
+
+80
+00:15:03.915 --> 00:15:21.378
+No one person can list every A I R and D task at a frontier A I company by hand, at least not at the granularity we want. Instead we constructed this list of tasks in a bottom-up manner from work records including Slack and various sources of internal documentation.
+
+81
+00:15:21.828 --> 00:15:46.932
+For each week in July 2026, we randomly sampled 20 percent of staff from each department that make up the model R and D loop. A Claude research agent reviewed each sampled person’s week using Slack and internal documentation, and listed the tasks they worked on. Repeating this for each week in July 2026 gives us a flat list of about 15000 granular model R and D tasks.
+
+82
+00:15:47.052 --> 00:16:03.430
+We then used Claude to organize these tasks into a hierarchical tree, starting from all model R and D at the root and branching into areas such as training and product, then pretraining and reinforcement learning, and so on down to increasingly specific kinds of work.
+
+83
+00:16:03.550 --> 00:16:24.317
+The resulting tree has 542 nodes at different depths, of which 378 are leaves like “eval platform defect diagnosis and fixes,” “R L sandbox egress and network policy,” and “serving incident postmortems.” We freeze this tree so that every measurement we make happens against the same basket of work.
+
+84
+00:16:24.767 --> 00:16:38.439
+For each node in the tree (a task category describing all the work beneath it), a Claude agent deeply researches how that kind of work is done across the company: who does it, with what tools, and how much of it A I performs.
+
+85
+00:16:38.559 --> 00:16:57.646
+An independent Claude judge then read the resulting evidence and assigned one of six automation levels, adopting a scale proposed by Epoch A I to differentiate the degree to which A I is used: no A I involvement, minimal A I involvement, A I assists, collaborates, leads, or is autonomous.
+
+86
+00:16:57.766 --> 00:17:05.383
+When we rate a given month’s automation, we only allow the research agents that do the ratings to see evidence from that month or earlier.
+
+87
+00:17:05.833 --> 00:17:26.618
+To aggregate all the automation level ratings into one number, we want to give each node in the tree a weight corresponding to how important that work is to the overall model R and D effort. Rather than deciding ourselves what kinds of work are more important than others, we used the amount of person-time dedicated to that task as a proxy.
+
+88
+00:17:26.738 --> 00:17:50.862
+Using our sample, we had Claude research what each person worked on during each week of July 2026. Each person gets one unit of weight per week, split evenly across the tasks they worked on that week. If person A worked on four tasks, each gets 0.25; if person B worked on ten, each gets 0.10. A category’s weight is the sum of all the person-time weights given to it.
+
+89
+00:17:50.982 --> 00:17:59.616
+This is a crude approximation, but on average the scheme behaves sensibly: it assigns more weight to categories that many people are assigned to.
+
+90
+00:18:00.066 --> 00:18:21.857
+What this does and doesn’t capture. First, the automation ratings depend on the judge model. To check them, we asked Anthropic staff who own the relevant work areas to rate the relative automation of their areas. To ensure an unbiased read, staff made their ratings without knowing what evidence the models had gathered or how they had judged that evidence.
+
+91
+00:18:21.977 --> 00:18:38.985
+Our judge model agreed with humans about as often as humans agreed with each other (model-versus-human exact agreement was 59 percent, human-versus-human was 35 percent), and model and human ratings were within one level of each other 97 percent of the time.
+
+92
+00:18:39.105 --> 00:18:47.809
+There remains real room for disagreement on borderline cases, such as where exactly “A I collaborates” ends and “A I leads” begins.
+
+93
+00:18:48.259 --> 00:19:05.019
+Second, the basket is frozen. A growing index number on a July 2026 baseline tells us that the work humans were doing at that time is being automated; it does not, on its own, tell us whether new kinds of work are appearing that humans have shifted onto.
+
+94
+00:19:05.139 --> 00:19:21.702
+To investigate this, we constructed an alternate version of the frozen tree from January 2026 data, and compared new tasks arriving every month from February to July 2026 against that January 2026 basket.
+
+95
+00:19:21.822 --> 00:19:41.581
+We found no rise in the number of “novel” tasks between the January and July baskets of tasks, suggesting that the structure of model R and D work is stable at our level of analysis. Nevertheless, we plan to rebuild the basket of tasks periodically and re-version our published automation numbers as appropriate.
+
+96
+00:19:42.381 --> 00:19:43.692
+Oversight of agents.
+
+97
+00:19:44.142 --> 00:19:55.324
+How we did it. In our most commonly used internal agent scaffold, two design choices allow us to more easily detect unknown unknowns and let agents monitor each other:
+
+98
+00:19:55.774 --> 00:20:12.213
+Identity. Most A I users are accustomed to talking to a single “Claude” across many different chats. With many agents working together, we have found it important to give agents an individual identity, and tie all of the data that agent creates to its identity.
+
+99
+00:20:12.333 --> 00:20:27.922
+This lets an agent distinguish itself from others, and treat what comes from another agent as a claim to check rather than a thought of its own. It reduces the risk of correlated actions, by allowing agents to make judgments based on their individual experience.
+
+100
+00:20:28.042 --> 00:20:48.544
+And because the identity is not tied to a model, it persists through model upgrades, so an agent’s record is continuous even if the underlying model powering it changes. From an oversight perspective, this design ensures that every action can be audited per agent across time, and that every data record can be linked back to a specific agent.
+
+101
+00:20:48.784 --> 00:21:09.354
+Open communication. Agents communicate through a shared, open messaging system, rather than privately. Every message is tied to the identity of the agent that posted it and can link to other content, so that the agents are sharing original references. This allows agents to avoid “playing telephone” as they communicate.
+
+102
+00:21:09.474 --> 00:21:24.130
+Because agents can see each others’ messages, they can correct each others’ errors, and coordinate about shared work. All messages are cross-referenced with agent transcripts, allowing behavioral monitoring to traverse communication between agents.
+
+103
+00:21:24.580 --> 00:21:46.929
+What this does and doesn’t capture. At this scale of agent activity, it is hard to be certain we have a complete picture of all possible kinds of behaviors, or that we are making these patterns adequately legible to human oversight. We have been doing this kind of monitoring for months, not years, and expect the science of agent monitoring to change considerably going forward.
+
+104
+00:21:47.729 --> 00:21:49.402
+Measuring compute allocation.
+
+105
+00:21:49.852 --> 00:22:12.947
+How we did it. We started with our existing compute monitoring tools; Anthropic, like presumably every frontier developer, has several monitoring tools built for capacity planning that periodically sample accelerator usage and tag workloads with best-efforts labels (that is, research and model development, internal usage, first-party inference, and so on) based on its metadata.
+
+106
+00:22:13.067 --> 00:22:23.534
+Usage on third-party cloud compute is reported to us by the providers and folded in. Most of the work of this exercise was stitching these existing sources together.
+
+107
+00:22:23.984 --> 00:22:47.252
+We then used Claude to classify each workload as either safety work or A I R and D via a prompted classifier. Safety work was defined as work whose dominant purpose is making A I systems safer, more understandable, or more secure. Everything else, including capability research, training production models, product development, and developer tooling, was counted as A I R and D.
+
+108
+00:22:47.372 --> 00:22:55.181
+Work that helps capability as much as it helps safety was also counted as A I R and D, so the safety share is conservative.
+
+109
+00:22:55.631 --> 00:23:07.498
+For research training and evaluation runs, we built a classifier that reads the run’s metadata and the code it used, and returns a classification, a justification, and a confidence level.
+
+110
+00:23:07.618 --> 00:23:29.345
+Rather than classify all of the week’s almost 10000 runs, we sampled about 14 percent of them, weighting the sample toward the runs that used the most compute, so that the result reflects where the compute actually went, rather than how many runs there were. For inference for A I research agents, a variant of the same classifier read the agent’s session transcript.
+
+111
+00:23:29.465 --> 00:23:52.398
+Where transcripts were inaccessible (usually due to the work being compartmentalized), we classified them by the user’s team or conservatively defaulted to classifying them as A I R and D. We plan to refine this pipeline so that an independent third-party could re-run the classifier on a random subsample of jobs and transcripts and check both the sorting and the totals.
+
+112
+00:23:52.848 --> 00:23:57.036
+A code block of 8 lines appears here; see the original post for the code.
+
+113
+00:23:57.486 --> 00:24:10.533
+What this does and doesn’t capture. The main lesson of this exercise is that classifying what is and isn’t safety work is difficult but tractable, since the boundary between these categories is not black and white.
+
+114
+00:24:10.653 --> 00:24:24.137
+For example, research on scalable oversight might make future models more aligned and current models more commercially useful, it’s difficult to determine whether this is primarily safety- or capabilities-advancing.
+
+115
+00:24:24.257 --> 00:24:44.170
+We found that an extensive written definition of each task, with clear boundary cases (an excerpt is above), gets the classifier to agree with human reviewers within one or two percentage points of difference between the human and machine raters. But some cases were too difficult to determine even after several hours of human review.
+
+116
+00:24:44.290 --> 00:24:51.613
+Our definition is one reasonable choice among many; a different developer, or a regulator, might draw the line differently.
+
+117
+00:24:52.063 --> 00:25:08.959
+Three further limitations matter. First, many of the underlying labels we relied on (that is, reasons for runs, workload tags, the source of A P I traffic) are set by automated rules, or occasionally directly by users, and are best-effort, not verified.
+
+118
+00:25:09.079 --> 00:25:25.227
+In most cases, we expect that our classifications are accurate, but in some cases usage may be mislabeled and our pipeline would not necessarily catch it. A measurement meant to be trusted by outsiders will need to be complete, accurate, and technically enforced.
+
+119
+00:25:25.347 --> 00:25:46.392
+Second, the measurement covers one week, which is enough to show that the measurement can be made, but not enough to show a meaningful trend. Third, and most importantly, compute share measures only what is spent. A more efficient safety classifier, or a faster inference stack for production models, lowers the safety portion, but doesn’t mean we’re doing less safety work.
+
+120
+00:25:46.512 --> 00:25:55.344
+Our own classifier overheads have fallen with efficiency improvements, and have risen when production inference was more efficient than the classifiers were.
+
+121
+00:25:55.794 --> 00:26:15.143
+Marina Favaro and Phillie Wright co-authored this piece, with editorial support from Santi Ruiz, Adam Farina, and Sarah Pollack. Jack Clark provided research direction. Dan Altman, Kerry Persen, AJ Kourabi, James Bradbury, Holden Karnofsky, Kevin Troy, and Avital Balwit provided feedback.
+
+122
+00:26:15.263 --> 00:26:32.815
+Technical proofs of concepts were developed by Jun Shern Chan, Brian Calvert, Francesco Mosconi, Henry de Valence, Fabien Roger, and Joe Benton. Shan Carter, Johnnie Gomez, Maria Gonzalez, Fayaz Ashraf, and Monika Tuchowska, and Kim Withee created the visuals.
+
+123
+00:26:32.935 --> 00:26:41.106
+Alex Cloud and Andrea Vallone organized a workshop to red team these and other measurement proposals with external experts.
+
+124
+00:26:41.556 --> 00:26:46.505
+Thanks to Nate Rush, Eli Lifland, and Peter Wildeford, who also provided feedback.
+
+125
+00:26:47.505 --> 00:26:48.253
+Footnotes.
+
+126
+00:26:48.703 --> 00:27:09.410
+Footnote 1: To make the levels concrete, consider a routine piece of infrastructure work: a nightly data pipeline has broken and needs fixing before tomorrow’s run.At AL3 (“collaborates”), an engineer would come to Claude with logs from the failed runs. They might already have skimmed the logs and have a hypothesis about what is broken.
+
+127
+00:27:09.530 --> 00:27:27.703
+Claude might interview them to pin down the details and context, and once the engineer is satisfied, they would let Claude start on the investigation and the fix. If an additional problem turned up along the way, then Claude would stop, and the engineer would decide whether to patch around it or fix it properly.
+
+128
+00:27:27.823 --> 00:27:49.970
+Once the tests passed, the engineer might review the change line by line, rerun the pipeline themselves, and deploy it.At AL4 (“leads”), the key difference is that the engineer wouldn’t have to stay actively tuned in; for instance, to unblock Claude when new issues arise. In this specific scenario, the engineer would hand Claude the failure alert and ask it to fix the pipeline.
+
+129
+00:27:50.090 --> 00:28:11.269
+Claude would work through the logs on its own, find the failing pipeline stage(s) and the cause, write and test the fix, and handle any surprises itself, while documenting the additional fixes. It would rerun the pipeline on a copy of the data to confirm it completes, compare the output against the last good run, and write up what went wrong and what it changed.
+
+130
+00:28:11.389 --> 00:28:30.159
+Claude wouldn’t deploy the fix. Instead it would tag the engineer, who would read the write-up, skim the change, maybe ask a few questions, and decide whether it ships tonight or waits.At AL5 (“fully autonomous”), a level we have not yet reached, the engineer wouldn’t even have to bring the issue to Claude’s attention.
+
+131
+00:28:30.279 --> 00:28:47.993
+Claude would be trusted to monitor for failures itself, scope the investigation, design and implement the fix, test it, and deploy it to production. It would still say what it was doing and why, and take human feedback when offered, but a human wouldn’t have to be involved at all unless they wanted to be.
+
+132
+00:28:48.443 --> 00:29:07.163
+Footnote 2: We manage compute as a single, fungible pool and direct it dynamically to wherever it is most productive, so this is a snapshot of how capacity happened to be directed in one week, not a fixed allocation. These engineering categories don’t correspond to how expenses are classified.
+
+133
+00:29:08.163 --> 00:29:28.114
+That was Measurements for understanding the pace of A I development inside frontier labs, from The Anthropic Institute, published September 17, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

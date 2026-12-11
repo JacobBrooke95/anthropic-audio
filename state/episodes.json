@@ -6105,9 +6105,167 @@
       "updated": "2026-12-11T01:42:50+00:00",
       "slug": "research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress",
       "episode": 184
+    },
+    "https://www.anthropic.com/research/working-papers/2026-01": {
+      "first_seen": "2026-12-11T01:46:23+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T01:46:23+00:00",
+      "slug": "research-2026-08-12-an-evidence-review-of-worker-retraining",
+      "episode": 185
+    },
+    "https://www.anthropic.com/institute/recursive-self-improvement": {
+      "first_seen": "2026-12-11T02:16:11+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T02:16:11+00:00",
+      "slug": "institute-2026-06-04-recursive-self-improvement",
+      "episode": 186
+    },
+    "https://www.anthropic.com/institute/econ-scenarios": {
+      "first_seen": "2026-12-11T02:33:01+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T02:33:01+00:00",
+      "slug": "institute-2026-09-09-econ-scenarios",
+      "episode": 187
+    },
+    "https://www.anthropic.com/institute/measuring-pace-of-ai-development": {
+      "first_seen": "2026-12-11T02:55:55+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T02:55:55+00:00",
+      "slug": "institute-2026-09-17-measuring-pace-of-ai-development",
+      "episode": 188
+    },
+    "https://www.anthropic.com/research/working-papers/2026-03": {
+      "first_seen": "2026-12-11T03:24:44+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T03:24:44+00:00",
+      "slug": "research-2026-12-07-coding-agents-in-the-social-sciences",
+      "episode": 189
     }
   },
   "episodes": [
+    {
+      "slug": "institute-2026-06-04-recursive-self-improvement",
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "source": "institute",
+      "title": "When AI builds itself",
+      "subtitle": "Our progress toward recursive self-improvement, and its implications.",
+      "date": "2026-06-04T16:00:00+00:00",
+      "authors": [],
+      "category": "Institute report",
+      "links": [
+        {
+          "text": "The Anthropic Institute",
+          "href": "https://www.anthropic.com/institute"
+        },
+        {
+          "text": "enormous good for the world",
+          "href": "https://www.darioamodei.com/essay/machines-of-loving-grace"
+        },
+        {
+          "text": "risks",
+          "href": "https://www.darioamodei.com/essay/the-adolescence-of-technology"
+        },
+        {
+          "text": "reliably complete on their own",
+          "href": "https://metr.org/time-horizons/"
+        },
+        {
+          "text": "doubling",
+          "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+        },
+        {
+          "text": "SWE-bench",
+          "href": "https://www.swebench.com/"
+        },
+        {
+          "text": "CORE-Bench",
+          "href": "https://arxiv.org/abs/2409.11363"
+        },
+        {
+          "text": "found",
+          "href": "https://x.com/METR_Evals/status/2052896621760004602"
+        },
+        {
+          "text": "claude.ai",
+          "href": "http://claude.ai"
+        },
+        {
+          "text": "Claude Opus 4",
+          "href": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
+        },
+        {
+          "text": "Claude Mythos Preview",
+          "href": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
+        },
+        {
+          "text": "published",
+          "href": "https://alignment.anthropic.com/2026/automated-w2s-researcher/"
+        },
+        {
+          "text": "Transformer architecture",
+          "href": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+        },
+        {
+          "text": "Project Glasswing",
+          "href": "https://www.anthropic.com/glasswing"
+        },
+        {
+          "text": "Amdahl’s law",
+          "href": "https://en.wikipedia.org/wiki/Amdahl%27s_law#:~:text=In%20computer%20architecture%2C%20Amdahl's%20law,the%20concept%20of%20diminishing%20returns."
+        },
+        {
+          "text": "the alignment problem",
+          "href": "https://www.anthropic.com/research/team/alignment"
+        },
+        {
+          "text": "Machines of Loving Grace",
+          "href": "https://darioamodei.com/essay/machines-of-loving-grace"
+        },
+        {
+          "text": "catch up",
+          "href": "https://www.anthropic.com/research/2028-ai-leadership"
+        },
+        {
+          "text": "research",
+          "href": "https://www.anthropic.com/research/anthropic-institute-agenda"
+        },
+        {
+          "text": "much more challenging",
+          "href": "https://www.cambridge.org/core/journals/international-organization/article/dual-use-deception-how-technology-shapes-cooperation-in-international-relations/C3BC65F4B54B509440632BD62D074031"
+        },
+        {
+          "text": "benchmarks often saturate below 100%",
+          "href": "https://arxiv.org/pdf/2601.19532"
+        },
+        {
+          "text": "estimated",
+          "href": "https://www.businessinsider.com/anthropic-cfo-white-collar-jobs-changed-execution-oversight-2026-5"
+        },
+        {
+          "text": "said",
+          "href": "https://x.com/kdaigle/status/2040164759836778878"
+        },
+        {
+          "text": "Claude Opus 4.7 System Card",
+          "href": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf"
+        },
+        {
+          "text": "recent research by METR",
+          "href": "https://arxiv.org/pdf/2507.09089"
+        }
+      ],
+      "word_count": 4714,
+      "duration": 2242.246531,
+      "bytes": 18680630,
+      "episode": 186,
+      "created": "2026-12-11T02:16:11+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
     {
       "slug": "claude-blog-2026-06-18-artifacts-in-claude-code",
       "url": "https://claude.com/blog/artifacts-in-claude-code",
@@ -6131,6 +6289,43 @@
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050ff880f9a5c13932b7df_og_claude-for-chrome.jpg",
       "intro_bed": 1,
       "audio_v": 2
+    },
+    {
+      "slug": "research-2026-08-12-an-evidence-review-of-worker-retraining",
+      "url": "https://www.anthropic.com/research/working-papers/2026-01",
+      "source": "research",
+      "title": "An evidence review of worker retraining (abstract)",
+      "subtitle": "Can job training help workers displaced by AI? A review of 56 randomized US trials since 1973 examines the evidence on worker retraining.",
+      "date": "2026-08-12T16:00:00+00:00",
+      "authors": [
+        "David Roodman",
+        "Maxim Massenkoff"
+      ],
+      "category": "Working paper abstract",
+      "links": [
+        {
+          "text": "Download the paper (PDF)",
+          "href": "https://www.anthropic.com/research/working-papers/2026-01/an-evidence-review-of-worker-retraining.pdf"
+        },
+        {
+          "text": "The report that goes with this paper",
+          "href": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs"
+        },
+        {
+          "text": "Code and data",
+          "href": "https://github.com/droodman/job-training-meta-analysis"
+        },
+        {
+          "text": "Interactive meta-analysis results",
+          "href": "https://droodman.github.io/job-training-meta-analysis"
+        }
+      ],
+      "word_count": 272,
+      "duration": 176.013061,
+      "bytes": 2182223,
+      "episode": 185,
+      "created": "2026-12-11T01:46:23+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     },
     {
       "slug": "claude-blog-2026-08-14-maximizing-the-value-of-your-claude-code-sessions",
@@ -8034,6 +8229,44 @@
       "hero": "https://cdn.sanity.io/images/4zrzovbb/website/25a7c99743ebfb3b79cb98ffa2b9e928ad7e712b-2000x1125.webp"
     },
     {
+      "slug": "institute-2026-09-09-econ-scenarios",
+      "url": "https://www.anthropic.com/institute/econ-scenarios",
+      "source": "institute",
+      "title": "What will our economic future look like?",
+      "subtitle": "The Anthropic Economics Team models the effects of AI on the economy of 2030.",
+      "date": "2026-09-09T16:00:00+00:00",
+      "authors": [],
+      "category": "Institute report",
+      "links": [
+        {
+          "text": "we can take steps",
+          "href": "https://assets.claude.com/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf"
+        },
+        {
+          "text": "Economic Index",
+          "href": "https://www.anthropic.com/economic-index"
+        },
+        {
+          "text": "Economic Scenarios for Transformative AI",
+          "href": "https://www.anthropic.com/research/working-papers/2026-02"
+        },
+        {
+          "text": "recursively self-improving AI systems",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "the research Anthropic funds",
+          "href": "https://www.anthropic.com/economic-futures"
+        }
+      ],
+      "word_count": 2866,
+      "duration": 1216.313469,
+      "bytes": 10492838,
+      "episode": 187,
+      "created": "2026-12-11T02:33:01+00:00",
+      "hero": "https://assets.claude.com/6dedae252814a8b1ebf432cc5ad765a47840ba6e.png"
+    },
+    {
       "slug": "research-2026-09-10-intelligence-targeting-conventional-weapons-capabilities",
       "url": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
       "source": "research",
@@ -8642,6 +8875,60 @@
       "episode": 48,
       "created": "2026-09-17T22:28:58+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aac6145a98bce480cd69d7d_og_working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5.jpg"
+    },
+    {
+      "slug": "institute-2026-09-17-measuring-pace-of-ai-development",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "source": "institute",
+      "title": "Measurements for understanding the pace of AI development inside frontier labs",
+      "subtitle": "Today, the world can’t see what’s going on inside AI labs. Anthropic is proposing new metrics that would give the public visibility into frontier AI development.",
+      "date": "2026-09-17T16:00:00+00:00",
+      "authors": [],
+      "category": "Institute report",
+      "links": [
+        {
+          "text": "automate more",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "slowing the pace of frontier AI development",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "text": "Responsible Scaling Policy",
+          "href": "https://www.anthropic.com/responsible-scaling-policy"
+        },
+        {
+          "text": "Advanced AI Framework (AAIF)",
+          "href": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+        },
+        {
+          "text": "automation rating scale",
+          "href": "https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d"
+        },
+        {
+          "text": "risk report",
+          "href": "https://www.anthropic.com/aug-2026-risk-report"
+        },
+        {
+          "text": "independently red-teamed our offline monitoring platform",
+          "href": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf"
+        },
+        {
+          "text": "auditing a model’s “thoughts”",
+          "href": "https://www.anthropic.com/research/natural-language-autoencoders"
+        },
+        {
+          "text": "training model organisms to study misalignment",
+          "href": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"
+        }
+      ],
+      "word_count": 4058,
+      "duration": 1772.094694,
+      "bytes": 14990219,
+      "episode": 188,
+      "created": "2026-12-11T02:55:55+00:00",
+      "hero": "https://assets.claude.com/7e77a72c41b951f30fcde640b74bf3e59cdc380e.jpg"
     },
     {
       "slug": "news-2026-09-18-accenture-embedded-evaluation",
@@ -16226,6 +16513,36 @@
       "hero": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og"
     },
     {
+      "slug": "research-2026-12-07-coding-agents-in-the-social-sciences",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03",
+      "source": "research",
+      "title": "Coding agents in the social sciences",
+      "subtitle": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…",
+      "date": "2026-12-07T16:00:00+00:00",
+      "authors": [
+        "Thomas Lyttelton",
+        "Maxim Massenkoff",
+        "Nathan Wilmers"
+      ],
+      "category": "Working paper",
+      "links": [
+        {
+          "text": "Download the paper (PDF)",
+          "href": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf"
+        },
+        {
+          "text": "Markdown edition of the paper",
+          "href": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.md"
+        }
+      ],
+      "word_count": 4979,
+      "duration": 2316.382041,
+      "bytes": 19306408,
+      "episode": 189,
+      "created": "2026-12-11T03:24:44+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
+    {
       "slug": "research-2026-12-08-new-dwarf-planet-hidden-in-public-data",
       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "source": "research",
@@ -16417,6 +16734,6 @@
       "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     }
   ],
-  "next_episode": 185,
+  "next_episode": 190,
   "baseline_date": "2026-08-14"
 }
