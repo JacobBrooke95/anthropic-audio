@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published within an hour of the original during Pacific business hours. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 03:26:51 +0000</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:43:19 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,48 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: Recursive self-improvement and the pace of AI progress</title>
+      <itunes:title>Research: Recursive self-improvement and the pace of AI progress</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-papers/2026-04</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description>An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.
+
+Source: https://www.anthropic.com/research/working-papers/2026-04
+Published December 10, 2026 · Anthropic Research · by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+• Understanding the acceleration in AI capabilities: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/working-papers/2026-04">https://www.anthropic.com/research/working-papers/2026-04</a><br/><strong>Published:</strong> December 10, 2026 · Anthropic Research<br/><strong>Authors:</strong> Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory<br/><strong>Category:</strong> Working paper<br/><strong>Length:</strong> 10,031 words · 1h 21m</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">Download the paper (PDF)</a></li><li><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.mp3" length="39945721" type="audio/mpeg"/>
+      <itunes:duration>4890</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.jpg?v=cc6277f3"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.json" type="application/json+chapters"/>
+      <itunes:author>Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory</itunes:author>
+      <itunes:subtitle>An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.</itunes:subtitle>
+      <itunes:summary>An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.
+
+Source: https://www.anthropic.com/research/working-papers/2026-04
+Published December 10, 2026 · Anthropic Research · by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+• Understanding the acceleration in AI capabilities: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>184</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: A new dwarf planet, hidden in public data</title>
       <itunes:title>Research: A new dwarf planet, hidden in public data</itunes:title>

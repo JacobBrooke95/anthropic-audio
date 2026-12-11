@@ -6097,6 +6097,14 @@
       "updated": "2026-12-09T03:26:51+00:00",
       "slug": "claude-blog-2026-12-03-understanding-the-business-value-of-claude-code",
       "episode": 183
+    },
+    "https://www.anthropic.com/research/working-papers/2026-04": {
+      "first_seen": "2026-12-11T01:42:50+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T01:42:50+00:00",
+      "slug": "research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress",
+      "episode": 184
     }
   },
   "episodes": [
@@ -16374,8 +16382,41 @@
       "episode": 179,
       "created": "2026-12-09T03:02:42+00:00",
       "hero": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og"
+    },
+    {
+      "slug": "research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "source": "research",
+      "title": "Recursive self-improvement and the pace of AI progress",
+      "subtitle": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "date": "2026-12-10T16:00:00+00:00",
+      "authors": [
+        "Charles I. Jones",
+        "Johannes Hermle",
+        "Benjamin F. Jones",
+        "Anton Korinek",
+        "Christopher Tonetti",
+        "Peter McCrory"
+      ],
+      "category": "Working paper",
+      "links": [
+        {
+          "text": "Download the paper (PDF)",
+          "href": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+        },
+        {
+          "text": "Understanding the acceleration in AI capabilities",
+          "href": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        }
+      ],
+      "word_count": 10031,
+      "duration": 4890.383673,
+      "bytes": 39945721,
+      "episode": 184,
+      "created": "2026-12-11T01:42:50+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     }
   ],
-  "next_episode": 184,
+  "next_episode": 185,
   "baseline_date": "2026-08-14"
 }
