@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 12:29:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:03:13 +0000</lastBuildDate>
     <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -8569,6 +8569,52 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>187</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-09-econ-scenarios.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-09-09-econ-scenarios.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Economic scenarios for transformative AI</title>
+      <itunes:title>Research: Economic scenarios for transformative AI</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-09-09-economic-scenarios-for-transformative-ai/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-papers/2026-02</guid>
+      <pubDate>Wed, 09 Sep 2026 16:00:00 +0000</pubDate>
+      <description>A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.
+
+Source: https://www.anthropic.com/research/working-papers/2026-02
+Published September 9, 2026 · Anthropic Research · by Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.pdf
+• The report that goes with this paper: https://www.anthropic.com/institute/econ-scenarios
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+• Interactive scenario explorer: https://www.anthropic.com/institute/econ-scenarios#econ-scenarios-explorer
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-09-09-economic-scenarios-for-transformative-ai/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/working-papers/2026-02">https://www.anthropic.com/research/working-papers/2026-02</a><br/><strong>Published:</strong> September 9, 2026 · Anthropic Research<br/><strong>Authors:</strong> Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter, Peter McCrory<br/><strong>Category:</strong> Working paper<br/><strong>Length:</strong> 17,811 words · 2h 17m</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.pdf">Download the paper (PDF)</a></li><li><a href="https://www.anthropic.com/institute/econ-scenarios">The report that goes with this paper</a></li><li><a href="https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md">Markdown edition of the paper</a></li><li><a href="https://www.anthropic.com/institute/econ-scenarios#econ-scenarios-explorer">Interactive scenario explorer</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-09-09-economic-scenarios-for-transformative-ai/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://jacobbrooke95.github.io/anthropic-audio/audio/research-2026-09-09-economic-scenarios-for-transformative-ai.mp3" length="66655594" type="audio/mpeg"/>
+      <itunes:duration>8229</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-09-09-economic-scenarios-for-transformative-ai.jpg?v=8e0f4ca5"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-09-09-economic-scenarios-for-transformative-ai.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-09-09-economic-scenarios-for-transformative-ai.json" type="application/json+chapters"/>
+      <itunes:author>Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter, Peter McCrory</itunes:author>
+      <itunes:subtitle>A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.</itunes:subtitle>
+      <itunes:summary>A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.
+
+Source: https://www.anthropic.com/research/working-papers/2026-02
+Published September 9, 2026 · Anthropic Research · by Anton Korinek, Charles I. Jones, Szymon Sacher, Tess Cotter, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.pdf
+• The report that goes with this paper: https://www.anthropic.com/institute/econ-scenarios
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+• Interactive scenario explorer: https://www.anthropic.com/institute/econ-scenarios#econ-scenarios-explorer
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-09-09-economic-scenarios-for-transformative-ai/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>190</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-09-09-economic-scenarios-for-transformative-ai.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-09-09-economic-scenarios-for-transformative-ai.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: Reducing cost and improving performance with Claude Platform</title>

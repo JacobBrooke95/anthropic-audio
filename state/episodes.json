@@ -6145,6 +6145,14 @@
       "updated": "2026-12-11T03:24:44+00:00",
       "slug": "research-2026-12-07-coding-agents-in-the-social-sciences",
       "episode": 189
+    },
+    "https://www.anthropic.com/research/working-papers/2026-02": {
+      "first_seen": "2026-12-11T14:00:45+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-11T14:00:45+00:00",
+      "slug": "research-2026-09-09-economic-scenarios-for-transformative-ai",
+      "episode": 190
     }
   },
   "episodes": [
@@ -8301,6 +8309,46 @@
       "created": "2026-12-11T02:33:01+00:00",
       "hero": "https://assets.claude.com/6dedae252814a8b1ebf432cc5ad765a47840ba6e.png",
       "audio_release": "audio-2026-09"
+    },
+    {
+      "slug": "research-2026-09-09-economic-scenarios-for-transformative-ai",
+      "url": "https://www.anthropic.com/research/working-papers/2026-02",
+      "source": "research",
+      "title": "Economic scenarios for transformative AI",
+      "subtitle": "A framework for how AI could affect GDP growth, wages, and unemployment by 2030, illustrated with three scenarios: modest, substantial, and extreme.",
+      "date": "2026-09-09T16:00:00+00:00",
+      "authors": [
+        "Anton Korinek",
+        "Charles I. Jones",
+        "Szymon Sacher",
+        "Tess Cotter",
+        "Peter McCrory"
+      ],
+      "category": "Working paper",
+      "links": [
+        {
+          "text": "Download the paper (PDF)",
+          "href": "https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.pdf"
+        },
+        {
+          "text": "The report that goes with this paper",
+          "href": "https://www.anthropic.com/institute/econ-scenarios"
+        },
+        {
+          "text": "Markdown edition of the paper",
+          "href": "https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md"
+        },
+        {
+          "text": "Interactive scenario explorer",
+          "href": "https://www.anthropic.com/institute/econ-scenarios#econ-scenarios-explorer"
+        }
+      ],
+      "word_count": 17811,
+      "duration": 8228.754286,
+      "bytes": 66655594,
+      "episode": 190,
+      "created": "2026-12-11T14:00:45+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
     },
     {
       "slug": "research-2026-09-10-intelligence-targeting-conventional-weapons-capabilities",
@@ -16923,6 +16971,6 @@
       "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 190,
+  "next_episode": 191,
   "baseline_date": "2026-08-14"
 }
