@@ -4,7 +4,7 @@ import hashlib
 import html as H
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
-from .config import DOCS, PODCAST, SITE_URL, FEED_URL, SOURCES
+from .config import DOCS, PODCAST, SITE_URL, FEED_URL, SOURCES, audio_url
 from .util import rfc2822, parse_iso
 
 
@@ -114,7 +114,7 @@ def build_feed(episodes: list[dict]) -> str:
     for ep in eps:
         src = SOURCES[ep["source"]]
         title = f"{src['label']}: {ep['title']}"
-        audio = f"{SITE_URL}/audio/{ep['slug']}.mp3"
+        audio = audio_url(ep)
         art = _art_url(ep["slug"])
         page = f"{SITE_URL}/episodes/{ep['slug']}/"
         out += [
@@ -182,7 +182,7 @@ def build_text_feed(episodes: list[dict], load_post) -> str:
         src = SOURCES[ep["source"]]
         post = load_post(ep)
         page = f"{SITE_URL}/episodes/{ep['slug']}/"
-        audio = f"{SITE_URL}/audio/{ep['slug']}.mp3"
+        audio = audio_url(ep)
         body = render_blocks_html(post.blocks, img_prefix=f"{SITE_URL}/posts/{ep['slug']}/") if post else ""
         meta = (f"<p><em>{H.escape(src['name'])} · {parse_iso(ep['date']).strftime('%B %-d, %Y')}"
                 + (f" · {H.escape(', '.join(ep['authors']))}" if ep.get("authors") else "") + "</em><br/>"

@@ -11,6 +11,9 @@ Invariants:
 - `state/episodes.json` is the source of truth for what has been seen/published; `docs/posts/<slug>/post.json`
   is the structured copy used by `rebuild`. Never hand-edit `docs/feed.xml` — regenerate with `rebuild`.
 - Episode GUID = original post URL. Re-running `add <url>` re-renders in place (same slug if same publish date).
+- Audio lives in GitHub Releases (`audio-YYYY-MM`), not in `docs/audio`: Pages cannot publish a site over 1 GB.
+  New MP3s land in `docs/audio`, and `scripts/release_audio.py` (run by both workflows) moves them and sets
+  `audio_release` on the episode. Never set that flag by hand, and never commit a pile of MP3s back into `docs/audio`.
 - Always validate: `uv run python scripts/validate_feed.py docs/feed.xml` (CI does this before committing).
 - Multiprocessing uses *spawn*: any new entry point must be guarded by `if __name__ == "__main__":`.
 - Commit author email must be the GitHub noreply address (email privacy is on for this account).

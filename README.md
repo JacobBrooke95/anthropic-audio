@@ -102,12 +102,35 @@ more post URLs to force-process them (re-rendering an existing episode replaces 
 ```
 docs/
   index.html  feed.xml  posts.xml  cover.jpg  style.css  .nojekyll
-  audio/<slug>.mp3          art/<slug>.jpg          transcripts/<slug>.{vtt,txt}
+  art/<slug>.jpg            transcripts/<slug>.{vtt,txt}          chapters/<slug>.json
   episodes/<slug>/index.html                      # player + show notes + full post text
   posts/<slug>/{post.json,post.md,img/*}          # structured + markdown copy of the post
+  audio/<slug>.mp3                                # only until the MP3 is moved to Releases (below)
 ```
 
 Slug = `<source>-<YYYY-MM-DD>-<post-path>`; episode GUID = the original post URL.
+
+## Where the audio lives
+
+GitHub Pages will not reliably publish a site over 1 GB, and the MP3s alone passed that in
+December 2026 (the deploy timed out). So the audio is stored as **GitHub Release assets**, one
+release per month of publication (`audio-YYYY-MM`), and `docs/` holds everything else.
+
+* A new MP3 is still written to `docs/audio/<slug>.mp3`. `scripts/release_audio.py` then uploads it
+  to its month's release, checks the uploaded size, records `audio_release` on the episode in
+  `state/episodes.json` and deletes the local copy. The feed and site link the release for
+  episodes that carry that flag and `docs/audio/` for those that do not, so a failed upload never
+  breaks an episode: it stays on the site until the next run moves it.
+* The hourly **podcast** workflow runs the script right after it makes episodes. The
+  **audio-release** workflow runs it whenever an MP3 is pushed to `docs/audio/` on `main` (an
+  episode made locally, a re-render), then rebuilds and commits.
+* Locally: `uv run python scripts/release_audio.py` (needs `gh` signed in with write access;
+  `--keep` leaves the local MP3s, `--dry-run` only reports), then `uv run python -m pipeline rebuild`.
+* `pipeline rerender` writes fresh MP3s to `docs/audio/`; the script replaces the release assets.
+  `pipeline art` redraws covers and re-tags only MP3s that are present locally, so cover art embedded
+  in audio that already moved stays as it was.
+* Enclosure links changed once, in December 2026, from the Pages site to
+  `github.com/.../releases/download/audio-YYYY-MM/<slug>.mp3`. GUIDs did not change.
 
 ## Moving to a new Mac
 

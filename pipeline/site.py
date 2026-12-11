@@ -4,7 +4,7 @@ import html as H
 import re, shutil
 from pathlib import Path
 from urllib.parse import urlparse
-from .config import DOCS, PODCAST, SITE_URL, FEED_URL, SOURCES, ROOT
+from .config import DOCS, PODCAST, SITE_URL, FEED_URL, SOURCES, ROOT, audio_url
 from .util import parse_iso, http_get, log, hms
 
 # Brand family (matches the episode artwork): ink / cream / "book cloth" rust,
@@ -646,7 +646,7 @@ def write_episode_assets(post, ep: dict, transcript_txt: str) -> None:
 {subtitle_html}
 <div class="player" id="player" data-slug="{post.slug}" data-dur="{ep['duration']:.1f}">
 <p class="plabel"><span>Listen to this episode</span><span class="dur">{hms(ep['duration'])}</span></p>
-<audio controls preload="none" src="../../audio/{post.slug}.mp3"></audio>
+<audio controls preload="none" src="{H.escape(audio_url(ep, '../../'), quote=True)}"></audio>
 <div class="pui" hidden>
 <div class="p-main">
 <button type="button" class="p-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
@@ -669,7 +669,7 @@ def write_episode_assets(post, ep: dict, transcript_txt: str) -> None:
 </div>
 <nav class="chapters" id="chapters" hidden aria-label="Chapters" data-src="../../chapters/{post.slug}.json"></nav>
 <div class="actions">
-<a class="chip" href="../../audio/{post.slug}.mp3" download>Download MP3</a>
+<a class="chip" href="{H.escape(audio_url(ep, '../../'), quote=True)}" download>Download MP3</a>
 <a class="chip" href="../../transcripts/{post.slug}.vtt">Transcript (VTT)</a>
 <a class="chip" href="../../transcripts/{post.slug}.txt">Transcript (text)</a>
 <a class="chip" href="../../posts/{post.slug}/post.md">Markdown</a>
@@ -733,7 +733,7 @@ def _feature(ep: dict) -> str:
 <div class="row">{_badge(ep['source'])}<span class="meta">Ep. {ep['episode']} · {parse_iso(ep['date']).strftime('%B %-d, %Y')} · {hms(ep['duration'])}</span></div>
 <h2><a href="episodes/{ep['slug']}/">{H.escape(ep['title'])}</a></h2>
 {sub_html}
-<audio controls preload="none" src="audio/{ep['slug']}.mp3"></audio>
+<audio controls preload="none" src="{H.escape(audio_url(ep, ''), quote=True)}"></audio>
 <p class="more"><a href="episodes/{ep['slug']}/">Show notes, transcript &amp; full text</a> · <a href="{H.escape(ep['url'])}">Original post ↗</a></p>
 </div></article></section>"""
 

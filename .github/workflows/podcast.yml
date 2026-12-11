@@ -93,6 +93,16 @@ jobs:
           fi
           uv run python -m pipeline list
 
+      - name: Move new audio to Releases
+        if: steps.guard.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The Pages site has to stay under GitHub's 1 GB limit, so MP3s live in Releases, not docs/audio.
+          # If an upload fails the MP3 stays in docs/audio, the feed keeps linking it there, and the next run retries.
+          uv run python scripts/release_audio.py || echo "::warning::Some audio was not moved to Releases; it stays on the site until the next run."
+          uv run python -m pipeline rebuild
+
       - name: Validate feed
         if: steps.guard.outputs.go == 'true'
         run: uv run python scripts/validate_feed.py docs/feed.xml
@@ -104,7 +114,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A docs state
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          N=$(git diff --cached --name-only | grep -c '^docs/audio/.*\.mp3$' || true)
+          N=$(git diff --cached --name-only --diff-filter=A | grep -c '^docs/chapters/.*\.json$' || true)
           git commit -m "episodes: +$N ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M %Z'))"
           git pull --rebase --autostash origin main || true
           git push origin HEAD:main

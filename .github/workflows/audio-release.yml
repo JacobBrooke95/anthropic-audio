@@ -1,0 +1,73 @@
+name: audio-release
+
+# Moves any MP3 found in docs/audio into GitHub Releases (one release per month, audio-YYYY-MM)
+# and repoints the feed and site at it, so the Pages site stays under GitHub's 1 GB limit.
+# The hourly podcast workflow does the same right after it makes an episode; this one covers
+# MP3s that arrive by a push (an episode made on a laptop, a re-render) and the first big move.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/audio/**"
+      - "scripts/release_audio.py"
+      - ".github/workflows/audio-release.yml"
+  workflow_dispatch:
+
+# Same group as the podcast workflow, so the two never push to main at the same time.
+concurrency:
+  group: podcast-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install deps
+        run: |
+          uv sync --frozen
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+
+      - name: Move audio to Releases
+        id: move
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          uv run python scripts/release_audio.py
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild site and feeds
+        run: uv run python -m pipeline rebuild
+
+      - name: Validate feed
+        run: uv run python scripts/validate_feed.py docs/feed.xml
+
+      - name: Commit and push
+        run: |
+          git config user.name "anthropic-audio bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs state
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          N=$(git diff --cached --name-only --diff-filter=D | grep -c '^docs/audio/.*\.mp3$' || true)
+          git commit -m "audio: moved $N file(s) to Releases"
+          git pull --rebase --autostash origin main || true
+          git push origin HEAD:main
+
+      - name: Report files that did not move
+        if: steps.move.outputs.rc != '0'
+        run: |
+          echo "::error::Some MP3s could not be moved to Releases. They are still in docs/audio and the feed still links them there; the next run tries again."
+          exit 1

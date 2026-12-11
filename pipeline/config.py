@@ -14,6 +14,29 @@ REPO_NAME = "anthropic-audio"
 SITE_URL = f"https://{GITHUB_USER.lower()}.github.io/{REPO_NAME}"
 FEED_URL = f"{SITE_URL}/feed.xml"
 
+# ---- Where the audio lives ------------------------------------------------
+# MP3s are stored as GitHub Release assets, one release per month of publication
+# (audio-YYYY-MM), because GitHub Pages will not reliably deploy a site over 1 GB. An episode
+# whose state entry has "audio_release" is served from that release. One without it still has
+# its MP3 in docs/audio (just voiced, not uploaded yet) and is served from the site until
+# scripts/release_audio.py moves it.
+AUDIO_RELEASE_PREFIX = "audio-"
+RELEASES_URL = f"https://github.com/{GITHUB_USER}/{REPO_NAME}/releases/download"
+
+
+def audio_release_tag(ep: dict) -> str:
+    """Release that holds (or will hold) this episode's MP3: audio-<year>-<month> of its date."""
+    return f"{AUDIO_RELEASE_PREFIX}{ep['date'][:7]}"
+
+
+def audio_url(ep: dict, local_prefix: str | None = None) -> str:
+    """Public address of an episode's MP3. local_prefix is the relative path to docs/ for links
+    written into site pages (ignored once the MP3 is in a release)."""
+    tag = ep.get("audio_release")
+    if tag:
+        return f"{RELEASES_URL}/{tag}/{ep['slug']}.mp3"
+    return f"{SITE_URL + '/' if local_prefix is None else local_prefix}audio/{ep['slug']}.mp3"
+
 # ---- Podcast metadata -----------------------------------------------------
 PODCAST = {
     "title": "Anthropic, Read Aloud",
