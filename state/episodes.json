@@ -6264,7 +6264,8 @@
       "bytes": 18680630,
       "episode": 186,
       "created": "2026-12-11T02:16:11+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-06"
     },
     {
       "slug": "claude-blog-2026-06-18-artifacts-in-claude-code",
@@ -6288,7 +6289,8 @@
       "created": "2026-08-21T12:51:55+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050ff880f9a5c13932b7df_og_claude-for-chrome.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-06"
     },
     {
       "slug": "research-2026-08-12-an-evidence-review-of-worker-retraining",
@@ -6325,7 +6327,8 @@
       "bytes": 2182223,
       "episode": 185,
       "created": "2026-12-11T01:46:23+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-14-maximizing-the-value-of-your-claude-code-sessions",
@@ -6349,7 +6352,8 @@
       "created": "2026-08-21T13:37:08+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1f51730ca89a4d571062_og_maximizing-the-value-of-your-claude-code-sessions.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-08-14-claude-text-watermark",
@@ -6381,7 +6385,8 @@
       "created": "2026-08-21T12:58:01+00:00",
       "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Quill&backgroundColor=heather",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-17-how-abc-legal-turned-every-employee-into-a-builder-with-clau",
@@ -6409,7 +6414,8 @@
       "created": "2026-08-21T13:35:50+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a834019da1fda63e77b2a20_og_how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "research-2026-08-18-claude-accelerates-protein-design",
@@ -6505,7 +6511,8 @@
       "created": "2026-08-21T13:27:32+00:00",
       "hero": "https://cdn.sanity.io/images/4zrzovbb/website/e3758f1bc27af0786f4249cc1ab194fc2c6cce63-3840x2160.png",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-18-ai-ci-cd-on-call",
@@ -6573,7 +6580,8 @@
       "created": "2026-08-21T13:13:08+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a84a8dee0d08841721bbc53_og_ai-ci-cd-on-call.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-19-turning-conversation-into-knowledge-how-slack-builds-human-a",
@@ -6601,7 +6609,8 @@
       "created": "2026-08-21T13:30:32+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a85fdd8c172c1f5ac0f312c_og_turning-conversation-into-knowledge-how-slack-builds-human-agent-teams.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-20-claude-code-guide-for-startups",
@@ -6829,7 +6838,8 @@
       "created": "2026-08-21T13:08:03+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a86fd47dbdb6a1fb6d6bb19_og_claude-code-guide-for-startups.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-20-computer-use-skills-api-files-api",
@@ -6848,7 +6858,8 @@
       "created": "2026-08-21T13:09:06+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69051360369f8c1bb58fc2fe_og_build-artifacts.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-20-anthropics-approach-to-teaching-and-learning-ai",
@@ -6892,7 +6903,8 @@
       "created": "2026-08-21T13:15:56+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a87352164143e387edeb760_og_anthropics-approach-to-teaching-and-learning-ai.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-20-how-monday-com-transformed-its-platform-into-an-agent-first",
@@ -6920,7 +6932,8 @@
       "created": "2026-08-21T13:19:28+00:00",
       "hero": "",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-21-the-ai-native-sdlc-playbook",
@@ -7052,7 +7065,8 @@
       "created": "2026-08-21T16:44:07+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a885727631521d0c3cd0a1b_og_the-ai-native-sdlc-playbook.jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-21-bringing-claude-mythos-5-to-more-defenders",
@@ -7124,7 +7138,8 @@
       "created": "2026-08-21T17:51:45+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69f398245c0b3933c7940d49_og_claude-security-public-beta%20(1).jpg",
       "intro_bed": 1,
-      "audio_v": 2
+      "audio_v": 2,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-24-how-an-anthropic-field-marketer-uses-claude-code-to-send-wee",
@@ -7148,7 +7163,8 @@
       "created": "2026-08-24T16:01:21+00:00",
       "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8c5c59795765514bd8fd82_og_how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-sales.jpg",
       "audio_v": 2,
-      "intro_bed": 1
+      "intro_bed": 1,
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-25-bain-company-joins-the-claude-partner-network-as-a-global-pr",
@@ -7170,7 +7186,8 @@
       "bytes": 2900161,
       "episode": 15,
       "created": "2026-08-25T15:58:02+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8d97d30a50ad6123e69746_og_bain-company-joins-the-claude-partner-network-as-a-global-premier-partner.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8d97d30a50ad6123e69746_og_bain-company-joins-the-claude-partner-network-as-a-global-premier-partner.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-25-claudes-memory-works-everywhere-and-you-decide-whats-in-it",
@@ -7196,7 +7213,8 @@
       "bytes": 3048855,
       "episode": 17,
       "created": "2026-08-25T17:44:43+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8dcb60a9e2ed84590a8b9e_og_claudes-memory-works-everywhere-and-you-decide-whats-in-it.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8dcb60a9e2ed84590a8b9e_og_claudes-memory-works-everywhere-and-you-decide-whats-in-it.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-08-25-wellbeing-research-grants",
@@ -7234,7 +7252,8 @@
       "bytes": 2939213,
       "episode": 16,
       "created": "2026-08-25T16:54:49+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&backgroundColor=heather"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&backgroundColor=heather",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "research-2026-08-26-enabling-independent-research",
@@ -7296,7 +7315,8 @@
       "bytes": 8972201,
       "episode": 18,
       "created": "2026-08-26T19:29:57+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20LampBooks&backgroundColor=heather"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20LampBooks&backgroundColor=heather",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-26-claude-in-chrome-generally-available",
@@ -7354,7 +7374,8 @@
       "bytes": 4846447,
       "episode": 19,
       "created": "2026-08-26T19:37:52+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050ff880f9a5c13932b7df_og_claude-for-chrome.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050ff880f9a5c13932b7df_og_claude-for-chrome.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-26-how-warp-builds-self-improving-agents-on-claude",
@@ -7400,7 +7421,8 @@
       "bytes": 6569222,
       "episode": 20,
       "created": "2026-08-26T19:49:17+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8f1a88683b6dcd40c0dbc2_og_how-warp-builds-self-improving-agents-on-claude.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8f1a88683b6dcd40c0dbc2_og_how-warp-builds-self-improving-agents-on-claude.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-26-cowork-built-in-browser",
@@ -7434,7 +7456,8 @@
       "bytes": 2696735,
       "episode": 21,
       "created": "2026-08-26T23:24:56+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69027547e3e5c830cb5d0a37_og_claude-is-now-available-in-microsoft-365-copilot.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69027547e3e5c830cb5d0a37_og_claude-is-now-available-in-microsoft-365-copilot.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-08-27-expanding-support-for-scientists",
@@ -7488,7 +7511,8 @@
       "bytes": 2457009,
       "episode": 22,
       "created": "2026-08-28T00:26:03+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadNodeThink&backgroundColor=olive"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadNodeThink&backgroundColor=olive",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-08-27-model-hardware-standard-research-preview",
@@ -7546,7 +7570,8 @@
       "bytes": 44257419,
       "episode": 23,
       "created": "2026-08-28T01:59:50+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "research-2026-08-28-automated-researchers-mitigate-alignment-failures",
@@ -7608,7 +7633,8 @@
       "bytes": 5356251,
       "episode": 24,
       "created": "2026-08-29T00:08:54+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20Stairs&backgroundColor=olive"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20Stairs&backgroundColor=olive",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-28-how-anthropic-employees-use-claude-tag",
@@ -7654,7 +7680,8 @@
       "bytes": 6227271,
       "episode": 25,
       "created": "2026-08-29T00:19:05+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69f397e90d1e6ab0f5eada2b_og_lessons-from-building-claude-code-prompt-caching-is-everything.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69f397e90d1e6ab0f5eada2b_og_lessons-from-building-claude-code-prompt-caching-is-everything.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "claude-blog-2026-08-28-claude-for-teachers-now-available-for-schools-and-districts",
@@ -7700,7 +7727,8 @@
       "bytes": 3055084,
       "episode": 26,
       "created": "2026-08-29T00:23:23+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a91a4ba49d6a66f44cbe768_og_claude-for-teachers-now-available-for-schools-and-districts.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a91a4ba49d6a66f44cbe768_og_claude-for-teachers-now-available-for-schools-and-districts.jpg",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-08-31-improving-alignment-security-efforts",
@@ -7750,7 +7778,8 @@
       "bytes": 12889302,
       "episode": 27,
       "created": "2026-09-01T01:00:53+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20ShapeBuild&backgroundColor=cactus"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20ShapeBuild&backgroundColor=cactus",
+      "audio_release": "audio-2026-08"
     },
     {
       "slug": "news-2026-09-01-enterprise-frontier-safeguards",
@@ -7780,7 +7809,8 @@
       "bytes": 8577273,
       "episode": 28,
       "created": "2026-09-01T18:41:12+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20City&backgroundColor=sky"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20City&backgroundColor=sky",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-02-claude-for-commerce-agents",
@@ -7822,7 +7852,8 @@
       "bytes": 3044107,
       "episode": 29,
       "created": "2026-09-02T18:40:21+00:00",
-      "hero": ""
+      "hero": "",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-02-the-anatomy-of-effective-commerce-agents",
@@ -7880,7 +7911,8 @@
       "bytes": 20714962,
       "episode": 30,
       "created": "2026-09-02T19:24:54+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9739f4dbe753c78e6e136d_og_the-anatomy-of-effective-commerce-agents.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9739f4dbe753c78e6e136d_og_the-anatomy-of-effective-commerce-agents.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-04-formalizing-fermats-last-theorem",
@@ -8014,7 +8046,8 @@
       "bytes": 8791331,
       "episode": 31,
       "created": "2026-09-04T21:40:25+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/578f91575c42231f0994e341014614255149af80-1200x630.jpg"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/578f91575c42231f0994e341014614255149af80-1200x630.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-08-reducing-cost-and-improving-performance-with-claude-platform",
@@ -8120,7 +8153,8 @@
       "bytes": 9695479,
       "episode": 32,
       "created": "2026-09-08T18:50:46+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa04a6665e27a80275b0317_og_reducing-cost-and-improving-performance-with-claude-platform%20(1).jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa04a6665e27a80275b0317_og_reducing-cost-and-improving-performance-with-claude-platform%20(1).jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-09-alignment-assessment-cybersecurity-incidents",
@@ -8226,7 +8260,8 @@
       "bytes": 54704797,
       "episode": 33,
       "created": "2026-09-09T23:42:26+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/25a7c99743ebfb3b79cb98ffa2b9e928ad7e712b-2000x1125.webp"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/25a7c99743ebfb3b79cb98ffa2b9e928ad7e712b-2000x1125.webp",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "institute-2026-09-09-econ-scenarios",
@@ -8264,7 +8299,8 @@
       "bytes": 10492838,
       "episode": 187,
       "created": "2026-12-11T02:33:01+00:00",
-      "hero": "https://assets.claude.com/6dedae252814a8b1ebf432cc5ad765a47840ba6e.png"
+      "hero": "https://assets.claude.com/6dedae252814a8b1ebf432cc5ad765a47840ba6e.png",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-10-intelligence-targeting-conventional-weapons-capabilities",
@@ -8354,7 +8390,8 @@
       "bytes": 21200496,
       "episode": 34,
       "created": "2026-09-10T18:51:06+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-10-t-rowe-price-brings-more-of-claude-to-its-investment-process",
@@ -8380,7 +8417,8 @@
       "bytes": 2522911,
       "episode": 35,
       "created": "2026-09-10T18:53:58+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa2e89602db05b69385350a_og_t-rowe-price-brings-more-of-claude-to-its-investment-process.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa2e89602db05b69385350a_og_t-rowe-price-brings-more-of-claude-to-its-investment-process.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-10-what-1-000-small-business-owners-taught-us-about-ai",
@@ -8430,7 +8468,8 @@
       "bytes": 7344499,
       "episode": 36,
       "created": "2026-09-10T21:48:57+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa313b811e2168f44b7bf25_og_what-1-000-small-business-owners-taught-us-about-ai%20(2).jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa313b811e2168f44b7bf25_og_what-1-000-small-business-owners-taught-us-about-ai%20(2).jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-14-agentic-coding-is-straining-ci-heres-how-we-scaled-test-impa",
@@ -8464,7 +8503,8 @@
       "bytes": 6231809,
       "episode": 37,
       "created": "2026-09-14T20:02:39+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa84372cad89b379e956f78_og_agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa84372cad89b379e956f78_og_agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-14-claude-for-financial-advisors",
@@ -8494,7 +8534,8 @@
       "bytes": 5324189,
       "episode": 38,
       "created": "2026-09-14T20:13:03+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa81abedc3309638d37d060_og_claude-for-financial-advisors.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa81abedc3309638d37d060_og_claude-for-financial-advisors.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-14-how-healthcare-organizations-use-claude-tag",
@@ -8544,7 +8585,8 @@
       "bytes": 6093740,
       "episode": 39,
       "created": "2026-09-14T20:26:22+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa82c134ca89952d04b7dd8_og_how-healthcare-organizations-use-claude-tag.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa82c134ca89952d04b7dd8_og_how-healthcare-organizations-use-claude-tag.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-14-deploying-ai-from-pilot-to-production",
@@ -8574,7 +8616,8 @@
       "bytes": 2246749,
       "episode": 40,
       "created": "2026-09-14T23:08:46+00:00",
-      "hero": ""
+      "hero": "",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-15-building-an-ai-native-revenue-organization",
@@ -8604,7 +8647,8 @@
       "bytes": 2141474,
       "episode": 41,
       "created": "2026-09-15T18:57:19+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a726caede8f24f9fbe90126_og_a-guide-to-cost-visibility-and-control-in-claude%20(1).jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a726caede8f24f9fbe90126_og_a-guide-to-cost-visibility-and-control-in-claude%20(1).jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-15-salesforce-in-claude",
@@ -8638,7 +8682,8 @@
       "bytes": 3700711,
       "episode": 42,
       "created": "2026-09-15T19:01:52+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa95c2c84d894d97a83f049_og_salesforce-in-claude.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa95c2c84d894d97a83f049_og_salesforce-in-claude.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-15-claude-for-small-business-launches-new-workflows-integration",
@@ -8692,7 +8737,8 @@
       "bytes": 7949139,
       "episode": 43,
       "created": "2026-09-15T19:13:11+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa96d1d8800d47f264507d6_og_claude-for-small-business-launches-new-workflows-integrations-and-training-programs.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aa96d1d8800d47f264507d6_og_claude-for-small-business-launches-new-workflows-integrations-and-training-programs.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-16-cowork-is-now-claude",
@@ -8718,7 +8764,8 @@
       "bytes": 2812247,
       "episode": 44,
       "created": "2026-09-16T18:55:06+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aaaa16ed688635ea2b10fa1_tn-artifacts.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aaaa16ed688635ea2b10fa1_tn-artifacts.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "news-2026-09-17-life-sciences-verification-program",
@@ -8756,7 +8803,8 @@
       "bytes": 5899816,
       "episode": 45,
       "created": "2026-09-17T19:08:18+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20DoubleHelix&backgroundColor=cactus"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20DoubleHelix&backgroundColor=cactus",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-17-projects-redesigned",
@@ -8782,7 +8830,8 @@
       "bytes": 3287700,
       "episode": 46,
       "created": "2026-09-17T19:14:02+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aac1eaf2091cb214f764427_og_projects-redesigned.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aac1eaf2091cb214f764427_og_projects-redesigned.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-17-claude-uplifts-biomolecular-modeling",
@@ -8852,7 +8901,8 @@
       "bytes": 9367867,
       "episode": 47,
       "created": "2026-09-17T22:20:15+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/a65d1913ec56de3b90beadf1be2609b03898b42d-3800x1522.png"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/a65d1913ec56de3b90beadf1be2609b03898b42d-3800x1522.png",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-17-working-at-the-frontier-how-balyasny-asset-management-evalua",
@@ -8874,7 +8924,8 @@
       "bytes": 5583967,
       "episode": 48,
       "created": "2026-09-17T22:28:58+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aac6145a98bce480cd69d7d_og_working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6aac6145a98bce480cd69d7d_og_working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "institute-2026-09-17-measuring-pace-of-ai-development",
@@ -8928,7 +8979,8 @@
       "bytes": 14990219,
       "episode": 188,
       "created": "2026-12-11T02:55:55+00:00",
-      "hero": "https://assets.claude.com/7e77a72c41b951f30fcde640b74bf3e59cdc380e.jpg"
+      "hero": "https://assets.claude.com/7e77a72c41b951f30fcde640b74bf3e59cdc380e.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "news-2026-09-18-accenture-embedded-evaluation",
@@ -8958,7 +9010,8 @@
       "bytes": 2724547,
       "episode": 49,
       "created": "2026-09-18T21:40:13+00:00",
-      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-22-what-a-task-costs-on-opus-5-5",
@@ -9024,7 +9077,8 @@
       "bytes": 13932463,
       "episode": 50,
       "created": "2026-09-22T19:07:27+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab2b3cd0ef2a7b31c037352_og_what-a-task-costs-on-opus-5-5.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab2b3cd0ef2a7b31c037352_og_what-a-task-costs-on-opus-5-5.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-23-claude-discovers-novel-enzyme-system",
@@ -9082,7 +9136,8 @@
       "bytes": 6459301,
       "episode": 91,
       "created": "2026-10-20T19:42:34+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6767b35fae00316d8cd744f50a38fb72a01f6c75-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6767b35fae00316d8cd744f50a38fb72a01f6c75-1200x630.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "news-2026-09-23-claude-discovers-novel-enzyme-system",
@@ -9140,7 +9195,8 @@
       "bytes": 6247936,
       "episode": 51,
       "created": "2026-09-23T19:04:15+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/394de337d8a5d8db93a1c048fa1cb53e16a09625-2048x1240.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/394de337d8a5d8db93a1c048fa1cb53e16a09625-2048x1240.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-23-how-to-prepare-for-ai-driven-code-modernization-projects",
@@ -9190,7 +9246,8 @@
       "bytes": 11325450,
       "episode": 52,
       "created": "2026-09-23T19:14:29+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab3d3f3dbdbc6a5f1d0f52a_og_how-tohow-to-prepare-for-ai-driven-code-modernization-projects-prepare-for-ai-driven-code.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab3d3f3dbdbc6a5f1d0f52a_og_how-tohow-to-prepare-for-ai-driven-code-modernization-projects-prepare-for-ai-driven-code.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-23-how-coderabbit-power-digital-and-thoughtspot-scale-with-snow",
@@ -9252,7 +9309,8 @@
       "bytes": 4351526,
       "episode": 53,
       "created": "2026-09-23T19:17:57+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab40d36d0d56741a76ac02c_og_claude-marketplace-customers.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab40d36d0d56741a76ac02c_og_claude-marketplace-customers.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-23-claude-marketplace",
@@ -9294,7 +9352,8 @@
       "bytes": 2196275,
       "episode": 54,
       "created": "2026-09-23T22:15:12+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/690515665479bb5c903bedd8_og_evaluate-prompts.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/690515665479bb5c903bedd8_og_evaluate-prompts.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-24-claude-opus-5-5-built-for-coding-sessions-that-use-more-cont",
@@ -9332,7 +9391,8 @@
       "bytes": 4150888,
       "episode": 55,
       "created": "2026-09-24T19:08:56+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab54ee79497f0573d0455eb_og_claude-opus-5-5-built-for-coding-sessions-that-use-more-context.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ab54ee79497f0573d0455eb_og_claude-opus-5-5-built-for-coding-sessions-that-use-more-context.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-24-project-swap",
@@ -9398,7 +9458,8 @@
       "bytes": 23036115,
       "episode": 56,
       "created": "2026-09-24T23:02:05+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/98a29c28bc80505540f64da96f899288b380fbf0-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/98a29c28bc80505540f64da96f899288b380fbf0-1200x630.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-24-claude-tag-now-supports-personal-connectors-in-channels",
@@ -9436,7 +9497,8 @@
       "bytes": 3183681,
       "episode": 57,
       "created": "2026-09-24T23:08:15+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050faaf1c82e21ceab419b_og_claude-and-slack.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69050faaf1c82e21ceab419b_og_claude-and-slack.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-25-yes-claude-can-do-nine-loops",
@@ -9498,7 +9560,8 @@
       "bytes": 10738627,
       "episode": 58,
       "created": "2026-09-25T19:31:14+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2ed453f8c87d2166b09940a859cd193b29678a88-3840x2160.png"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2ed453f8c87d2166b09940a859cd193b29678a88-3840x2160.png",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-25-build-plugins-for-claude",
@@ -9544,7 +9607,8 @@
       "bytes": 2594914,
       "episode": 59,
       "created": "2026-09-25T19:34:53+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69051360369f8c1bb58fc2fe_og_build-artifacts.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/69051360369f8c1bb58fc2fe_og_build-artifacts.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-28-giving-companies-more-control-over-their-ai-agents-with-nvid",
@@ -9590,7 +9654,8 @@
       "bytes": 3259137,
       "episode": 60,
       "created": "2026-09-28T21:17:06+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abad50555dd1dd050f63495_og_giving-companies-more-control-over-their-ai-agents-with-nvidia.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abad50555dd1dd050f63495_og_giving-companies-more-control-over-their-ai-agents-with-nvidia.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "news-2026-09-28-claude-sonnet-5-5",
@@ -9636,7 +9701,8 @@
       "bytes": 11020706,
       "episode": 147,
       "created": "2026-12-03T18:36:12+00:00",
-      "hero": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg"
+      "hero": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-29-glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
@@ -9711,7 +9777,8 @@
       "bytes": 10701364,
       "episode": 61,
       "created": "2026-09-29T20:19:25+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-29-your-thoughts-on-ai",
@@ -9789,7 +9856,8 @@
       "bytes": 5462131,
       "episode": 62,
       "created": "2026-09-29T20:30:59+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-29-agents-you-can-coach-how-asana-builds-human-agent-teams-with",
@@ -9815,7 +9883,8 @@
       "bytes": 8080455,
       "episode": 63,
       "created": "2026-09-29T20:48:19+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abbce678437b509bfe08237_og_agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abbce678437b509bfe08237_og_agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-30-how-anthropics-sales-team-rebuilt-inbound-with-claude-manage",
@@ -9849,7 +9918,8 @@
       "bytes": 5447463,
       "episode": 64,
       "created": "2026-09-30T20:07:22+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abd1625a34c79dbbb99b360_og_how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abd1625a34c79dbbb99b360_og_how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-30-what-work-can-robots-do",
@@ -10291,7 +10361,8 @@
       "bytes": 50359639,
       "episode": 65,
       "created": "2026-09-30T21:55:49+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "claude-blog-2026-09-30-claude-for-government-is-now-generally-available",
@@ -10341,7 +10412,8 @@
       "bytes": 2894845,
       "episode": 66,
       "created": "2026-09-30T22:00:37+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abd4814ec76c56b4489bc80_og_claude-for-government-is-now-generally-available.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abd4814ec76c56b4489bc80_og_claude-for-government-is-now-generally-available.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-10-01-claude-shaped-science",
@@ -10439,7 +10511,8 @@
       "bytes": 15834683,
       "episode": 67,
       "created": "2026-10-01T20:43:44+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/5dca367673e615ac7abbbdac9f44733d1f52638a-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/5dca367673e615ac7abbbdac9f44733d1f52638a-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-01-barclays-scales-claude",
@@ -10456,7 +10529,8 @@
       "bytes": 3696688,
       "episode": 68,
       "created": "2026-10-01T20:48:22+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-01-claude-code-mods",
@@ -10502,7 +10576,8 @@
       "bytes": 3310719,
       "episode": 69,
       "created": "2026-10-01T20:52:32+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abe945ed70dd868af96f9df_og_claude-code-mods.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6abe945ed70dd868af96f9df_og_claude-code-mods.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-02-claude-frontier-academy",
@@ -10524,7 +10599,8 @@
       "bytes": 5647393,
       "episode": 70,
       "created": "2026-10-02T19:58:00+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Build&backgroundColor=heather"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Build&backgroundColor=heather",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-05-how-cresta-turned-cx-expertise-into-an-agent-builder-on-the",
@@ -10550,7 +10626,8 @@
       "bytes": 6237135,
       "episode": 71,
       "created": "2026-10-05T22:11:08+00:00",
-      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ac3abb461da4f99937643c6_og_how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk.jpg"
+      "hero": "https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6ac3abb461da4f99937643c6_og_how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-06-claude-now-works-in-google-docs-sheets-and-slides",
@@ -10592,7 +10669,8 @@
       "bytes": 3077784,
       "episode": 156,
       "created": "2026-12-04T01:07:57+00:00",
-      "hero": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-06-how-comcast-booz-allen-use-claude-mythos-to-secure-their-cod",
@@ -10618,7 +10696,8 @@
       "bytes": 5301985,
       "episode": 166,
       "created": "2026-12-04T23:15:37+00:00",
-      "hero": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-06-cyber-verification-program",
@@ -10680,7 +10759,8 @@
       "bytes": 6134999,
       "episode": 72,
       "created": "2026-10-06T20:22:08+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&backgroundColor=heather"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&backgroundColor=heather",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-07-claude-haiku-5-5",
@@ -10722,7 +10802,8 @@
       "bytes": 7673179,
       "episode": 145,
       "created": "2026-12-03T17:35:31+00:00",
-      "hero": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg"
+      "hero": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-08-dashboards-and-motion",
@@ -10764,7 +10845,8 @@
       "bytes": 3979175,
       "episode": 160,
       "created": "2026-12-04T01:17:28+00:00",
-      "hero": "https://claude.com/resources/articles/dashboards-and-motion/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/dashboards-and-motion/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-08-how-block-orchestrates-claude-fable-across-thousands-of-pull",
@@ -10794,7 +10876,8 @@
       "bytes": 6347219,
       "episode": 165,
       "created": "2026-12-04T23:05:27+00:00",
-      "hero": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-08-the-missing-map-of-the-sky",
@@ -10844,7 +10927,8 @@
       "bytes": 6744029,
       "episode": 73,
       "created": "2026-10-08T20:52:55+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/dde28f2eb899eade347dd07314a9c6b65bfbbb3c-1200x630.png"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/dde28f2eb899eade347dd07314a9c6b65bfbbb3c-1200x630.png",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-08-launching-opt-in-vuln-finding-service-for-open-source",
@@ -10922,7 +11006,8 @@
       "bytes": 4596113,
       "episode": 74,
       "created": "2026-10-08T21:02:01+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-08-anthropic-cyber-mission",
@@ -10992,7 +11077,8 @@
       "bytes": 9393210,
       "episode": 75,
       "created": "2026-10-08T21:20:52+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2af4f6715cbe9766a47430a24420cfca0a2c588-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2af4f6715cbe9766a47430a24420cfca0a2c588-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-08-2026-usage-policy-update",
@@ -11034,7 +11120,8 @@
       "bytes": 4725480,
       "episode": 76,
       "created": "2026-10-09T01:19:25+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-08-genesis-mission-commitment",
@@ -11084,7 +11171,8 @@
       "bytes": 2430636,
       "episode": 77,
       "created": "2026-10-09T01:23:11+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20DoubleHelix&backgroundColor=heather"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Object%20DoubleHelix&backgroundColor=heather",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-09-investigating-unintended-model-actions",
@@ -11126,7 +11214,8 @@
       "bytes": 10811898,
       "episode": 78,
       "created": "2026-10-10T00:21:36+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f11d2325e688229de8a887ef7ece34f520ab7134-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f11d2325e688229de8a887ef7ece34f520ab7134-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-12-distillation-defenses",
@@ -11192,7 +11281,8 @@
       "bytes": 8044025,
       "episode": 94,
       "created": "2026-10-20T23:23:41+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/a5934d1ae8428b2a97fae1963a5f427594fc7202-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/a5934d1ae8428b2a97fae1963a5f427594fc7202-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-12-self-replicating-ai",
@@ -11285,7 +11375,8 @@
       "bytes": 20206073,
       "episode": 79,
       "created": "2026-10-12T23:21:31+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-12-distillation-defenses",
@@ -11351,7 +11442,8 @@
       "bytes": 8049136,
       "episode": 80,
       "created": "2026-10-13T20:53:42+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/a5934d1ae8428b2a97fae1963a5f427594fc7202-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/a5934d1ae8428b2a97fae1963a5f427594fc7202-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-13-redesigning-source-control",
@@ -11385,7 +11477,8 @@
       "bytes": 12504527,
       "episode": 92,
       "created": "2026-10-20T20:08:42+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f51d635fde176783a022c74b185a4dea2a54e8a0-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f51d635fde176783a022c74b185a4dea2a54e8a0-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-13-uber-s-ciso-on-building-an-insider-threat-program-for-ai",
@@ -11411,7 +11504,8 @@
       "bytes": 4110020,
       "episode": 182,
       "created": "2026-12-09T03:21:36+00:00",
-      "hero": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-14-agent-observability-on-the-claude-platform",
@@ -11485,7 +11579,8 @@
       "bytes": 2190632,
       "episode": 148,
       "created": "2026-12-03T18:39:01+00:00",
-      "hero": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-14-singapore-office-opening",
@@ -11527,7 +11622,8 @@
       "bytes": 4225230,
       "episode": 81,
       "created": "2026-10-14T19:24:34+00:00",
-      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Node%20Globe&backgroundColor=olive"
+      "hero": "https://www.anthropic.com/api/opengraph-illustration?name=Node%20Globe&backgroundColor=olive",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-14-2026-us-midterms",
@@ -11605,7 +11701,8 @@
       "bytes": 7047669,
       "episode": 82,
       "created": "2026-10-14T23:19:16+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/609927c7af2a454cedad848e4b2adc980c1f5fe6-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/609927c7af2a454cedad848e4b2adc980c1f5fe6-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-15-code-review-is-now-generally-available",
@@ -11647,7 +11744,8 @@
       "bytes": 2129819,
       "episode": 159,
       "created": "2026-12-04T01:14:24+00:00",
-      "hero": "https://claude.com/resources/articles/code-review-is-now-generally-available/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/code-review-is-now-generally-available/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-15-an-update-on-independent-evaluators",
@@ -11705,7 +11803,8 @@
       "bytes": 4059480,
       "episode": 83,
       "created": "2026-10-15T19:10:53+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2e351e6311a0ada8ea4a0304ce6cda39243eaf4-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2e351e6311a0ada8ea4a0304ce6cda39243eaf4-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-16-how-an-anthropic-japan-business-development-representative-r",
@@ -11759,7 +11858,8 @@
       "bytes": 8045907,
       "episode": 163,
       "created": "2026-12-04T01:30:16+00:00",
-      "hero": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-16-ecdsa-curve-origins",
@@ -11845,7 +11945,8 @@
       "bytes": 7527779,
       "episode": 84,
       "created": "2026-10-16T19:01:10+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-16-designing-efficient-quantum-circuits",
@@ -11899,7 +12000,8 @@
       "bytes": 13337566,
       "episode": 85,
       "created": "2026-10-16T19:28:57+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/cc389d90b468ebc86011f6642099dfad9a4a757f-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/cc389d90b468ebc86011f6642099dfad9a4a757f-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-16-ai-expectations-gap",
@@ -11951,7 +12053,8 @@
       "bytes": 13962244,
       "episode": 86,
       "created": "2026-10-16T22:22:29+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f887bbe389a32292f37fd38e5515da404a384d0f-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f887bbe389a32292f37fd38e5515da404a384d0f-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-16-employment-at-anthropic",
@@ -12034,7 +12137,8 @@
       "bytes": 19470370,
       "episode": 87,
       "created": "2026-10-16T22:52:52+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-16-expectations-for-the-future",
@@ -12064,7 +12168,8 @@
       "bytes": 3117055,
       "episode": 88,
       "created": "2026-10-16T22:56:12+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/bb7d44b0b539fd7f179324bbb647b10c2d7bc833-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/bb7d44b0b539fd7f179324bbb647b10c2d7bc833-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-18-public-benefit-fund",
@@ -12086,7 +12191,8 @@
       "bytes": 2499792,
       "episode": 89,
       "created": "2026-10-19T20:36:56+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-20-claude-scorpion-toxin-binder-design",
@@ -12136,7 +12242,8 @@
       "bytes": 9240750,
       "episode": 90,
       "created": "2026-10-20T19:29:09+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/187c8077329b22f6bd02c5648ea58749af892e8c-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/187c8077329b22f6bd02c5648ea58749af892e8c-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-20-attack-surface-reduction",
@@ -12176,7 +12283,8 @@
       "bytes": 9493483,
       "episode": 93,
       "created": "2026-10-20T23:16:35+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-21-christopher-stubbs-joins-long-term-benefit-trust",
@@ -12202,7 +12310,8 @@
       "bytes": 3054227,
       "episode": 95,
       "created": "2026-10-21T19:16:55+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-21-claude-duet",
@@ -12264,7 +12373,8 @@
       "bytes": 3409344,
       "episode": 150,
       "created": "2026-12-03T19:01:22+00:00",
-      "hero": "https://claude.com/resources/articles/claude-duet/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-duet/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-21-claude-security-now-scans-continuously-and-tracks-fixes",
@@ -12306,7 +12416,8 @@
       "bytes": 3558185,
       "episode": 158,
       "created": "2026-12-04T01:13:02+00:00",
-      "hero": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-21-hcltech-joins-claude-partner-network",
@@ -12336,7 +12447,8 @@
       "bytes": 3032771,
       "episode": 162,
       "created": "2026-12-04T01:23:15+00:00",
-      "hero": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-22-donating-agent-skills-to-the-agentic-ai-foundation",
@@ -12374,7 +12486,8 @@
       "bytes": 2453888,
       "episode": 96,
       "created": "2026-10-22T19:50:56+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-22-formal-verification",
@@ -12490,7 +12603,8 @@
       "bytes": 13852374,
       "episode": 97,
       "created": "2026-10-23T00:05:27+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/80cf520cb540989c3643907f004b2514ec4d01f1-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/80cf520cb540989c3643907f004b2514ec4d01f1-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-22-open-call-guest-investigators-life-sciences",
@@ -12520,7 +12634,8 @@
       "bytes": 2471328,
       "episode": 98,
       "created": "2026-10-23T00:08:59+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/633e51e2d75a5c14022fa48961b886553d41ce9d-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/633e51e2d75a5c14022fa48961b886553d41ce9d-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-22-building-agents-when-to-fold-subagents-into-your-main-agent",
@@ -12586,7 +12701,8 @@
       "bytes": 9942798,
       "episode": 149,
       "created": "2026-12-03T18:56:14+00:00",
-      "hero": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-22-claude-models-on-google-cloud-anthropic-managed",
@@ -12603,7 +12719,8 @@
       "bytes": 1655254,
       "episode": 153,
       "created": "2026-12-03T19:18:43+00:00",
-      "hero": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-23-alignment-assessment-ukaisi",
@@ -12661,7 +12778,8 @@
       "bytes": 29788202,
       "episode": 99,
       "created": "2026-10-23T20:27:33+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/97d61b79f99af31d2596eced7533e6d5e3ef7731-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/97d61b79f99af31d2596eced7533e6d5e3ef7731-2000x1125.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-23-claude-duet-safety-privacy-and-security",
@@ -12711,7 +12829,8 @@
       "bytes": 6990527,
       "episode": 151,
       "created": "2026-12-03T19:12:57+00:00",
-      "hero": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-26-s1-sec",
@@ -12728,7 +12847,8 @@
       "bytes": 2076163,
       "episode": 100,
       "created": "2026-10-26T20:28:37+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-26-expanding-claude-for-nonprofits",
@@ -12766,7 +12886,8 @@
       "bytes": 4516942,
       "episode": 161,
       "created": "2026-12-04T01:21:03+00:00",
-      "hero": "https://claude.com/resources/articles/expanding-claude-for-nonprofits/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/expanding-claude-for-nonprofits/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-27-agents-judgment-calls",
@@ -12824,7 +12945,8 @@
       "bytes": 12432239,
       "episode": 101,
       "created": "2026-10-27T20:30:29+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b3aee146e4ef35b394b2b626d5eaf5faaee741aa-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b3aee146e4ef35b394b2b626d5eaf5faaee741aa-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-27-discovering-vulnerabilities-with-claude",
@@ -12874,7 +12996,8 @@
       "bytes": 7368472,
       "episode": 102,
       "created": "2026-10-27T20:42:26+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-27-expanding-partnership-gsa",
@@ -12904,7 +13027,8 @@
       "bytes": 3249387,
       "episode": 103,
       "created": "2026-10-27T23:47:32+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/4e3bfa972a8ec391977288fa36de3da1ecd78232-1920x1080.webp"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/4e3bfa972a8ec391977288fa36de3da1ecd78232-1920x1080.webp",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-10-27-early-progress-drug-development",
@@ -12990,7 +13114,8 @@
       "bytes": 7212544,
       "episode": 104,
       "created": "2026-10-28T00:00:10+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6a50f5ba4c0931f8d2c411f26d860955c1efeae7-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6a50f5ba4c0931f8d2c411f26d860955c1efeae7-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-27-how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-g",
@@ -13060,7 +13185,8 @@
       "bytes": 9875682,
       "episode": 167,
       "created": "2026-12-04T23:36:53+00:00",
-      "hero": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "news-2026-10-28-ai-for-science-expands-foundations-research-institutions",
@@ -13090,7 +13216,8 @@
       "bytes": 5547931,
       "episode": 105,
       "created": "2026-10-28T20:24:58+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2c317246f4ac7eaf0667d90a76ac05a7a7b601fc-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2c317246f4ac7eaf0667d90a76ac05a7a7b601fc-1200x630.jpg",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-28-idc-brings-quanta-into-claude-and-adopts-claude-across-the-c",
@@ -13112,7 +13239,8 @@
       "bytes": 4059710,
       "episode": 168,
       "created": "2026-12-04T23:44:26+00:00",
-      "hero": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-28-introducing-artifacts-for-legal-work",
@@ -13154,7 +13282,8 @@
       "bytes": 3281534,
       "episode": 170,
       "created": "2026-12-04T23:55:47+00:00",
-      "hero": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "claude-blog-2026-10-28-smart-reports-surveys-pooled-budgets",
@@ -13180,7 +13309,8 @@
       "bytes": 2065170,
       "episode": 181,
       "created": "2026-12-09T03:13:57+00:00",
-      "hero": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets/opengraph-image/og",
+      "audio_release": "audio-2026-10"
     },
     {
       "slug": "research-2026-11-02-provable-inference",
@@ -13382,7 +13512,8 @@
       "bytes": 16543575,
       "episode": 106,
       "created": "2026-11-03T21:34:48+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2eba335a28661a8253187053fa36add230af728b-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/2eba335a28661a8253187053fa36add230af728b-2000x1125.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-02-message-threads",
@@ -13408,7 +13539,8 @@
       "bytes": 2245481,
       "episode": 127,
       "created": "2026-12-03T02:47:32+00:00",
-      "hero": "https://claude.com/resources/articles/message-threads/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/message-threads/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-04-investigating-vault-particles-with-claude",
@@ -13526,7 +13658,8 @@
       "bytes": 9237709,
       "episode": 107,
       "created": "2026-11-04T21:34:54+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/99ce1c2ac2d0649d677f097132829da2ab3c4e18-1280x1280.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/99ce1c2ac2d0649d677f097132829da2ab3c4e18-1280x1280.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-04-new-agents-and-products-claude-marketplace",
@@ -13616,7 +13749,8 @@
       "bytes": 3462132,
       "episode": 128,
       "created": "2026-12-03T02:51:22+00:00",
-      "hero": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-05-how-researchers-use-claude",
@@ -13716,7 +13850,8 @@
       "bytes": 37403927,
       "episode": 108,
       "created": "2026-11-05T22:46:32+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/0c1a04cc7042949252ee54565755780fe21d5ecf-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/0c1a04cc7042949252ee54565755780fe21d5ecf-1200x630.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-05-claude-enterprise-security-updates",
@@ -13778,7 +13913,8 @@
       "bytes": 5114061,
       "episode": 129,
       "created": "2026-12-03T02:57:31+00:00",
-      "hero": "https://claude.com/resources/articles/claude-enterprise-security-updates/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-enterprise-security-updates/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-05-introducing-personal-finance-in-claude",
@@ -13824,7 +13960,8 @@
       "bytes": 2923464,
       "episode": 130,
       "created": "2026-12-03T03:01:09+00:00",
-      "hero": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-06-project-eve-claude-plays-mmorpgs",
@@ -13902,7 +14039,8 @@
       "bytes": 14922335,
       "episode": 109,
       "created": "2026-11-06T21:03:09+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/3412bc3ca96f5ba0b24b3d2284c81a70b0e574df-1668x1238.png"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/3412bc3ca96f5ba0b24b3d2284c81a70b0e574df-1668x1238.png",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-06-teaching-ai-to-build-scientific-models",
@@ -14016,7 +14154,8 @@
       "bytes": 11696489,
       "episode": 110,
       "created": "2026-11-06T21:13:57+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/ef92f028259401d07c41e3ea51f5ec32b958584d-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/ef92f028259401d07c41e3ea51f5ec32b958584d-2000x1125.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-06-components-of-agent-memory",
@@ -14118,7 +14257,8 @@
       "bytes": 16396189,
       "episode": 111,
       "created": "2026-11-07T01:25:51+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6ab2663a2c0bd6a41409d90136a59a5d72995ea5-1200x630.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6ab2663a2c0bd6a41409d90136a59a5d72995ea5-1200x630.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-09-claude-electronics-design",
@@ -14148,7 +14288,8 @@
       "bytes": 10026954,
       "episode": 112,
       "created": "2026-11-10T00:03:06+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b953cc611ebe78f0b84e996dd54a614efd38b3f4-2000x1125.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b953cc611ebe78f0b84e996dd54a614efd38b3f4-2000x1125.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-09-jpmorganchase-expands-claude-code",
@@ -14182,7 +14323,8 @@
       "bytes": 2617554,
       "episode": 131,
       "created": "2026-12-03T03:03:55+00:00",
-      "hero": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "news-2026-11-09-claude-fable-and-mythos-5-2",
@@ -14308,7 +14450,8 @@
       "bytes": 22973797,
       "episode": 146,
       "created": "2026-12-03T18:16:23+00:00",
-      "hero": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg"
+      "hero": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "news-2026-11-10-roadshow-launch",
@@ -14325,7 +14468,8 @@
       "bytes": 2255657,
       "episode": 113,
       "created": "2026-11-10T21:19:13+00:00",
-      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+      "hero": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-10-how-curative-is-building-a-national-provider-network-with-ag",
@@ -14351,7 +14495,8 @@
       "bytes": 6784312,
       "episode": 132,
       "created": "2026-12-03T03:12:09+00:00",
-      "hero": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-10-interactive-connectors-full-tool",
@@ -14397,7 +14542,8 @@
       "bytes": 2995671,
       "episode": 133,
       "created": "2026-12-03T03:15:34+00:00",
-      "hero": "https://claude.com/resources/articles/interactive-connectors-full-tool/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/interactive-connectors-full-tool/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-10-more-ways-to-work-with-claude-sheets-whiteboards-and-interac",
@@ -14447,7 +14593,8 @@
       "bytes": 3018426,
       "episode": 134,
       "created": "2026-12-03T03:18:41+00:00",
-      "hero": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-10-sheets-whiteboards-data",
@@ -14481,7 +14628,8 @@
       "bytes": 3559431,
       "episode": 135,
       "created": "2026-12-03T03:22:26+00:00",
-      "hero": "https://claude.com/resources/articles/sheets-whiteboards-data/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/sheets-whiteboards-data/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-12-j-crew-style-advisor-with-claude",
@@ -14523,7 +14671,8 @@
       "bytes": 3113249,
       "episode": 125,
       "created": "2026-12-03T01:26:53+00:00",
-      "hero": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-12-claude-for-manufacturing",
@@ -14577,7 +14726,8 @@
       "bytes": 3812422,
       "episode": 136,
       "created": "2026-12-03T03:26:35+00:00",
-      "hero": "https://claude.com/resources/articles/claude-for-manufacturing/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-for-manufacturing/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-12-claude-meetings",
@@ -14607,7 +14757,8 @@
       "bytes": 3171590,
       "episode": 137,
       "created": "2026-12-03T03:30:30+00:00",
-      "hero": "https://claude.com/resources/articles/claude-meetings/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-meetings/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-12-self-hosted-claude-managed-agents",
@@ -14665,7 +14816,8 @@
       "bytes": 3281278,
       "episode": 138,
       "created": "2026-12-03T03:34:14+00:00",
-      "hero": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-12-using-claude-opus-5-5-as-your-daily-driver-for-knowledge-wor",
@@ -14723,7 +14875,8 @@
       "bytes": 7457550,
       "episode": 139,
       "created": "2026-12-03T03:43:15+00:00",
-      "hero": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-13-building-strong-safety-evaluations",
@@ -14825,7 +14978,8 @@
       "bytes": 17627503,
       "episode": 114,
       "created": "2026-11-13T21:38:54+00:00",
-      "hero": "https://assets.claude.com/04a298be2efa241bd5a4a810b97c62bb8ef257dc.jpg"
+      "hero": "https://assets.claude.com/04a298be2efa241bd5a4a810b97c62bb8ef257dc.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-13-building-always-on-agents",
@@ -14927,7 +15081,8 @@
       "bytes": 9857277,
       "episode": 126,
       "created": "2026-12-03T02:04:12+00:00",
-      "hero": "https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-13-claude-tag-guide-for-startups",
@@ -15053,7 +15208,8 @@
       "bytes": 15623273,
       "episode": 140,
       "created": "2026-12-03T04:07:15+00:00",
-      "hero": "https://claude.com/resources/articles/claude-tag-guide-for-startups/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-tag-guide-for-startups/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-16-coordinated-vulnerability-disclosure-timelines",
@@ -15091,7 +15247,8 @@
       "bytes": 3296023,
       "episode": 115,
       "created": "2026-11-16T23:48:23+00:00",
-      "hero": "https://assets.claude.com/87317c13cd86cd0b62244c430e91d0bb13b920a1.jpg"
+      "hero": "https://assets.claude.com/87317c13cd86cd0b62244c430e91d0bb13b920a1.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-17-claude-black-hole-physics",
@@ -15145,7 +15302,8 @@
       "bytes": 16176562,
       "episode": 116,
       "created": "2026-11-18T23:04:39+00:00",
-      "hero": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg"
+      "hero": "https://assets.claude.com/57a443b51d13727573b7c1290130d09c5f434b2c.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-17-linked-billing-on-claude-platform",
@@ -15179,7 +15337,8 @@
       "bytes": 2830692,
       "episode": 141,
       "created": "2026-12-03T04:10:27+00:00",
-      "hero": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "news-2026-11-18-anthropic-prices-initial-public-offering",
@@ -15196,7 +15355,8 @@
       "bytes": 2179889,
       "episode": 117,
       "created": "2026-11-19T22:46:01+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "news-2026-11-20-ipo-close",
@@ -15213,7 +15373,8 @@
       "bytes": 3418190,
       "episode": 118,
       "created": "2026-11-20T22:19:43+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-23-working-with-ai",
@@ -15311,7 +15472,8 @@
       "bytes": 26663171,
       "episode": 119,
       "created": "2026-11-24T02:55:10+00:00",
-      "hero": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg"
+      "hero": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-23-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -15333,7 +15495,8 @@
       "bytes": 1588971,
       "episode": 124,
       "created": "2026-12-03T00:55:39+00:00",
-      "hero": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-23-enterprise-guide-to-securing-coding-agents",
@@ -15479,7 +15642,8 @@
       "bytes": 20991084,
       "episode": 142,
       "created": "2026-12-03T04:39:33+00:00",
-      "hero": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-23-introducing-claude-ship",
@@ -15517,7 +15681,8 @@
       "bytes": 3992371,
       "episode": 143,
       "created": "2026-12-03T04:45:21+00:00",
-      "hero": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-23-kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-dat",
@@ -15551,7 +15716,8 @@
       "bytes": 5409520,
       "episode": 171,
       "created": "2026-12-05T00:06:46+00:00",
-      "hero": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-24-install-as-app",
@@ -15593,7 +15759,8 @@
       "bytes": 2963027,
       "episode": 169,
       "created": "2026-12-04T23:49:50+00:00",
-      "hero": "https://claude.com/resources/articles/install-as-app/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-24-skills-over-mcp-tasks-and-more",
@@ -15703,7 +15870,8 @@
       "bytes": 4293262,
       "episode": 180,
       "created": "2026-12-09T03:10:52+00:00",
-      "hero": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-25-migrating-api-to-rust",
@@ -15765,7 +15933,8 @@
       "bytes": 17135218,
       "episode": 120,
       "created": "2026-11-25T23:50:05+00:00",
-      "hero": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
+      "hero": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-11-30-server-firmware-vulnerability",
@@ -15797,7 +15966,8 @@
       "bytes": 9044055,
       "episode": 123,
       "created": "2026-12-02T23:03:05+00:00",
-      "hero": "https://assets.claude.com/375c71c81c81be5df3899a85f4caec562ccdfe6e.jpg"
+      "hero": "https://assets.claude.com/375c71c81c81be5df3899a85f4caec562ccdfe6e.jpg",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-30-claude-mythos-5-2-in-aws-govcloud",
@@ -15839,7 +16009,8 @@
       "bytes": 3457420,
       "episode": 155,
       "created": "2026-12-04T01:05:38+00:00",
-      "hero": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "claude-blog-2026-11-30-claude-projects-beta-on-team-and-enterprise",
@@ -15869,7 +16040,8 @@
       "bytes": 3252722,
       "episode": 157,
       "created": "2026-12-04T01:10:21+00:00",
-      "hero": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop"
+      "hero": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop",
+      "audio_release": "audio-2026-11"
     },
     {
       "slug": "research-2026-12-02-wellbeing-ai-use",
@@ -16035,7 +16207,8 @@
       "bytes": 19907185,
       "episode": 121,
       "created": "2026-12-02T22:09:05+00:00",
-      "hero": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg"
+      "hero": "https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-02-finding-logic-bugs",
@@ -16090,7 +16263,8 @@
       "bytes": 16537686,
       "episode": 122,
       "created": "2026-12-02T22:44:28+00:00",
-      "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg"
+      "hero": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-02-claude-managed-agents-for-amazon-bedrock",
@@ -16116,7 +16290,8 @@
       "bytes": 2759577,
       "episode": 152,
       "created": "2026-12-03T19:16:55+00:00",
-      "hero": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-02-new-ways-to-build-with-claude-on-aws",
@@ -16146,7 +16321,8 @@
       "bytes": 3698164,
       "episode": 172,
       "created": "2026-12-05T00:13:34+00:00",
-      "hero": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-02-run-claude-on-premises-via-aws-ai-factories",
@@ -16168,7 +16344,8 @@
       "bytes": 2269861,
       "episode": 173,
       "created": "2026-12-05T00:17:08+00:00",
-      "hero": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-03-honeytokens",
@@ -16206,7 +16383,8 @@
       "bytes": 6329670,
       "episode": 144,
       "created": "2026-12-03T17:22:13+00:00",
-      "hero": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg"
+      "hero": "https://assets.claude.com/bbd42fcb9ac2bb3428c9f9a0d5c23085c81d32b5.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-03-2026-midterms",
@@ -16248,7 +16426,8 @@
       "bytes": 7542636,
       "episode": 154,
       "created": "2026-12-04T01:03:00+00:00",
-      "hero": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg"
+      "hero": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-03-understanding-the-business-value-of-claude-code",
@@ -16290,7 +16469,8 @@
       "bytes": 2966126,
       "episode": 183,
       "created": "2026-12-09T03:26:51+00:00",
-      "hero": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-04-measuring-capabilities-pacing-frontier",
@@ -16356,7 +16536,8 @@
       "bytes": 12462013,
       "episode": 164,
       "created": "2026-12-04T22:52:45+00:00",
-      "hero": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
+      "hero": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "news-2026-12-05-joint-statement-cryptography",
@@ -16390,7 +16571,8 @@
       "bytes": 2219361,
       "episode": 176,
       "created": "2026-12-09T02:11:35+00:00",
-      "hero": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg"
+      "hero": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-07-social-science-rct",
@@ -16440,7 +16622,8 @@
       "bytes": 17177690,
       "episode": 175,
       "created": "2026-12-09T02:08:01+00:00",
-      "hero": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg"
+      "hero": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-07-how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -16510,7 +16693,8 @@
       "bytes": 17380133,
       "episode": 178,
       "created": "2026-12-09T02:58:04+00:00",
-      "hero": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-07-coding-agents-in-the-social-sciences",
@@ -16540,7 +16724,8 @@
       "bytes": 19306408,
       "episode": 189,
       "created": "2026-12-11T03:24:44+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-08-new-dwarf-planet-hidden-in-public-data",
@@ -16590,7 +16775,8 @@
       "bytes": 7155900,
       "episode": 174,
       "created": "2026-12-09T01:32:08+00:00",
-      "hero": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg"
+      "hero": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-08-claude-tag-generally-available-in-slack",
@@ -16672,7 +16858,8 @@
       "bytes": 3917543,
       "episode": 177,
       "created": "2026-12-09T02:18:51+00:00",
-      "hero": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "claude-blog-2026-12-08-intuit-quickbooks-in-claude",
@@ -16698,7 +16885,8 @@
       "bytes": 2759447,
       "episode": 179,
       "created": "2026-12-09T03:02:42+00:00",
-      "hero": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og"
+      "hero": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     },
     {
       "slug": "research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress",
@@ -16731,7 +16919,8 @@
       "bytes": 39945721,
       "episode": 184,
       "created": "2026-12-11T01:42:50+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-12"
     }
   ],
   "next_episode": 190,
