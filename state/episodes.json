@@ -8348,7 +8348,8 @@
       "bytes": 66655594,
       "episode": 190,
       "created": "2026-12-11T14:00:45+00:00",
-      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-09"
     },
     {
       "slug": "research-2026-09-10-intelligence-targeting-conventional-weapons-capabilities",
