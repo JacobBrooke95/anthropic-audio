@@ -46,10 +46,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
+          BEFORE=$( (ls docs/audio/*.mp3 2>/dev/null || true) | wc -l)
           uv run python scripts/release_audio.py
           echo "rc=$?" >> "$GITHUB_OUTPUT"
+          AFTER=$( (ls docs/audio/*.mp3 2>/dev/null || true) | wc -l)
+          if [ "$AFTER" -lt "$BEFORE" ]; then echo "moved=true" >> "$GITHUB_OUTPUT"; fi
 
+      # Only when something moved, so a run with nothing to do commits nothing.
       - name: Rebuild site and feeds
+        if: steps.move.outputs.moved == 'true'
         run: uv run python -m pipeline rebuild
 
       - name: Validate feed

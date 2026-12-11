@@ -100,8 +100,13 @@ jobs:
         run: |
           # The Pages site has to stay under GitHub's 1 GB limit, so MP3s live in Releases, not docs/audio.
           # If an upload fails the MP3 stays in docs/audio, the feed keeps linking it there, and the next run retries.
-          uv run python scripts/release_audio.py || echo "::warning::Some audio was not moved to Releases; it stays on the site until the next run."
-          uv run python -m pipeline rebuild
+          # The feed is rebuilt only when something actually moved, so a run with nothing new commits nothing.
+          BEFORE=$( (ls docs/audio/*.mp3 2>/dev/null || true) | wc -l)
+          if [ "$BEFORE" -gt 0 ]; then
+            uv run python scripts/release_audio.py || echo "::warning::Some audio was not moved to Releases; it stays on the site until the next run."
+            AFTER=$( (ls docs/audio/*.mp3 2>/dev/null || true) | wc -l)
+            if [ "$AFTER" -lt "$BEFORE" ]; then uv run python -m pipeline rebuild; fi
+          fi
 
       - name: Validate feed
         if: steps.guard.outputs.go == 'true'
