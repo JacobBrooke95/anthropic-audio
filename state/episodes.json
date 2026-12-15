@@ -6153,6 +6153,93 @@
       "updated": "2026-12-11T14:00:45+00:00",
       "slug": "research-2026-09-09-economic-scenarios-for-transformative-ai",
       "episode": 190
+    },
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+      "first_seen": "2026-12-15T19:47:27+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T19:47:27+00:00",
+      "slug": "news-2026-12-15-disrupting-deceptive-recruitment-russia",
+      "episode": 191
+    },
+    "https://www.anthropic.com/news/risk-report-updates": {
+      "first_seen": "2026-12-15T19:50:30+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T19:50:30+00:00",
+      "slug": "news-2026-12-10-risk-report-updates",
+      "episode": 192
+    },
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+      "first_seen": "2026-12-15T19:55:29+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T19:55:29+00:00",
+      "slug": "research-2026-12-15-economic-index-data-release-december-2026",
+      "episode": 193
+    },
+    "https://www.anthropic.com/research/economic-index-december-2026-report": {
+      "first_seen": "2026-12-15T20:32:53+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T20:32:53+00:00",
+      "slug": "research-2026-12-15-economic-index-december-2026-report",
+      "episode": 194
+    },
+    "https://www.anthropic.com/institute/scaling-agents": {
+      "first_seen": "2026-12-15T20:49:51+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T20:49:51+00:00",
+      "slug": "institute-2026-12-15-scaling-agents",
+      "episode": 195
+    },
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+      "first_seen": "2026-12-15T20:54:50+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T20:54:50+00:00",
+      "slug": "research-2026-12-10-acceleration-in-ai-capabilities",
+      "episode": 196
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "first_seen": "2026-12-15T21:18:39+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T21:18:39+00:00",
+      "slug": "research-2026-12-09-multi-agent-governance",
+      "episode": 197
+    },
+    "https://www.anthropic.com/news/physical-ai": {
+      "first_seen": "2026-12-15T21:18:39+00:00",
+      "attempts": 1,
+      "status": "failed",
+      "updated": "2026-12-15T21:18:39+00:00",
+      "error": "article body too short (8 chars) — extraction probably failed"
+    },
+    "https://claude.com/resources/articles/async-tools": {
+      "first_seen": "2026-12-15T21:20:06+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T21:20:06+00:00",
+      "slug": "claude-blog-2026-12-09-async-tools",
+      "episode": 198
+    },
+    "https://claude.com/resources/articles/auto-model-router": {
+      "first_seen": "2026-12-15T21:22:48+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T21:22:48+00:00",
+      "slug": "claude-blog-2026-12-14-auto-model-router",
+      "episode": 199
+    },
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+      "first_seen": "2026-12-15T21:26:30+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-15T21:26:30+00:00",
+      "slug": "claude-blog-2026-12-10-claude-duet-waitlist-lifted",
+      "episode": 200
     }
   },
   "episodes": [
@@ -16938,6 +17025,314 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "research-2026-12-09-multi-agent-governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "research",
+      "title": "The political economy of multi-agent governance",
+      "subtitle": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "date": "2026-12-09T00:00:00+00:00",
+      "authors": [
+        "Andrew Hall",
+        "Helen Wang",
+        "Carolyn Zou",
+        "Miles McCain",
+        "Deep Ganguli"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "advances",
+          "href": "https://www.anthropic.com/research/claude-black-hole-physics"
+        },
+        {
+          "text": "in science",
+          "href": "https://www.anthropic.com/research/early-progress-drug-development"
+        },
+        {
+          "text": "sharing our data",
+          "href": "https://github.com/anthropics/multi-agent-political-economy"
+        },
+        {
+          "text": "Hardin",
+          "href": "https://www.science.org/doi/10.1126/science.162.3859.1243"
+        },
+        {
+          "text": "Ostrom",
+          "href": "https://doi.org/10.1017/CBO9780511807763"
+        },
+        {
+          "text": "others",
+          "href": "https://arxiv.org/abs/2404.16698"
+        },
+        {
+          "text": "Anthropic Insights",
+          "href": "https://www.anthropic.com/research/clio"
+        },
+        {
+          "text": "Hardin 1968",
+          "href": "https://doi.org/10.1126/science.162.3859.1243"
+        },
+        {
+          "text": "Demsetz 1967",
+          "href": "https://www.jstor.org/stable/1821637"
+        },
+        {
+          "text": "Pigou 1920",
+          "href": "https://archive.org/details/economicsofwelfa00pigouoft"
+        },
+        {
+          "text": "peer sanctions",
+          "href": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254"
+        },
+        {
+          "text": "Appendix A",
+          "href": "https://www.anthropic.com/document/appendix-multi-agent-governance"
+        },
+        {
+          "text": "classic bystander studies",
+          "href": "https://doi.org/10.1037/h0025589"
+        },
+        {
+          "text": "Farrell 1987",
+          "href": "https://www.jstor.org/stable/2555533"
+        },
+        {
+          "text": "Van Huyck, Gillette, and Battalio 1992",
+          "href": "https://www.sciencedirect.com/science/article/abs/pii/089982569290040Y"
+        },
+        {
+          "text": "Lewis 1969",
+          "href": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470693711"
+        },
+        {
+          "text": "Kaplan, Ruffle, and Shtudiner 2018",
+          "href": "https://www.sciencedirect.com/science/article/abs/pii/S0167268118302130?via%3Dihub"
+        },
+        {
+          "text": "information cascade",
+          "href": "https://www.journals.uchicago.edu/doi/10.1086/261849"
+        },
+        {
+          "text": "goes along",
+          "href": "https://academic.oup.com/qje/article-abstract/107/3/797/1873520?redirectedFrom=fulltext"
+        },
+        {
+          "text": "Hall, Thompson, Fouirnaies, and Handan-Nader (2026)",
+          "href": "https://freesystems.substack.com/p/extraordinary-multi-agent-delusions"
+        },
+        {
+          "text": "classic models",
+          "href": "https://www.jstor.org/stable/2951328"
+        },
+        {
+          "text": "models",
+          "href": "https://www.aeaweb.org/articles?id=10.1257/aer.20170914"
+        },
+        {
+          "text": "prior research",
+          "href": "https://arxiv.org/abs/2610.25814"
+        },
+        {
+          "text": "prior studies",
+          "href": "https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1508"
+        },
+        {
+          "text": "share that game theory would predict",
+          "href": "https://www.jstor.org/stable/174243"
+        },
+        {
+          "text": "See Appendices A–D here",
+          "href": "https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf"
+        }
+      ],
+      "word_count": 6435,
+      "duration": 2969.253084,
+      "bytes": 24514916,
+      "episode": 197,
+      "created": "2026-12-15T21:18:39+00:00",
+      "hero": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-09-async-tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "source": "claude-blog",
+      "title": "Keep agents working while they wait for tools",
+      "subtitle": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+      "date": "2026-12-09T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "read the documentation",
+          "href": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+        }
+      ],
+      "word_count": 318,
+      "duration": 167.96712,
+      "bytes": 2124147,
+      "episode": 198,
+      "created": "2026-12-15T21:20:06+00:00",
+      "hero": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-10-risk-report-updates",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "news",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "subtitle": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "date": "2026-12-10T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Risk Report",
+          "href": "https://www.anthropic.com/aug-2026-risk-report"
+        },
+        {
+          "text": "here",
+          "href": "https://www.anthropic.com/dec-2026-alignment-risk-update"
+        },
+        {
+          "text": "here",
+          "href": "https://www.anthropic.com/dec-2026-aird-risk-update"
+        },
+        {
+          "text": "wrote in a recent essay",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "word_count": 802,
+      "duration": 376.490295,
+      "bytes": 3844122,
+      "episode": 192,
+      "created": "2026-12-15T19:50:30+00:00",
+      "hero": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-10-acceleration-in-ai-capabilities",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "source": "research",
+      "title": "Understanding the acceleration in AI capabilities",
+      "subtitle": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "date": "2026-12-10T00:00:00+00:00",
+      "authors": [
+        "Charles I. Jones",
+        "Johannes Hermle",
+        "Benjamin F. Jones",
+        "Anton Korinek",
+        "Christopher Tonetti",
+        "Peter McCrory"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "foothills of the singularity",
+          "href": "https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age"
+        },
+        {
+          "text": "warned",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "text": "pace the frontier",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "speeding up AI research",
+          "href": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+        },
+        {
+          "text": "latest estimates",
+          "href": "https://anthropic.com/dec-2026-aird-risk-update"
+        },
+        {
+          "text": "get harder over time",
+          "href": "https://web.stanford.edu/~chadj/IdeaPF.pdf"
+        },
+        {
+          "text": "Epoch AI",
+          "href": "https://epoch.ai/eci?view=graph&tab=release-date"
+        },
+        {
+          "text": "country of geniuses in a datacenter",
+          "href": "https://darioamodei.com/essay/machines-of-loving-grace"
+        },
+        {
+          "text": "has roughly doubled",
+          "href": "https://epoch.ai/data/eci-documentation/faq"
+        },
+        {
+          "text": "time horizon",
+          "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+        },
+        {
+          "text": "a week of human work today",
+          "href": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview"
+        },
+        {
+          "text": "recently announced",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles"
+        },
+        {
+          "text": "read here",
+          "href": "https://anthropic.com/research/working-papers/2026-04"
+        }
+      ],
+      "word_count": 1292,
+      "duration": 626.844467,
+      "bytes": 5685931,
+      "episode": 196,
+      "created": "2026-12-15T20:54:50+00:00",
+      "hero": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-10-claude-duet-waitlist-lifted",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "claude-blog",
+      "title": "Work has a new rhythm with Claude Duet",
+      "subtitle": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+      "date": "2026-12-10T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Duet (opens in new tab)",
+          "href": "https://claude.com/product/claude-duet"
+        },
+        {
+          "text": "Claude Opus 5.5 (opens in new tab)",
+          "href": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "text": "contact sales form (opens in new tab)",
+          "href": "https://claude.com/contact-sales"
+        },
+        {
+          "text": "opened the research preview (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-duet"
+        },
+        {
+          "text": "Claude Marketplace (opens in new tab)",
+          "href": "https://claude.com/marketplace/connectors-plugins"
+        },
+        {
+          "text": "security, safety, and privacy work on agents (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+        }
+      ],
+      "word_count": 1176,
+      "duration": 463.821678,
+      "bytes": 4458916,
+      "episode": 200,
+      "created": "2026-12-15T21:26:30+00:00",
+      "hero": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress",
       "url": "https://www.anthropic.com/research/working-papers/2026-04",
       "source": "research",
@@ -16970,8 +17365,717 @@
       "created": "2026-12-11T01:42:50+00:00",
       "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-14-auto-model-router",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "source": "claude-blog",
+      "title": "Introducing a model router for Claude Enterprise",
+      "subtitle": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "unified Claude experience",
+          "href": "https://claude.com/resources/articles/unified-claude-enterprise"
+        },
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta"
+        }
+      ],
+      "word_count": 710,
+      "duration": 333.951338,
+      "bytes": 3438685,
+      "episode": 199,
+      "created": "2026-12-15T21:22:48+00:00",
+      "hero": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-15-disrupting-deceptive-recruitment-russia",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "news",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "subtitle": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "its own report",
+          "href": "https://oai.link/disrupting-deceptive-war-recruitment-russia"
+        },
+        {
+          "text": "have reported",
+          "href": "http://politico.com/news/magazine/2026/09/25/latin-america-russia-ukraine-war-peru-01091907"
+        },
+        {
+          "text": "Russian recruitment of foreign nationals",
+          "href": "https://www.pbs.org/newshour/show/lured-by-russia-african-soldiers-end-up-on-deadly-front-lines-of-ukraine-war"
+        },
+        {
+          "text": "Latin America",
+          "href": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html"
+        },
+        {
+          "text": "Amnesty International",
+          "href": "https://www.amnesty.org/en/latest/news/2026/09/russia-recruitment-foreign-nationals-human-trafficking/"
+        },
+        {
+          "text": "According to Meta",
+          "href": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms"
+        },
+        {
+          "text": "INPACT",
+          "href": "https://www.investig-impact.org/"
+        },
+        {
+          "text": "conduct",
+          "href": "https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/"
+        },
+        {
+          "text": "DOSAAF",
+          "href": "https://en.wikipedia.org/wiki/DOSAAF"
+        },
+        {
+          "text": "the local outlet CITE reported",
+          "href": "https://cite.org.zw/zim-arrests-russia-recruiters-struggles-to-repatriate-deceased/"
+        },
+        {
+          "text": "The Insider",
+          "href": "https://theins.press/en/inv/289429"
+        },
+        {
+          "text": "Archived here",
+          "href": "https://archive.ph/9pwXa"
+        },
+        {
+          "text": "archived here",
+          "href": "https://web.archive.org/web/20260205191403/https://oneclickvisa.pro/"
+        },
+        {
+          "text": "archived here",
+          "href": "https://archive.ph/spo9t"
+        },
+        {
+          "text": "All Eyes on Wagner",
+          "href": "https://alleyesonwagner.org/2026/02/11/the-business-of-despair/"
+        },
+        {
+          "text": "Indicators of Compromise",
+          "href": "https://assets.claude.com/75a49f7dab893ae591e509fb1603a791255d61ea.zip"
+        },
+        {
+          "text": "YARA rule",
+          "href": "https://assets.claude.com/a7e20869b15c9d21dbed8dc5ab20224257df0d39.zip"
+        }
+      ],
+      "word_count": 5686,
+      "duration": 2827.820748,
+      "bytes": 23345234,
+      "episode": 191,
+      "created": "2026-12-15T19:47:27+00:00",
+      "hero": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-15-economic-index-data-release-december-2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "research",
+      "title": "Anthropic Economic Index data release : December 2026",
+      "subtitle": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Hugging Face",
+          "href": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+        },
+        {
+          "text": "Economic Index website",
+          "href": "https://www.anthropic.com/economic-index"
+        },
+        {
+          "text": "the appendix to our previous report",
+          "href": "https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf"
+        },
+        {
+          "text": "usage policy",
+          "href": "https://www.anthropic.com/legal/aup"
+        }
+      ],
+      "word_count": 940,
+      "duration": 623.877642,
+      "bytes": 5793154,
+      "episode": 193,
+      "created": "2026-12-15T19:55:29+00:00",
+      "hero": "https://assets.claude.com/b58c22ba4e0587e181a5c18a5f9155f55ec8ba57.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-15-economic-index-december-2026-report",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "research",
+      "title": "Anthropic Economic Index report : Undercurrents",
+      "subtitle": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        "Russell Legate-Yang",
+        "Eva Lyubich",
+        "Ryan Heller",
+        "Maxim Massenkoff",
+        "Peter McCrory"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "our interviews with customers",
+          "href": "https://www.anthropic.com/research/working-with-ai"
+        },
+        {
+          "text": "investment",
+          "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6444363"
+        },
+        {
+          "text": "faster than many expected",
+          "href": "https://forecastingresearch.org/research/ai-progress-accuracy-update"
+        },
+        {
+          "text": "junior employment has fallen",
+          "href": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+        },
+        {
+          "text": "scientists",
+          "href": "https://www.anthropic.com/research/how-researchers-use-claude"
+        },
+        {
+          "text": "visible at Anthropic",
+          "href": "https://www.anthropic.com/research/employment-at-anthropic"
+        },
+        {
+          "text": "Census estimates",
+          "href": "https://www.census.gov/hfp/btos/data_downloads"
+        },
+        {
+          "text": "2.8% per year since 2023",
+          "href": "https://fred.stlouisfed.org/series/OPHNFB"
+        },
+        {
+          "text": "observed exposure",
+          "href": "https://www.anthropic.com/research/labor-market-impacts"
+        },
+        {
+          "text": "Hobijn et al. (2025)",
+          "href": "https://doi.org/10.21033/ep-2025-1"
+        },
+        {
+          "text": "Anthropic Economic Index Survey",
+          "href": "https://www.anthropic.com/research/economic-index-survey-announcement"
+        },
+        {
+          "text": "using AI to expand the scope of their roles",
+          "href": "https://www.anthropic.com/research/81k-economics"
+        },
+        {
+          "text": "Economic Index report",
+          "href": "https://www.anthropic.com/research/economic-index-june-2026-report"
+        },
+        {
+          "text": "unemployment rate at 4.0% today",
+          "href": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "text": "workers earn a smaller share of the output",
+          "href": "https://www.anthropic.com/institute/econ-scenarios"
+        },
+        {
+          "text": "less than half of the gains",
+          "href": "https://www.journals.uchicago.edu/doi/abs/10.1086/694153"
+        },
+        {
+          "text": "higher earners",
+          "href": "https://academic.oup.com/qje/article-abstract/134/3/1343/5420483"
+        },
+        {
+          "text": "executives",
+          "href": "https://doi.org/10.1257/aer.20240404"
+        },
+        {
+          "text": "less negative",
+          "href": "https://cepr.org/publications/dp22250"
+        },
+        {
+          "text": "recent",
+          "href": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf"
+        },
+        {
+          "text": "research",
+          "href": "https://www.dallasfed.org/research/papers/2026/wp2642"
+        },
+        {
+          "text": "Survey of Consumer Expectations",
+          "href": "https://www.newyorkfed.org/microeconomics/sce"
+        },
+        {
+          "text": "10% of workers",
+          "href": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx"
+        },
+        {
+          "text": "another survey",
+          "href": "https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx"
+        },
+        {
+          "text": "National Student Clearinghouse",
+          "href": "https://nscresearchcenter.org/"
+        },
+        {
+          "text": "surveys of college students",
+          "href": "https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx"
+        },
+        {
+          "text": "Economic Index data",
+          "href": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+        },
+        {
+          "text": "cloud-based AI agents",
+          "href": "https://claude.com/resources/articles/claude-duet"
+        },
+        {
+          "text": "global call center employment began decreasing",
+          "href": "https://www.reveliolabs.com/news/ai-and-work/after-a-decade-of-growth-global-call-center-employment-is-shrinking"
+        },
+        {
+          "text": "Forecasting Research Institute asked AI experts",
+          "href": "https://leap.forecastingresearch.org/forecasts/millennium-prize"
+        },
+        {
+          "text": "proof",
+          "href": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "text": "OpenAI",
+          "href": "https://openai.com/index/perplexity-and-intelligence/"
+        },
+        {
+          "text": "Anthropic",
+          "href": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "text": "here",
+          "href": "https://www.anthropic.com/document/economic-index-december-2026-appendix"
+        },
+        {
+          "text": "https://doi.org/10.17016/2380-7172.4032",
+          "href": "https://doi.org/10.17016/2380-7172.4032"
+        },
+        {
+          "text": "https://doi.org/10.21916/mlr.2022.10",
+          "href": "https://doi.org/10.21916/mlr.2022.10"
+        },
+        {
+          "text": "https://doi.org/10.3386/w31515",
+          "href": "https://doi.org/10.3386/w31515"
+        },
+        {
+          "text": "https://doi.org/10.3386/w28731",
+          "href": "https://doi.org/10.3386/w28731"
+        },
+        {
+          "text": "https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf",
+          "href": "https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf"
+        },
+        {
+          "text": "https://doi.org/10.3386/w34995",
+          "href": "https://doi.org/10.3386/w34995"
+        },
+        {
+          "text": "https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209",
+          "href": "https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209"
+        },
+        {
+          "text": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf",
+          "href": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf"
+        },
+        {
+          "text": "https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth",
+          "href": "https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth"
+        },
+        {
+          "text": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+          "href": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+        },
+        {
+          "text": "https://doi.org/10.3386/w33508",
+          "href": "https://doi.org/10.3386/w33508"
+        },
+        {
+          "text": "https://doi.org/10.17016/2380-7172.3724",
+          "href": "https://doi.org/10.17016/2380-7172.3724"
+        },
+        {
+          "text": "https://doi.org/10.21916/mlr.2023.26",
+          "href": "https://doi.org/10.21916/mlr.2023.26"
+        },
+        {
+          "text": "https://www.dallasfed.org/research/economics/2026/0707",
+          "href": "https://www.dallasfed.org/research/economics/2026/0707"
+        },
+        {
+          "text": "https://doi.org/10.3386/w35275",
+          "href": "https://doi.org/10.3386/w35275"
+        },
+        {
+          "text": "https://doi.org/10.24149/wp2642",
+          "href": "https://doi.org/10.24149/wp2642"
+        },
+        {
+          "text": "https://doi.org/10.21916/mlr.2022.27",
+          "href": "https://doi.org/10.21916/mlr.2022.27"
+        },
+        {
+          "text": "https://doi.org/10.24148/wp2012-19",
+          "href": "https://doi.org/10.24148/wp2012-19"
+        },
+        {
+          "text": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/",
+          "href": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/"
+        },
+        {
+          "text": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx",
+          "href": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx"
+        },
+        {
+          "text": "https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity",
+          "href": "https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity"
+        },
+        {
+          "text": "https://doi.org/10.26509/frbc-ec-202606",
+          "href": "https://doi.org/10.26509/frbc-ec-202606"
+        },
+        {
+          "text": "https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro",
+          "href": "https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro"
+        },
+        {
+          "text": "https://doi.org/10.1787/734a5e68-en",
+          "href": "https://doi.org/10.1787/734a5e68-en"
+        },
+        {
+          "text": "https://doi.org/10.1787/7d1b78b8-en",
+          "href": "https://doi.org/10.1787/7d1b78b8-en"
+        },
+        {
+          "text": "https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real",
+          "href": "https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real"
+        },
+        {
+          "text": "https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls",
+          "href": "https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls"
+        },
+        {
+          "text": "https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm",
+          "href": "https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm"
+        },
+        {
+          "text": "https://www.piie.com/sites/default/files/documents/wp18-5.pdf",
+          "href": "https://www.piie.com/sites/default/files/documents/wp18-5.pdf"
+        },
+        {
+          "text": "https://www.anthropic.com/research/estimating-productivity-gains",
+          "href": "https://www.anthropic.com/research/estimating-productivity-gains"
+        },
+        {
+          "text": "https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate",
+          "href": "https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate"
+        },
+        {
+          "text": "https://www.bea.gov/help/faq/1476",
+          "href": "https://www.bea.gov/help/faq/1476"
+        },
+        {
+          "text": "https://www.bea.gov/data/gdp/gdp-industry",
+          "href": "https://www.bea.gov/data/gdp/gdp-industry"
+        },
+        {
+          "text": "https://www.bls.gov/web/empsit/ces_cps_trends.htm",
+          "href": "https://www.bls.gov/web/empsit/ces_cps_trends.htm"
+        },
+        {
+          "text": "https://www.bls.gov/opub/hom/opt/calculation.htm",
+          "href": "https://www.bls.gov/opub/hom/opt/calculation.htm"
+        },
+        {
+          "text": "https://fred.stlouisfed.org/series/PRS85006173",
+          "href": "https://fred.stlouisfed.org/series/PRS85006173"
+        },
+        {
+          "text": "https://fred.stlouisfed.org/series/MPU4910141",
+          "href": "https://fred.stlouisfed.org/series/MPU4910141"
+        },
+        {
+          "text": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+          "href": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+        },
+        {
+          "text": "https://doi.org/10.2139/ssrn.6444363",
+          "href": "https://doi.org/10.2139/ssrn.6444363"
+        },
+        {
+          "text": "https://doi.org/10.3386/w34836",
+          "href": "https://doi.org/10.3386/w34836"
+        },
+        {
+          "text": "https://nscresearchcenter.org/prelim-fall-enrollment-trends/",
+          "href": "https://nscresearchcenter.org/prelim-fall-enrollment-trends/"
+        },
+        {
+          "text": "https://nscresearchcenter.org/final-spring-enrollment-trends/",
+          "href": "https://nscresearchcenter.org/final-spring-enrollment-trends/"
+        },
+        {
+          "text": "https://nscresearchcenter.org/final-fall-enrollment-trends/",
+          "href": "https://nscresearchcenter.org/final-fall-enrollment-trends/"
+        },
+        {
+          "text": "https://nscresearchcenter.org/stay-informed/",
+          "href": "https://nscresearchcenter.org/stay-informed/"
+        },
+        {
+          "text": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+          "href": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+        },
+        {
+          "text": "https://wfhresearch.com/data/",
+          "href": "https://wfhresearch.com/data/"
+        },
+        {
+          "text": "https://www.census.gov/library/publications/2020/demo/acs-tp78.html",
+          "href": "https://www.census.gov/library/publications/2020/demo/acs-tp78.html"
+        },
+        {
+          "text": "https://www.genaiadoptiontracker.com/",
+          "href": "https://www.genaiadoptiontracker.com/"
+        },
+        {
+          "text": "https://github.com/jdingel/DingelNeiman-workathome",
+          "href": "https://github.com/jdingel/DingelNeiman-workathome"
+        },
+        {
+          "text": "https://www.ddorn.net/data.htm",
+          "href": "https://www.ddorn.net/data.htm"
+        },
+        {
+          "text": "http://www.newyorkfed.org/microeconomics/sce",
+          "href": "http://www.newyorkfed.org/microeconomics/sce"
+        },
+        {
+          "text": "https://www.frbsf.org/research-and-insights/data-and-indicators/total-factor-productivity-tfp/",
+          "href": "https://www.frbsf.org/research-and-insights/data-and-indicators/total-factor-productivity-tfp/"
+        },
+        {
+          "text": "https://doi.org/10.18128/D030.V13.0",
+          "href": "https://doi.org/10.18128/D030.V13.0"
+        },
+        {
+          "text": "https://doi.org/10.7910/DVN/7XQ3EM",
+          "href": "https://doi.org/10.7910/DVN/7XQ3EM"
+        },
+        {
+          "text": "https://nces.ed.gov/ipeds/use-the-data",
+          "href": "https://nces.ed.gov/ipeds/use-the-data"
+        },
+        {
+          "text": "https://www.onetcenter.org/database.html",
+          "href": "https://www.onetcenter.org/database.html"
+        },
+        {
+          "text": "https://doi.org/10.18128/D010.V16.0",
+          "href": "https://doi.org/10.18128/D010.V16.0"
+        },
+        {
+          "text": "https://www.bea.gov/data/income-saving/personal-income-by-state",
+          "href": "https://www.bea.gov/data/income-saving/personal-income-by-state"
+        },
+        {
+          "text": "https://www.bea.gov/itable/input-output",
+          "href": "https://www.bea.gov/itable/input-output"
+        },
+        {
+          "text": "https://www.bea.gov/data/industries/input-output-accounts-data",
+          "href": "https://www.bea.gov/data/industries/input-output-accounts-data"
+        },
+        {
+          "text": "https://www.bea.gov/itable/national-gdp-and-personal-income",
+          "href": "https://www.bea.gov/itable/national-gdp-and-personal-income"
+        },
+        {
+          "text": "https://www.bls.gov/cpi/",
+          "href": "https://www.bls.gov/cpi/"
+        },
+        {
+          "text": "https://www.bls.gov/soc/2018/crosswalks.htm",
+          "href": "https://www.bls.gov/soc/2018/crosswalks.htm"
+        },
+        {
+          "text": "https://www.bls.gov/ces/",
+          "href": "https://www.bls.gov/ces/"
+        },
+        {
+          "text": "https://www.bls.gov/ces/naics/naics-2022.htm",
+          "href": "https://www.bls.gov/ces/naics/naics-2022.htm"
+        },
+        {
+          "text": "https://www.bls.gov/productivity/",
+          "href": "https://www.bls.gov/productivity/"
+        },
+        {
+          "text": "https://www.bls.gov/oes/tables.htm",
+          "href": "https://www.bls.gov/oes/tables.htm"
+        },
+        {
+          "text": "https://www.bls.gov/productivity/tables/",
+          "href": "https://www.bls.gov/productivity/tables/"
+        },
+        {
+          "text": "https://www.bls.gov/cew/",
+          "href": "https://www.bls.gov/cew/"
+        },
+        {
+          "text": "https://www.census.gov/programs-surveys/acs/microdata.html",
+          "href": "https://www.census.gov/programs-surveys/acs/microdata.html"
+        },
+        {
+          "text": "https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html",
+          "href": "https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html"
+        },
+        {
+          "text": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html",
+          "href": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html"
+        },
+        {
+          "text": "https://www.dol.gov/newsroom/releases/eta/eta20200416",
+          "href": "https://www.dol.gov/newsroom/releases/eta/eta20200416"
+        },
+        {
+          "text": "https://insight.northcarolina.edu/t/Public/views/db_enroll/EnrollmentbyMajor",
+          "href": "https://insight.northcarolina.edu/t/Public/views/db_enroll/EnrollmentbyMajor"
+        }
+      ],
+      "word_count": 7406,
+      "duration": 4717.834966,
+      "bytes": 38503926,
+      "episode": 194,
+      "created": "2026-12-15T20:32:53+00:00",
+      "hero": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "institute-2026-12-15-scaling-agents",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "institute",
+      "title": "Evidence from scaling agents at Anthropic",
+      "subtitle": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+      "date": "2026-12-15T16:00:00+00:00",
+      "authors": [],
+      "category": "Institute report",
+      "links": [
+        {
+          "text": "The Anthropic Institute",
+          "href": "https://www.anthropic.com/institute"
+        },
+        {
+          "text": "written",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "about",
+          "href": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+        },
+        {
+          "text": "before",
+          "href": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "text": "over 90%",
+          "href": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "text": "team of 1,000 agents",
+          "href": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/"
+        },
+        {
+          "text": "Epoch Capabilities Index",
+          "href": "https://epoch.ai/eci?view=graph&tab=release-date"
+        },
+        {
+          "text": "questions they once asked colleagues",
+          "href": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic"
+        },
+        {
+          "text": "new hires ramp up faster",
+          "href": "https://claude.com/blog/running-an-ai-native-engineering-org"
+        },
+        {
+          "text": "We described",
+          "href": "https://claude.dev/blog/how-we-made-claude-ai-faster/"
+        },
+        {
+          "text": "in-house version control system",
+          "href": "https://www.anthropic.com/engineering/redesigning-source-control"
+        },
+        {
+          "text": "Economists have long studied",
+          "href": "https://academic.oup.com/qje/article-abstract/113/4/1119/1916988"
+        },
+        {
+          "text": "independent",
+          "href": "https://www.tobyord.com/writing/swarm-scaling"
+        },
+        {
+          "text": "research",
+          "href": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/#swarm-experiments"
+        },
+        {
+          "text": "drug development research",
+          "href": "https://www.anthropic.com/research/early-progress-drug-development"
+        },
+        {
+          "text": "common standard",
+          "href": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+        },
+        {
+          "text": "calculated",
+          "href": "https://www.anthropic.com/research/employment-at-anthropic"
+        },
+        {
+          "text": "a separate post",
+          "href": "https://www.anthropic.com/research/multi-agent-governance"
+        },
+        {
+          "text": "We’ve seen that",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#keep-caution-from-piling-up"
+        },
+        {
+          "text": "full report",
+          "href": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+        },
+        {
+          "text": "one-page summary",
+          "href": "https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf"
+        }
+      ],
+      "word_count": 4982,
+      "duration": 2108.926463,
+      "bytes": 17751002,
+      "episode": 195,
+      "created": "2026-12-15T20:49:51+00:00",
+      "hero": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 191,
+  "next_episode": 201,
   "baseline_date": "2026-08-14"
 }

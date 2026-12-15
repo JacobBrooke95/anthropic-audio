@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.828
+This is Anthropic, Read Aloud. Today: Introducing a model router for Claude Enterprise.
+
+2
+00:00:09.128 --> 00:00:11.958
+Introducing a model router for Claude Enterprise.
+
+3
+00:00:12.408 --> 00:00:20.616
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
+
+4
+00:00:21.066 --> 00:00:25.198
+From Claude Blog, published December 14, 2026.
+
+5
+00:00:26.198 --> 00:00:49.096
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+6
+00:00:49.546 --> 00:01:10.210
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+7
+00:01:10.660 --> 00:01:26.008
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+8
+00:01:26.459 --> 00:01:28.447
+Dan Powell Head of Platform, Tourplan
+
+9
+00:01:29.247 --> 00:01:30.865
+Matching the model to the task.
+
+10
+00:01:31.315 --> 00:01:39.532
+Figure 1: Auto matches the model to the task: Haiku for simple tasks, Sonnet for everyday work, and Opus for complex work.
+
+11
+00:01:39.982 --> 00:01:44.023
+At launch, Auto picks a model based on the type of work in the first message:
+
+12
+00:01:44.473 --> 00:01:52.735
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+13
+00:01:52.975 --> 00:02:03.045
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+14
+00:02:03.285 --> 00:02:10.450
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+15
+00:02:10.900 --> 00:02:16.990
+How Auto matches models to tasks may change over time, including as new models become available.
+
+16
+00:02:17.440 --> 00:02:38.935
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache.
+
+17
+00:02:39.055 --> 00:02:56.692
+With prompt caching, Claude can reuse the earlier conversation, typically at about 5 to 10 percent of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+18
+00:02:57.142 --> 00:03:07.172
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+19
+00:03:07.972 --> 00:03:09.053
+Managing cost.
+
+20
+00:03:09.503 --> 00:03:30.207
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization.
+
+21
+00:03:30.327 --> 00:03:37.846
+Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+22
+00:03:38.296 --> 00:03:56.403
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+23
+00:03:56.853 --> 00:04:03.957
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+24
+00:04:04.757 --> 00:04:05.919
+Measuring impact.
+
+25
+00:04:06.369 --> 00:04:20.523
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+26
+00:04:21.323 --> 00:04:22.841
+Managing Auto access.
+
+27
+00:04:23.291 --> 00:04:33.531
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+28
+00:04:33.981 --> 00:04:51.398
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+29
+00:04:51.848 --> 00:05:05.709
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+30
+00:05:06.509 --> 00:05:07.521
+Getting started.
+
+31
+00:05:07.971 --> 00:05:11.913
+Visit the Help Center to learn how to turn on Auto for your organization.
+
+32
+00:05:12.913 --> 00:05:30.001
+That was Introducing a model router for Claude Enterprise, from Claude Blog, published December 14, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

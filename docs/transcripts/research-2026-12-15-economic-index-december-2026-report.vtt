@@ -1,0 +1,1205 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.150
+This is Anthropic, Read Aloud. Today: Anthropic Economic Index report: Undercurrents.
+
+2
+00:00:09.450 --> 00:00:12.735
+Anthropic Economic Index report: Undercurrents.
+
+3
+00:00:13.185 --> 00:00:29.101
+Labor productivity is growing faster in U S industries that are more exposed to A I, although A I is likely not the only cause. So far, A I hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+4
+00:00:29.551 --> 00:00:40.171
+From Anthropic Research, published December 15, 2026. By Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, and Peter McCrory.
+
+5
+00:00:41.171 --> 00:00:42.143
+Key findings.
+
+6
+00:00:42.593 --> 00:00:48.929
+In this report, we take stock of key indicators of the economic impacts of A I. We find the following:
+
+7
+00:00:49.379 --> 00:01:04.693
+Labor productivity is growing faster in A I-exposed industries. Since 2025, labor productivity growth has increased in U S industries like IT and finance, where A I is used for a larger share of work tasks.
+
+8
+00:01:04.813 --> 00:01:16.866
+In the quarter of industries most exposed to A I, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although A I is likely not the only cause.
+
+9
+00:01:17.106 --> 00:01:33.680
+A I has not visibly affected unemployment or wages. Differences in unemployment and pay between workers in more and less A I-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys.
+
+10
+00:01:33.920 --> 00:01:51.626
+Claude users report that A I is increasingly valuable at work. Among workers we interviewed in both April and October, the share in more A I-exposed jobs who said that A I raises their productivity “a lot” or “enormously” rose from 73 percent to 84 percent.
+
+11
+00:01:51.746 --> 00:02:00.746
+Across all jobs, workers report that A I could do 44 percent of their work tasks entirely on its own, up from 36 percent in April.
+
+12
+00:02:00.986 --> 00:02:24.651
+Career plans are changing, and tasks within firms are shifting. Enrollment in computing majors at four-year U S colleges has fallen almost 20 percent since 2024 after years of growth. On average, majors with more exposure to A I have seen weaker enrollment growth. In our interviews with customers, firms have described broader roles for workers who adopt A I.
+
+13
+00:02:25.101 --> 00:02:40.689
+The economic effects of A I are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface, other than in investment and, likely, productivity.
+
+14
+00:02:40.809 --> 00:02:52.073
+With more intelligent models on the horizon and products continuing to evolve rapidly, the coming year will test how far these technology-driven shifts spread through the broader economy.
+
+15
+00:02:52.873 --> 00:02:53.717
+Introduction.
+
+16
+00:02:54.167 --> 00:03:11.367
+Ever since large language models first captured public attention four years ago, observers have been closely watching how A I might be affecting jobs and the economy. Although model capabilities have advanced faster than many expected, A I’s economic impacts have remained unclear.
+
+17
+00:03:11.487 --> 00:03:20.481
+In this report, we draw on public sources and our own data and research to assess the impact of A I on the U S labor market today. 1
+
+18
+00:03:20.931 --> 00:03:36.483
+We tracked three headline indicators: productivity, unemployment, and earnings. To understand the effect of A I, we grouped occupations and industries according to how much of their work is exposed to A I, then compared trends in these indicators.
+
+19
+00:03:36.933 --> 00:03:58.798
+We find that unemployment and pay seem to be unaffected by A I exposure so far. Labor productivity has accelerated in A I-exposed industries, up more than 20 percent since late 2022, compared with 3 percent in less exposed industries, but, as we explain below, economic forces besides A I may play a role in these trends.
+
+20
+00:03:59.248 --> 00:04:12.987
+Although the headline indicators show few signs of A I’s impact beyond a possible increase in productivity, more granular data provides suggestive evidence that A I is changing economic expectations and outcomes.
+
+21
+00:04:13.107 --> 00:04:33.955
+In the U S, junior employment has fallen disproportionately in A I-exposed occupations, job loss concerns are up in national surveys, and college enrollment in computing majors has dropped. Globally, Claude users report large productivity gains from A I and believe it can handle more of their tasks than it could just in April.
+
+22
+00:04:34.075 --> 00:04:43.523
+Moreover, in interviews with our own customers, we’ve seen evidence of reduced hiring and shifts in the tasks people perform in roles affected by A I.
+
+23
+00:04:44.323 --> 00:04:45.705
+Labor productivity.
+
+24
+00:04:46.155 --> 00:05:10.503
+A I has changed the way that many people work, diffusing faster than computers or the internet did. 2 Computer programmers, scientists, and accountants enlist A I for a variety of tasks. Changes in the nature of work are especially visible at Anthropic. According to Census estimates, 25 percent of firms in the U S report using A I for work, up from 17 percent one year ago.
+
+25
+00:05:10.623 --> 00:05:15.817
+In the information sector, reported adoption is notably higher, at 46 percent.
+
+26
+00:05:16.267 --> 00:05:32.477
+Has this made workers more productive? Labor productivity in the U S has certainly grown quickly, at 2.8 percent per year since 2023, more than twice the 1.3 percent rate recorded between 2012 and 2019.
+
+27
+00:05:32.927 --> 00:05:51.021
+To gauge whether A I might have accelerated this growth, we compared labor productivity trends across industries with different levels of A I exposure. We measured an industry’s exposure to A I by calculating how often Claude is used for tasks typically performed by workers in that industry.
+
+28
+00:05:51.141 --> 00:06:09.210
+Specifically, we averaged our observed exposure measure across occupations in an industry, weighting occupations by employment and wages in that industry. 3 Data processing, insurance, and publishing are highly exposed to A I; trucking, movies, and fabricated metals are not.
+
+29
+00:06:09.330 --> 00:06:20.271
+We linked an industry’s A I exposure to quarterly measures of its labor productivity, calculated using a method adapted from Hobijn and others (2025). 4
+
+30
+00:06:20.721 --> 00:06:40.309
+Productivity has grown faster in more A I-exposed industries than in others, especially since 2025. The top panel of Figure 1 splits industries by whether they have above- or below-average exposure to A I, and shows a weighted average of productivity growth in each group since 2012.
+
+31
+00:06:40.429 --> 00:06:56.380
+5 By this measure, workers in A I-exposed industries produce over 20 percent more per hour than they did before the release of ChatGPT (in November 2022), compared with just 3 percent more for those in less exposed industries.
+
+32
+00:06:56.500 --> 00:07:17.825
+However, A I cannot explain all of this divergence: labor productivity in technology and finance, as in other A I-exposed industries, was growing faster than in other parts of the economy long before ChatGPT. The bottom panel of Figure 1 plots the difference in productivity growth between the more and less A I-exposed groups.
+
+33
+00:07:18.275 --> 00:07:44.122
+Even so, since 2025, productivity in A I-exposed industries has grown faster than it did either from 2020 to 2024 or before the pandemic. The 2020 to 2024 trend implies that productivity in A I-exposed industries would have grown 5 percentage points more than in other industries since 2025; in fact, it grew 13 points more.
+
+34
+00:07:44.242 --> 00:07:55.847
+The difference in productivity between more and less A I-exposed industries grew almost as much in just the past year and a half as it did from 2012 to 2019.
+
+35
+00:07:56.297 --> 00:08:17.768
+Figure 1: Labor productivity growth by industry Quarterly labor productivity was calculated for 63 industries through Q2 2026 using output data from the Bureau of Economic Analysis and data on jobs and hours worked, drawn from the Current Employment Statistics and the Current Population Survey.
+
+36
+00:08:17.888 --> 00:08:40.907
+Labor productivity equals real value added divided by hours worked; we calculated hours worked much as the Bureau of Labor Statistics does. An industry’s A I exposure is the average observed exposure of its workers, weighted by wages and employment from the 2021 to 2022 Occupational Employment and Wage Statistics.
+
+37
+00:08:41.027 --> 00:08:59.661
+The top panel splits industries by above- and below-average A I exposure and plots the change in log productivity since 2012. Group averages give more weight to industries with higher output and more A I exposure, for the exposed group, or less A I exposure, for the other group.
+
+38
+00:08:59.781 --> 00:09:23.118
+The bottom panel plots the difference between these series along with its 2012 to 2019 and 2020 to 2024 trends. The shaded band marks the 95 percent confidence interval relative to the 2020 to 2024 trend. Image description: Two line charts from 2012 to 2026.
+
+39
+00:09:23.238 --> 00:09:46.161
+Top: labor productivity growth since 2012 reaches about 51 percent in A I-exposed industries and about 9 percent in others. Bottom: the difference between the two groups rises to about 43 percentage points, above its 2012 to 2019 and 2020 to 2024 trends since 2025.
+
+40
+00:09:46.611 --> 00:10:10.005
+Where has this productivity growth come from? In Figure 2, we subtract each industry’s 2020 to 2024 productivity growth rate from its rate since 2025 and plot the result against A I exposure. This lets us compare recent productivity speedups between more and less A I-exposed industries using a difference-in-differences framework.
+
+41
+00:10:10.125 --> 00:10:22.193
+One caveat with this analysis is that we chose to focus on growth since 2025 in part by looking at the data; earlier start dates show smaller breaks from trend (Appendix A).
+
+42
+00:10:22.643 --> 00:10:43.438
+Figure 2: Productivity relative to trend by industry Each industry’s labor productivity growth rate above trend, plotted against its A I exposure. Industry growth rate above trend is the growth rate from 2025 through Q2 2026 minus the 2020 to 2024 growth rate.
+
+43
+00:10:43.558 --> 00:11:07.190
+An industry’s A I exposure is the average observed exposure of its workers, weighted by employment and wages from the 2021 to 2022 OEWS. For example, data processing is the third most exposed industry. Since 2025, its annual labor productivity growth has been about 7 percentage points higher than in the five years before.
+
+44
+00:11:07.310 --> 00:11:29.689
+Circle sizes are proportional to nominal value added in Q3 2021 to Q3 2022. The regression line is shown in black; its slope is reported in the legend. The legend also reports the total productivity uplift since 2025 implied by the regression line, measured in percentage points per year.
+
+45
+00:11:29.809 --> 00:11:45.776
+This equals the slope coefficient times industry exposure, added up with value-added weights. Image description: Scatter plot of industries’ labor productivity growth relative to trend against observed A I exposure, with an upward-sloping fitted line.
+
+46
+00:11:45.896 --> 00:11:56.615
+Securities, data processing, computer systems, and publishing are highly exposed and above trend; petroleum and trucking are less exposed and far below trend.
+
+47
+00:11:57.065 --> 00:12:18.462
+Productivity has grown especially fast in the most A I-exposed quarter of industries, a group that includes computer systems, data processing, banks, and software (which is counted as part of the publishing industry). 6 Productivity in less exposed industries, like retail and trucking, has grown more slowly than its past trend, on average.
+
+48
+00:12:18.582 --> 00:12:39.600
+By our measures, an industry is more exposed when its workers use A I more, but that might not capture another kind of A I exposure: demand for computer chips and related physical goods. Figure 2 shows strong productivity growth in electrical equipment, fabricated metals, and computer manufacturing despite modest A I exposure. 7
+
+49
+00:12:40.050 --> 00:13:05.044
+These speedups are large enough to require an explanation, but too large to be driven solely by A I. Across industries, greater A I exposure predicts faster productivity growth: a 10 percentage point increase in observed exposure is associated with an increase in labor productivity growth of 2.4 percentage points per year, with a 95 percent confidence interval of 1.2 to 3.5.
+
+50
+00:13:05.164 --> 00:13:29.471
+Extrapolating this relationship between exposure and productivity would mean that since 2025, annual U S labor productivity growth has been 4.4 percentage points higher due to A I. This estimate is hard to square with other data points. Workers describe A I time savings that imply a total labor productivity uplift of around 0.4 percentage points per year.
+
+51
+00:13:29.591 --> 00:13:35.143
+8 Surveys of firms similarly suggest real but modest productivity gains. 9
+
+52
+00:13:35.593 --> 00:13:59.581
+We might question whether A I is behind any of the increase in productivity growth. A I’s rise has overlapped with other changes to the economy, most notably remote work and shocks to interest rates and trade. Work-from-home rates have been flat or slowly declining since 2021, which doesn’t fit the flat-then-fast pattern of relative productivity growth from 2023 to today.
+
+53
+00:13:59.701 --> 00:14:16.815
+10 Moreover, studies of remote work don’t consistently show productivity gains for workers and firms, whereas studies of A I do. When we adjusted for exposure to interest rates and trade, the excess labor productivity growth across industries persisted (Appendix A.3).
+
+54
+00:14:16.935 --> 00:14:31.990
+The faster growth in the most exposed quarter of industries held up even after accounting for a bevy of other factors. Since 2025, annual productivity growth has sped up 6 percentage points more in these industries than in others.
+
+55
+00:14:32.110 --> 00:14:45.849
+Counting just this difference implies that A I has added around 1.5 percentage points per year to total productivity growth, somewhere between the extrapolation mentioned above and workers’ and firms’ own estimates.
+
+56
+00:14:46.299 --> 00:14:58.196
+We still suspect that this overstates the contribution of A I so far. Another key productivity indicator, total factor productivity (TFP), shows elevated but less pronounced growth.
+
+57
+00:14:58.316 --> 00:15:16.283
+TFP, which excludes the contributions of capital and worker skills to labor productivity and is often used to measure technological progress, has grown around twice as quickly since 2024 as before the pandemic. But it has not clearly picked up since 2025.
+
+58
+00:15:16.403 --> 00:15:32.601
+A popular variant known as utilization-adjusted TFP has barely grown in the past two years, though this seems largely due to changes in industries with little relation to A I. Appendix A.4 discusses these indicators in more detail.
+
+59
+00:15:33.051 --> 00:15:57.431
+Weighing the evidence, we arrive at a cautious estimate of 0.3 to 1 percentage points per year in additional U S labor productivity growth due to A I since 2025 (see Appendix A). This estimate builds in our uncertainty about how best to measure A I’s effect on productivity, given that the various sources of data so far do not all clearly point to a single number.
+
+60
+00:15:57.551 --> 00:16:08.089
+If productivity continues to grow quickly in A I-exposed industries but not in others, we will become more confident that A I is having a sizable effect on productivity.
+
+61
+00:16:08.889 --> 00:16:10.707
+Evidence from survey respondents.
+
+62
+00:16:11.157 --> 00:16:30.375
+Each month since April 2026, the Anthropic Economic Index Survey has invited a new random sample of Claude users on personal subscription plans to answer questions about how A I is affecting their work and what effects they expect it to have in the future (see Appendix C for more details).
+
+63
+00:16:30.825 --> 00:16:34.488
+Respondents report large perceived gains in productivity.
+
+64
+00:16:34.608 --> 00:16:58.139
+In every month of the survey so far, more than two-thirds of respondents have said that A I raises their productivity at work “a lot” or “enormously.” These gains are larger in more A I-exposed jobs: among people interviewed in both April and October, the share answering “a lot” or “enormously” rose from 73 percent to 84 percent for those in more exposed jobs,
+
+65
+00:16:58.259 --> 00:17:04.223
+and from 61 percent to 67 percent for those in less exposed jobs (Figure 3).
+
+66
+00:17:04.343 --> 00:17:14.856
+Thus, the increase was about 5 percentage points larger for those in more exposed jobs, though our sample is too small to rule out an equal increase in both groups. 11
+
+67
+00:17:15.306 --> 00:17:40.650
+Figure 3: Productivity gains by occupational exposure Share of respondents who answered “a lot” or “enormously” when asked whether A I had increased their productivity at work. The sample consists of about 650 employed people who answered the Economic Index Survey in both April and October 2026. A I exposure is the observed exposure of the occupation reported in April.
+
+68
+00:17:40.770 --> 00:17:59.394
+We split people into two groups by whether their occupation had above- or below-average exposure, with the average weighted by U S employment. Within each group, people were weighted by how far their occupation’s exposure was from that average. Vertical lines show 95 percent confidence intervals.
+
+69
+00:17:59.514 --> 00:18:19.651
+Image description: Line chart of the share of people who say A I has raised their productivity a lot or enormously. From April to October 2026 it rises from 73 percent to 84 percent in A I-exposed occupations and from 61 percent to 67 percent in others.
+
+70
+00:18:20.101 --> 00:18:37.259
+To explore where these gains are coming from, we linked respondents to anonymized clusters of their Claude conversations from October and November 2026 (see Appendix C) and studied how their Claude usage varied by self-reported occupation (Figure 4).
+
+71
+00:18:37.379 --> 00:18:57.612
+For people in computing occupations (such as software developers, data scientists, network and system administrators, or information security analysts), 49 percent of work conversations are about computing. For both legal and education workers, about 30 percent of work conversations match their occupations.
+
+72
+00:18:57.732 --> 00:19:17.015
+For all other occupation groups, however, workers are more likely to be using Claude for computing-related tasks than for their specific job responsibilities. For example, 34 percent of sales workers’ work conversations pertain to computing tasks, whereas just 6 percent involve actual sales tasks.
+
+73
+00:19:17.135 --> 00:19:39.343
+Across occupations, the most common tasks after computing are office and administrative tasks (12 percent of work conversations on average); arts and media tasks, such as writing and editing (10 percent); and education tasks (8 percent). Thus, it appears the productivity gains from Claude don’t come only from speeding up people’s core job tasks.
+
+74
+00:19:39.463 --> 00:19:48.627
+Instead, Claude is often recruited for tasks that can be sped up with software, even when this work is far outside the traditional domain of the occupation.
+
+75
+00:19:49.077 --> 00:20:08.758
+Figure 4: Work tasks people bring to Claude, by occupation Average share of a person’s work conversations with Claude that belong to their own occupation group (orange), computing tasks (blue), or all other tasks (gray). For people in computing occupations, own-occupation and computing tasks are the same.
+
+76
+00:20:08.878 --> 00:20:29.716
+The sample consists of about 17650 employed Economic Index Survey respondents from April to October 2026, linked to their Claude chat, Cowork, and Claude Code use from October 7 to November 13, 2026. It is limited to people with at least five work conversations.
+
+77
+00:20:29.836 --> 00:20:52.404
+Image description: Stacked bar chart of work conversations by occupation, split into own-occupation, computing, and all other tasks. Computing workers have the highest own-occupation share (49 percent), followed by legal (29 percent) and education (28 percent). In most other occupations, computing tasks outnumber own-occupation tasks.
+
+78
+00:20:52.854 --> 00:21:12.374
+Two features of our data might be causing the share of occupation-specific tasks to appear lower than it really is. First, it only includes conversations on personal plans (Free, Pro, or Max), not employer-provided accounts. Lawyers, for example, might not be allowed to use a personal account for client work.
+
+79
+00:21:12.494 --> 00:21:32.703
+Second, some of these classifications reflect judgment calls: if a sales representative makes a bot for responding to inbound inquiries, is that a sales or a computing task? Our classifier focuses on the work Claude is doing for the user, not the end goal of the activity, so the bot work would likely be classified as coding.
+
+80
+00:21:32.823 --> 00:21:43.955
+Either way, the workers in sales, food service, and construction who show up in our data are likely at the frontier of A I adoption, using A I to expand the scope of their roles.
+
+81
+00:21:44.405 --> 00:22:00.936
+Respondents also expect A I to take on more of their work over time. In April, the people we later re-interviewed estimated that A I could do about 36 percent of their work tasks entirely on its own, and expected that share to grow to 51 percent in a year.
+
+82
+00:22:01.056 --> 00:22:12.093
+Halfway through that year, they estimated that A I could do about 44 percent of their work tasks autonomously, in line with the trajectory they originally predicted (Figure 5).
+
+83
+00:22:12.543 --> 00:22:36.499
+Figure 5: Share of work tasks A I could do, reported and anticipated As in our last Economic Index report, reported exposure is the share of their work tasks that respondents said A I could do entirely on its own, and anticipated exposure is the share they predicted A I could do in 12 months. Both are distinct from the observed exposure measure used elsewhere in this report.
+
+84
+00:22:36.619 --> 00:23:03.388
+Bars show average reported exposure in April and October 2026, and anticipated exposure for April 2027, as predicted in April 2026. The sample consists of about 650 employed people who answered the Economic Index Survey in both April and October, unweighted. Responses were in ranges, and averages used midpoints. Vertical lines show 95 percent confidence intervals.
+
+85
+00:23:03.508 --> 00:23:27.304
+The dashed line is halfway between April’s reported and anticipated exposure. Image description: Bar chart of the average share of their own work tasks people say A I could do entirely on its own: 36.3 percent in April 2026, 44.2 percent in October 2026, and 50.8 percent predicted for April 2027.
+
+86
+00:23:28.104 --> 00:23:29.388
+Unemployment and pay.
+
+87
+00:23:29.838 --> 00:23:48.108
+If A I has raised labor productivity, what has happened to labor demand? By historical standards, unemployment is low. Data from the Current Population Survey (CPS) puts the unemployment rate at 4.0 percent today, down slightly since January 2026.
+
+88
+00:23:48.558 --> 00:24:10.373
+A I does not seem to have increased unemployment for workers in A I-exposed occupations. Since low unemployment overall might mask a tough labor market specifically for A I-exposed workers, we compared unemployment rates for workers in the CPS by the observed exposure of their current or previous occupation (updating our analysis from March ).
+
+89
+00:24:10.493 --> 00:24:26.359
+Figure 6 plots unemployment rates for workers with above- and below-average A I exposure (similar to the industry split in Figure 1). Workers exposed to A I have historically faced lower unemployment rates than others, as shown in the top panel.
+
+90
+00:24:26.479 --> 00:24:34.149
+But the difference in unemployment rates between these groups has remained steady since the end of the pandemic, as shown in the bottom panel.
+
+91
+00:24:34.599 --> 00:24:59.031
+Figure 6: Unemployment by occupation A worker’s A I exposure is the observed exposure of their current or previous occupation. The top panel shows CPS unemployment rates for workers with above- and below-average exposure. Group averages give more weight to larger occupations and those with more A I exposure, for the exposed group, or less A I exposure, for the other group.
+
+92
+00:24:59.151 --> 00:25:20.412
+The bottom panel plots the difference between the two groups’ unemployment rates. The shaded band shows the 95 percent confidence interval relative to the average difference from 2012 to 2019, with standard errors clustered by occupation. Image description: Two line charts from 2012 to 2026.
+
+93
+00:25:20.532 --> 00:25:36.379
+Top: unemployment is consistently lower for A I-exposed workers than for others, with a spike for both groups in 2020. Bottom: the difference between the groups holds steady at about -1 percentage point since 2022.
+
+94
+00:25:36.829 --> 00:26:02.571
+Similarly, worker pay seems unaffected by A I so far. Real hourly pay has grown nearly in lockstep for A I-exposed workers and others since 2012 (Figure 7). 12 Since 2025, pay growth for both groups has stagnated. But neither ChatGPT nor the 2025 productivity speedup in A I-exposed industries shows up in relative pay growth by A I exposure.
+
+95
+00:26:03.021 --> 00:26:23.515
+Figure 7: Real hourly pay growth by occupation A worker’s A I exposure is the observed exposure of their occupation. Lines plot CPS pay growth for workers with above- and below-average exposure. Pay growth is the difference in log real usual hourly earnings since Q1 2012.
+
+96
+00:26:23.635 --> 00:26:46.928
+Group averages give more weight to larger occupations and those with more A I exposure, for the exposed group, or less A I exposure, for the other group. Image description: Line chart of real hourly pay growth since 2012 for A I-exposed workers and others. The two lines rise together to roughly 17 to 18 percent by 2026.
+
+97
+00:26:47.378 --> 00:27:04.658
+Why hasn’t A I affected unemployment or pay amid stark changes in productivity? Human workers still perform many work tasks that A I does not. A I use is highly concentrated in computing tasks, which make up only a modest share of what most workers do (Figure 4).
+
+98
+00:27:04.778 --> 00:27:25.179
+Among firms, 28 percent reported A I use in the second half of 2025 for any business function, like customer service or business development, but 57 percent of these adopters used A I in three or fewer functions. 13 Workers remain essential for the bottleneck tasks that A I does not yet do.
+
+99
+00:27:25.629 --> 00:27:44.656
+Even as A I automates some tasks and depresses the need for workers, it can also expand labor demand by creating new work. Workers use A I to perform new tasks outside their usual roles. And if A I productivity gains translate to faster or cheaper products, that could create new labor demand.
+
+100
+00:27:44.776 --> 00:28:04.864
+Positive and negative pressures on labor demand may roughly balance even as productivity rises. Meanwhile, headcount in A I-exposed industries has declined since 2023 even as it has grown in other industries, though this slide hasn’t noticeably steepened since 2025 (Appendix B).
+
+101
+00:28:04.984 --> 00:28:11.188
+Despite low unemployment, that could signal that labor demand is shifting away from exposed industries.
+
+102
+00:28:11.638 --> 00:28:35.296
+That said, fast labor productivity growth without equally fast growth in pay means workers earn a smaller share of the output. 14 After briefly stabilizing in 2023 to 2024, the labor share began declining again in 2025. 15 How this share evolves depends in part on how much workers benefit from productivity gains.
+
+103
+00:28:35.416 --> 00:28:54.225
+16 Past evidence suggests that less than half of the gains in firm productivity are passed on to workers, and that the gains that are passed on go mostly to higher earners and executives. Expectations about A I are also less negative in places where more households own productive capital.
+
+104
+00:28:54.345 --> 00:29:19.804
+We see a similar divide in our survey: employees report large productivity gains almost as often as those who are self-employed or business owners with employees (70 percent versus 77 percent and 78 percent, respectively), but only 49 percent of employees expect A I to be good for their pay, compared with 69 percent of the self-employed and 78 percent of owners (Figure 8). 17
+
+105
+00:29:20.254 --> 00:29:44.549
+Figure 8: Expected effect of A I on pay by employment status Share of employed respondents who expect A I to have a negative, neutral, or positive effect on their pay and earnings over the next few years. The sample consists of new Economic Index Survey respondents from all seven waves (April to October 2026) who also answered the productivity question, unweighted.
+
+106
+00:29:44.669 --> 00:30:06.832
+The 95 percent confidence intervals are within about 2 points of each bar. Image description: Stacked bar chart of people’s expected effect of A I on pay. Positive: 78 percent of owners with employees, 69 percent of the self-employed, and 49 percent of employees. Negative: 9 percent, 17 percent, and 23 percent.
+
+107
+00:30:07.632 --> 00:30:09.154
+What might be ahead for jobs.
+
+108
+00:30:09.604 --> 00:30:30.364
+Aggregate data on employment shows little impact from A I. But the labor market has shown weaknesses in specific areas, like entry-level jobs for college graduates: recent research suggests that job outcomes have soured for students graduating with highly exposed majors like computer science, statistics, and journalism.
+
+109
+00:30:30.484 --> 00:30:35.150
+Results like these have raised concerns that larger impacts on employment loom.
+
+110
+00:30:35.600 --> 00:30:52.751
+Our approach can’t measure unemployment impacts on first-time workers. And because college graduates ages 22 to 24 make up only about 2 percent of the labor force, even a sharp deterioration in their outcomes would not register in overall unemployment rates.
+
+111
+00:30:52.871 --> 00:31:07.734
+Our null findings for unemployment can coexist with a weakening labor market for young, A I-exposed college graduates, though mixed signals from existing studies make it unclear how much of that weakness can be attributed to A I. 18
+
+112
+00:31:08.184 --> 00:31:24.745
+Workers’ beliefs provide a wisdom-of-crowds assessment of the employment implications of A I. Since 2025, U S workers have become more pessimistic about the labor market. Figure 9 charts responses from the Survey of Consumer Expectations.
+
+113
+00:31:24.865 --> 00:31:37.398
+19 Unemployment expectations have climbed since 2025 (yellow line); in November, respondents put the chance that unemployment will be higher in 12 months at 42 percent.
+
+114
+00:31:37.848 --> 00:31:57.513
+Workers seem more confident in their own job security: on average, they report a 15 percent chance of losing their job in the next 12 months (blue line). The reported odds have increased by about 4 percentage points since the release of ChatGPT but remain unremarkable by pre-pandemic standards.
+
+115
+00:31:57.633 --> 00:32:21.206
+On the other hand, respondents have become more pessimistic about finding new work if they lose their job. They put their chances of finding a new job within three months at 47 percent (gray line), down about 10 percentage points since 2023. In December 2025, 10 percent of workers were concerned that A I could cost them their jobs, up from 5 percent a year earlier.
+
+116
+00:32:21.326 --> 00:32:42.444
+In another survey, conducted in August 2026, 27 percent of workers said they were worried that their job would become obsolete because of technology, up from 13 percent in 2017. Overall, A I seems to be contributing to job concerns, which could influence workers’ spending and career choices. 20
+
+117
+00:32:42.894 --> 00:33:01.800
+Figure 9: Beliefs about job loss and unemployment Respondents’ average expectations for their own jobs and the job market. Source: Survey of Consumer Expectations, New York Fed. Data on concerns about A I-related job loss comes from a supplemental survey by the Boston Fed.
+
+118
+00:33:01.920 --> 00:33:24.850
+Image description: Line chart from 2013 to 2026 of the average reported chances of finding a job within three months if laid off, of higher unemployment in 12 months, and of losing one’s job in 12 months. Two points show the share of workers concerned about losing their job due to A I rising from 5 percent to 10 percent.
+
+119
+00:33:25.300 --> 00:33:41.530
+In our own survey, concern about job loss has held steady. Despite increases in the share of work tasks that people say A I can complete, the percentage who think they’re likely to lose a job they want to keep has remained around 10 percent from April to October.
+
+120
+00:33:41.650 --> 00:34:00.308
+The perceived risk of job loss for senior colleagues is flat too; for junior colleagues, it has, if anything, edged down (Figure 10). Workers in more A I-exposed jobs generally have a worse outlook: 11 percent say they are likely to lose a job, compared with 7 percent of other workers.
+
+121
+00:34:00.428 --> 00:34:11.788
+They’re also more likely to report slower hiring in the past three months (34 percent versus 25 percent). But neither difference clearly grew from April to October. 21
+
+122
+00:34:12.238 --> 00:34:29.981
+Figure 10: Perceived risk of job loss Share of employed respondents who say it is likely or very likely (over 60 percent chance) that they, a senior colleague, or a junior colleague will lose a job they want to keep in the next 12 months. The question does not mention A I.
+
+123
+00:34:30.101 --> 00:34:52.134
+The sample consists of new Economic Index Survey respondents in each monthly wave from April to October 2026, unweighted. Shaded bands show 95 percent confidence intervals. Image description: Three line charts of the share of people who say losing a job is likely in the next 12 months, April to October 2026.
+
+124
+00:34:52.254 --> 00:35:02.315
+For themselves it stays near 10 percent; for a senior colleague, near 20 percent; for a junior colleague, it goes from 37 percent to 34 percent.
+
+125
+00:35:02.765 --> 00:35:27.134
+Concerns about A I seem to be shaping human capital investments, as measured by college major choices. Data from the National Student Clearinghouse shows that four-year college enrollment in computing majors has dropped by just under 20 percent from its 2024 peak, after rising by 54 percent from 2017 to 2024 (Figure 11, top panel).
+
+126
+00:35:27.254 --> 00:35:49.108
+22 By contrast, health and engineering majors, where digital automation may encounter physical bottlenecks, have seen enrollment rise substantially since 2024. These numbers include undergraduates in all years of study; other data suggests the drop in computing is even steeper among first- and second-year students. 23
+
+127
+00:35:49.558 --> 00:36:01.860
+We connected enrollment trends to a measure of A I exposure for college majors. We determined a major’s exposure by the average observed exposure of jobs held by its recent graduates.
+
+128
+00:36:01.980 --> 00:36:20.378
+24 The bottom panel of Figure 11 plots changes in enrollment by major between spring 2025 and 2026 against A I exposure, and shows that a 10 percentage point increase in observed exposure predicts a 3.1 percent decline in enrollment.
+
+129
+00:36:20.498 --> 00:36:42.044
+25 Factors other than A I, such as aging populations spurring demand for health majors and the unwinding of the pandemic-era surge in demand for digital skills, may be driving some of these trends. But surveys of college students, and a weaker entry-level job market for exposed college graduates, suggest that A I is changing students’ choices.
+
+130
+00:36:42.164 --> 00:36:48.365
+If so, expectations about A I and work could add to any shifts away from exposed jobs. 26
+
+131
+00:36:48.815 --> 00:37:13.578
+Figure 11: College enrollment by major The top panel plots fall enrollment growth since 2017 by major field in four-year colleges. Data for 2026 is preliminary. The bottom panel plots the change in enrollment in two- and four-year colleges between spring 2025 and 2026 by college major against each major’s A I exposure.
+
+132
+00:37:13.698 --> 00:37:38.457
+A major’s A I exposure is the average observed exposure of workers ages 22 to 27 with that degree in the 2021 to 2022 American Community Survey. Changes in enrollment are shown as percent changes in the top panel and as log differences in the bottom panel. Circle sizes are proportional to 2025 enrollment, as are regression weights.
+
+133
+00:37:38.577 --> 00:37:59.568
+The regression slope and its robust standard error are reported in the legend. 27. Image description: Two charts. Top: enrollment change since 2017 by major field; computing climbs to about 54 percent in 2024, then falls to about 24 percent in 2026.
+
+134
+00:37:59.688 --> 00:38:10.680
+Bottom: scatter plot of enrollment change by major from spring 2025 to 2026 against A I exposure, with a downward-sloping fitted line.
+
+135
+00:38:11.480 --> 00:38:13.735
+Glimpses from the Economic Index data.
+
+136
+00:38:14.185 --> 00:38:27.092
+Alongside this report, we’re also releasing new Economic Index data, which is intended in part to capture emerging trends in automation. We now publish this data more often and with broader coverage.
+
+137
+00:38:27.542 --> 00:38:43.158
+Our usage data shows a rise in agentic work. In our first-party A P I traffic, an increasing share of transcripts appear to involve automating front-desk and clerical tasks, like scheduling appointments, recording information, and checking forms.
+
+138
+00:38:43.278 --> 00:38:52.195
+Several companies, including Anthropic, have recently released cloud-based A I agents capable of doing much of the work of a virtual assistant.
+
+139
+00:38:52.645 --> 00:39:12.076
+With every new model generation, some capabilities appear to cross a threshold of viability, much as Claude Sonnet 3.5 marked a shift in A I-assisted coding. Following the release of Claude Opus 5.5, many more users began making animations or games in their Claude sessions (Figure 12).
+
+140
+00:39:12.526 --> 00:39:31.307
+Figure 12: A rise in animations and games This plot shows the percentage of Claude sessions where the main output was a video, animation, or game, split across Claude Code, Claude.ai, and first-party A P I (1P A P I) data. The vertical line marks the release of Opus 5.5.
+
+141
+00:39:31.427 --> 00:39:53.545
+Image description: Line chart of the share of sessions whose main output was a video, animation, or game, June to October 2026. After the Opus 5.5 release in September, it rises to about 2.7 percent in Claude Code, 2.1 percent in Claude.ai, and 1.7 percent in the 1P A P I.
+
+142
+00:39:53.995 --> 00:40:12.606
+How will jobs be affected if A I models are increasingly used to automate animation and design? Producing a video game or a movie typically requires many other labor-intensive tasks, such as pitching, budgeting, conducting market research, hosting test screenings, merchandising, and so on.
+
+143
+00:40:12.726 --> 00:40:28.739
+If those tasks remain a bottleneck for high-budget games and movies, the effects on productivity will be limited. And if design and animation jobs involve a similar range of social and strategic tasks, the effects on employment will likely be limited too.
+
+144
+00:40:29.189 --> 00:40:43.866
+But one theme from our “ Working with A I ” report is that modular, easily outsourced work is more likely to be replaced by A I than high-context, multidimensional roles, such as those found in many white-collar workplaces.
+
+145
+00:40:43.986 --> 00:40:54.589
+Businesses that typically rely on contractors for one-off animations (for an advertisement or tutorial, for instance) may soon find cheaper options through A I tools.
+
+146
+00:40:55.039 --> 00:41:14.312
+Another example of outsourceable work is customer service and call handling. In our March 2026 report, we pointed out that our first-party A P I traffic included many tasks typically performed by customer service representatives, a sign that some of this work may be possible to automate with A I.
+
+147
+00:41:14.432 --> 00:41:23.392
+Around that same time, according to data from Revelio Labs, global call center employment began decreasing for the first time in over 10 years.
+
+148
+00:41:24.192 --> 00:41:24.980
+Discussion.
+
+149
+00:41:25.430 --> 00:41:46.900
+In October, the Forecasting Research Institute asked A I experts whether A I would help solve another Millennium Prize Problem besides Navier to Stokes by the end of 2026. They gave it a 20 percent chance. One month later, an Anthropic mathematician working with Claude released a proof of one such problem, the Riemann hypothesis.
+
+150
+00:41:47.020 --> 00:41:52.151
+Capability advances in A I have continued to surprise even close observers.
+
+151
+00:41:52.601 --> 00:42:14.527
+The economic data has been, if anything, surprisingly unaffected by developments in A I. In this report, we took a closer look at productivity, unemployment, and wages in the U S. We saw suggestive evidence of an increase in productivity in exposed industries, although we found it difficult to rule out alternative explanations for this trend.
+
+152
+00:42:14.647 --> 00:42:36.921
+Wages and unemployment in A I-exposed jobs show no overall changes relative to other jobs. But outside the topline economic statistics, college students appear to be shifting away from certain career paths, many firms we interviewed report slowed hiring and shifting role responsibilities, and users attest to increasing levels of automation.
+
+153
+00:42:37.371 --> 00:42:57.973
+Model capabilities will continue to increase. OpenAI and Anthropic, for example, have recently disclosed internal models with greater intelligence. But how soon these new capabilities will affect economic outcomes remains an open question. In 2027, we’ll learn a lot more about what that intelligence gets us.
+
+154
+00:42:58.773 --> 00:42:59.567
+Appendix.
+
+155
+00:43:00.017 --> 00:43:00.978
+Available here.
+
+156
+00:43:01.778 --> 00:43:02.607
+References.
+
+157
+00:43:03.057 --> 00:43:14.905
+Allen, Jeffrey S., “Monitoring A I Adoption in the U S Economy,” FEDS Notes, Board of Governors of the Federal Reserve System, April 3, 2026. doi dot org
+
+158
+00:43:15.355 --> 00:43:26.427
+Angrist, Joshua D. and Jörn-Steffen Pischke, Mostly Harmless Econometrics: An Empiricist’s Companion, Princeton, NJ: Princeton University Press, 2009.
+
+159
+00:43:26.877 --> 00:43:35.209
+Anthropic, “Announcing the Anthropic Economic Index Survey,” April 22, 2026. anthropic dot com
+
+160
+00:43:35.659 --> 00:43:52.814
+Armantier, Olivier, Giorgio Topa, Wilbert van der Klaauw, and Basit Zafar, “An Overview of the Survey of Consumer Expectations,” Economic Policy Review, Federal Reserve Bank of New York, 2017, 23 (2), 51 to 72.
+
+161
+00:43:53.264 --> 00:44:08.129
+Asher, Kendra, John Glaser, Peter B. Meyer, Jay Stewart, and Jerin Varghese, “Revisions to BLS Quarterly Labor Productivity Estimates: How Large Are They?,” Monthly Labor Review, March 2022. doi dot org
+
+162
+00:44:08.579 --> 00:44:21.342
+Atkin, David, Antoinette Schoar, and Sumit Shinde, “Working from Home, Worker Sorting and Development,” NBER Working Paper 31515, 2023. doi dot org
+
+163
+00:44:21.792 --> 00:44:39.662
+Autor, David H. and David Dorn, “The Growth of Low-Skill Service Jobs and the Polarization of the U S Labor Market,” American Economic Review, 2013, 103 (5), 1553 to 1597.
+
+164
+00:44:40.112 --> 00:44:53.981
+Autor, David and Anna Salomons, “Is Automation Labor Share-Displacing? Productivity Growth, Employment, and the Labor Share,” Brookings Papers on Economic Activity, Spring 2018, 1 to 87.
+
+165
+00:44:54.431 --> 00:45:07.129
+Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “Why Working from Home Will Stick,” NBER Working Paper 28731, 2021. doi dot org
+
+166
+00:45:07.579 --> 00:45:20.582
+Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “The Evolution of Work from Home,” Journal of Economic Perspectives, 2023, 37 (4), 23 to 50.
+
+167
+00:45:21.032 --> 00:45:42.186
+Baslandze, Salomé, Zachary Edwards, John R. Graham, Ty McClure, Michael Sparks, Brent Meyer, Sonya Ravindranath Waddell, and Daniel Weitz, “Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives,” Journal of Finance: Insights and Perspectives, 2026, 1 (1), e70004.
+
+168
+00:45:42.636 --> 00:45:53.807
+Basu, Susanto, John Fernald, Jonas Fisher, and Miles Kimball, “Sector-Specific Technical Change,” manuscript, November 2013. frbsf dot org
+
+169
+00:45:54.257 --> 00:46:09.954
+Bick, Alexander, Adam Blandin, and David J. Deming, “The Rapid Adoption of Generative A I,” Management Science, 2026a, 72 (10), 8440 to 8456.
+
+170
+00:46:10.404 --> 00:46:26.765
+Bick, Alexander, Adam Blandin, David J. Deming, Nicola Fuchs-Schündeln, and Jonas Jessen, “Mind the Gap: A I Adoption in Europe and the U S,” NBER Working Paper 34995, 2026b. doi dot org
+
+171
+00:46:27.215 --> 00:46:41.394
+Bloom, Nicholas, Ruobing Han, and James Liang, “Hybrid Working from Home Improves Retention Without Damaging Performance,” Nature, 2024, 630, 920 to 925.
+
+172
+00:46:41.844 --> 00:46:57.954
+Bloom, Nicholas, James Liang, John Roberts, and Zhichun Jenny Ying, “Does Working from Home Work? Evidence from a Chinese Experiment,” Quarterly Journal of Economics, 2015, 130 (1), 165 to 218.
+
+173
+00:46:58.404 --> 00:47:07.314
+Bombyk, Matthew, reply to “Crosswalk between DEGFIELDD and CIP?,” IPUMS Forum, 2021. forum dot ipums dot org
+
+174
+00:47:07.764 --> 00:47:31.828
+Bonney, Kathryn, Cory Breaux, Emin Dinlersoz, Lucia Foster, John Haltiwanger, and Aditya Pande, “The Microstructure of A I Diffusion: Evidence from Firms, Business Functions, and Worker Tasks,” U S Census Bureau Center for Economic Studies Working Paper CES 26-25R, October 2026. www2 dot census dot gov
+
+175
+00:47:32.278 --> 00:47:49.807
+Borusyak, Kirill, Xavier Jaravel, and Jann Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” Review of Economic Studies, 2024, 91 (6), 3253 to 3285.
+
+176
+00:47:50.257 --> 00:48:03.207
+Boyle, Shane, John Fernald, and Huiyu Li, “Higher Utilisation Explains the Recent Surge in Productivity Growth,” VoxEU, CEPR, July 16, 2026. cepr dot org
+
+177
+00:48:03.657 --> 00:48:21.635
+Bracha, Anat, Rees Hagler, and Jenny Tang, “Workers’ Perspectives on Artificial Intelligence: Productivity Gains and Job-Loss Fears,” Federal Reserve Bank of Boston Current Policy Perspectives 26 to 8, September 2, 2026. bostonfed dot org
+
+178
+00:48:22.085 --> 00:48:41.279
+Bresnahan, Timothy F., Erik Brynjolfsson, and Lorin M. Hitt, “Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence,” Quarterly Journal of Economics, 2002, 117 (1), 339 to 376.
+
+179
+00:48:41.729 --> 00:48:57.238
+Briglia, Luigi Maria, Ralph Luetticke, and Łukasz Rachel, “Who Owns Growth? Household Portfolios and Political Support for A I,” CEPR Discussion Paper 22250, December 2026. cepr dot org
+
+180
+00:48:57.688 --> 00:49:16.361
+Brynjolfsson, Erik, Bharat Chandar, and Ruyu Chen, “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence,” Stanford Digital Economy Lab Working Paper, revised August 2026. digitaleconomy dot stanford dot edu
+
+181
+00:49:16.811 --> 00:49:29.790
+Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond, “Generative A I at Work,” Quarterly Journal of Economics, 2025, 140 (2), 889 to 942.
+
+182
+00:49:30.240 --> 00:49:43.934
+Buckman, Shelby R., Jose Maria Barrero, Nicholas Bloom, and Steven J. Davis, “Measuring Work from Home,” NBER Working Paper 33508, 2025. doi dot org
+
+183
+00:49:44.384 --> 00:50:02.258
+Callaway, Brantly, Andrew Goodman-Bacon, and Pedro H. C. Sant’Anna, “Difference-in-Differences with a Continuous Treatment,” American Economic Review, 2026, 116 (12), 4437 to 4483.
+
+184
+00:50:02.708 --> 00:50:18.442
+Cameron, A. Colin, Jonah B. Gelbach, and Douglas L. Miller, “Bootstrap-Based Improvements for Inference with Clustered Errors,” Review of Economics and Statistics, 2008, 90 (3), 414 to 427.
+
+185
+00:50:18.892 --> 00:50:34.214
+Card, David, Ana Rute Cardoso, Joerg Heining, and Patrick Kline, “Firms and Labor Market Inequality: Evidence and Some Theory,” Journal of Labor Economics, 2018, 36 (S1), S13-S70.
+
+186
+00:50:34.664 --> 00:50:47.924
+Crane, Leland D., Michael Green, and Paul E. Soto, “Measuring A I Uptake in the Workplace,” FEDS Notes, Board of Governors of the Federal Reserve System, February 5, 2025. doi dot org
+
+187
+00:50:48.374 --> 00:51:10.288
+Cui, Kevin Zheyuan, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, and Tobias Salz, “The Effects of Generative A I on High-Skilled Work: Evidence from Three Field Experiments with Software Developers,” Management Science, 2026, 72 (11), 9408 to 9420.
+
+188
+00:51:10.738 --> 00:51:26.162
+Cunningham, Cindy Michelle, Stephen M. Miller, Sabrina Wulff Pabilonia, and Michael Sverchkov, “An Improved Estimate of Self-Employment Hours for Quarterly Labor Productivity,” Monthly Labor Review, December 2023. doi dot org
+
+189
+00:51:26.612 --> 00:51:41.225
+David, Paul A., “The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox,” American Economic Review, 1990, 80 (2), 355 to 361.
+
+190
+00:51:41.675 --> 00:51:54.098
+Davis, Scott, “International Comparisons Show A I Effect on Productivity,” Dallas Fed Economics, Federal Reserve Bank of Dallas, July 7, 2026. dallasfed dot org
+
+191
+00:51:54.548 --> 00:52:20.702
+Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani, “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality,” Organization Science, 2026, 37 (2), 403 to 423.
+
+192
+00:52:21.152 --> 00:52:37.791
+Demirer, Mert, Leon Musolff, and Liyuan Yang, “Writing Code versus Shipping Code: Productivity Effects Across Generations of A I Coding Tools,” NBER Working Paper 35275, 2026. doi dot org
+
+193
+00:52:38.241 --> 00:52:55.994
+Denton, Frank T., “Adjustment of Monthly or Quarterly Series to Annual Totals: An Approach Based on Quadratic Minimization,” Journal of the American Statistical Association, 1971, 66 (333), 99 to 102.
+
+194
+00:52:56.444 --> 00:53:08.788
+Dingel, Jonathan I. and Brent Neiman, “How Many Jobs Can Be Done at Home?,” Journal of Public Economics, 2020, 189, 104235.
+
+195
+00:53:09.238 --> 00:53:25.442
+Dodini, Samuel, Tucker Smith, and Yaling Xu, “Degrees for GPTs: The Effects of Generative A I on Skill Demand and Supply,” Federal Reserve Bank of Dallas Working Paper 2642, 2026. doi dot org
+
+196
+00:53:25.892 --> 00:53:41.007
+Eldridge, Lucy P., Sabrina Wulff Pabilonia, Drake Palmer, Jay Stewart, and Jerin Varghese, “Improving Estimates of Hours Worked for U S Productivity Measurement,” Monthly Labor Review, October 2022. doi dot org
+
+197
+00:53:41.457 --> 00:53:53.924
+Elsby, Michael W. L., Bart Hobijn, and Ayşegül Şahin, “The Decline of the U S Labor Share,” Brookings Papers on Economic Activity, Fall 2013, 1 to 63.
+
+198
+00:53:54.374 --> 00:54:10.321
+Emanuel, Natalia and Emma Harrington, “Working Remotely? Selection, Treatment, and the Market for Remote Work,” American Economic Journal: Applied Economics, 2024, 16 (4), 528 to 559.
+
+199
+00:54:10.771 --> 00:54:26.959
+Emanuel, Natalia, Emma Harrington, and Amanda Pallais, “The Power of Proximity to Coworkers,” Quarterly Journal of Economics, 2026, 141 (3), 1825 to 1870.
+
+200
+00:54:27.409 --> 00:54:41.853
+Fernald, John G., “A Quarterly, Utilization-Adjusted Series on Total Factor Productivity,” Federal Reserve Bank of San Francisco Working Paper 2012 to 19, revised 2014. doi dot org
+
+201
+00:54:42.303 --> 00:55:01.353
+Fernald, John G., Ethan Goode, Huiyu Li, and Brigid Meisenbacher, “Does Working from Home Boost Productivity Growth?,” FRBSF Economic Letter, Federal Reserve Bank of San Francisco, January 16, 2024, number 2024 to 02. frbsf dot org
+
+202
+00:55:01.803 --> 00:55:14.519
+Forecasting Research Institute, “Probability A I Solves Another Millennium Prize Problem,” Longitudinal Expert A I Panel (LEAP), 2026. leap dot forecastingresearch dot org
+
+203
+00:55:14.969 --> 00:55:31.598
+Garga, Vaishali and Giovanni P. Olivei, “Market Power, Technological Change, and the Post-pandemic Labor Share Decline,” Federal Reserve Bank of Boston Current Policy Perspectives 26 to 11, 2026. bostonfed dot org
+
+204
+00:55:32.048 --> 00:55:50.458
+Gibbs, Michael, Friederike Mengel, and Christoph Siemroth, “Work from Home and Productivity: Evidence from Personnel and Analytics Data on Information Technology Professionals,” Journal of Political Economy Microeconomics, 2023, 1 (1), 7 to 41.
+
+205
+00:55:50.908 --> 00:56:03.722
+Grossman, Gene M. and Ezra Oberfield, “The Elusive Explanation for the Declining Labor Share,” Annual Review of Economics, 2022, 14, 93 to 124.
+
+206
+00:56:04.172 --> 00:56:20.556
+Hendren, Nathaniel, “Knowledge of Future Job Loss and Implications for Unemployment Insurance,” American Economic Review, 2017, 107 (7), 1778 to 1823.
+
+207
+00:56:21.006 --> 00:56:39.872
+Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory, “A I for Scientific Discovery: How Researchers Use Claude,” Anthropic, November 5, 2026. anthropic dot com
+
+208
+00:56:40.322 --> 00:56:55.045
+Hirsch, Barry T. and Edward J. Schumacher, “Match Bias in Wage Gap Estimates Due to Earnings Imputation,” Journal of Labor Economics, 2004, 22 (3), 689 to 722.
+
+209
+00:56:55.495 --> 00:57:11.303
+Hobijn, Bart, Martí Mestieri, Nicolas Werquin, and Jing Zhang, “Quarterly Industry-Level Labor Productivity Data for the U S,” Economic Perspectives, Federal Reserve Bank of Chicago, January 2025, number 1. doi dot org
+
+210
+00:57:11.753 --> 00:57:23.189
+Hulten, Charles R., “Growth Accounting with Intermediate Inputs,” Review of Economic Studies, 1978, 45 (3), 511 to 518.
+
+211
+00:57:23.639 --> 00:57:33.514
+Imas, Alex, “What Is the Impact of A I on Productivity?,” Substack, January 29, 2026. aleximas dot substack dot com
+
+212
+00:57:33.964 --> 00:57:51.904
+Jacobs, Dylan C. and Pawel M. Krolikowski, “Reconciling Recent Strong Output Growth with Rising Unemployment,” Economic Commentary, Federal Reserve Bank of Cleveland, March 30, 2026, number 2026 to 06. doi dot org
+
+213
+00:57:52.354 --> 00:58:01.254
+Kaplan, Jared, “Measuring Model Capabilities for Pacing the Frontier,” Anthropic, December 4, 2026. anthropic dot com
+
+214
+00:58:01.704 --> 00:58:18.765
+Katz, Lawrence F. and Kevin M. Murphy, “Changes in Relative Wages, 1963 to 1987: Supply and Demand Factors,” Quarterly Journal of Economics, 1992, 107 (1), 35 to 78.
+
+215
+00:58:19.215 --> 00:58:37.285
+Kennedy, Patrick J., Christine L. Dobridge, Paul Landefeld, and Jacob Mortenson, “Corporate Tax Cuts, Firm Growth, and Workers’ Earnings,” American Economic Review, 2026, 116 (9), 3380 to 3422.
+
+216
+00:58:37.735 --> 00:58:55.393
+Kline, Patrick, Neviana Petkova, Heidi Williams, and Owen Zidar, “Who Profits from Patents? Rent-Sharing at Innovative Firms,” Quarterly Journal of Economics, 2019, 134 (3), 1343 to 1404.
+
+217
+00:58:55.843 --> 00:59:13.393
+Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory, “Economic Scenarios for Transformative A I,” The Anthropic Institute Working Paper 2026 to 02, September 2026. anthropic dot com
+
+218
+00:59:13.843 --> 00:59:23.407
+Marken, Stephanie, “College Students Weigh A I’s Impact on Majors and Careers,” Gallup, April 2026. news dot gallup dot com
+
+219
+00:59:23.857 --> 00:59:35.603
+Massenkoff, Maxim and Saffron Huang, “What 81000 People Told Us About the Economics of A I,” Anthropic, April 22, 2026. anthropic dot com
+
+220
+00:59:36.053 --> 00:59:47.541
+Massenkoff, Maxim and Peter McCrory, “Labor Market Impacts of A I: A New Measure and Early Evidence,” Anthropic, March 5, 2026. anthropic dot com
+
+221
+00:59:47.991 --> 00:59:58.699
+Moll, Benjamin and Oliver Hanney, “The ‘Missing Intercept’ Problem with Going from Micro to Macro,” VoxDev, September 2025. voxdev dot org
+
+222
+00:59:59.149 --> 01:00:17.944
+Mueller, Andreas I., Johannes Spinnewijn, and Giorgio Topa, “Job Seekers’ Perceptions and Employment Prospects: Heterogeneity, Duration Dependence, and Bias,” American Economic Review, 2021, 111 (1), 324 to 363.
+
+223
+01:00:18.394 --> 01:00:29.481
+Nordhaus, William D., “Productivity Growth and the New Economy,” Brookings Papers on Economic Activity, Fall 2002, 211 to 265.
+
+224
+01:00:29.931 --> 01:00:46.179
+Noy, Shakked and Whitney Zhang, “Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence,” Science, 2023, 381 (6654), 187 to 192.
+
+225
+01:00:46.629 --> 01:00:57.597
+OECD, OECD Compendium of Productivity Indicators 2026, Paris: OECD Publishing, 2026a. doi dot org
+
+226
+01:00:58.047 --> 01:01:11.017
+OECD, OECD Economic Outlook, Volume 2026 Issue 2: Growth Holds, but with Thinner Buffers, Paris: OECD Publishing, 2026b. doi dot org
+
+227
+01:01:11.467 --> 01:01:26.372
+Oliner, Stephen D. and Daniel E. Sichel, “The Resurgence of Growth in the Late 1990s: Is Information Technology the Story?,” Journal of Economic Perspectives, 2000, 14 (4), 3 to 22.
+
+228
+01:01:26.822 --> 01:01:47.165
+Orr, Cody, Lee C. Tucker, and Lawrence Warren, “Graduating into Disruption: Labor Market Outcomes for A I-Exposed College Majors,” U S Census Bureau Center for Economic Studies Working Paper CES 26 to 56, September 2026. www2 dot census dot gov
+
+229
+01:01:47.615 --> 01:02:00.703
+Ozimek, Adam and Nathan Goldschlag, “A I and Young-Adult Jobs: The Real Mystery,” Agglomerations, Economic Innovation Group, March 2026. agglomerations dot eig dot org
+
+230
+01:02:01.153 --> 01:02:16.619
+Ozkan, Serdar, Aakash Kalyani, and Nicholas Sullivan, “A I and Productivity: What Firms Are Saying on Earnings Calls,” On the Economy, Federal Reserve Bank of St. Louis, July 31, 2026. stlouisfed dot org
+
+231
+01:02:17.069 --> 01:02:33.730
+Pabilonia, Sabrina Wulff and Jill Janocha Redmond, “The Rise in Remote Work Since the Pandemic and Its Impact on Productivity,” Beyond the Numbers, U S Bureau of Labor Statistics, October 2024, 13 (8). bls dot gov
+
+232
+01:02:34.180 --> 01:02:42.417
+Pachocki, Jakub, “Perplexity and Intelligence,” OpenAI, November 22, 2026. openai dot com
+
+233
+01:02:42.867 --> 01:02:52.524
+Restrepo, Pascual, “Automation: Theory, Evidence, and Outlook,” Annual Review of Economics, 2024, 16, 1 to 25.
+
+234
+01:02:52.974 --> 01:03:07.630
+Rosenberg, Josh, Matt Reynolds, Nadja Flechner, and Zack Devlin-Foltz, “How Accurate Have A I Progress Forecasts Been So Far?,” Forecasting Research Institute, September 22, 2026. forecastingresearch dot org
+
+235
+01:03:08.080 --> 01:03:18.205
+Saad, Lydia, “More U S Workers Fear Losing Their Jobs to Technology,” Gallup, September 15, 2026. news dot gallup dot com
+
+236
+01:03:18.655 --> 01:03:32.334
+Stansbury, Anna and Lawrence H. Summers, “Productivity and Pay: Is the Link Broken?,” Peterson Institute for International Economics Working Paper 18 to 5, June 2018. piie dot com
+
+237
+01:03:32.784 --> 01:03:47.971
+Stephens, Melvin, Jr., “Job Loss Expectations, Realizations, and Household Consumption Behavior,” Review of Economics and Statistics, 2004, 86 (1), 253 to 269.
+
+238
+01:03:48.421 --> 01:04:00.006
+Tamkin, Alex and Peter McCrory, “Estimating A I Productivity Gains from Claude Conversations,” Anthropic, November 25, 2025. anthropic dot com
+
+239
+01:04:00.456 --> 01:04:10.527
+Tedeschi, Ernie, “A I, Work from Home, and the Young-Graduate Job Market,” Stripe Economics, November 2026. stripeeconomics dot com
+
+240
+01:04:10.977 --> 01:04:22.535
+U S Bureau of Economic Analysis (BEA), “How Are Tariffs Reflected in BEA’s National Economic Accounts?,” Frequently Asked Questions, 2025. bea dot gov
+
+241
+01:04:22.985 --> 01:04:34.108
+U S Bureau of Economic Analysis (BEA), “GDP by Industry,” second quarter 2026, September 30, 2026. bea dot gov
+
+242
+01:04:34.558 --> 01:04:44.147
+U S Bureau of Labor Statistics (BLS), “Comparing Employment from the BLS Household and Payroll Surveys,” n.d. bls dot gov
+
+243
+01:04:44.597 --> 01:04:55.711
+U S Bureau of Labor Statistics (BLS), “Handbook of Methods: Office of Productivity and Technology, Calculation,” 2025. bls dot gov
+
+244
+01:04:56.161 --> 01:05:13.871
+U S Bureau of Labor Statistics (BLS), “Nonfarm Business Sector: Labor Share for All Workers [PRS85006173],” retrieved from FRED, Federal Reserve Bank of St. Louis, 2026a. fred dot stlouisfed dot org
+
+245
+01:05:14.321 --> 01:05:31.963
+U S Bureau of Labor Statistics (BLS), “Private Nonfarm Business Sector: Labor Share [MPU4910141],” retrieved from FRED, Federal Reserve Bank of St. Louis, 2026b. fred dot stlouisfed dot org
+
+246
+01:05:32.413 --> 01:05:45.654
+U S Bureau of Labor Statistics (BLS), “Productivity and Costs: Third Quarter 2026, Revised,” news release, December 8, 2026c. bls dot gov
+
+247
+01:05:46.104 --> 01:05:58.136
+U S Bureau of Labor Statistics (BLS), “The Employment Situation: November 2026,” news release, December 4, 2026d. bls dot gov
+
+248
+01:05:58.586 --> 01:06:10.824
+Van Nieuwerburgh, Stijn, “Financing the A I Buildout,” SSRN Working Paper 6444363, 2026. doi dot org
+
+249
+01:06:11.274 --> 01:06:22.736
+Wilkie-Rogers, Caelan, “After a Decade of Growth, Global Call Center Employment Is Shrinking,” Revelio Labs, October 6, 2026. reveliolabs dot com
+
+250
+01:06:23.186 --> 01:06:37.283
+Willis, Jonathan L. and Guangye Cao, “Has the U S Economy Become Less Interest Rate Sensitive?,” Economic Review, Federal Reserve Bank of Kansas City, Second Quarter 2015, 5 to 36.
+
+251
+01:06:37.733 --> 01:06:51.080
+Wilmers, Nathan, Regina Catipon, Maxim Massenkoff, and Peter McCrory, “How Employment Is Changing at Anthropic,” Anthropic, October 16, 2026a. anthropic dot com
+
+252
+01:06:51.530 --> 01:07:01.792
+Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory, “Working with A I,” Anthropic, November 23, 2026b. anthropic dot com
+
+253
+01:07:02.242 --> 01:07:26.637
+Yotzov, Ivan, Jose Maria Barrero, Nicholas Bloom, Philip Bunn, Chanya Chawla, Steven J. Davis, Kevin M. Foster, Aaron Jalca, Brent H. Meyer, Paul Mizen, Michael A. Navarrete, Samil Oh, Katia Garcia Loredo, Monique Reid, Pawel Smietanka, Gregory Thwaites, and Ben Zhe Wang, “Firm Data on A I,” NBER Working Paper 34836, revised October 2026. doi dot org
+
+254
+01:07:27.437 --> 01:07:28.483
+Data sources.
+
+255
+01:07:28.933 --> 01:07:35.330
+This report uses publicly available data published by the National Student Clearinghouse Research Center in:
+
+256
+01:07:35.780 --> 01:07:44.334
+Preliminary Fall Enrollment Trends 2026 (October 2026), available at nscresearchcenter dot org
+
+257
+01:07:44.574 --> 01:07:54.650
+Final Spring Enrollment Trends 2026 (June 2026), Major Fields Data Appendix, available at nscresearchcenter dot org
+
+258
+01:07:54.890 --> 01:08:05.073
+Final Fall Enrollment Trends 2025 (January 2026), Major Fields Data Appendix, available at nscresearchcenter dot org
+
+259
+01:08:05.313 --> 01:08:14.526
+Current Term Enrollment Estimates, Fall 2022 (February 2023), Appendix, available at nscresearchcenter dot org
+
+260
+01:08:14.766 --> 01:08:23.220
+Preliminary Fall Enrollment Trends 2025 (November 2025), available at nscresearchcenter dot org
+
+261
+01:08:23.460 --> 01:08:32.078
+Stay Informed, First Look at Fall 2024 (October 2024), available at nscresearchcenter dot org
+
+262
+01:08:32.318 --> 01:08:40.486
+Stay Informed, First Look Fall 2023 (October 2023), available at nscresearchcenter dot org
+
+263
+01:08:40.726 --> 01:08:49.009
+Stay Informed, First Look Fall 2022 (October 2022), available at nscresearchcenter dot org
+
+264
+01:08:49.249 --> 01:08:57.530
+Stay Informed, First Look Fall 2021 (October 2021), available at nscresearchcenter dot org
+
+265
+01:08:57.980 --> 01:09:11.523
+Neither the National Student Clearinghouse or its Research Center participated in, sponsored, or funded this report and did not review, verify, or validate its methodology, analysis, findings, or conclusions.
+
+266
+01:09:11.643 --> 01:09:31.941
+All analyses, calculations, interpretations, and conclusions, including figures derived from or combined with Research Center data, are solely those of Anthropic, which is solely responsible for their accuracy. References to the National Student Clearinghouse and its Research Center identify the data source only.
+
+267
+01:09:32.061 --> 01:09:44.733
+They do not constitute or imply the Clearinghouse’s endorsement of this report, of Anthropic, or of Anthropic’s products or services, or any partnership or affiliation in connection with this report.
+
+268
+01:09:45.183 --> 01:09:53.460
+Anthropic. Anthropic Economic Index [dataset], June and December 2026 releases. huggingface dot co
+
+269
+01:09:53.910 --> 01:10:06.441
+Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis. Survey of Working Arrangements and Attitudes, 2021 to 2026. wfhresearch dot com
+
+270
+01:10:06.891 --> 01:10:21.609
+Beckhusen, Julia B. “Recent Changes in the Census Industry and Occupation Classification Systems,” American Community Survey Technical Paper 78. U S Census Bureau, 2020. census dot gov
+
+271
+01:10:22.059 --> 01:10:36.044
+Bick, Alexander, Adam Blandin, and David Deming. Generative A I Adoption Tracker: Real-Time Population Survey, November 2024-August 2026. genaiadoptiontracker dot com
+
+272
+01:10:36.494 --> 01:10:44.515
+Dingel, Jonathan I. and Brent Neiman. Teleworkability by occupation [dataset], 2020. github dot com
+
+273
+01:10:44.965 --> 01:10:56.929
+Dorn, David. Offshorability by occupation and crosswalk from 2010 Census occupations to occ1990dd codes [datasets]. ddorn dot net
+
+274
+01:10:57.379 --> 01:11:21.686
+Federal Reserve Bank of New York. Survey of Consumer Expectations, 2013 to 2026. Source: Survey of Consumer Expectations, copyright 2013 to 2026 Federal Reserve Bank of New York (FRBNY). The SCE data are available without charge at newyorkfed dot org and may be used subject to license terms posted there.
+
+275
+01:11:21.806 --> 01:11:30.144
+FRBNY disclaims any responsibility for this analysis and interpretation of Survey of Consumer Expectations data.
+
+276
+01:11:30.594 --> 01:11:47.062
+Fernald, John G. Quarterly Utilization-Adjusted Series on Total Factor Productivity, releases of December 14, 2021, and November 6, 2026. Federal Reserve Bank of San Francisco. frbsf dot org
+
+277
+01:11:47.512 --> 01:12:12.557
+Flood, Sarah, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C.W. Williams. IPUMS CPS: Version 13.0 [dataset], basic monthly samples, January 2005-October 2026. Minneapolis, MN: IPUMS, 2025. doi dot org
+
+278
+01:12:13.007 --> 01:12:23.145
+Jorgenson, Dale W. 35 Sector KLEM [dataset], 1960 to 2005. Harvard Dataverse, 2008. doi dot org
+
+279
+01:12:23.595 --> 01:12:48.001
+National Center for Education Statistics. Integrated Postsecondary Education Data System (IPEDS): Completions, 2021, 2022, and 2025; Fall Enrollment and Admissions, 2024; and Classification of Instructional Programs crosswalks. Washington, D C: U S Department of Education. nces dot ed dot gov
+
+280
+01:12:48.451 --> 01:12:59.366
+National Center for ONET Development. ONET Database: Task Statements and ONET-SOC 2010 to 2019 Crosswalk [datasets]. onetcenter dot org
+
+281
+01:12:59.816 --> 01:13:22.984
+Ruggles, Steven, Sarah Flood, Matthew Sobek, Daniel Backman, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, Renae Rodgers, Jonathan Schroeder, and Kari C.W. Williams. IPUMS USA: Version 16.0 [dataset], American Community Survey, 2021 to 2022. Minneapolis, MN: IPUMS, 2025. doi dot org
+
+282
+01:13:23.434 --> 01:13:41.023
+U S Bureau of Economic Analysis (BEA). Compensation of Employees by NAICS Industry (SQINC6N), 2005 to 2026. Washington, D C: U S Department of Commerce, September 30, 2026. bea dot gov
+
+283
+01:13:41.473 --> 01:14:01.739
+U S Bureau of Economic Analysis (BEA). GDP by Industry: Value Added by Industry, Gross Output by Industry, and Components of Value Added, 2005 to 2026. Washington, D C: U S Department of Commerce, September 30, 2026. bea dot gov
+
+284
+01:14:02.189 --> 01:14:13.283
+U S Bureau of Economic Analysis (BEA). Industry and Commodity Codes and NAICS Concordance. Washington, D C: U S Department of Commerce. bea dot gov
+
+285
+01:14:13.733 --> 01:14:28.387
+U S Bureau of Economic Analysis (BEA). Input-Output Accounts: Import Matrices and Use Tables, 2021 to 2022. Washington, D C: U S Department of Commerce. bea dot gov
+
+286
+01:14:28.837 --> 01:14:42.702
+U S Bureau of Economic Analysis (BEA). National Income and Product Accounts, Q1 2012-Q3 2026. Washington, D C: U S Department of Commerce. bea dot gov
+
+287
+01:14:43.152 --> 01:14:58.384
+U S Bureau of Labor Statistics (BLS). Consumer Price Index for All Urban Consumers (CPI-U), 2012 to 2026. Washington, D C: U S Department of Labor. bls dot gov
+
+288
+01:14:58.834 --> 01:15:11.776
+U S Bureau of Labor Statistics (BLS). Crosswalk from the 2010 SOC to the 2018 SOC. Washington, D C: U S Department of Labor. bls dot gov
+
+289
+01:15:12.226 --> 01:15:26.562
+U S Bureau of Labor Statistics (BLS). Current Employment Statistics (CES), 1972 to 2026. Washington, D C: U S Department of Labor. bls dot gov
+
+290
+01:15:27.012 --> 01:15:41.071
+U S Bureau of Labor Statistics (BLS). Current Employment Statistics (CES): NAICS 2022 conversion tables. Washington, D C: U S Department of Labor. bls dot gov
+
+291
+01:15:41.521 --> 01:16:09.744
+U S Bureau of Labor Statistics (BLS). Nonfarm Business Sector: Labor Productivity [PRS85006093] and Labor Share [PRS85006173], December 8, 2026; Private Nonfarm Business Sector: Labor Share [MPU4910141]. Washington, D C: U S Department of Labor. bls dot gov
+
+292
+01:16:10.194 --> 01:16:26.548
+U S Bureau of Labor Statistics (BLS). Occupational Employment and Wage Statistics (OEWS): May 2016 and May 2021 to 2023. Washington, D C: U S Department of Labor. bls dot gov
+
+293
+01:16:26.998 --> 01:16:48.246
+U S Bureau of Labor Statistics (BLS). Productivity Tables: Hours Worked and Employment for Detailed Industries (August 26, 2026), and Hours Worked for the Total U S Economy and Major Sectors (November 5, 2026). Washington, D C: U S Department of Labor. bls dot gov
+
+294
+01:16:48.696 --> 01:17:03.511
+U S Bureau of Labor Statistics (BLS). Quarterly Census of Employment and Wages (QCEW), 2014 to 2026. Washington, D C: U S Department of Labor. bls dot gov
+
+295
+01:17:03.961 --> 01:17:15.259
+U S Census Bureau. American Community Survey (ACS) 1-Year Public Use Microdata Sample, 2021 to 2022. census dot gov
+
+296
+01:17:15.709 --> 01:17:24.968
+U S Census Bureau. Business Trends and Outlook Survey (BTOS), 2025 to 2026. census dot gov
+
+297
+01:17:25.418 --> 01:17:41.259
+U S Census Bureau. Census Industry Code Lists (2012, 2017, and 2022) and Census Occupation Code Lists with Crosswalks (2010 and 2018) [datasets]. census dot gov
+
+298
+01:17:41.709 --> 01:17:52.622
+U S Census Bureau. Current Population Survey (CPS): Basic Monthly Public Use Files, 2012 to 2015. census dot gov
+
+299
+01:17:53.072 --> 01:18:03.397
+U S Department of Labor, Employment and Training Administration. Unemployment Insurance Weekly Claims, March-April 2020. dol dot gov
+
+300
+01:18:03.847 --> 01:18:14.797
+University of North Carolina System. Enrollment by Major [dashboard], fall 2017 to 2026. insight dot northcarolina dot edu
+
+301
+01:18:15.797 --> 01:18:33.885
+That was Anthropic Economic Index report: Undercurrents, from Anthropic Research, published December 15, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

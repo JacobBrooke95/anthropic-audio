@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 149.78,
+   "title": "What we learned and improved from the research preview"
+  },
+  {
+   "startTime": 187.31,
+   "title": "Finishing more of the work"
+  },
+  {
+   "startTime": 225.65,
+   "title": "Finding the right balance with check-ins and approvals"
+  },
+  {
+   "startTime": 289.36,
+   "title": "One place to coordinate across other Claude products"
+  },
+  {
+   "startTime": 316.69,
+   "title": "More visibility into what Claude Duet is doing"
+  },
+  {
+   "startTime": 374.61,
+   "title": "Stronger safeguards and controls"
+  },
+  {
+   "startTime": 423.97,
+   "title": "How people use Claude Duet"
+  },
+  {
+   "startTime": 443.83,
+   "title": "Outro"
+  }
+ ]
+}

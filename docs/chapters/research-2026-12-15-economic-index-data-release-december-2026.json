@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 99.71,
+   "title": "What’s changing"
+  },
+  {
+   "startTime": 129.52,
+   "title": "A note on comparing new and past reports"
+  },
+  {
+   "startTime": 241.02,
+   "title": "How has Claude usage changed over time?"
+  },
+  {
+   "startTime": 576.11,
+   "title": "Looking ahead"
+  },
+  {
+   "startTime": 600.43,
+   "title": "Outro"
+  }
+ ]
+}

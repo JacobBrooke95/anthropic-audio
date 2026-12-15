@@ -1,0 +1,180 @@
+{
+ "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+ "source": "research",
+ "slug": "research-2026-12-10-acceleration-in-ai-capabilities",
+ "title": "Understanding the acceleration in AI capabilities",
+ "subtitle": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+ "date": "2026-12-10T00:00:00+00:00",
+ "authors": [
+  "Charles I. Jones",
+  "Johannes Hermle",
+  "Benjamin F. Jones",
+  "Anton Korinek",
+  "Christopher Tonetti",
+  "Peter McCrory"
+ ],
+ "category": "",
+ "hero": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.",
+   "html": "<em>The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Demis Hassabis has argued recently that humanity is in the “ foothills of the singularity ”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned , along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “ pace the frontier .”",
+   "html": "Demis Hassabis has argued recently that humanity is in the “<a href=\"https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age\">foothills of the singularity</a>”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier\">warned</a>, along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “<a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">pace the frontier</a>.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research . The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.",
+   "html": "This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly <a href=\"https://www.anthropic.com/institute/measuring-pace-of-ai-development\">speeding up AI research</a>. The <a href=\"https://anthropic.com/dec-2026-aird-risk-update\">latest estimates</a> suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress."
+  },
+  {
+   "type": "paragraph",
+   "text": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D.",
+   "html": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&amp;D."
+  },
+  {
+   "type": "paragraph",
+   "text": "The model features four channels that influence the evolution of AI capabilities:",
+   "html": "The model features four channels that influence the evolution of AI capabilities:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress.",
+     "html": "<strong>Research inputs:</strong> The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress."
+    },
+    {
+     "text": "Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for AI as well.",
+     "html": "<strong>Ideas get harder to find:</strong> Progress, generally speaking, tends to <a href=\"https://web.stanford.edu/~chadj/IdeaPF.pdf\">get harder over time</a> as the low-hanging fruit is picked first. Our model allows this to be true for AI as well."
+    },
+    {
+     "text": "Automation: Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI.",
+     "html": "<strong>Automation:</strong> Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI."
+    },
+    {
+     "text": "Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.",
+     "html": "<strong>Weak links:</strong> Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.",
+   "html": "In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find."
+  },
+  {
+   "type": "paragraph",
+   "text": "To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch AI , a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.",
+   "html": "To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by <a href=\"https://epoch.ai/eci?view=graph&amp;tab=release-date\">Epoch AI</a>, a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values."
+  },
+  {
+   "type": "paragraph",
+   "text": "All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “ country of geniuses in a datacenter ” could be coming soon, perhaps much sooner than many authors of this model initially expected.",
+   "html": "All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “<a href=\"https://darioamodei.com/essay/machines-of-loving-grace\">country of geniuses in a datacenter</a>” could be coming soon, perhaps much sooner than many authors of this model initially expected."
+  },
+  {
+   "type": "paragraph",
+   "text": "The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity , shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, rising compute elasticity , shows a further 108 scenarios in which compute becomes more important over time. The third, uneven progress , shows three scenarios in which AI research is held back by the tasks that are hardest to improve.",
+   "html": "The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, <em>constant compute elasticity</em>, shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, <em>rising compute elasticity</em>, shows a further 108 scenarios in which compute becomes more important over time. The third, <em>uneven progress</em>, shows three scenarios in which AI research is held back by the tasks that are hardest to improve."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?w=2560&q=70&fm=webp&fit=max",
+   "alt": "Three-panel chart of simulated AI capabilities through 2030. The AECI reaches 300 by the end of 2028 in 44% of constant compute elasticity cases, 94% of rising compute elasticity cases, and one of three uneven progress examples.",
+   "caption": "The future path of AI capabilities. The graph shows a measure of AI capability which is Anthropic’s version of the Epoch Capabilities Index (AECI). The black “dots” from 2024 through the end of 2026 are the AECI values for Opus 3 through our recent internal models. The paths beyond are simulations from our different scenarios. The thick blue and orange lines are medians, the dark bands cover the middle half of the cases on each date, and the full range is shown by the light bands. This figure ignores uncertainty in the AECI data points themselves; the paper considers this and contains additional robustness exercises.",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years.",
+   "html": "In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years."
+  },
+  {
+   "type": "paragraph",
+   "text": "What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points has roughly doubled that time horizon . At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.",
+   "html": "What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points <a href=\"https://epoch.ai/data/eci-documentation/faq\">has roughly doubled</a> that <a href=\"https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/\">time horizon</a>. At 300, it would rise from about <a href=\"https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview\">a week of human work today</a> to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend."
+  },
+  {
+   "type": "paragraph",
+   "text": "There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.",
+   "html": "There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles\">recently announced</a> that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier."
+  },
+  {
+   "type": "paragraph",
+   "text": "Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.",
+   "html": "Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance."
+  },
+  {
+   "type": "paragraph",
+   "text": "Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.",
+   "html": "Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce."
+  },
+  {
+   "type": "paragraph",
+   "text": "For the full paper, read here .",
+   "html": "For the full paper, <a href=\"https://anthropic.com/research/working-papers/2026-04\">read here</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "foothills of the singularity",
+   "href": "https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age"
+  },
+  {
+   "text": "warned",
+   "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+  },
+  {
+   "text": "pace the frontier",
+   "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+   "text": "speeding up AI research",
+   "href": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+  },
+  {
+   "text": "latest estimates",
+   "href": "https://anthropic.com/dec-2026-aird-risk-update"
+  },
+  {
+   "text": "get harder over time",
+   "href": "https://web.stanford.edu/~chadj/IdeaPF.pdf"
+  },
+  {
+   "text": "Epoch AI",
+   "href": "https://epoch.ai/eci?view=graph&tab=release-date"
+  },
+  {
+   "text": "country of geniuses in a datacenter",
+   "href": "https://darioamodei.com/essay/machines-of-loving-grace"
+  },
+  {
+   "text": "has roughly doubled",
+   "href": "https://epoch.ai/data/eci-documentation/faq"
+  },
+  {
+   "text": "time horizon",
+   "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+  },
+  {
+   "text": "a week of human work today",
+   "href": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview"
+  },
+  {
+   "text": "recently announced",
+   "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles"
+  },
+  {
+   "text": "read here",
+   "href": "https://anthropic.com/research/working-papers/2026-04"
+  }
+ ],
+ "word_count": 1292,
+ "fetched_at": "2026-12-15T20:49:52+00:00"
+}

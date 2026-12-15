@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.017
+This is Anthropic, Read Aloud. Today: Work has a new rhythm with Claude Duet.
+
+2
+00:00:08.317 --> 00:00:10.364
+Work has a new rhythm with Claude Duet.
+
+3
+00:00:10.814 --> 00:00:22.164
+Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
+
+4
+00:00:22.614 --> 00:00:26.518
+From Claude Blog, published December 10, 2026.
+
+5
+00:00:27.518 --> 00:00:49.190
+Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript.
+
+6
+00:00:49.310 --> 00:00:53.798
+It can tee up drafts in the apps you use while you stay in control of what gets sent.
+
+7
+00:00:54.248 --> 00:01:07.234
+Much of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.
+
+8
+00:01:07.684 --> 00:01:27.801
+We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on Claude Opus 5.5 (opens in new tab) by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use.
+
+9
+00:01:28.251 --> 00:01:48.542
+Claude Duet has its own computer and browser in the cloud, so it can keep working while you're away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day's meetings. As your day goes on, it tells you what's urgent and what can wait, so you stay on top of what needs your attention and effort.
+
+10
+00:01:48.662 --> 00:01:56.316
+You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks.
+
+11
+00:01:56.766 --> 00:02:00.792
+Figure 1: Curtis Salinas, Head of Business Technology, Harvey.
+
+12
+00:02:01.242 --> 00:02:14.597
+Claude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the U K, and Switzerland, where we are working to add support.
+
+13
+00:02:15.047 --> 00:02:28.985
+Get started with Claude Duet by downloading the app (opens in new tab). Enterprise plans can request private beta access by either reaching out to their account team or filling out our contact sales form (opens in new tab).
+
+14
+00:02:29.785 --> 00:02:32.532
+What we learned and improved from the research preview.
+
+15
+00:02:32.982 --> 00:02:53.654
+An agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we opened the research preview (opens in new tab), we started with startups, founders, and small businesses, who helped us hone its judgment and make interactions more delightful, before expanding to more users and countries.
+
+16
+00:02:54.104 --> 00:03:06.514
+What we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products, and shows you more of what it's doing.
+
+17
+00:03:07.314 --> 00:03:08.632
+Finishing more of the work.
+
+18
+00:03:09.082 --> 00:03:23.620
+Identifying where and when work needs to be done is only half of the job. We worked on making Claude Duet more proactive and thorough, so instead of sending you a list of steps, it will complete more of them itself and hand the work back to you for review.
+
+19
+00:03:24.070 --> 00:03:44.845
+To help take work further, Claude Duet connects with the tools your business runs on, with over 15000 connectors and plugins in the Claude Marketplace (opens in new tab). For sites where there's no connector, it can use its own remote browser. You can also opt into computer use on the Mac, or give it read-only access to files you pick.
+
+20
+00:03:45.645 --> 00:03:48.517
+Finding the right balance with check-ins and approvals.
+
+21
+00:03:48.967 --> 00:04:04.263
+Too many messages or requests add to the noise of a workday, but too few risk missing something important. In research preview, Claude Duet occasionally raised things that didn't need your attention, or asked too often for you to approve routine tasks.
+
+22
+00:04:04.383 --> 00:04:15.731
+It now asks about a third less often before starting email, calendar, and document-related work, and when it does need a decision, it includes a recommendation so you can decide quickly.
+
+23
+00:04:16.181 --> 00:04:32.501
+You can also give it a standing rule, like letting it post updates in a particular Slack channel without asking first, and continue to leave feedback in the chat to help improve it. It's still designed to ask for your approval before higher-risk actions like payments and deletions.
+
+24
+00:04:32.951 --> 00:04:48.564
+Claude also spends more time reasoning before it sends a morning brief or a check-in, so its summaries are more accurate and its messages are clearer and shorter. It's also better at timing notifications and waiting for a pause in the conversation before sending.
+
+25
+00:04:49.364 --> 00:04:52.330
+One place to coordinate across other Claude products.
+
+26
+00:04:52.780 --> 00:05:12.356
+Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can now start a project or Claude Code session from the app, and choose what it can read and act on. Claude Duet can message your Claude Code sessions and projects without a permission card each time, and Auto mode checks each one.
+
+27
+00:05:12.476 --> 00:05:15.890
+Claude is designed to still ask you about significant requests.
+
+28
+00:05:16.690 --> 00:05:19.429
+More visibility into what Claude Duet is doing.
+
+29
+00:05:19.879 --> 00:05:36.019
+When we first opened the research preview, users couldn't yet see Claude Duet navigating a website, so a task like signing in may have stalled out. Now you can watch its browser, take over at any time, and hand it back to Claude after a step like signing or paying for something.
+
+30
+00:05:36.139 --> 00:05:44.687
+In eligible countries, it can sign in to sites with logins you've saved in 1Password, and we plan to add a built-in password manager soon.
+
+31
+00:05:45.137 --> 00:05:57.974
+Claude Duet's browser and secure form are also designed not to see your credentials. When you're done filling out the form, submit or clear it and Claude will pick it up from there using any account you've signed in to.
+
+32
+00:05:58.424 --> 00:06:13.812
+All of Claude Duet's active, saved, and past tasks are now in one place with the Tasks tab. While channels are where you talk about the work with Claude, Tasks are a shared to-do list between you and Claude where you see what's in progress and steer the work it's doing.
+
+33
+00:06:14.612 --> 00:06:16.523
+Stronger safeguards and controls.
+
+34
+00:06:16.973 --> 00:06:31.839
+Claude Duet draws on our years of security, safety, and privacy work on agents (opens in new tab), both our own and the infrastructure businesses use to run theirs. It's designed to handle your information securely, with discretion.
+
+35
+00:06:31.959 --> 00:06:45.484
+Before important actions, a separate safety system called a classifier checks that the action Claude Duet is about to take is in line with what you asked for. This is the same safeguard that protects Claude and Claude Code.
+
+36
+00:06:45.934 --> 00:06:56.729
+You can delete your history or reset what it remembers, and it asks before it learns your writing style. We've also strengthened the safeguards that keep sensitive information where it belongs.
+
+37
+00:06:57.179 --> 00:07:03.174
+We're continuing to build upon these protections, and will share more about how we designed them in the coming days.
+
+38
+00:07:03.974 --> 00:07:05.556
+How people use Claude Duet.
+
+39
+00:07:06.006 --> 00:07:22.834
+We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.
+
+40
+00:07:23.834 --> 00:07:39.872
+That was Work has a new rhythm with Claude Duet, from Claude Blog, published December 10, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

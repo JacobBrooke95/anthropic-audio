@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.271
+This is Anthropic, Read Aloud. Today: Keep agents working while they wait for tools.
+
+2
+00:00:08.571 --> 00:00:11.162
+Keep agents working while they wait for tools.
+
+3
+00:00:11.612 --> 00:00:21.041
+Async tools let Claude keep working while a tool runs. Generally available in the Messages A P I, and also available in Claude Managed Agents.
+
+4
+00:00:21.491 --> 00:00:25.416
+From Claude Blog, published December 9, 2026.
+
+5
+00:00:26.416 --> 00:00:45.787
+Today we're launching async tools, generally available in the Messages A P I. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.
+
+6
+00:00:46.587 --> 00:00:47.878
+How async tools work.
+
+7
+00:00:48.328 --> 00:01:06.824
+Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes.
+
+8
+00:01:06.944 --> 00:01:11.142
+Instead of waiting for the tests to finish, Claude can write the notes while they run.
+
+9
+00:01:11.592 --> 00:01:23.077
+Your application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures.
+
+10
+00:01:23.527 --> 00:01:40.519
+Running tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. You can keep your existing tool definitions and decide, call by call, which results to send later.
+
+11
+00:01:40.969 --> 00:01:53.206
+In Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime.
+
+12
+00:01:54.006 --> 00:01:55.018
+Getting started.
+
+13
+00:01:55.468 --> 00:02:12.876
+Async tools are available on Claude Opus 4.8 and newer models. You can use async tools in both the Messages A P I and Claude Managed Agents on the Claude Platform, Claude Platform on A W S, and Claude Models on Google Cloud (Anthropic managed).
+
+14
+00:02:12.996 --> 00:02:22.993
+On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages A P I.
+
+15
+00:02:23.443 --> 00:02:26.817
+To add async tools to your agent, read the documentation.
+
+16
+00:02:27.817 --> 00:02:44.017
+That was Keep agents working while they wait for tools, from Claude Blog, published December 9, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

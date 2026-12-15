@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:10.123
+This is Anthropic, Read Aloud. Today: Updating the alignment and A I R and D risk assessments from our August Risk Report.
+
+2
+00:00:11.423 --> 00:00:16.787
+Updating the alignment and A I R and D risk assessments from our August Risk Report.
+
+3
+00:00:17.237 --> 00:00:27.332
+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated A I research and development.
+
+4
+00:00:27.782 --> 00:00:32.134
+From Anthropic Newsroom, published December 10, 2026.
+
+5
+00:00:33.134 --> 00:00:44.524
+In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our A I systems pose and what we’re doing to reduce it.
+
+6
+00:00:44.974 --> 00:00:59.318
+Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated A I research and development (A I R and D). 1
+
+7
+00:00:59.768 --> 00:01:17.795
+Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents.
+
+8
+00:01:17.915 --> 00:01:39.070
+This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.
+
+9
+00:01:39.520 --> 00:01:57.022
+In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.
+
+10
+00:01:57.472 --> 00:01:59.308
+Read the Alignment Risk Update here.
+
+11
+00:01:59.758 --> 00:02:20.845
+Automated R and D. In our August Risk Report, we assessed the catastrophic risk from automating A I R and D, using A I models to train their successors, to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.
+
+12
+00:02:21.295 --> 00:02:25.026
+A central reason for the change in our risk assessment is security.
+
+13
+00:02:25.146 --> 00:02:43.215
+Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.
+
+14
+00:02:43.665 --> 00:03:02.406
+We have not fully automated A I R and D, that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production.
+
+15
+00:03:02.526 --> 00:03:11.074
+Without deliberate efforts to pace capability improvements, A I development could accelerate much further, which could increase a broad range of risks.
+
+16
+00:03:11.524 --> 00:03:13.755
+Read the A I R and D Risk Update here.
+
+17
+00:03:14.555 --> 00:03:15.894
+Our risk mitigations.
+
+18
+00:03:16.344 --> 00:03:30.999
+Our A I R and D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier A I models (including those we deploy internally), and investing more resources in safety and security.
+
+19
+00:03:31.449 --> 00:03:50.265
+Pacing A I development. As our C E O, Dario Amodei, wrote in a recent essay, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress.
+
+20
+00:03:50.385 --> 00:04:06.472
+We have not paused smaller-scale R and D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R and D in particular will help us make up some, but not all, of the time we lost by delaying pretraining.
+
+21
+00:04:06.922 --> 00:04:20.084
+We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.
+
+22
+00:04:20.534 --> 00:04:26.286
+Improving safety and security. We’re currently investing more resources in the following areas:
+
+23
+00:04:26.736 --> 00:04:43.184
+Risk assessments: We wrote a risk assessment before both the reinforcement learning (R L) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment.
+
+24
+00:04:43.304 --> 00:04:52.723
+The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.
+
+25
+00:04:52.963 --> 00:05:10.714
+Model-weight security: We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.
+
+26
+00:05:10.954 --> 00:05:27.295
+Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our R L environments and pretraining data.
+
+27
+00:05:27.745 --> 00:05:48.374
+We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful A I and to improve public understanding of where A I companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models.
+
+28
+00:05:48.494 --> 00:05:52.014
+We plan to publish our next full Risk Report in the coming months.
+
+29
+00:05:53.014 --> 00:06:12.540
+That was Updating the alignment and A I R and D risk assessments from our August Risk Report, from Anthropic Newsroom, published December 10, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

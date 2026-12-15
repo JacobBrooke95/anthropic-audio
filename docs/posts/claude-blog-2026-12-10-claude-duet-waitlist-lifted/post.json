@@ -1,0 +1,195 @@
+{
+ "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-10-claude-duet-waitlist-lifted",
+ "title": "Work has a new rhythm with Claude Duet",
+ "subtitle": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+ "date": "2026-12-10T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent.",
+   "html": "<a href=\"https://claude.com/product/claude-duet\">Claude Duet (opens in new tab)</a> is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you&#x27;ve been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent."
+  },
+  {
+   "type": "paragraph",
+   "text": "Much of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.",
+   "html": "Much of the workday goes into keeping track of what&#x27;s happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves."
+  },
+  {
+   "type": "paragraph",
+   "text": "We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on Claude Opus 5.5 (opens in new tab) by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use.",
+   "html": "We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on <a href=\"https://www.anthropic.com/claude-opus-5-5\">Claude Opus 5.5 (opens in new tab)</a> by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Duet has its own computer and browser in the cloud, so it can keep working while you're away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day's meetings. As your day goes on, it tells you what's urgent and what can wait, so you stay on top of what needs your attention and effort. You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks.",
+   "html": "Claude Duet has its own computer and browser in the cloud, so it can keep working while you&#x27;re away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day&#x27;s meetings. As your day goes on, it tells you what&#x27;s urgent and what can wait, so you stay on top of what needs your attention and effort. You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/1a01745b4fbcfb8d75f0f2a761024720abbd6cb2.jpg?w=168&q=75&fm=webp&fit=max",
+   "alt": "",
+   "caption": "Curtis Salinas, Head of Business Technology, Harvey",
+   "local": "img/01.jpg"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support.",
+   "html": "Claude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support."
+  },
+  {
+   "type": "paragraph",
+   "text": "Get started with Claude Duet by downloading the app (opens in new tab) . Enterprise plans can request private beta access by either reaching out to their account team or filling out our contact sales form (opens in new tab) .",
+   "html": "Get started with Claude Duet by <a href=\"https://claude.com/product/claude-duet\">downloading the app (opens in new tab)</a>. Enterprise plans can request private beta access by either reaching out to their account team or filling out our <a href=\"https://claude.com/contact-sales\">contact sales form (opens in new tab)</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What we learned and improved from the research preview",
+   "html": "What we learned and improved from the research preview"
+  },
+  {
+   "type": "paragraph",
+   "text": "An agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we opened the research preview (opens in new tab) , we started with startups, founders, and small businesses, who helped us hone its judgment and make interactions more delightful, before expanding to more users and countries.",
+   "html": "An agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we <a href=\"https://claude.com/resources/articles/claude-duet\">opened the research preview (opens in new tab)</a>, we started with startups, founders, and small businesses, who helped us hone its judgment and make interactions more delightful, before expanding to more users and countries."
+  },
+  {
+   "type": "paragraph",
+   "text": "What we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products, and shows you more of what it's doing.",
+   "html": "What we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products, and shows you more of what it&#x27;s doing."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Finishing more of the work",
+   "html": "Finishing more of the work"
+  },
+  {
+   "type": "paragraph",
+   "text": "Identifying where and when work needs to be done is only half of the job. We worked on making Claude Duet more proactive and thorough, so instead of sending you a list of steps, it will complete more of them itself and hand the work back to you for review.",
+   "html": "Identifying where and when work needs to be done is only half of the job. We worked on making Claude Duet more proactive and thorough, so instead of sending you a list of steps, it will complete more of them itself and hand the work back to you for review."
+  },
+  {
+   "type": "paragraph",
+   "text": "To help take work further, Claude Duet connects with the tools your business runs on, with over 15,000 connectors and plugins in the Claude Marketplace (opens in new tab) . For sites where there's no connector, it can use its own remote browser. You can also opt into computer use on the Mac, or give it read-only access to files you pick.",
+   "html": "To help take work further, Claude Duet connects with the tools your business runs on, with over 15,000 connectors and plugins in the <a href=\"https://claude.com/marketplace/connectors-plugins\">Claude Marketplace (opens in new tab)</a>. For sites where there&#x27;s no connector, it can use its own remote browser. You can also opt into computer use on the Mac, or give it read-only access to files you pick."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Finding the right balance with check-ins and approvals",
+   "html": "Finding the right balance with check-ins and approvals"
+  },
+  {
+   "type": "paragraph",
+   "text": "Too many messages or requests add to the noise of a workday, but too few risk missing something important. In research preview, Claude Duet occasionally raised things that didn't need your attention, or asked too often for you to approve routine tasks. It now asks about a third less often before starting email, calendar, and document-related work, and when it does need a decision, it includes a recommendation so you can decide quickly.",
+   "html": "Too many messages or requests add to the noise of a workday, but too few risk missing something important. In research preview, Claude Duet occasionally raised things that didn&#x27;t need your attention, or asked too often for you to approve routine tasks. It now asks about a third less often before starting email, calendar, and document-related work, and when it does need a decision, it includes a recommendation so you can decide quickly."
+  },
+  {
+   "type": "paragraph",
+   "text": "You can also give it a standing rule, like letting it post updates in a particular Slack channel without asking first, and continue to leave feedback in the chat to help improve it. It's still designed to ask for your approval before higher-risk actions like payments and deletions.",
+   "html": "You can also give it a standing rule, like letting it post updates in a particular Slack channel without asking first, and continue to leave feedback in the chat to help improve it. It&#x27;s still designed to ask for your approval before higher-risk actions like payments and deletions."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude also spends more time reasoning before it sends a morning brief or a check-in, so its summaries are more accurate and its messages are clearer and shorter. It's also better at timing notifications and waiting for a pause in the conversation before sending.",
+   "html": "Claude also spends more time reasoning before it sends a morning brief or a check-in, so its summaries are more accurate and its messages are clearer and shorter. It&#x27;s also better at timing notifications and waiting for a pause in the conversation before sending."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "One place to coordinate across other Claude products",
+   "html": "One place to coordinate across other Claude products"
+  },
+  {
+   "type": "paragraph",
+   "text": "Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can now start a project or Claude Code session from the app, and choose what it can read and act on. Claude Duet can message your Claude Code sessions and projects without a permission card each time, and Auto mode checks each one. Claude is designed to still ask you about significant requests.",
+   "html": "Many early users enjoy having a separate app that&#x27;s built for coordinating their work across Claude. You can now start a project or Claude Code session from the app, and choose what it can read and act on. Claude Duet can message your Claude Code sessions and projects without a permission card each time, and Auto mode checks each one. Claude is designed to still ask you about significant requests."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "More visibility into what Claude Duet is doing",
+   "html": "More visibility into what Claude Duet is doing"
+  },
+  {
+   "type": "paragraph",
+   "text": "When we first opened the research preview, users couldn't yet see Claude Duet navigating a website, so a task like signing in may have stalled out. Now you can watch its browser, take over at any time, and hand it back to Claude after a step like signing or paying for something. In eligible countries, it can sign in to sites with logins you've saved in 1Password, and we plan to add a built-in password manager soon.",
+   "html": "When we first opened the research preview, users couldn&#x27;t yet see Claude Duet navigating a website, so a task like signing in may have stalled out. Now you can watch its browser, take over at any time, and hand it back to Claude after a step like signing or paying for something. In eligible countries, it can sign in to sites with logins you&#x27;ve saved in 1Password, and we plan to add a built-in password manager soon."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Duet's browser and secure form are also designed not to see your credentials. When you're done filling out the form, submit or clear it and Claude will pick it up from there using any account you've signed in to.",
+   "html": "Claude Duet&#x27;s browser and secure form are also designed not to see your credentials. When you&#x27;re done filling out the form, submit or clear it and Claude will pick it up from there using any account you&#x27;ve signed in to."
+  },
+  {
+   "type": "paragraph",
+   "text": "All of Claude Duet's active, saved, and past tasks are now in one place with the Tasks tab. While channels are where you talk about the work with Claude, Tasks are a shared to-do list between you and Claude where you see what's in progress and steer the work it's doing.",
+   "html": "All of Claude Duet&#x27;s active, saved, and past tasks are now in one place with the Tasks tab. While channels are where you talk about the work with Claude, Tasks are a shared to-do list between you and Claude where you see what&#x27;s in progress and steer the work it&#x27;s doing."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Stronger safeguards and controls",
+   "html": "Stronger safeguards and controls"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Duet draws on our years of security, safety, and privacy work on agents (opens in new tab) —both our own and the infrastructure businesses use to run theirs. It's designed to handle your information securely, with discretion. Before important actions, a separate safety system called a classifier checks that the action Claude Duet is about to take is in line with what you asked for. This is the same safeguard that protects Claude and Claude Code.",
+   "html": "Claude Duet draws on our years of <a href=\"https://claude.com/resources/articles/claude-duet-safety-privacy-and-security\">security, safety, and privacy work on agents (opens in new tab)</a>—both our own and the infrastructure businesses use to run theirs. It&#x27;s designed to handle your information securely, with discretion. Before important actions, a separate safety system called a classifier checks that the action Claude Duet is about to take is in line with what you asked for. This is the same safeguard that protects Claude and Claude Code."
+  },
+  {
+   "type": "paragraph",
+   "text": "You can delete your history or reset what it remembers, and it asks before it learns your writing style. We've also strengthened the safeguards that keep sensitive information where it belongs.",
+   "html": "You can delete your history or reset what it remembers, and it asks before it learns your writing style. We&#x27;ve also strengthened the safeguards that keep sensitive information where it belongs."
+  },
+  {
+   "type": "paragraph",
+   "text": "We're continuing to build upon these protections, and will share more about how we designed them in the coming days.",
+   "html": "We&#x27;re continuing to build upon these protections, and will share more about how we designed them in the coming days."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "How people use Claude Duet",
+   "html": "How people use Claude Duet"
+  },
+  {
+   "type": "paragraph",
+   "text": "We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.",
+   "html": "We&#x27;re hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company&#x27;s systems. With help carrying that load, they can do their best work."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Duet (opens in new tab)",
+   "href": "https://claude.com/product/claude-duet"
+  },
+  {
+   "text": "Claude Opus 5.5 (opens in new tab)",
+   "href": "https://www.anthropic.com/claude-opus-5-5"
+  },
+  {
+   "text": "contact sales form (opens in new tab)",
+   "href": "https://claude.com/contact-sales"
+  },
+  {
+   "text": "opened the research preview (opens in new tab)",
+   "href": "https://claude.com/resources/articles/claude-duet"
+  },
+  {
+   "text": "Claude Marketplace (opens in new tab)",
+   "href": "https://claude.com/marketplace/connectors-plugins"
+  },
+  {
+   "text": "security, safety, and privacy work on agents (opens in new tab)",
+   "href": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+  }
+ ],
+ "word_count": 1176,
+ "fetched_at": "2026-12-15T21:22:48+00:00"
+}

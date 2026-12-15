@@ -1,0 +1,77 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 86.64,
+   "title": "Overview of the operation"
+  },
+  {
+   "startTime": 192.32,
+   "title": "How the operation used A I and social media"
+  },
+  {
+   "startTime": 300.81,
+   "title": "How we’re responding"
+  },
+  {
+   "startTime": 498.16,
+   "title": "GTG-23003: Deceptive recruitment as a service"
+  },
+  {
+   "startTime": 546.5,
+   "title": "Details of the operation"
+  },
+  {
+   "startTime": 695.08,
+   "title": "How Claude was used in the operation"
+  },
+  {
+   "startTime": 902.69,
+   "title": "How Meta platforms were used in the operation"
+  },
+  {
+   "startTime": 1126.26,
+   "title": "Recruitment pipeline and tactics"
+  },
+  {
+   "startTime": 1344.91,
+   "title": "The OneClickVisa app"
+  },
+  {
+   "startTime": 1511.75,
+   "title": "The operation’s payment flows"
+  },
+  {
+   "startTime": 1739.84,
+   "title": "How recruits travel to Russia"
+  },
+  {
+   "startTime": 1919.85,
+   "title": "Contact with the FSB and the Russian military recruitment apparatus"
+  },
+  {
+   "startTime": 2009.86,
+   "title": "How the operation attempted to evade detection"
+  },
+  {
+   "startTime": 2092.53,
+   "title": "An accompanying influence operations campaign"
+  },
+  {
+   "startTime": 2313.63,
+   "title": "The company behind the operation"
+  },
+  {
+   "startTime": 2662.97,
+   "title": "Mitigations and next steps"
+  },
+  {
+   "startTime": 2803.82,
+   "title": "Outro"
+  }
+ ]
+}

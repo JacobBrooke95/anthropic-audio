@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 14:04:45 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:26:39 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,362 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Institute: Evidence from scaling agents at Anthropic</title>
+      <itunes:title>Institute: Evidence from scaling agents at Anthropic</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-12-15-scaling-agents/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/institute/scaling-agents</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.
+
+Source: https://www.anthropic.com/institute/scaling-agents
+Published December 15, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• The Anthropic Institute: https://www.anthropic.com/institute
+• written: https://www.anthropic.com/institute/recursive-self-improvement
+• about: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• before: https://www.anthropic.com/news/risk-report-updates
+• over 90%: https://www.anthropic.com/claude-fable-and-mythos-5-2
+• team of 1,000 agents: https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/
+• Epoch Capabilities Index: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• questions they once asked colleagues: https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
+• new hires ramp up faster: https://claude.com/blog/running-an-ai-native-engineering-org
+• We described: https://claude.dev/blog/how-we-made-claude-ai-faster/
+• in-house version control system: https://www.anthropic.com/engineering/redesigning-source-control
+• Economists have long studied: https://academic.oup.com/qje/article-abstract/113/4/1119/1916988
+• independent: https://www.tobyord.com/writing/swarm-scaling
+• research: https://metr.org/blog/2026-11-20-q4-2026-capability-update/#swarm-experiments
+• drug development research: https://www.anthropic.com/research/early-progress-drug-development
+• common standard: https://www.anthropic.com/news/model-hardware-standard-research-preview
+• calculated: https://www.anthropic.com/research/employment-at-anthropic
+• a separate post: https://www.anthropic.com/research/multi-agent-governance
+• We’ve seen that: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#keep-caution-from-piling-up
+• full report: https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf
+• one-page summary: https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-12-15-scaling-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/institute/scaling-agents">https://www.anthropic.com/institute/scaling-agents</a><br/><strong>Published:</strong> December 15, 2026 · The Anthropic Institute<br/><strong>Category:</strong> Institute report<br/><strong>Length:</strong> 4,982 words · 35 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/institute">The Anthropic Institute</a></li><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">written</a></li><li><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">about</a></li><li><a href="https://www.anthropic.com/news/risk-report-updates">before</a></li><li><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">over 90%</a></li><li><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">team of 1,000 agents</a></li><li><a href="https://epoch.ai/eci?view=graph&amp;tab=release-date">Epoch Capabilities Index</a></li><li><a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic">questions they once asked colleagues</a></li><li><a href="https://claude.com/blog/running-an-ai-native-engineering-org">new hires ramp up faster</a></li><li><a href="https://claude.dev/blog/how-we-made-claude-ai-faster/">We described</a></li><li><a href="https://www.anthropic.com/engineering/redesigning-source-control">in-house version control system</a></li><li><a href="https://academic.oup.com/qje/article-abstract/113/4/1119/1916988">Economists have long studied</a></li><li><a href="https://www.tobyord.com/writing/swarm-scaling">independent</a></li><li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/#swarm-experiments">research</a></li><li><a href="https://www.anthropic.com/research/early-progress-drug-development">drug development research</a></li><li><a href="https://www.anthropic.com/news/model-hardware-standard-research-preview">common standard</a></li><li><a href="https://www.anthropic.com/research/employment-at-anthropic">calculated</a></li><li><a href="https://www.anthropic.com/research/multi-agent-governance">a separate post</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#keep-caution-from-piling-up">We’ve seen that</a></li><li><a href="https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf">full report</a></li><li><a href="https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf">one-page summary</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-12-15-scaling-agents/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/institute-2026-12-15-scaling-agents.mp3" length="17751002" type="audio/mpeg"/>
+      <itunes:duration>2109</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/institute-2026-12-15-scaling-agents.jpg?v=d36f52c5"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-12-15-scaling-agents.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/institute-2026-12-15-scaling-agents.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.</itunes:subtitle>
+      <itunes:summary>Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.
+
+Source: https://www.anthropic.com/institute/scaling-agents
+Published December 15, 2026 · The Anthropic Institute
+
+Links referenced in the post:
+• The Anthropic Institute: https://www.anthropic.com/institute
+• written: https://www.anthropic.com/institute/recursive-self-improvement
+• about: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• before: https://www.anthropic.com/news/risk-report-updates
+• over 90%: https://www.anthropic.com/claude-fable-and-mythos-5-2
+• team of 1,000 agents: https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/
+• Epoch Capabilities Index: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• questions they once asked colleagues: https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
+• new hires ramp up faster: https://claude.com/blog/running-an-ai-native-engineering-org
+• We described: https://claude.dev/blog/how-we-made-claude-ai-faster/
+• in-house version control system: https://www.anthropic.com/engineering/redesigning-source-control
+• Economists have long studied: https://academic.oup.com/qje/article-abstract/113/4/1119/1916988
+• independent: https://www.tobyord.com/writing/swarm-scaling
+• research: https://metr.org/blog/2026-11-20-q4-2026-capability-update/#swarm-experiments
+• drug development research: https://www.anthropic.com/research/early-progress-drug-development
+• common standard: https://www.anthropic.com/news/model-hardware-standard-research-preview
+• calculated: https://www.anthropic.com/research/employment-at-anthropic
+• a separate post: https://www.anthropic.com/research/multi-agent-governance
+• We’ve seen that: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#keep-caution-from-piling-up
+• full report: https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf
+• one-page summary: https://assets.claude.com/cf59910693c2c7a052a0ba62959907ca1ec2fcc3.pdf
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/institute-2026-12-15-scaling-agents/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>195</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-12-15-scaling-agents.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/institute-2026-12-15-scaling-agents.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <itunes:title>News: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-15-disrupting-deceptive-recruitment-russia/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.
+
+Source: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+Published December 15, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• its own report: https://oai.link/disrupting-deceptive-war-recruitment-russia
+• have reported: http://politico.com/news/magazine/2026/09/25/latin-america-russia-ukraine-war-peru-01091907
+• Russian recruitment of foreign nationals: https://www.pbs.org/newshour/show/lured-by-russia-african-soldiers-end-up-on-deadly-front-lines-of-ukraine-war
+• Latin America: https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html
+• Amnesty International: https://www.amnesty.org/en/latest/news/2026/09/russia-recruitment-foreign-nationals-human-trafficking/
+• According to Meta: https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms
+• INPACT: https://www.investig-impact.org/
+• conduct: https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/
+• DOSAAF: https://en.wikipedia.org/wiki/DOSAAF
+• the local outlet CITE reported: https://cite.org.zw/zim-arrests-russia-recruiters-struggles-to-repatriate-deceased/
+• The Insider: https://theins.press/en/inv/289429
+• Archived here: https://archive.ph/9pwXa
+• archived here: https://web.archive.org/web/20260205191403/https://oneclickvisa.pro/
+• archived here: https://archive.ph/spo9t
+• All Eyes on Wagner: https://alleyesonwagner.org/2026/02/11/the-business-of-despair/
+• Indicators of Compromise: https://assets.claude.com/75a49f7dab893ae591e509fb1603a791255d61ea.zip
+• YARA rule: https://assets.claude.com/a7e20869b15c9d21dbed8dc5ab20224257df0d39.zip
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-15-disrupting-deceptive-recruitment-russia/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</a><br/><strong>Published:</strong> December 15, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 5,686 words · 47 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://oai.link/disrupting-deceptive-war-recruitment-russia">its own report</a></li><li><a href="http://politico.com/news/magazine/2026/09/25/latin-america-russia-ukraine-war-peru-01091907">have reported</a></li><li><a href="https://www.pbs.org/newshour/show/lured-by-russia-african-soldiers-end-up-on-deadly-front-lines-of-ukraine-war">Russian recruitment of foreign nationals</a></li><li><a href="https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html">Latin America</a></li><li><a href="https://www.amnesty.org/en/latest/news/2026/09/russia-recruitment-foreign-nationals-human-trafficking/">Amnesty International</a></li><li><a href="https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms">According to Meta</a></li><li><a href="https://www.investig-impact.org/">INPACT</a></li><li><a href="https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/">conduct</a></li><li><a href="https://en.wikipedia.org/wiki/DOSAAF">DOSAAF</a></li><li><a href="https://cite.org.zw/zim-arrests-russia-recruiters-struggles-to-repatriate-deceased/">the local outlet CITE reported</a></li><li><a href="https://theins.press/en/inv/289429">The Insider</a></li><li><a href="https://archive.ph/9pwXa">Archived here</a></li><li><a href="https://web.archive.org/web/20260205191403/https://oneclickvisa.pro/">archived here</a></li><li><a href="https://archive.ph/spo9t">archived here</a></li><li><a href="https://alleyesonwagner.org/2026/02/11/the-business-of-despair/">All Eyes on Wagner</a></li><li><a href="https://assets.claude.com/75a49f7dab893ae591e509fb1603a791255d61ea.zip">Indicators of Compromise</a></li><li><a href="https://assets.claude.com/a7e20869b15c9d21dbed8dc5ab20224257df0d39.zip">YARA rule</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-15-disrupting-deceptive-recruitment-russia/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-15-disrupting-deceptive-recruitment-russia.mp3" length="23345234" type="audio/mpeg"/>
+      <itunes:duration>2828</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-15-disrupting-deceptive-recruitment-russia.jpg?v=c8ac85db"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-15-disrupting-deceptive-recruitment-russia.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-15-disrupting-deceptive-recruitment-russia.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</itunes:subtitle>
+      <itunes:summary>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.
+
+Source: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+Published December 15, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• its own report: https://oai.link/disrupting-deceptive-war-recruitment-russia
+• have reported: http://politico.com/news/magazine/2026/09/25/latin-america-russia-ukraine-war-peru-01091907
+• Russian recruitment of foreign nationals: https://www.pbs.org/newshour/show/lured-by-russia-african-soldiers-end-up-on-deadly-front-lines-of-ukraine-war
+• Latin America: https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html
+• Amnesty International: https://www.amnesty.org/en/latest/news/2026/09/russia-recruitment-foreign-nationals-human-trafficking/
+• According to Meta: https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms
+• INPACT: https://www.investig-impact.org/
+• conduct: https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/
+• DOSAAF: https://en.wikipedia.org/wiki/DOSAAF
+• the local outlet CITE reported: https://cite.org.zw/zim-arrests-russia-recruiters-struggles-to-repatriate-deceased/
+• The Insider: https://theins.press/en/inv/289429
+• Archived here: https://archive.ph/9pwXa
+• archived here: https://web.archive.org/web/20260205191403/https://oneclickvisa.pro/
+• archived here: https://archive.ph/spo9t
+• All Eyes on Wagner: https://alleyesonwagner.org/2026/02/11/the-business-of-despair/
+• Indicators of Compromise: https://assets.claude.com/75a49f7dab893ae591e509fb1603a791255d61ea.zip
+• YARA rule: https://assets.claude.com/a7e20869b15c9d21dbed8dc5ab20224257df0d39.zip
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-15-disrupting-deceptive-recruitment-russia/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>191</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-15-disrupting-deceptive-recruitment-russia.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-15-disrupting-deceptive-recruitment-russia.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Anthropic Economic Index data release : December 2026</title>
+      <itunes:title>Research: Anthropic Economic Index data release : December 2026</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-data-release-december-2026/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.
+
+Source: https://www.anthropic.com/research/economic-index-data-release-december-2026
+Published December 15, 2026 · Anthropic Research
+
+Links referenced in the post:
+• Hugging Face: https://huggingface.co/datasets/Anthropic/EconomicIndex
+• Economic Index website: https://www.anthropic.com/economic-index
+• the appendix to our previous report: https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf
+• usage policy: https://www.anthropic.com/legal/aup
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-data-release-december-2026/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">https://www.anthropic.com/research/economic-index-data-release-december-2026</a><br/><strong>Published:</strong> December 15, 2026 · Anthropic Research<br/><strong>Length:</strong> 940 words · 10 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://huggingface.co/datasets/Anthropic/EconomicIndex">Hugging Face</a></li><li><a href="https://www.anthropic.com/economic-index">Economic Index website</a></li><li><a href="https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf">the appendix to our previous report</a></li><li><a href="https://www.anthropic.com/legal/aup">usage policy</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-data-release-december-2026/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-15-economic-index-data-release-december-2026.mp3" length="5793154" type="audio/mpeg"/>
+      <itunes:duration>624</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-15-economic-index-data-release-december-2026.jpg?v=7bcd35a0"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-data-release-december-2026.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-15-economic-index-data-release-december-2026.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</itunes:subtitle>
+      <itunes:summary>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.
+
+Source: https://www.anthropic.com/research/economic-index-data-release-december-2026
+Published December 15, 2026 · Anthropic Research
+
+Links referenced in the post:
+• Hugging Face: https://huggingface.co/datasets/Anthropic/EconomicIndex
+• Economic Index website: https://www.anthropic.com/economic-index
+• the appendix to our previous report: https://assets.claude.com/03ed1410f74a65ae4cc2a27120d0875e1e569535.pdf
+• usage policy: https://www.anthropic.com/legal/aup
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-data-release-december-2026/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>193</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-data-release-december-2026.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-data-release-december-2026.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Anthropic Economic Index report : Undercurrents</title>
+      <itunes:title>Research: Anthropic Economic Index report : Undercurrents</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-december-2026-report/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-december-2026-report</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+Source: https://www.anthropic.com/research/economic-index-december-2026-report
+Published December 15, 2026 · Anthropic Research · by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory
+
+Links referenced in the post:
+• our interviews with customers: https://www.anthropic.com/research/working-with-ai
+• investment: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6444363
+• faster than many expected: https://forecastingresearch.org/research/ai-progress-accuracy-update
+• junior employment has fallen: https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+• scientists: https://www.anthropic.com/research/how-researchers-use-claude
+• visible at Anthropic: https://www.anthropic.com/research/employment-at-anthropic
+• Census estimates: https://www.census.gov/hfp/btos/data_downloads
+• 2.8% per year since 2023: https://fred.stlouisfed.org/series/OPHNFB
+• observed exposure: https://www.anthropic.com/research/labor-market-impacts
+• Hobijn et al. (2025): https://doi.org/10.21033/ep-2025-1
+• Anthropic Economic Index Survey: https://www.anthropic.com/research/economic-index-survey-announcement
+• using AI to expand the scope of their roles: https://www.anthropic.com/research/81k-economics
+• Economic Index report: https://www.anthropic.com/research/economic-index-june-2026-report
+• unemployment rate at 4.0% today: https://www.bls.gov/news.release/archives/empsit_12042026.htm
+• workers earn a smaller share of the output: https://www.anthropic.com/institute/econ-scenarios
+• less than half of the gains: https://www.journals.uchicago.edu/doi/abs/10.1086/694153
+• higher earners: https://academic.oup.com/qje/article-abstract/134/3/1343/5420483
+• executives: https://doi.org/10.1257/aer.20240404
+• less negative: https://cepr.org/publications/dp22250
+• recent: https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf
+• research: https://www.dallasfed.org/research/papers/2026/wp2642
+• Survey of Consumer Expectations: https://www.newyorkfed.org/microeconomics/sce
+• 10% of workers: https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
+• another survey: https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx
+• National Student Clearinghouse: https://nscresearchcenter.org/
+• surveys of college students: https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx
+• Economic Index data: https://www.anthropic.com/research/economic-index-data-release-december-2026
+• cloud-based AI agents: https://claude.com/resources/articles/claude-duet
+• global call center employment began decreasing: https://www.reveliolabs.com/news/ai-and-work/after-a-decade-of-growth-global-call-center-employment-is-shrinking
+• Forecasting Research Institute asked AI experts: https://leap.forecastingresearch.org/forecasts/millennium-prize
+• proof: https://alpo.ge/remark.pdf
+• OpenAI: https://openai.com/index/perplexity-and-intelligence/
+• Anthropic: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+• here: https://www.anthropic.com/document/economic-index-december-2026-appendix
+• https://doi.org/10.17016/2380-7172.4032: https://doi.org/10.17016/2380-7172.4032
+• https://doi.org/10.21916/mlr.2022.10: https://doi.org/10.21916/mlr.2022.10
+• https://doi.org/10.3386/w31515: https://doi.org/10.3386/w31515
+• https://doi.org/10.3386/w28731: https://doi.org/10.3386/w28731
+• https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf: https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
+• https://doi.org/10.3386/w34995: https://doi.org/10.3386/w34995
+
+Full text + trans…</description>
+      <content:encoded><![CDATA[<p>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/economic-index-december-2026-report">https://www.anthropic.com/research/economic-index-december-2026-report</a><br/><strong>Published:</strong> December 15, 2026 · Anthropic Research<br/><strong>Authors:</strong> Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory<br/><strong>Length:</strong> 7,406 words · 1h 18m</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-with-ai">our interviews with customers</a></li><li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6444363">investment</a></li><li><a href="https://forecastingresearch.org/research/ai-progress-accuracy-update">faster than many expected</a></li><li><a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf">junior employment has fallen</a></li><li><a href="https://www.anthropic.com/research/how-researchers-use-claude">scientists</a></li><li><a href="https://www.anthropic.com/research/employment-at-anthropic">visible at Anthropic</a></li><li><a href="https://www.census.gov/hfp/btos/data_downloads">Census estimates</a></li><li><a href="https://fred.stlouisfed.org/series/OPHNFB">2.8% per year since 2023</a></li><li><a href="https://www.anthropic.com/research/labor-market-impacts">observed exposure</a></li><li><a href="https://doi.org/10.21033/ep-2025-1">Hobijn et al. (2025)</a></li><li><a href="https://www.anthropic.com/research/economic-index-survey-announcement">Anthropic Economic Index Survey</a></li><li><a href="https://www.anthropic.com/research/81k-economics">using AI to expand the scope of their roles</a></li><li><a href="https://www.anthropic.com/research/economic-index-june-2026-report">Economic Index report</a></li><li><a href="https://www.bls.gov/news.release/archives/empsit_12042026.htm">unemployment rate at 4.0% today</a></li><li><a href="https://www.anthropic.com/institute/econ-scenarios">workers earn a smaller share of the output</a></li><li><a href="https://www.journals.uchicago.edu/doi/abs/10.1086/694153">less than half of the gains</a></li><li><a href="https://academic.oup.com/qje/article-abstract/134/3/1343/5420483">higher earners</a></li><li><a href="https://doi.org/10.1257/aer.20240404">executives</a></li><li><a href="https://cepr.org/publications/dp22250">less negative</a></li><li><a href="https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf">recent</a></li><li><a href="https://www.dallasfed.org/research/papers/2026/wp2642">research</a></li><li><a href="https://www.newyorkfed.org/microeconomics/sce">Survey of Consumer Expectations</a></li><li><a href="https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx">10% of workers</a></li><li><a href="https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx">another survey</a></li><li><a href="https://nscresearchcenter.org/">National Student Clearinghouse</a></li><li><a href="https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx">surveys of college students</a></li><li><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Economic Index data</a></li><li><a href="https://claude.com/resources/articles/claude-duet">cloud-based AI agents</a></li><li><a href="https://www.reveliolabs.com/news/ai-and-work/after-a-decade-of-growth-global-call-center-employment-is-shrinking">global call center employment began decreasing</a></li><li><a href="https://leap.forecastingresearch.org/forecasts/millennium-prize">Forecasting Research Institute asked AI experts</a></li><li><a href="https://alpo.ge/remark.pdf">proof</a></li><li><a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI</a></li><li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic</a></li><li><a href="https://www.anthropic.com/document/economic-index-december-2026-appendix">here</a></li><li><a href="https://doi.org/10.17016/2380-7172.4032">https://doi.org/10.17016/2380-7172.4032</a></li><li><a href="https://doi.org/10.21916/mlr.2022.10">https://doi.org/10.21916/mlr.2022.10</a></li><li><a href="https://doi.org/10.3386/w31515">https://doi.org/10.3386/w31515</a></li><li><a href="https://doi.org/10.3386/w28731">https://doi.org/10.3386/w28731</a></li><li><a href="https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf">https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf</a></li><li><a href="https://doi.org/10.3386/w34995">https://doi.org/10.3386/w34995</a></li><li><a href="https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209">https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209</a></li><li><a href="https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf">https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf</a></li><li><a href="https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth">https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth</a></li><li><a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/">https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/</a></li><li><a href="https://doi.org/10.3386/w33508">https://doi.org/10.3386/w33508</a></li><li><a href="https://doi.org/10.17016/2380-7172.3724">https://doi.org/10.17016/2380-7172.3724</a></li><li><a href="https://doi.org/10.21916/mlr.2023.26">https://doi.org/10.21916/mlr.2023.26</a></li><li><a href="https://www.dallasfed.org/research/economics/2026/0707">https://www.dallasfed.org/research/economics/2026/0707</a></li><li><a href="https://doi.org/10.3386/w35275">https://doi.org/10.3386/w35275</a></li><li><a href="https://doi.org/10.24149/wp2642">https://doi.org/10.24149/wp2642</a></li><li><a href="https://doi.org/10.21916/mlr.2022.27">https://doi.org/10.21916/mlr.2022.27</a></li><li><a href="https://doi.org/10.24148/wp2012-19">https://doi.org/10.24148/wp2012-19</a></li><li><a href="https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/">https://www.frbsf.org/research-and-insights/publications/economic-letter/2024/01/does-working-from-home-boost-productivity-growth/</a></li><li><a href="https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx">https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx</a></li><li><a href="https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity">https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity</a></li><li><a href="https://doi.org/10.26509/frbc-ec-202606">https://doi.org/10.26509/frbc-ec-202606</a></li><li><a href="https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro">https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro</a></li><li><a href="https://doi.org/10.1787/734a5e68-en">https://doi.org/10.1787/734a5e68-en</a></li><li><a href="https://doi.org/10.1787/7d1b78b8-en">https://doi.org/10.1787/7d1b78b8-en</a></li><li><a href="https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real">https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-15-economic-index-december-2026-report/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-15-economic-index-december-2026-report.mp3" length="38503926" type="audio/mpeg"/>
+      <itunes:duration>4718</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-15-economic-index-december-2026-report.jpg?v=9d1d0636"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-december-2026-report.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-15-economic-index-december-2026-report.json" type="application/json+chapters"/>
+      <itunes:author>Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory</itunes:author>
+      <itunes:subtitle>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</itunes:subtitle>
+      <itunes:summary>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+Source: https://www.anthropic.com/research/economic-index-december-2026-report
+Published December 15, 2026 · Anthropic Research · by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory
+
+Links referenced in the post:
+• our interviews with customers: https://www.anthropic.com/research/working-with-ai
+• investment: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6444363
+• faster than many expected: https://forecastingresearch.org/research/ai-progress-accuracy-update
+• junior employment has fallen: https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+• scientists: https://www.anthropic.com/research/how-researchers-use-claude
+• visible at Anthropic: https://www.anthropic.com/research/employment-at-anthropic
+• Census estimates: https://www.census.gov/hfp/btos/data_downloads
+• 2.8% per year since 2023: https://fred.stlouisfed.org/series/OPHNFB
+• observed exposure: https://www.anthropic.com/research/labor-market-impacts
+• Hobijn et al. (2025): https://doi.org/10.21033/ep-2025-1
+• Anthropic Economic Index Survey: https://www.anthropic.com/research/economic-index-survey-announcement
+• using AI to expand the scope of their roles: https://www.anthropic.com/research/81k-economics
+• Economic Index report: https://www.anthropic.com/research/economic-index-june-2026-report
+• unemployment rate at 4.0% today: https://www.bls.gov/news.release/archives/empsit_12042026.htm
+• workers earn a smaller share of the output: https://www.anthropic.com/institute/econ-scenarios
+• less than half of the gains: https://www.journals.uchicago.edu/doi/abs/10.1086/694153
+• higher earners: https://academic.oup.com/qje/article-abstract/134/3/1343/5420483
+• executives: https://doi.org/10.1257/aer.20240404
+• less negative: https://cepr.org/publications/dp22250
+• recent: https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf
+• research: https://www.dallasfed.org/research/papers/2026/wp2642
+• Survey of Consumer Expectations: https://www.newyorkfed.org/microeconomics/sce
+• 10% of workers: https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
+• another survey: https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx
+• National Student Clearinghouse: https://nscresearchcenter.org/
+• surveys of college students: https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx
+• Economic Index data: https://www.anthropic.com/research/economic-index-data-release-december-2026
+• cloud-based AI agents: https://claude.com/resources/articles/claude-duet
+• global call center employment began decreasing: https://www.reveliolabs.com/news/ai-and-work/after-a-decade-of-growth-global-call-center-employment-is-shrinking
+• Forecasting Research Institute asked AI experts: https://leap.forecastingresearch.org/forecasts/millennium-prize
+• proof: https://alpo.ge/remark.pdf
+• OpenAI: https://openai.com/index/perplexity-and-intelligence/
+• Anthropic: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+• here: https://www.anthropic.com/document/economic-index-december-2026-appendix
+• https://doi.org/10.17016/2380-7172.4032: https://doi.org/10.17016/2380-7172.4032
+• https://doi.org/10.21916/mlr.2022.10: https://doi.org/10.21916/mlr.2022.10
+• https://doi.org/10.3386/w31515: https://doi.org/10.3386/w31515
+• https://doi.org/10.3386/w28731: https://doi.org/10.3386/w28731
+• https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf: https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
+• https://doi.org/10.3386/w34995: https://doi.org/10.3386/w34995
+
+Full text + trans…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>194</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-december-2026-report.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-15-economic-index-december-2026-report.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Introducing a model router for Claude Enterprise</title>
+      <itunes:title>Claude Blog: Introducing a model router for Claude Enterprise</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-14-auto-model-router/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/auto-model-router</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
+
+Source: https://claude.com/resources/articles/auto-model-router
+Published December 14, 2026 · Claude Blog
+
+Links referenced in the post:
+• unified Claude experience: https://claude.com/resources/articles/unified-claude-enterprise
+• Help Center: https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-14-auto-model-router/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/auto-model-router">https://claude.com/resources/articles/auto-model-router</a><br/><strong>Published:</strong> December 14, 2026 · Claude Blog<br/><strong>Length:</strong> 710 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/unified-claude-enterprise">unified Claude experience</a></li><li><a href="https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta">Help Center</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-14-auto-model-router/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-14-auto-model-router.mp3" length="3438685" type="audio/mpeg"/>
+      <itunes:duration>334</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-14-auto-model-router.jpg?v=c6467c77"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-14-auto-model-router.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-14-auto-model-router.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.</itunes:subtitle>
+      <itunes:summary>A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.
+
+Source: https://claude.com/resources/articles/auto-model-router
+Published December 14, 2026 · Claude Blog
+
+Links referenced in the post:
+• unified Claude experience: https://claude.com/resources/articles/unified-claude-enterprise
+• Help Center: https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-14-auto-model-router/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>199</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-14-auto-model-router.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-14-auto-model-router.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: Recursive self-improvement and the pace of AI progress</title>
       <itunes:title>Research: Recursive self-improvement and the pace of AI progress</itunes:title>
@@ -69,6 +425,296 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>184</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <itunes:title>News: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-10-risk-report-updates/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
+
+Source: https://www.anthropic.com/news/risk-report-updates
+Published December 10, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Risk Report: https://www.anthropic.com/aug-2026-risk-report
+• here: https://www.anthropic.com/dec-2026-alignment-risk-update
+• here: https://www.anthropic.com/dec-2026-aird-risk-update
+• wrote in a recent essay: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-10-risk-report-updates/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/news/risk-report-updates">https://www.anthropic.com/news/risk-report-updates</a><br/><strong>Published:</strong> December 10, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 802 words · 6 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/aug-2026-risk-report">Risk Report</a></li><li><a href="https://www.anthropic.com/dec-2026-alignment-risk-update">here</a></li><li><a href="https://www.anthropic.com/dec-2026-aird-risk-update">here</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">wrote in a recent essay</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-10-risk-report-updates/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-10-risk-report-updates.mp3" length="3844122" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-10-risk-report-updates.jpg?v=7b0429c4"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-10-risk-report-updates.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-10-risk-report-updates.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</itunes:subtitle>
+      <itunes:summary>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
+
+Source: https://www.anthropic.com/news/risk-report-updates
+Published December 10, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• Risk Report: https://www.anthropic.com/aug-2026-risk-report
+• here: https://www.anthropic.com/dec-2026-alignment-risk-update
+• here: https://www.anthropic.com/dec-2026-aird-risk-update
+• wrote in a recent essay: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-10-risk-report-updates/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>192</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-10-risk-report-updates.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-10-risk-report-updates.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Understanding the acceleration in AI capabilities</title>
+      <itunes:title>Research: Understanding the acceleration in AI capabilities</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-acceleration-in-ai-capabilities/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+
+Source: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+Published December 10, 2026 · Anthropic Research · by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+Links referenced in the post:
+• foothills of the singularity: https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age
+• warned: https://darioamodei.com/post/we-must-pace-the-frontier
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• speeding up AI research: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• latest estimates: https://anthropic.com/dec-2026-aird-risk-update
+• get harder over time: https://web.stanford.edu/~chadj/IdeaPF.pdf
+• Epoch AI: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• country of geniuses in a datacenter: https://darioamodei.com/essay/machines-of-loving-grace
+• has roughly doubled: https://epoch.ai/data/eci-documentation/faq
+• time horizon: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+• a week of human work today: https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview
+• recently announced: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• read here: https://anthropic.com/research/working-papers/2026-04
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-acceleration-in-ai-capabilities/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">https://www.anthropic.com/research/acceleration-in-ai-capabilities</a><br/><strong>Published:</strong> December 10, 2026 · Anthropic Research<br/><strong>Authors:</strong> Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory<br/><strong>Length:</strong> 1,292 words · 10 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age">foothills of the singularity</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier">warned</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">pace the frontier</a></li><li><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">speeding up AI research</a></li><li><a href="https://anthropic.com/dec-2026-aird-risk-update">latest estimates</a></li><li><a href="https://web.stanford.edu/~chadj/IdeaPF.pdf">get harder over time</a></li><li><a href="https://epoch.ai/eci?view=graph&amp;tab=release-date">Epoch AI</a></li><li><a href="https://darioamodei.com/essay/machines-of-loving-grace">country of geniuses in a datacenter</a></li><li><a href="https://epoch.ai/data/eci-documentation/faq">has roughly doubled</a></li><li><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">time horizon</a></li><li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview">a week of human work today</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles">recently announced</a></li><li><a href="https://anthropic.com/research/working-papers/2026-04">read here</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-acceleration-in-ai-capabilities/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-10-acceleration-in-ai-capabilities.mp3" length="5685931" type="audio/mpeg"/>
+      <itunes:duration>627</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-10-acceleration-in-ai-capabilities.jpg?v=633946b3"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-acceleration-in-ai-capabilities.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-10-acceleration-in-ai-capabilities.json" type="application/json+chapters"/>
+      <itunes:author>Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory</itunes:author>
+      <itunes:subtitle>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?</itunes:subtitle>
+      <itunes:summary>Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+
+Source: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+Published December 10, 2026 · Anthropic Research · by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+Links referenced in the post:
+• foothills of the singularity: https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age
+• warned: https://darioamodei.com/post/we-must-pace-the-frontier
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• speeding up AI research: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• latest estimates: https://anthropic.com/dec-2026-aird-risk-update
+• get harder over time: https://web.stanford.edu/~chadj/IdeaPF.pdf
+• Epoch AI: https://epoch.ai/eci?view=graph&amp;tab=release-date
+• country of geniuses in a datacenter: https://darioamodei.com/essay/machines-of-loving-grace
+• has roughly doubled: https://epoch.ai/data/eci-documentation/faq
+• time horizon: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+• a week of human work today: https://metr.org/blog/2026-11-20-q4-2026-capability-update/#overview
+• recently announced: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• read here: https://anthropic.com/research/working-papers/2026-04
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-acceleration-in-ai-capabilities/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>196</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-acceleration-in-ai-capabilities.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-10-acceleration-in-ai-capabilities.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Work has a new rhythm with Claude Duet</title>
+      <itunes:title>Claude Blog: Work has a new rhythm with Claude Duet</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-10-claude-duet-waitlist-lifted/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-duet-waitlist-lifted</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
+
+Source: https://claude.com/resources/articles/claude-duet-waitlist-lifted
+Published December 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Duet (opens in new tab): https://claude.com/product/claude-duet
+• Claude Opus 5.5 (opens in new tab): https://www.anthropic.com/claude-opus-5-5
+• contact sales form (opens in new tab): https://claude.com/contact-sales
+• opened the research preview (opens in new tab): https://claude.com/resources/articles/claude-duet
+• Claude Marketplace (opens in new tab): https://claude.com/marketplace/connectors-plugins
+• security, safety, and privacy work on agents (opens in new tab): https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-10-claude-duet-waitlist-lifted/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It&#x27;s available in 150+ countries on Pro, Max, Ultra, and Team plans.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">https://claude.com/resources/articles/claude-duet-waitlist-lifted</a><br/><strong>Published:</strong> December 10, 2026 · Claude Blog<br/><strong>Length:</strong> 1,176 words · 7 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/product/claude-duet">Claude Duet (opens in new tab)</a></li><li><a href="https://www.anthropic.com/claude-opus-5-5">Claude Opus 5.5 (opens in new tab)</a></li><li><a href="https://claude.com/contact-sales">contact sales form (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-duet">opened the research preview (opens in new tab)</a></li><li><a href="https://claude.com/marketplace/connectors-plugins">Claude Marketplace (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-duet-safety-privacy-and-security">security, safety, and privacy work on agents (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-10-claude-duet-waitlist-lifted/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-10-claude-duet-waitlist-lifted.mp3" length="4458916" type="audio/mpeg"/>
+      <itunes:duration>464</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-10-claude-duet-waitlist-lifted.jpg?v=140f8d65"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-10-claude-duet-waitlist-lifted.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-10-claude-duet-waitlist-lifted.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.</itunes:subtitle>
+      <itunes:summary>Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.
+
+Source: https://claude.com/resources/articles/claude-duet-waitlist-lifted
+Published December 10, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude Duet (opens in new tab): https://claude.com/product/claude-duet
+• Claude Opus 5.5 (opens in new tab): https://www.anthropic.com/claude-opus-5-5
+• contact sales form (opens in new tab): https://claude.com/contact-sales
+• opened the research preview (opens in new tab): https://claude.com/resources/articles/claude-duet
+• Claude Marketplace (opens in new tab): https://claude.com/marketplace/connectors-plugins
+• security, safety, and privacy work on agents (opens in new tab): https://claude.com/resources/articles/claude-duet-safety-privacy-and-security
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-10-claude-duet-waitlist-lifted/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>200</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-10-claude-duet-waitlist-lifted.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-10-claude-duet-waitlist-lifted.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: The political economy of multi-agent governance</title>
+      <itunes:title>Research: The political economy of multi-agent governance</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-09-multi-agent-governance/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Source: https://www.anthropic.com/research/multi-agent-governance
+Published December 9, 2026 · Anthropic Research · by Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli
+
+Links referenced in the post:
+• advances: https://www.anthropic.com/research/claude-black-hole-physics
+• in science: https://www.anthropic.com/research/early-progress-drug-development
+• sharing our data: https://github.com/anthropics/multi-agent-political-economy
+• Hardin: https://www.science.org/doi/10.1126/science.162.3859.1243
+• Ostrom: https://doi.org/10.1017/CBO9780511807763
+• others: https://arxiv.org/abs/2404.16698
+• Anthropic Insights: https://www.anthropic.com/research/clio
+• Hardin 1968: https://doi.org/10.1126/science.162.3859.1243
+• Demsetz 1967: https://www.jstor.org/stable/1821637
+• Pigou 1920: https://archive.org/details/economicsofwelfa00pigouoft
+• peer sanctions: https://www.cambridge.org/core/journals/american-political-science-review/article/abs/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254
+• Appendix A: https://www.anthropic.com/document/appendix-multi-agent-governance
+• classic bystander studies: https://doi.org/10.1037/h0025589
+• Farrell 1987: https://www.jstor.org/stable/2555533
+• Van Huyck, Gillette, and Battalio 1992: https://www.sciencedirect.com/science/article/abs/pii/089982569290040Y
+• Lewis 1969: https://onlinelibrary.wiley.com/doi/book/10.1002/9780470693711
+• Kaplan, Ruffle, and Shtudiner 2018: https://www.sciencedirect.com/science/article/abs/pii/S0167268118302130?via%3Dihub
+• information cascade: https://www.journals.uchicago.edu/doi/10.1086/261849
+• goes along: https://academic.oup.com/qje/article-abstract/107/3/797/1873520?redirectedFrom=fulltext
+• Hall, Thompson, Fouirnaies, and Handan-Nader (2026): https://freesystems.substack.com/p/extraordinary-multi-agent-delusions
+• classic models: https://www.jstor.org/stable/2951328
+• models: https://www.aeaweb.org/articles?id=10.1257/aer.20170914
+• prior research: https://arxiv.org/abs/2610.25814
+• prior studies: https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1508
+• share that game theory would predict: https://www.jstor.org/stable/174243
+• See Appendices A–D here: https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-09-multi-agent-governance/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/multi-agent-governance">https://www.anthropic.com/research/multi-agent-governance</a><br/><strong>Published:</strong> December 9, 2026 · Anthropic Research<br/><strong>Authors:</strong> Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli<br/><strong>Length:</strong> 6,435 words · 49 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/claude-black-hole-physics">advances</a></li><li><a href="https://www.anthropic.com/research/early-progress-drug-development">in science</a></li><li><a href="https://github.com/anthropics/multi-agent-political-economy">sharing our data</a></li><li><a href="https://www.science.org/doi/10.1126/science.162.3859.1243">Hardin</a></li><li><a href="https://doi.org/10.1017/CBO9780511807763">Ostrom</a></li><li><a href="https://arxiv.org/abs/2404.16698">others</a></li><li><a href="https://www.anthropic.com/research/clio">Anthropic Insights</a></li><li><a href="https://doi.org/10.1126/science.162.3859.1243">Hardin 1968</a></li><li><a href="https://www.jstor.org/stable/1821637">Demsetz 1967</a></li><li><a href="https://archive.org/details/economicsofwelfa00pigouoft">Pigou 1920</a></li><li><a href="https://www.cambridge.org/core/journals/american-political-science-review/article/abs/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254">peer sanctions</a></li><li><a href="https://www.anthropic.com/document/appendix-multi-agent-governance">Appendix A</a></li><li><a href="https://doi.org/10.1037/h0025589">classic bystander studies</a></li><li><a href="https://www.jstor.org/stable/2555533">Farrell 1987</a></li><li><a href="https://www.sciencedirect.com/science/article/abs/pii/089982569290040Y">Van Huyck, Gillette, and Battalio 1992</a></li><li><a href="https://onlinelibrary.wiley.com/doi/book/10.1002/9780470693711">Lewis 1969</a></li><li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0167268118302130?via%3Dihub">Kaplan, Ruffle, and Shtudiner 2018</a></li><li><a href="https://www.journals.uchicago.edu/doi/10.1086/261849">information cascade</a></li><li><a href="https://academic.oup.com/qje/article-abstract/107/3/797/1873520?redirectedFrom=fulltext">goes along</a></li><li><a href="https://freesystems.substack.com/p/extraordinary-multi-agent-delusions">Hall, Thompson, Fouirnaies, and Handan-Nader (2026)</a></li><li><a href="https://www.jstor.org/stable/2951328">classic models</a></li><li><a href="https://www.aeaweb.org/articles?id=10.1257/aer.20170914">models</a></li><li><a href="https://arxiv.org/abs/2610.25814">prior research</a></li><li><a href="https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1508">prior studies</a></li><li><a href="https://www.jstor.org/stable/174243">share that game theory would predict</a></li><li><a href="https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf">See Appendices A–D here</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-09-multi-agent-governance/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-09-multi-agent-governance.mp3" length="24514916" type="audio/mpeg"/>
+      <itunes:duration>2969</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-09-multi-agent-governance.jpg?v=31172799"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-09-multi-agent-governance.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-09-multi-agent-governance.json" type="application/json+chapters"/>
+      <itunes:author>Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli</itunes:author>
+      <itunes:subtitle>Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”</itunes:subtitle>
+      <itunes:summary>Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”
+
+Source: https://www.anthropic.com/research/multi-agent-governance
+Published December 9, 2026 · Anthropic Research · by Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli
+
+Links referenced in the post:
+• advances: https://www.anthropic.com/research/claude-black-hole-physics
+• in science: https://www.anthropic.com/research/early-progress-drug-development
+• sharing our data: https://github.com/anthropics/multi-agent-political-economy
+• Hardin: https://www.science.org/doi/10.1126/science.162.3859.1243
+• Ostrom: https://doi.org/10.1017/CBO9780511807763
+• others: https://arxiv.org/abs/2404.16698
+• Anthropic Insights: https://www.anthropic.com/research/clio
+• Hardin 1968: https://doi.org/10.1126/science.162.3859.1243
+• Demsetz 1967: https://www.jstor.org/stable/1821637
+• Pigou 1920: https://archive.org/details/economicsofwelfa00pigouoft
+• peer sanctions: https://www.cambridge.org/core/journals/american-political-science-review/article/abs/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254
+• Appendix A: https://www.anthropic.com/document/appendix-multi-agent-governance
+• classic bystander studies: https://doi.org/10.1037/h0025589
+• Farrell 1987: https://www.jstor.org/stable/2555533
+• Van Huyck, Gillette, and Battalio 1992: https://www.sciencedirect.com/science/article/abs/pii/089982569290040Y
+• Lewis 1969: https://onlinelibrary.wiley.com/doi/book/10.1002/9780470693711
+• Kaplan, Ruffle, and Shtudiner 2018: https://www.sciencedirect.com/science/article/abs/pii/S0167268118302130?via%3Dihub
+• information cascade: https://www.journals.uchicago.edu/doi/10.1086/261849
+• goes along: https://academic.oup.com/qje/article-abstract/107/3/797/1873520?redirectedFrom=fulltext
+• Hall, Thompson, Fouirnaies, and Handan-Nader (2026): https://freesystems.substack.com/p/extraordinary-multi-agent-delusions
+• classic models: https://www.jstor.org/stable/2951328
+• models: https://www.aeaweb.org/articles?id=10.1257/aer.20170914
+• prior research: https://arxiv.org/abs/2610.25814
+• prior studies: https://www.aeaweb.org/articles?id=10.1257/aer.91.5.1508
+• share that game theory would predict: https://www.jstor.org/stable/174243
+• See Appendices A–D here: https://assets.claude.com/370ca1b8e459f5a9ad719f95eaca28eddcc0edfd.pdf
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-09-multi-agent-governance/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>197</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-09-multi-agent-governance.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-09-multi-agent-governance.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Keep agents working while they wait for tools</title>
+      <itunes:title>Claude Blog: Keep agents working while they wait for tools</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-09-async-tools/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/async-tools</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.
+
+Source: https://claude.com/resources/articles/async-tools
+Published December 9, 2026 · Claude Blog
+
+Links referenced in the post:
+• read the documentation: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-09-async-tools/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/async-tools">https://claude.com/resources/articles/async-tools</a><br/><strong>Published:</strong> December 9, 2026 · Claude Blog<br/><strong>Length:</strong> 318 words · 2 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools">read the documentation</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-09-async-tools/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-09-async-tools.mp3" length="2124147" type="audio/mpeg"/>
+      <itunes:duration>168</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-09-async-tools.jpg?v=6ca6c967"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-09-async-tools.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-09-async-tools.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.</itunes:subtitle>
+      <itunes:summary>Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.
+
+Source: https://claude.com/resources/articles/async-tools
+Published December 9, 2026 · Claude Blog
+
+Links referenced in the post:
+• read the documentation: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-09-async-tools/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>198</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-09-async-tools.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-09-async-tools.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Research: A new dwarf planet, hidden in public data</title>

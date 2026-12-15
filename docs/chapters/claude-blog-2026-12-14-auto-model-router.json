@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 89.25,
+   "title": "Matching the model to the task"
+  },
+  {
+   "startTime": 187.97,
+   "title": "Managing cost"
+  },
+  {
+   "startTime": 244.76,
+   "title": "Measuring impact"
+  },
+  {
+   "startTime": 261.32,
+   "title": "Managing Auto access"
+  },
+  {
+   "startTime": 306.51,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 312.91,
+   "title": "Outro"
+  }
+ ]
+}

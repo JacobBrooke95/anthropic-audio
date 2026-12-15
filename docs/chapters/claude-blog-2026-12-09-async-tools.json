@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 46.59,
+   "title": "How async tools work"
+  },
+  {
+   "startTime": 114.01,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 147.82,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 144.49,
+   "title": "Five classic collective failures"
+  },
+  {
+   "startTime": 238.42,
+   "title": "Tragedy of the commons"
+  },
+  {
+   "startTime": 926.22,
+   "title": "Rule proliferation"
+  },
+  {
+   "startTime": 1414.47,
+   "title": "Coordination failures"
+  },
+  {
+   "startTime": 2015.06,
+   "title": "Information cascades"
+  },
+  {
+   "startTime": 2363.0,
+   "title": "Free riding"
+  },
+  {
+   "startTime": 2793.89,
+   "title": "Conclusion: Building a research agenda for the political economy of multi-agent systems"
+  },
+  {
+   "startTime": 2942.44,
+   "title": "Appendix"
+  },
+  {
+   "startTime": 2947.57,
+   "title": "Outro"
+  }
+ ]
+}

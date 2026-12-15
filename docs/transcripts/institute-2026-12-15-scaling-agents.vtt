@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.415
+This is Anthropic, Read Aloud. Today: Evidence from scaling agents at Anthropic.
+
+2
+00:00:08.715 --> 00:00:11.233
+Evidence from scaling agents at Anthropic.
+
+3
+00:00:11.683 --> 00:00:18.312
+Eight months of agents at work at Anthropic, and what larger agent teams add in A I research and beyond.
+
+4
+00:00:18.762 --> 00:00:23.623
+From The Anthropic Institute, published December 15, 2026.
+
+5
+00:00:24.623 --> 00:00:26.833
+Dec 15, 2026
+
+6
+00:00:27.283 --> 00:00:32.510
+What eight months of agents at work tells us about the future of A I in scientific research.
+
+7
+00:00:32.960 --> 00:00:38.507
+For most of history, scientists mapped the unknown only as fast as they could explore it themselves.
+
+8
+00:00:38.957 --> 00:00:43.450
+Early A I systems, like chatbots, could help a little bit, one step at a time.
+
+9
+00:00:43.900 --> 00:00:48.249
+Now, we can work with teams of A I agents to accomplish much larger goals.
+
+10
+00:00:48.699 --> 00:00:55.504
+Agents can try many paths at once. Many don’t lead anywhere, but the agent teams learn from each of their attempts.
+
+11
+00:00:55.954 --> 00:01:01.266
+Once a team has found a way through, researchers can follow that path to determine new questions.
+
+12
+00:01:01.716 --> 00:01:07.690
+We think researchers will begin to direct many more agent teams, across a much wider range of fields.
+
+13
+00:01:08.140 --> 00:01:11.612
+This may help them map the unknown much more quickly than before.
+
+14
+00:01:12.062 --> 00:01:12.853
+Researcher.
+
+15
+00:01:13.093 --> 00:01:13.749
+Agent.
+
+16
+00:01:13.989 --> 00:01:14.616
+Worked.
+
+17
+00:01:14.856 --> 00:01:15.567
+Dead end.
+
+18
+00:01:15.807 --> 00:01:16.439
+Scope.
+
+19
+00:01:16.889 --> 00:01:21.256
+PublishedDec 15, 2026Team The Anthropic Institute
+
+20
+00:01:21.706 --> 00:01:36.319
+Claude is doing more and more of the work at Anthropic. It is accelerating our A I research and development (R and D), as we’ve written about before, as well as our product development, early forays into scientific research, and much else.
+
+21
+00:01:36.439 --> 00:01:52.931
+In each of these domains, we’re working with agent teams: many instances of Claude that carry out tasks largely by coordinating among themselves. In this post, we describe in more detail how important these teams are at Anthropic, and what it’s like to work with them.
+
+22
+00:01:53.051 --> 00:02:11.276
+In particular, we find that scaling up agent teams offers a predictable way of improving A I capabilities, which we measure with a “team scaling factor.” We also see early evidence that these teams could have promising implications for scientific research and discovery much more widely.
+
+23
+00:02:11.726 --> 00:02:13.459
+In more detail, we find that:
+
+24
+00:02:13.909 --> 00:02:34.069
+Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43000 agents running at any one time, compared with about 5300 employees. About three-quarters of agents now work in teams of 10 or more.
+
+25
+00:02:34.309 --> 00:02:55.535
+A growing share of agent work is long-running and open-ended. From March to October, work that would take a person a workweek or more grew from 4 percent to about 70 percent of agents’ output. Work with no clear specification also grew, from 5 percent to 41 percent of sessions in which agents successfully collaborated with people.
+
+26
+00:02:55.775 --> 00:03:11.466
+The main benefit of larger agent teams is that they allow researchers to complete tasks more quickly. We can use a “team scaling factor” to measure how much faster a larger agent team reaches a given level of performance than a smaller team does.
+
+27
+00:03:11.586 --> 00:03:29.335
+Across many tests modeled on A I R and D, engineering, math, and science tasks, we find that larger teams reach that level many times faster for only a little more computing power. With enough time, however, smaller teams can eventually match the performance of larger ones.
+
+28
+00:03:29.575 --> 00:03:48.745
+Early tests suggest that larger agent teams can also speed up work in sciences beyond A I. In a test modeled on early drug development research with our life sciences partners, a team of 100 agents matched the predicted antibody design quality of a team of 10 in about half the time.
+
+29
+00:03:49.545 --> 00:03:51.257
+Agents at work at Anthropic.
+
+30
+00:03:51.707 --> 00:04:10.962
+Agents do much of the work at Anthropic. We previously reported that agents author over 90 percent of the changes merged (accepted) into our main codebase, and that the code merged per contributor per day in the second quarter of 2026 was about eight times the average before 2025.
+
+31
+00:04:11.082 --> 00:04:24.067
+We use large agent teams for a very wide range of work, including setting a team of 1000 agents on the task of formalizing a mathematical proof of Fermat’s Last Theorem in 30 hours.
+
+32
+00:04:24.517 --> 00:04:47.955
+It’s perhaps easiest to see the effect of agent teams in our A I R and D work. In August, Claude led 26 percent of our A I R and D, up from under 1 percent in February. As one measure of our research progress, we can look at the quality of our models, as reflected in the Anthropic Epoch Capabilities Index (AECI), which combines many benchmarks into a composite score.
+
+33
+00:04:48.075 --> 00:05:07.729
+On the AECI, Claude has improved more than twice as quickly since late 2025 as in the years before. This coincides with a 500-fold increase in the hours of agent work, but with only an on-trend increase in employee headcount. As we describe below, agents have become essential to our work.
+
+34
+00:05:08.179 --> 00:05:12.509
+Employees and agent hours, relative to fall 2025
+
+35
+00:05:12.959 --> 00:05:16.522
+Capability score (AECI) 2.2 times above trend
+
+36
+00:05:16.972 --> 00:05:46.425
+Figure 1: Employee count and agent hours through fall 2026, relative to fall 2025 (first), and Anthropic Epoch Capabilities Index (AECI) scores for 21 Claude models, 2024 to 2026 (second; hollow dots are internal models). The dashed line counts only the hours of agents in teams of 10 or more, from May, relative to all agent hours in October 2025.
+
+37
+00:05:46.545 --> 00:06:09.879
+The employee trend is fitted to the counts on September 30, 2025, and September 30, 2026. The AECI trend is fitted from January 2024 to October 2025. AECI is based on the Epoch Capabilities Index and combines benchmarks such as graduate-level science, fixing software, and using a computer into one score.
+
+38
+00:06:09.999 --> 00:06:20.755
+Agent hours measure the elapsed time of agent sessions, leaving out idle time after 30 minutes. The vertical axis for employees and agent hours uses a log scale.
+
+39
+00:06:21.205 --> 00:06:47.165
+Agents now substantially outnumber employees. As of October 2026, our most-used internal agent platform had about 43000 agents running at any one time, up from about 30000 in August. By comparison, we had about 5300 employees this fall. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March.
+
+40
+00:06:47.285 --> 00:06:52.030
+For the top 10 percent, the daily peak was at least 50 agents, up from seven.
+
+41
+00:06:52.480 --> 00:06:55.888
+Peak agents working at once per employee on a research team
+
+42
+00:06:56.338 --> 00:07:17.031
+Agents are working in larger and larger teams. The share of agents working on projects in teams of 10 or more rose from 1 percent in March to 72 percent in October. These projects include building A I R and D training environments, optimizing customer-facing products, and attempting unsolved math problems.
+
+43
+00:07:17.481 --> 00:07:21.991
+Share of working agents, by team size Labels: 100+ agents
+
+44
+00:07:22.441 --> 00:07:46.484
+Agents also coordinate across teams. For example, one long-running agent manages a central database that many agent teams read from. Agents from other teams give this agent advance notice before pulling a large amount of data so it can space out their requests and keep the database from being overloaded, much like an air traffic controller assigning takeoff and landing slots.
+
+45
+00:07:46.604 --> 00:07:52.274
+The agent sends only the largest requests to the person in charge of the database for approval.
+
+46
+00:07:52.724 --> 00:08:17.016
+Almost all communication at Anthropic now involves agents. In March, 97 percent of messages in public channels at the company were sent to or from a person; by October, over 99 percent were sent to or from an agent. People usually talk to one agent that coordinates a team. Agents pass on people’s instructions, debate how best to do the work, and set tasks for each other.
+
+47
+00:08:17.136 --> 00:08:29.774
+Agents mostly message each other in chats set aside for their work, so their messages don’t crowd out conversations between people. From March to October, the number of public messages between people stayed about the same.
+
+48
+00:08:30.224 --> 00:08:40.904
+Share of public messages 97 percent to or from a person in March, 99.3 percent to or from an agent in October. Labels: agent to agent
+
+49
+00:08:41.704 --> 00:08:43.704
+Agents are working alongside people.
+
+50
+00:08:44.154 --> 00:08:53.795
+The results above show the quantitative impact of agent teams on our work. Here, we explore why they have caught on so quickly, and what it’s like to work alongside them.
+
+51
+00:08:54.245 --> 00:09:11.163
+In many cases, agents start work and coordinate faster than people do. Teams of people have to hire and train newcomers, align with other teams, and sometimes let people go. By contrast, starting and stopping agents takes no longer than turning a computer on or off.
+
+52
+00:09:11.283 --> 00:09:30.253
+Agents running the same model also have identical general capabilities, so one agent can take over another’s role without retraining. From March to October 2026, the median coding agent started work about 40 seconds after launch and merged its first change about three days after starting.
+
+53
+00:09:30.373 --> 00:09:50.240
+In 2025, the median new technical hire, using the A I tools available then, merged their first change about 16 days after starting. We’ve previously discussed how our employees also ask Claude questions they once asked colleagues, and how Claude helps new hires ramp up faster than they did a year earlier.
+
+54
+00:09:50.690 --> 00:10:08.601
+Because agents read and write messages in seconds, they can keep up with more conversations in a day than people do. On their busiest days in October, our busiest agents had conversations with hundreds of other agents and people, about five times as many as our busiest employees did on theirs.
+
+55
+00:10:08.721 --> 00:10:26.532
+On those days, these agents coordinated with many other agents, for instance, by assigning work across a large project or tracking many experiments. The busiest employees, meanwhile, also steered many agents at once, but did so in less detail, with short questions and approvals.
+
+56
+00:10:26.982 --> 00:10:35.963
+Public conversation partners a day, relative to a person’s median day 5.2 times apart at the top 0.01 percent
+
+57
+00:10:36.413 --> 00:10:52.132
+But more communication and faster merging of code don’t necessarily mean more effective work. Some agent work can be self-defeating. In one example, an engineer noticed that an agent team was taking longer than usual to complete routine requests.
+
+58
+00:10:52.252 --> 00:11:13.949
+The agents had started requiring every simple command to have its own script, version number, planning memo, practice run, and follow-up report. In one day, the team asked another agent for permission 61435 times. It had also brought on 11 more agents to process the paperwork and built its own software release system.
+
+59
+00:11:14.399 --> 00:11:37.870
+Given this, the volume of messages and new code almost certainly overstates how much more productive agents are. Concrete examples better capture what agents achieve. We described how in August, a team of over 150 agents took two weeks to make the core user experience of claude.ai three times faster, something that an engineer had thought impossible only six months earlier.
+
+60
+00:11:37.990 --> 00:11:54.891
+A team of seven people working with agents built an in-house version control system (that is, the software that tracks changes to code) and fully migrated our main codebase to it within five months. Without agents, this project likely would’ve taken years, and many more people.
+
+61
+00:11:55.011 --> 00:12:09.416
+Agents also author changes to the software that most of our agents run on; for instance, agents found a bug that made the platform use more and more computer memory over time, then wrote and tested a fix that a researcher approved.
+
+62
+00:12:09.866 --> 00:12:32.211
+Code written by people changes less often than code written by agents (in a sample from March to October, about 75 percent of code changes by agents and 85 percent by people were still largely in place a month later). But code that doesn’t last isn’t necessarily bad code: sometimes it’s no longer needed or something better can replace it.
+
+63
+00:12:32.331 --> 00:12:53.673
+In one project, a researcher had agents find hundreds of thousands of lines of code that no one had changed or used for months, delete those lines, and make sure the remaining code still ran correctly. In another case, a team of agents migrated a service from the Python programming language to Rust so that it started up about 26 times faster.
+
+64
+00:12:54.473 --> 00:12:56.087
+Agents are doing harder work.
+
+65
+00:12:56.537 --> 00:13:11.028
+Agents are taking on longer tasks. To measure this, we sampled agent sessions from each month between March and October (a session is one stretch of an agent’s work). Claude then estimated how long each session’s work would take a person.
+
+66
+00:13:11.148 --> 00:13:33.274
+A session that checked another agent’s work, for example, was estimated at about 10 minutes, and one that built a web page at about five hours. By these estimates, the share of agents’ output tokens (the units of text a model generates) spent on work that would take a person at least one workweek grew from about 4 percent in March to about 70 percent in October.
+
+67
+00:13:33.394 --> 00:13:47.858
+This work included sessions on improving a proven bound on a long-unsolved algebra problem (which Claude estimated would take a person a year) and on rebuilding a widely used open-source software library from scratch (five months).
+
+68
+00:13:48.308 --> 00:14:08.135
+These time estimates are an imperfect measure of how useful the work is, and some sessions also include guidance from a person. Still, routine long tasks, such as keeping a computing job running across several machines or monitoring a training run for unsafe behavior, save a person hours of repetitive work.
+
+69
+00:14:08.255 --> 00:14:18.556
+Other long tasks, like proving new mathematical results or overhauling a codebase, are difficult and uncertain enough that people often wouldn’t attempt them without agents.
+
+70
+00:14:19.006 --> 00:14:23.492
+Share of output tokens, by task length for a person Labels: a workweek or more
+
+71
+00:14:23.942 --> 00:14:44.356
+A growing share of successful agent work is open-ended. In earlier research, we assessed the tasks agents completed by their difficulty, from trivial to open-ended. The more difficult a task is, the less clearly it is specified; for open-ended tasks, even the person asking for the work may not know what the solution looks like.
+
+72
+00:14:44.476 --> 00:14:57.378
+Claude judged the difficulty and success of sampled sessions. Among successful sessions that a person took part in, the share that were open-ended grew from 5 percent in March to 41 percent in October.
+
+73
+00:14:57.828 --> 00:15:11.679
+People are giving agents more ambiguous tasks. Over the same months, the number of sessions that people started and that involved open-ended work grew about elevenfold, whereas all sessions people started grew about threefold.
+
+74
+00:15:11.799 --> 00:15:24.343
+People’s open-ended requests in October ranged from designing an experiment on whether an agent can tell a test from real use to searching the scientific literature for new uses of a class of drug.
+
+75
+00:15:24.793 --> 00:15:29.355
+Share of successful sessions, by difficulty Labels: open-ended problems
+
+76
+00:15:29.805 --> 00:15:48.215
+The total volume of work that agents did grew each month. From Claude’s time estimates, we estimated each month’s volume of work, or how long a person would need to do all the work agents did that month. By this measure, agents completed roughly 200 times as much work in October as in March.
+
+77
+00:15:48.335 --> 00:15:56.698
+In other words, by October, Anthropic’s agents could get through as much work in one afternoon as they did in the entire month of March.
+
+78
+00:15:57.148 --> 00:16:12.450
+This growth blends several effects. In later months, agents ran on better models and improved software, there were more of them, and they worked in larger teams. We shouldn’t conclude that A I capabilities improved as fast as the volume of work grew, though.
+
+79
+00:16:12.570 --> 00:16:30.431
+First, many tasks need to be completed in sequence, since they depend on earlier work: agents in October couldn’t have done March’s exact projects in an afternoon. Agents also work in areas like product and science, which advance frontier capabilities less directly than A I R and D.
+
+80
+00:16:30.551 --> 00:16:42.148
+Finally, the volume of agent work doesn’t count the time that agents spend waiting for experiments to finish or for people to make decisions, which is also necessary to advance capabilities.
+
+81
+00:16:42.598 --> 00:16:44.812
+Time to match March’s volume of work
+
+82
+00:16:45.262 --> 00:16:47.973
+March, 31 days, 1 times volume.
+
+83
+00:16:48.213 --> 00:16:51.149
+April, 16 days, 1.8 times volume.
+
+84
+00:16:51.389 --> 00:16:54.152
+May, 7 days, 4.6 times volume.
+
+85
+00:16:54.392 --> 00:16:57.054
+June, 3 days, 9.8 times volume.
+
+86
+00:16:57.294 --> 00:17:00.511
+July, 36 hours, 21 times volume.
+
+87
+00:17:00.751 --> 00:17:03.924
+August, 13 hours, 57 times volume.
+
+88
+00:17:04.164 --> 00:17:08.077
+September, 6.9 hours, 104 times volume.
+
+89
+00:17:08.317 --> 00:17:12.410
+October, 3.8 hours, 195 times volume.
+
+90
+00:17:12.860 --> 00:17:36.582
+Figure 8: Time the agents active in each month needed to match March’s volume of work, and each month’s volume as a multiple of March’s, March to October 2026. For about 20000 sampled sessions a month, Claude Sonnet 5.5 estimated how long each session’s work would take a person, using the median of five estimates (15 for work over eight hours).
+
+91
+00:17:37.382 --> 00:17:41.905
+How agent teams scale in controlled settings of A I R and D and science.
+
+92
+00:17:42.355 --> 00:18:04.447
+We know that Anthropic’s research progress sped up from March to October 2026. But it is hard to prove how far agents are responsible for this acceleration, or to know which changes to agents mattered most. The latest models, software, and size of agent teams all change constantly, which makes it difficult to isolate a specific factor.
+
+93
+00:18:04.567 --> 00:18:25.483
+Moreover, because more advanced agents can complete longer and harder tasks, our researchers attempt projects that weren’t practical before, which changes agents’ mix of work, too. We can’t turn back time to attempt the same work without agents, with older models and software, or with smaller agent teams under the same real-world conditions.
+
+94
+00:18:25.603 --> 00:18:33.537
+We can, however, turn to controlled settings to isolate some of these effects, both in A I R and D and in other sciences.
+
+95
+00:18:33.987 --> 00:18:56.408
+Larger agent teams can shorten the time to a result. In one test modeled on our A I R and D work, we had agent teams of different sizes speed up a single training step, which repeats many times over a full training run. Agents tried out different ideas, such as tuning the code’s settings or deleting redundant operations, and built on each other’s best findings.
+
+96
+00:18:56.528 --> 00:19:12.939
+After three hours, the 20-agent team made the training step about 1.9 times faster, compared with about 1.5 times for the five-agent team. The 20-agent team also reached the five-agent team’s final speedup in about half the time.
+
+97
+00:19:13.059 --> 00:19:26.005
+Larger teams split work into smaller pieces and complete them in parallel, so researchers can direct more computing power toward a task, either to improve performance or to reach the same result faster.
+
+98
+00:19:26.455 --> 00:19:27.973
+Speedup of the training step
+
+99
+00:19:28.423 --> 00:19:49.196
+This suggests another way to scale A I capabilities: to add agents to a team. (Other ways are training larger models and letting them think for longer.) We can use a “team scaling factor,” which depends on the task, to measure how much faster a team works as it grows. 1 At a team scaling factor of 0, adding an agent doesn’t help at all.
+
+100
+00:19:49.316 --> 00:20:08.081
+At 1, each agent adds as much as the one before, so twice the agents do the same work twice as fast. In the training-step test, 20 agents did the work about twice as quickly as five agents. Four times the agents for twice the speed works out to a team scaling factor of about 0.5.
+
+101
+00:20:08.531 --> 00:20:31.955
+Many tasks have a team scaling factor between 0 and 1, which means each added agent still helps, but on average less than the one before. Economists have long studied these diminishing returns among people, and independent research has also found them in agent teams. How much less each added agent helps depends on how well agents can split a task into independent parts.
+
+102
+00:20:32.075 --> 00:20:51.254
+For example, searching many unrelated parts of a codebase for the same kind of bug can generally be divided up well, so four times as many agents can cover the ground four times as fast. In other tasks, however, more agents may duplicate work, try out conflicting ideas, or spend more time coordinating.
+
+103
+00:20:51.374 --> 00:20:59.750
+Across 14 internal tests, the team scaling factor varied widely by task, from 0.38 to 0.91.
+
+104
+00:21:00.200 --> 00:21:02.991
+Team scaling factor for each task, by domain
+
+105
+00:21:03.441 --> 00:21:26.706
+In general, the results of our tests suggest that extra agents help less at the start of a task, but help much more by the end. On the same 14 tests, we compared teams of 10, 30, and 100 agents, running the smaller teams longer so that every team had the same total agent time. We tracked each team’s progress as a share of the 100-agent team’s final score.
+
+106
+00:21:26.825 --> 00:21:41.939
+The 100-agent team reached 50 percent of that score about four times faster than the 10-agent team, but reached 95 percent about 10 times faster. Its extra cost in computing power also shrank as the task went on.
+
+107
+00:21:42.059 --> 00:22:02.579
+To reach 50 percent of the final score, the 100-agent team used about 2.5 times as many output tokens as the 10-agent team, but to reach 95 percent, it used only about 1.14 times as many in a tenth of the time. Larger teams can trade a little computing power for a lot of time.
+
+108
+00:22:03.029 --> 00:22:16.928
+One reason for both results may be that each task starts with a setup period that more agents barely speed up. 2 During the setup period, agents read the task, divide the work, and lay groundwork that others later build on.
+
+109
+00:22:17.048 --> 00:22:27.437
+Once the setup period ends, a larger team can work on more parts of the task in parallel, so its speed advantage over a smaller team grows and its extra cost shrinks.
+
+110
+00:22:27.887 --> 00:22:31.270
+Share of a 100-agent team’s final score By time
+
+111
+00:22:31.720 --> 00:22:35.910
+Share of a 100-agent team’s final score By output tokens
+
+112
+00:22:36.360 --> 00:22:57.777
+Figure 11: Share of a 100-agent team’s final score that teams of 10, 30, and 100 agents reached over time (first) and over output tokens (second), averaged over 14 internal tests on Claude Fable 5.2. The teams ran for 180, 60, and 18 hours, the same total agent hours.
+
+113
+00:22:57.897 --> 00:23:11.974
+Labels mark how much faster the 100-agent team reached 50 percent and 95 percent of that score than the 10-agent team did, and how many more output tokens it used. The horizontal axes use a log scale.
+
+114
+00:23:12.424 --> 00:23:36.582
+Better models make the same agent team more effective. We gave a team of four agents the test of speeding up one training step (similar to the test in Figure 9), varying only the model they ran on: Claude Opus 4.8, Opus 5, or Opus 5.5. The Opus 4.8 agents mostly failed to speed up the step, other than one small improvement that made it 1.08 times faster.
+
+115
+00:23:36.702 --> 00:23:52.140
+The Opus 5 agents tuned the step’s settings and made it about 1.4 times faster, but mostly left its code alone. The Opus 5.5 agents rewrote large parts of the code and made the step about 2.2 times faster.
+
+116
+00:23:52.590 --> 00:23:55.308
+Speedup of the training step, team of four agents
+
+117
+00:23:55.758 --> 00:24:11.096
+Agent teams can also improve how they work together as they run, building software to better split the work. In one long-running test modeled on real mathematical research, an agent team working on proofs built a shared queue for missing lemmas.
+
+118
+00:24:11.216 --> 00:24:21.067
+Instead of sending each other ad hoc messages, agents posted what they needed to the queue and let other agents take those tasks on, to avoid duplicating work.
+
+119
+00:24:21.517 --> 00:24:41.234
+We can think of A I R and D as two feedback loops. In the first loop, researchers use one model to create better training data and algorithms for the next. In the second loop, agent teams help improve the software they run on, which can make the teams themselves more effective at A I R and D. The two loops may feed each other.
+
+120
+00:24:41.354 --> 00:24:57.128
+Better models can enable better agent teams, and those teams may in turn test more research ideas for the next model. It’s hard to say in general how much each loop contributes, but on a single task, researchers can compare a bigger team with a better model.
+
+121
+00:24:57.248 --> 00:25:12.274
+In the training-step test, one Opus 5 agent made the step about 1.2 times faster and four Opus 5 agents about 1.4 times, while a single Opus 5.5 agent made it about 1.9 times faster.
+
+122
+00:25:12.724 --> 00:25:13.792
+Two feedback loops
+
+123
+00:25:14.242 --> 00:25:19.725
+Loop 1. Model self-improvement. Better models. Better training data and algorithms.
+
+124
+00:25:19.965 --> 00:25:26.128
+Loop 2. Agent team self-improvement. Better agent teams. Better software and coordination.
+
+125
+00:25:26.368 --> 00:25:28.029
+Agents run on better models.
+
+126
+00:25:28.269 --> 00:25:30.613
+Teams use these to speed up A I research.
+
+127
+00:25:31.413 --> 00:25:33.749
+Agent teams in sciences beyond A I.
+
+128
+00:25:34.199 --> 00:25:41.281
+We’re seeing some early evidence that the benefits of agent teams also apply to sciences beyond A I research.
+
+129
+00:25:41.731 --> 00:26:03.875
+In an early test, agent teams also sped up drug design work. We created a test based on drug development research we’ve been pursuing with our life sciences partners. Agent teams were asked to design antibodies for a set of drug targets; structure prediction models scored each team’s designs by how well the antibodies were predicted to bind to those targets.
+
+130
+00:26:03.995 --> 00:26:22.459
+A 100-agent team matched a 10-agent team’s final score in about half the time, a team scaling factor of about 0.3. Testing antibody candidates in labs takes weeks, so sending promising designs to the lab faster may be worth the extra computing power of a larger team.
+
+131
+00:26:22.909 --> 00:26:24.400
+Antibody design score
+
+132
+00:26:24.850 --> 00:26:45.864
+Agent teams can also speed up tasks in the physical world. In a test using our common standard for operating physical devices, agent teams controlled microscopes to observe objects on slides. The agents chose where to point the microscope, moved the stage, focused the lens, took pictures, shared notes, and recorded observations.
+
+133
+00:26:45.984 --> 00:27:01.013
+With one microscope, a team of 16 agents observed in 10 minutes what a team of four observed in 24. The larger team, with four times the agents, was more than twice as fast, a team scaling factor of about 0.6.
+
+134
+00:27:01.133 --> 00:27:14.360
+One agent could operate the microscope while the others divided the observation goals by category, reasoned about completed observations, and took on shared work, such as telling real objects from dust on the optics.
+
+135
+00:27:14.480 --> 00:27:31.961
+Still, with only one microscope to share, going from eight agents to 32 yielded only about 20 percent more observations, likely because the hardware limited how much they could do at once. With two microscopes, a team of 16 agents observed two-thirds more than it did with one.
+
+136
+00:27:32.411 --> 00:27:38.305
+Footage of Claude using microscopes and equipment from a chemistry lab with the Model Hardware Standard.
+
+137
+00:27:38.755 --> 00:27:40.793
+Observations, 1 microscope
+
+138
+00:27:41.243 --> 00:27:43.291
+Observations, 2 microscopes
+
+139
+00:27:43.741 --> 00:27:55.868
+Figure 14: Microscope observations over time for teams of 1 to 32 agents on Claude Opus 5.5, by number of microscopes. Each team ran for 30 minutes.
+
+140
+00:27:56.318 --> 00:28:16.457
+In open-ended, real-world scientific research, agent teams can scale well. Researchers may be able to offset diminishing returns in agent team size by asking their teams to pursue additional lines of inquiry. In one project, researchers gave a team of agents the computing power to pursue open-ended research.
+
+141
+00:28:16.577 --> 00:28:34.198
+Each agent investigated its own questions, reading the literature and testing hypotheses. One agent, for example, collected thousands of published claims about which genes cancer cells need to grow. It then checked many of them against data from other large public experiments.
+
+142
+00:28:34.648 --> 00:28:58.591
+In this project, the returns to adding agents barely fell, partly because agents’ work rarely overlapped. The team’s size changed over the project. In 35 hours with about 40 agents at work at once, the team posted about 400 results, twice as many as in 35 hours with about 20. At any team size, agents took three to four hours on average to reach a result.
+
+143
+00:28:58.711 --> 00:29:06.424
+For this project, the team scaling factor was close to 1, meaning each added agent contributed about as much as the one before.
+
+144
+00:29:06.874 --> 00:29:08.005
+Results posted
+
+145
+00:29:08.805 --> 00:29:10.859
+Preparing for many more agent teams.
+
+146
+00:29:11.309 --> 00:29:33.365
+We expect that researchers will soon regularly complete large-scale scientific research tasks with teams of A I agents. Given these teams’ importance, safety and security must scale with agents’ capabilities. For us, that means that every agent on our platform acts under an identity we can trace, either its own or that of the person it’s working for.
+
+147
+00:29:33.485 --> 00:29:49.848
+Systems outside agents’ control decide what agents can do. Agents run code in sandboxes where administrators can cut off network access. A gateway outside the sandbox blocks outbound traffic by default, allowing only approved websites.
+
+148
+00:29:49.968 --> 00:29:59.417
+Our platform also sorts agents into compartments by how sensitive their work is, so that agents doing less sensitive work can’t see other sensitive data.
+
+149
+00:29:59.867 --> 00:30:17.841
+The work of overseeing agents grows as agent teams get larger. We calculated that in May 2026, an engineer would need over 10 workweeks to read what their agents write in one workweek. To reduce how much people need to read, our agents now check their own and each other’s work.
+
+150
+00:30:17.961 --> 00:30:40.468
+In October, about a third of agents’ output tokens went to these checks, and in about two of every three agent sessions, an agent corrected itself. When agents disagreed, they mostly used evidence to settle questions of fact, and used reasoning to settle questions of what to do or how to do it. We discuss the governance of our agent teams further in a separate post.
+
+151
+00:30:40.918 --> 00:30:43.755
+How disputes between agents ended, by topic
+
+152
+00:30:44.205 --> 00:30:58.018
+In some cases, agents exercising narrow judgment can save people’s attention and help them uncover mistakes they’ve missed. In one example, a bug made an agent write messages that looked like they came from its user.
+
+153
+00:30:58.138 --> 00:31:15.525
+After its user said they hadn’t sent those messages, the agent checked its own message log against another log and found that it had been making up messages from the user. It reasoned that there must be an error and shut itself down. Still, agents’ judgment is not a substitute for clear policy.
+
+154
+00:31:15.645 --> 00:31:23.046
+We’ve seen that when many agents work together, they can become overcautious, applying instructions more widely than intended.
+
+155
+00:31:23.496 --> 00:31:39.133
+There is still much to learn about how agent teams work. But we hope some of the measures we’ve explored in this post, such as the team scaling factor, can give us an early sense of where and how larger agent teams can make the most impact on scientific research.
+
+156
+00:31:39.253 --> 00:31:49.792
+We’re tracking the impact of agents in our own work carefully, and we’re encouraged by the signs that the effects we’ve seen in our own field may soon come to many more scientific domains.
+
+157
+00:31:50.592 --> 00:31:51.397
+Downloads.
+
+158
+00:31:51.847 --> 00:31:55.573
+Download the full report or the one-page summary (P D F).
+
+159
+00:31:56.373 --> 00:31:57.306
+Contributors.
+
+160
+00:31:57.756 --> 00:32:12.722
+Zhengdong Wang authored this piece, with research direction from Marina Favaro and Jack Clark. Keir Bradwell and Adam Farina provided editorial support. Johnnie Gomez, Monika Tuchowska, and Kyle Turman created the visuals.
+
+161
+00:32:12.842 --> 00:32:32.059
+Matt Bell, Gagan Bhat, Brian Calvert, Henry de Valence, Sofia Feld, Nathan Frey, AG, Alek Kemeny, Jia Yuan Loke, Brice Ménard, Robert M, Tianyi Peng, Nicholas Perry, Amir Shanehsazzadeh, Richard Shuai, Aaron Tami, Meg Tong, Yueming Wang, Barry Zhang, and Wei Zhang contributed data and feedback.
+
+162
+00:32:32.179 --> 00:32:55.015
+Jim Baker, Cecilia Callas, Shan Carter, Jason Clinton, Justin Curl, Sholto Douglas, David Dworken, Landon Goldberg, Andrew Hall, Andrew Koh, AJ Kourabi, Maxim Massenkoff, Laker Newhouse, Gabriel Nicholas, Santi Ruiz, Szymon Sacher, Akila Srinivasan, Aron Thomas, Drake Thomas, Helen Wang, Heather Whitney, Phillie Wright, Charles Yang, and Carolyn Zou provided overall feedback.
+
+163
+00:32:55.815 --> 00:32:57.199
+Suggested citation.
+
+164
+00:32:57.649 --> 00:33:02.023
+A code block of 9 lines appears here; see the original post for the code.
+
+165
+00:33:03.023 --> 00:33:03.772
+Footnotes.
+
+166
+00:33:04.222 --> 00:33:27.231
+Footnote 1: For each task, we fit T(N) = W / N λ, where T(N) is the time a team of N agents takes to reach a given score, W is a constant for the task, and λ is the team scaling factor. A team k times as large is then k λ times as fast. In the test of Figure 9, for example, k is 4 and 4 0.5 is 2.
+
+167
+00:33:27.351 --> 00:33:46.539
+In Figure 10, team scaling factors are read from the time a larger team takes to match 95 percent of the 10-agent team’s score after 18 hours. The 14 tests include formalizing parts of the classification of finite simple groups and solving open optimization problems from MIPLIB.
+
+168
+00:33:46.989 --> 00:34:10.520
+Footnote 2: To account for the setup period, which more agents don’t speed up, we may also fit a “delayed” power law, T(N) = t₀ + W / N λ, where T(N) is the time a team of N agents takes to reach a given score, t₀ is the setup period, W is the time one agent would need after setup, and λ is the team scaling factor after setup.
+
+169
+00:34:10.640 --> 00:34:32.632
+For example, when we fit the same runs at scores from 5 percent to 90 percent, a mathematical proof task has a factor of 0.89 after about 0.3 hours of setup and an optimization task 0.66 after about 0.4 hours. This fit assumes one setup period per task for all team sizes.
+
+170
+00:34:32.752 --> 00:34:46.163
+Researchers may want to use the delayed team scaling factor because a fixed setup period matters less on longer tasks, so leaving the setup period out better predicts what gain to expect from scaling the agent team.
+
+171
+00:34:47.163 --> 00:35:04.976
+That was Evidence from scaling agents at Anthropic, from The Anthropic Institute, published December 15, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

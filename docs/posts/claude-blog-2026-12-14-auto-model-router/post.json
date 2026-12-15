@@ -1,0 +1,160 @@
+{
+ "url": "https://claude.com/resources/articles/auto-model-router",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-14-auto-model-router",
+ "title": "Introducing a model router for Claude Enterprise",
+ "subtitle": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+ "date": "2026-12-14T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "A model router for the unified Claude experience , which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.",
+   "html": "A model router for the <a href=\"https://claude.com/resources/articles/unified-claude-enterprise\">unified Claude experience</a>, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level."
+  },
+  {
+   "type": "paragraph",
+   "text": "People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.",
+   "html": "People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one."
+  },
+  {
+   "type": "paragraph",
+   "text": "The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.",
+   "html": "The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn&#x27;t use more than it needs. That helps balance cost and intelligence, and team members don&#x27;t have to choose a model for every chat."
+  },
+  {
+   "type": "paragraph",
+   "text": "Dan Powell Head of Platform, Tourplan",
+   "html": "Dan Powell Head of Platform, Tourplan"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Matching the model to the task",
+   "html": "Matching the model to the task"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/49436b0427f69626795eb4fd531b08038f0c4fab.png",
+   "alt": "Auto matches the model to the task: Haiku for simple tasks, Sonnet for everyday work, and Opus for complex work.",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "At launch, Auto picks a model based on the type of work in the first message:",
+   "html": "At launch, Auto picks a model based on the type of work in the first message:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.",
+     "html": "<strong>Haiku 5.5</strong> takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar."
+    },
+    {
+     "text": "Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.",
+     "html": "<strong>Sonnet 5.5</strong> handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks."
+    },
+    {
+     "text": "Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.",
+     "html": "<strong>Opus 5.5</strong> takes on multi-step or high-stakes work, such as data analysis, and strategy and planning."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "How Auto matches models to tasks may change over time, including as new models become available.",
+   "html": "How Auto matches models to tasks may change over time, including as new models become available."
+  },
+  {
+   "type": "paragraph",
+   "text": "Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like \"Hi, Claude\" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.",
+   "html": "Auto picks a model once there&#x27;s a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like &quot;Hi, Claude&quot; or a general question, it usually starts on Sonnet 5.5 until there&#x27;s a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost."
+  },
+  {
+   "type": "paragraph",
+   "text": "Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.",
+   "html": "Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Managing cost",
+   "html": "Managing cost"
+  },
+  {
+   "type": "paragraph",
+   "text": "Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.",
+   "html": "Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto."
+  },
+  {
+   "type": "paragraph",
+   "text": "Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.",
+   "html": "Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most."
+  },
+  {
+   "type": "paragraph",
+   "text": "There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.",
+   "html": "There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Measuring impact",
+   "html": "Measuring impact"
+  },
+  {
+   "type": "paragraph",
+   "text": "Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.",
+   "html": "Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Managing Auto access",
+   "html": "Managing Auto access"
+  },
+  {
+   "type": "paragraph",
+   "text": "Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.",
+   "html": "Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members."
+  },
+  {
+   "type": "paragraph",
+   "text": "Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.",
+   "html": "Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change."
+  },
+  {
+   "type": "paragraph",
+   "text": "Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.",
+   "html": "Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Visit the Help Center to learn how to turn on Auto for your organization.",
+   "html": "Visit the <a href=\"https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta\">Help Center</a> to learn how to turn on Auto for your organization."
+  }
+ ],
+ "links": [
+  {
+   "text": "unified Claude experience",
+   "href": "https://claude.com/resources/articles/unified-claude-enterprise"
+  },
+  {
+   "text": "Help Center",
+   "href": "https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta"
+  }
+ ],
+ "word_count": 710,
+ "fetched_at": "2026-12-15T21:20:07+00:00"
+}

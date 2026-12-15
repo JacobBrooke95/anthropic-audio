@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.060
+This is Anthropic, Read Aloud. Today: Understanding the acceleration in A I capabilities.
+
+2
+00:00:09.360 --> 00:00:12.516
+Understanding the acceleration in A I capabilities.
+
+3
+00:00:12.966 --> 00:00:20.303
+Under what circumstances should we expect the acceleration in A I progress to continue, and where might it take the world if it does?
+
+4
+00:00:20.753 --> 00:00:33.597
+From Anthropic Research, published December 10, 2026. By Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, and Peter McCrory.
+
+5
+00:00:34.597 --> 00:00:42.695
+The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
+
+6
+00:00:43.145 --> 00:00:55.510
+Demis Hassabis has argued recently that humanity is in the “ foothills of the singularity ”, that we’re likely only a few years away from A I systems that match the full range of human cognitive abilities.
+
+7
+00:00:55.630 --> 00:01:09.183
+Dario Amodei recently warned, along similar lines, that “the rate of improvement [in A I capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “ pace the frontier.”
+
+8
+00:01:09.633 --> 00:01:27.673
+This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which A I models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up A I research.
+
+9
+00:01:27.793 --> 00:01:34.270
+The latest estimates suggest that A I may now be doubling Anthropic’s overall rate of capabilities progress.
+
+10
+00:01:34.720 --> 00:01:47.312
+Under what circumstances should we expect the acceleration in A I progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of A I and R and D.
+
+11
+00:01:47.762 --> 00:01:52.604
+The model features four channels that influence the evolution of A I capabilities:
+
+12
+00:01:53.054 --> 00:02:11.865
+Research inputs: The key inputs that push A I capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of A I progress.
+
+13
+00:02:12.105 --> 00:02:23.097
+Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for A I as well.
+
+14
+00:02:23.337 --> 00:02:42.238
+Automation: Frontier A I models improve over time and take over a rising share of the A I research tasks previously performed by human researchers. This is the key positive feedback loop of A I development: as A I models become more capable, they do more of the work of building better A I.
+
+15
+00:02:42.478 --> 00:02:59.812
+Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (that is, good judgment about which new ideas are promising).
+
+16
+00:02:59.932 --> 00:03:07.145
+The overall rate of A I progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.
+
+17
+00:03:07.595 --> 00:03:27.537
+In our model, the extent to which A I progress speeds up depends on the relative strength of these forces. The feedback from A I automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.
+
+18
+00:03:27.987 --> 00:03:51.145
+To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch A I, a non-profit A I research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.
+
+19
+00:03:51.595 --> 00:04:08.833
+All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in A I capabilities.
+
+20
+00:04:08.953 --> 00:04:17.239
+A “ country of geniuses in a datacenter ” could be coming soon, perhaps much sooner than many authors of this model initially expected.
+
+21
+00:04:17.689 --> 00:04:41.007
+The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity, shows 108 scenarios that assume compute accounts for a stable share of A I research spending. The second, rising compute elasticity, shows a further 108 scenarios in which compute becomes more important over time.
+
+22
+00:04:41.127 --> 00:04:48.687
+The third, uneven progress, shows three scenarios in which A I research is held back by the tasks that are hardest to improve.
+
+23
+00:04:49.137 --> 00:05:12.433
+Figure 1: The future path of A I capabilities. The graph shows a measure of A I capability which is Anthropic’s version of the Epoch Capabilities Index (AECI). The black “dots” from 2024 through the end of 2026 are the AECI values for Opus 3 through our recent internal models. The paths beyond are simulations from our different scenarios.
+
+24
+00:05:12.553 --> 00:05:36.697
+The thick blue and orange lines are medians, the dark bands cover the middle half of the cases on each date, and the full range is shown by the light bands. This figure ignores uncertainty in the AECI data points themselves; the paper considers this and contains additional robustness exercises. Image description: Three-panel chart of simulated A I capabilities through 2030.
+
+25
+00:05:36.817 --> 00:05:51.388
+The AECI reaches 300 by the end of 2028 in 44 percent of constant compute elasticity cases, 94 percent of rising compute elasticity cases, and one of three uneven progress examples.
+
+26
+00:05:51.838 --> 00:06:17.234
+In the 219 scenarios shown in the chart above, A I capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable A I systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier.
+
+27
+00:06:17.354 --> 00:06:21.193
+This rate of progress is double the pace we’ve seen in the past two years.
+
+28
+00:06:21.643 --> 00:06:43.488
+What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that A I models can complete with 50 percent success.
+
+29
+00:06:43.608 --> 00:07:04.152
+Historically, each additional 5 points has roughly doubled that time horizon. At 300, it would rise from about a week of human work today to more than 100000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless.
+
+30
+00:07:04.272 --> 00:07:15.648
+But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.
+
+31
+00:07:16.098 --> 00:07:32.284
+There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities.
+
+32
+00:07:32.404 --> 00:07:48.961
+Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP.
+
+33
+00:07:49.081 --> 00:08:04.657
+The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in A I without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy.
+
+34
+00:08:04.777 --> 00:08:26.981
+A I geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. A I will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier.
+
+35
+00:08:27.101 --> 00:08:40.495
+Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.
+
+36
+00:08:40.945 --> 00:08:58.737
+Informed by this research, the authors’ subjective guess is that, absent further efforts to pace A I progress, there is a better than even chance that by the end of 2028, roughly two years from now, A I will be vastly more capable than the best humans at most cognitive tasks.
+
+37
+00:08:58.857 --> 00:09:10.527
+That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics.
+
+38
+00:09:10.647 --> 00:09:25.829
+Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach.
+
+39
+00:09:25.949 --> 00:09:42.333
+Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of A I while avoiding the harms is of paramount importance.
+
+40
+00:09:42.783 --> 00:10:02.090
+Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of A I progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.
+
+41
+00:10:02.540 --> 00:10:04.209
+For the full paper, read here.
+
+42
+00:10:05.209 --> 00:10:22.894
+That was Understanding the acceleration in A I capabilities, from Anthropic Research, published December 10, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
