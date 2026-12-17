@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.287
+This is Anthropic, Read Aloud. Today: Making Claude Science easier to use and share.
+
+2
+00:00:08.587 --> 00:00:11.275
+Making Claude Science easier to use and share.
+
+3
+00:00:11.725 --> 00:00:17.113
+Researchers can now use Claude Science alongside their other projects and tools in Claude.
+
+4
+00:00:17.563 --> 00:00:21.649
+From Claude Blog, published December 15, 2026.
+
+5
+00:00:22.649 --> 00:00:43.830
+Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and G P U jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
+
+6
+00:00:44.280 --> 00:01:04.270
+Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
+
+7
+00:01:04.720 --> 00:01:09.959
+Claude Science has been used across fields such as astrophysics, chemistry, and physics:
+
+8
+00:01:10.409 --> 00:01:27.438
+Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
+
+9
+00:01:27.678 --> 00:01:45.980
+Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4 percent versus the lab's 96.33 percent.
+
+10
+00:01:46.220 --> 00:01:57.896
+Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
+
+11
+00:01:58.346 --> 00:02:19.585
+We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
+
+12
+00:02:20.385 --> 00:02:21.890
+How to move existing work.
+
+13
+00:02:22.340 --> 00:02:36.315
+Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically.
+
+14
+00:02:36.435 --> 00:02:47.422
+To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
+
+15
+00:02:47.872 --> 00:02:51.657
+Pro, Max, and Ultra plans: You can move your work at any time.
+
+16
+00:02:51.897 --> 00:02:56.410
+Team and Enterprise plans: Your admin may need to allow moving your work first.
+
+17
+00:02:56.860 --> 00:03:02.273
+If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
+
+18
+00:03:03.073 --> 00:03:04.024
+Availability.
+
+19
+00:03:04.474 --> 00:03:09.639
+Claude Science is in beta and included in paid plans, with no change to pricing.
+
+20
+00:03:10.089 --> 00:03:15.923
+Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
+
+21
+00:03:16.163 --> 00:03:37.127
+Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our F A Q (opens in new tab).
+
+22
+00:03:37.577 --> 00:03:39.185
+For life sciences research
+
+23
+00:03:39.635 --> 00:04:02.119
+Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
+
+24
+00:04:03.119 --> 00:04:19.945
+That was Making Claude Science easier to use and share, from Claude Blog, published December 15, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

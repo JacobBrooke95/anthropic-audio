@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.455
+This is Anthropic, Read Aloud. Today: Advancing Claude for Microsoft 365.
+
+2
+00:00:09.755 --> 00:00:13.118
+Advancing Claude for Microsoft 365.
+
+3
+00:00:13.568 --> 00:00:20.607
+Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.
+
+4
+00:00:21.057 --> 00:00:25.213
+From Claude Blog, published December 16, 2026.
+
+5
+00:00:26.213 --> 00:00:36.126
+Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab).
+
+6
+00:00:36.576 --> 00:00:42.123
+We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint.
+
+7
+00:00:42.923 --> 00:00:45.182
+New in Outlook, Word, and PowerPoint.
+
+8
+00:00:45.632 --> 00:01:04.903
+Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well.
+
+9
+00:01:05.353 --> 00:01:24.741
+Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts. Its tracked changes are now listed in one place for you to accept or reject. There's also an expanded sidebar that shows the edits next to your chat, in case you have questions about any of them.
+
+10
+00:01:25.191 --> 00:01:41.847
+Figure 1: Claude now list all tracked changes in one place and shows edits in an expanded sidebar next to your chat. This screenshot was generated with demo information, for illustrative purposes only. Image description: A screenshot showing tracked changes.
+
+11
+00:01:42.297 --> 00:01:57.759
+Deck building in PowerPoint. Claude is now better at following your company's templates and choosing charts that make sense for your data. It can also work on several slides at the same time, using the first one it builds as a style guide for the rest of the deck.
+
+12
+00:01:58.209 --> 00:02:07.535
+Figure 2: An illustrative screenshot shows Claude working on a PowerPoint deck. Image description: A screenshot showing Claude working in PowerPoint.
+
+13
+00:02:07.985 --> 00:02:12.485
+Abhirath Sharma Manager, TSG Product Management, Bain and Company
+
+14
+00:02:12.935 --> 00:02:18.074
+Sanjay Subramanian Anthropic Alliance Leader and Principal, PwC U S
+
+15
+00:02:18.874 --> 00:02:20.651
+Controls for your security team.
+
+16
+00:02:21.101 --> 00:02:43.650
+On Enterprise plans, your security team can review add-in sessions through the Compliance A P I (opens in new tab) or stream activity to your own OpenTelemetry collector (opens in new tab). They can also encrypt add-in data with customer-managed keys. If you use Microsoft Purview, (opens in new tab) you can choose which sensitivity labels are off limits.
+
+17
+00:02:44.450 --> 00:02:45.462
+Getting started.
+
+18
+00:02:45.912 --> 00:03:02.017
+Admins can install the add-ins from the Microsoft 365 admin center. There's one listing for Excel, PowerPoint, and Word (opens in new tab) and another for Outlook. For help planning a rollout, talk to sales (opens in new tab).
+
+19
+00:03:02.467 --> 00:03:16.430
+Customers who run Claude through Amazon Bedrock, Google Cloud Vertex A I, Microsoft Foundry, or their own gateway can now manage the add-ins from the Enterprise Admin Console (opens in new tab) (beta).
+
+20
+00:03:17.430 --> 00:03:34.868
+That was Advancing Claude for Microsoft 365, from Claude Blog, published December 16, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

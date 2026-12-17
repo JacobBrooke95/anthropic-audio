@@ -1,0 +1,65 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 160.68,
+   "title": "Sample project"
+  },
+  {
+   "startTime": 215.99,
+   "title": "The production-ready stack"
+  },
+  {
+   "startTime": 360.0,
+   "title": "Ways to build"
+  },
+  {
+   "startTime": 383.08,
+   "title": "What each component does and what happens without it"
+  },
+  {
+   "startTime": 386.68,
+   "title": "1. Backend access and capacity"
+  },
+  {
+   "startTime": 433.65,
+   "title": "2. A test case schema and data intake"
+  },
+  {
+   "startTime": 670.88,
+   "title": "3. An M C P gateway"
+  },
+  {
+   "startTime": 785.39,
+   "title": "4. An agent runtime"
+  },
+  {
+   "startTime": 841.68,
+   "title": "5. An observability platform"
+  },
+  {
+   "startTime": 1036.12,
+   "title": "6. An evaluation harness"
+  },
+  {
+   "startTime": 1116.81,
+   "title": "What to request in week one"
+  },
+  {
+   "startTime": 1359.27,
+   "title": "When you don't need all of this"
+  },
+  {
+   "startTime": 1483.39,
+   "title": "Acknowledgements"
+  },
+  {
+   "startTime": 1502.73,
+   "title": "Outro"
+  }
+ ]
+}

@@ -6212,10 +6212,10 @@
     },
     "https://www.anthropic.com/news/physical-ai": {
       "first_seen": "2026-12-15T21:18:39+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "updated": "2026-12-15T21:18:39+00:00",
-      "error": "article body too short (8 chars) — extraction probably failed"
+      "updated": "2026-12-16T23:02:14+00:00",
+      "error": "article body too short (9 chars) — extraction probably failed"
     },
     "https://claude.com/resources/articles/async-tools": {
       "first_seen": "2026-12-15T21:20:06+00:00",
@@ -6240,6 +6240,86 @@
       "updated": "2026-12-15T21:26:30+00:00",
       "slug": "claude-blog-2026-12-10-claude-duet-waitlist-lifted",
       "episode": 200
+    },
+    "https://www.anthropic.com/news/model-hardware-standard-arm": {
+      "first_seen": "2026-12-16T22:39:45+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T22:39:45+00:00",
+      "slug": "news-2026-12-16-model-hardware-standard-arm",
+      "episode": 201
+    },
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+      "first_seen": "2026-12-16T23:02:13+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:02:13+00:00",
+      "slug": "news-2026-12-15-policy-principles-embedded-evaluators",
+      "episode": 202
+    },
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+      "first_seen": "2026-12-16T23:06:45+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:06:45+00:00",
+      "slug": "claude-blog-2026-12-16-claude-for-microsoft-365-enterprise",
+      "episode": 203
+    },
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+      "first_seen": "2026-12-16T23:12:03+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:12:03+00:00",
+      "slug": "claude-blog-2026-12-15-claude-science-easier-to-use-and-share",
+      "episode": 204
+    },
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+      "first_seen": "2026-12-16T23:16:14+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:16:14+00:00",
+      "slug": "claude-blog-2026-12-16-connect-plugins-with-claude-account",
+      "episode": 205
+    },
+    "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+      "first_seen": "2026-12-16T23:46:12+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:46:12+00:00",
+      "slug": "claude-blog-2026-12-14-dont-let-infrastructure-slow-down-your-agent-build",
+      "episode": 206
+    },
+    "https://claude.com/resources/articles/explore-artifacts": {
+      "first_seen": "2026-12-16T23:53:23+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-16T23:53:23+00:00",
+      "slug": "claude-blog-2026-12-09-explore-artifacts",
+      "episode": 207
+    },
+    "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
+      "first_seen": "2026-12-17T00:10:34+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T00:10:34+00:00",
+      "slug": "claude-blog-2026-12-11-giving-defenders-the-advantage-in-the-ai-transition",
+      "episode": 208
+    },
+    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+      "first_seen": "2026-12-17T00:25:25+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T00:25:25+00:00",
+      "slug": "claude-blog-2026-12-16-how-the-claude-code-team-uses-artifacts",
+      "episode": 209
+    },
+    "https://claude.com/resources/articles/introducing-reseller-program": {
+      "first_seen": "2026-12-17T00:30:28+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T00:30:28+00:00",
+      "slug": "claude-blog-2026-12-14-introducing-reseller-program",
+      "episode": 210
     }
   },
   "episodes": [
@@ -17177,6 +17257,45 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "claude-blog-2026-12-09-explore-artifacts",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "claude-blog",
+      "title": "Find and build on artifacts your coworkers share",
+      "subtitle": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+      "date": "2026-12-09T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Explore page (opens in new tab)",
+          "href": "https://claude.ai/explore"
+        },
+        {
+          "text": "install artifacts as apps on Mac or Windows (opens in new tab)",
+          "href": "https://claude.com/resources/articles/install-as-app"
+        },
+        {
+          "text": "A card your whole team can sign (opens in new tab)",
+          "href": "https://claude.ai/artifact/LtfjLCCNdyZCXapJaUf131"
+        },
+        {
+          "text": "Kudos Garden (opens in new tab)",
+          "href": "https://claude.ai/artifact/FcCuRn2WfASyx1AkWKwETr"
+        },
+        {
+          "text": "Learn more (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18944548"
+        }
+      ],
+      "word_count": 819,
+      "duration": 357.08458,
+      "bytes": 3637724,
+      "episode": 207,
+      "created": "2026-12-16T23:53:23+00:00",
+      "hero": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "news-2026-12-10-risk-report-updates",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "news",
@@ -17367,6 +17486,149 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "claude-blog-2026-12-11-giving-defenders-the-advantage-in-the-ai-transition",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "source": "claude-blog",
+      "title": "Giving defenders the advantage in the AI transition",
+      "subtitle": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "PHP2Shell",
+          "href": "https://calif.io/php2shell/#writeup"
+        },
+        {
+          "text": "joint statement on post-quantum cryptography",
+          "href": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "text": "discussed",
+          "href": "https://www.anthropic.com/research/building-ai-cyber-defenders"
+        },
+        {
+          "text": "zero-day vulnerabilities",
+          "href": "https://red.anthropic.com/2026/mythos-preview/"
+        },
+        {
+          "text": "Project Glasswing",
+          "href": "https://www.anthropic.com/glasswing"
+        },
+        {
+          "text": "Source",
+          "href": "https://www.anthropic.com/research/mythos-preview"
+        },
+        {
+          "text": "thousands of vulnerabilities",
+          "href": "https://www.anthropic.com/research/glasswing-initial-update"
+        },
+        {
+          "text": "Claude Fable 5",
+          "href": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        },
+        {
+          "text": "block most offensive cyber work",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "working with partners",
+          "href": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders"
+        },
+        {
+          "text": "AI will favor defense",
+          "href": "https://www.anthropic.com/news/anthropic-cyber-mission"
+        },
+        {
+          "text": "Source",
+          "href": "https://www.anthropic.com/research/formal-verification"
+        },
+        {
+          "text": "in April",
+          "href": "https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense"
+        },
+        {
+          "text": "FBI advisory",
+          "href": "https://www.ic3.gov/CSA/2026/261113.pdf"
+        },
+        {
+          "text": "Claude Security plugin for Claude Code",
+          "href": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/README.md"
+        },
+        {
+          "text": "research",
+          "href": "https://www.anthropic.com/research/attack-surface-reduction"
+        },
+        {
+          "text": "working exploit",
+          "href": "https://red.anthropic.com/2026/n-days"
+        },
+        {
+          "text": "Data Breach Investigation Report",
+          "href": "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf"
+        },
+        {
+          "text": "OSS Scanner",
+          "href": "https://red.anthropic.com/oss-scanner/"
+        },
+        {
+          "text": "exploited",
+          "href": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
+        },
+        {
+          "text": "Known Exploited Vulnerabilities Catalog",
+          "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "text": "voice phishing",
+          "href": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026"
+        },
+        {
+          "text": "AI-enabled scale",
+          "href": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+        },
+        {
+          "text": "backup application's",
+          "href": "https://www.helpnetsecurity.com/2026/10/19/connectwise-cloud-backup-suspended-security-incident/"
+        },
+        {
+          "text": "2,250",
+          "href": "https://www.darkreading.com/cyberattacks-data-breaches/microsoft-storm-0940-connectwise-supply-chain-attack"
+        },
+        {
+          "text": "quickly gained lasting, high-level access",
+          "href": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+        },
+        {
+          "text": "AI agents",
+          "href": "https://www.csoonline.com/article/4243816/armed-with-ai-hackers-target-endpoint-security-blind-spots-raising-stakes-for-cisos.html"
+        },
+        {
+          "text": "three hours",
+          "href": "https://www.tomshardware.com/tech-industry/cyber-security/microsoft-says-china-aligned-hackers-used-ai-agents-in-connectwise-supply-chain-attack-agents-attempted-sign-ins-at-more-than-2-250-microsoft-365-tenants-with-some-of-the-groups-attacks-reaching-privileged-access-in-under-three-hours"
+        },
+        {
+          "text": "Unit 42",
+          "href": "https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report"
+        },
+        {
+          "text": "first pass",
+          "href": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity"
+        },
+        {
+          "text": "cyber-defenders@anthropic.com",
+          "href": "mailto:cyber-defenders@anthropic.com"
+        }
+      ],
+      "word_count": 1994,
+      "duration": 902.925465,
+      "bytes": 8128405,
+      "episode": 208,
+      "created": "2026-12-17T00:10:34+00:00",
+      "hero": "https://assets.claude.com/82dd60222408c011206142a9cde8015608e4407e.png?w=2400&h=1260&fit=crop",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "claude-blog-2026-12-14-auto-model-router",
       "url": "https://claude.com/resources/articles/auto-model-router",
       "source": "claude-blog",
@@ -17391,6 +17653,100 @@
       "episode": 199,
       "created": "2026-12-15T21:22:48+00:00",
       "hero": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-14-dont-let-infrastructure-slow-down-your-agent-build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "source": "claude-blog",
+      "title": "Don't let infrastructure slow down your agent build",
+      "subtitle": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Notes from the Field series",
+          "href": "https://claude.com/resources/collections/notes-from-the-field"
+        },
+        {
+          "text": "analyzed nearly a million tool calls",
+          "href": "https://www.anthropic.com/research/measuring-agent-autonomy"
+        },
+        {
+          "text": "Claude Managed Agents",
+          "href": "https://claude.com/platform/claude-managed-agents"
+        },
+        {
+          "text": "hillclimbing",
+          "href": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+        },
+        {
+          "text": "Demystifying evals for AI agents",
+          "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+        },
+        {
+          "text": "Writing effective tools for agents",
+          "href": "https://www.anthropic.com/engineering/writing-tools-for-agents"
+        },
+        {
+          "text": "Claude Managed Agents",
+          "href": "https://platform.claude.com/docs/en/managed-agents/overview"
+        },
+        {
+          "text": "scheduled tasks in Claude.ai",
+          "href": "https://code.claude.com/docs/en/routines"
+        },
+        {
+          "text": "Building agents that reach production systems with MCP",
+          "href": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp"
+        },
+        {
+          "text": "Scaling Managed Agents",
+          "href": "https://www.anthropic.com/engineering/managed-agents"
+        },
+        {
+          "text": "How Anthropic's engineers turn ideas into AI agents",
+          "href": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+        }
+      ],
+      "word_count": 3353,
+      "duration": 1523.642086,
+      "bytes": 12973670,
+      "episode": 206,
+      "created": "2026-12-16T23:46:12+00:00",
+      "hero": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-14-introducing-reseller-program",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "source": "claude-blog",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "subtitle": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Partner Network (opens in new tab)",
+          "href": "http://claude.com/partners"
+        },
+        {
+          "text": "partners (opens in new tab)",
+          "href": "https://claude.com/customers/lg-cns"
+        },
+        {
+          "text": "Anthropic Partner Academy (opens in new tab)",
+          "href": "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request"
+        }
+      ],
+      "word_count": 486,
+      "duration": 256.210045,
+      "bytes": 2830706,
+      "episode": 210,
+      "created": "2026-12-17T00:30:28+00:00",
+      "hero": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
       "audio_release": "audio-2026-12"
     },
     {
@@ -17973,6 +18329,120 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "news-2026-12-15-policy-principles-embedded-evaluators",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "news",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "subtitle": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "policy framework",
+          "href": "https://www.anthropic.com/policy-on-the-ai-exponential"
+        },
+        {
+          "text": "urging developers",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "text": "embedded a team from METR",
+          "href": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+        },
+        {
+          "text": "should be required",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "we acknowledge",
+          "href": "https://x.com/Sam_McCandlish/status/2128885908955160845"
+        },
+        {
+          "text": "Frontier Safety Roadmap",
+          "href": "https://www.anthropic.com/responsible-scaling-policy/roadmap"
+        }
+      ],
+      "word_count": 2893,
+      "duration": 1191.009184,
+      "bytes": 10252119,
+      "episode": 202,
+      "created": "2026-12-16T23:02:13+00:00",
+      "hero": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-15-claude-science-easier-to-use-and-share",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "source": "claude-blog",
+      "title": "Making Claude Science easier to use and share",
+      "subtitle": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Science (opens in new tab)",
+          "href": "https://claude.com/product/claude-science"
+        },
+        {
+          "text": "Astrophysics (opens in new tab)",
+          "href": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
+        },
+        {
+          "text": "Chemistry (opens in new tab)",
+          "href": "https://www.anthropic.com/research/Claude-accelerates-protein-design#claude-runs-the-analytical-chemistry-workflow"
+        },
+        {
+          "text": "Physics (opens in new tab)",
+          "href": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops"
+        },
+        {
+          "text": "claude.ai/move-claude-science (opens in new tab)",
+          "href": "https://claude.ai/move-claude-science"
+        },
+        {
+          "text": "set them up again (opens in new tab)",
+          "href": "https://claude.com/docs/claude-science-in-claude/your-own-compute"
+        },
+        {
+          "text": "claude.ai/science (opens in new tab)",
+          "href": "https://claude.ai/science"
+        },
+        {
+          "text": "organization settings (opens in new tab)",
+          "href": "https://claude.ai/admin-settings/claude-science"
+        },
+        {
+          "text": "claude.ai/science (opens in new tab)",
+          "href": "http://claude.ai/science"
+        },
+        {
+          "text": "our FAQ (opens in new tab)",
+          "href": "https://claude.com/docs/claude-science/migration-faq"
+        },
+        {
+          "text": "life sciences plugins (opens in new tab)",
+          "href": "https://claude.com/docs/claude-science-in-claude/connectors-and-skills"
+        },
+        {
+          "text": "apply (opens in new tab)",
+          "href": "https://claude.com/form/life-sciences-verification-program"
+        },
+        {
+          "text": "Life Sciences Verification Program (opens in new tab)",
+          "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+        }
+      ],
+      "word_count": 564,
+      "duration": 263.894921,
+      "bytes": 2886906,
+      "episode": 204,
+      "created": "2026-12-16T23:12:03+00:00",
+      "hero": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "institute-2026-12-15-scaling-agents",
       "url": "https://www.anthropic.com/institute/scaling-agents",
       "source": "institute",
@@ -18074,8 +18544,164 @@
       "created": "2026-12-15T20:49:51+00:00",
       "hero": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-16-model-hardware-standard-arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "news",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "subtitle": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Model Hardware Standard",
+          "href": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+        },
+        {
+          "text": "case studies",
+          "href": "https://www.anthropic.com/physical-ai"
+        },
+        {
+          "text": "Arm’s announcement",
+          "href": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+        }
+      ],
+      "word_count": 460,
+      "duration": 240.029184,
+      "bytes": 2771022,
+      "episode": 201,
+      "created": "2026-12-16T22:39:45+00:00",
+      "hero": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-16-claude-for-microsoft-365-enterprise",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "source": "claude-blog",
+      "title": "Advancing Claude for Microsoft 365",
+      "subtitle": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude for Outlook (opens in new tab)",
+          "href": "https://marketplace.microsoft.com/en-us/product/WA200010724?tab=Overview"
+        },
+        {
+          "text": "Claude for Excel, PowerPoint, and Word (opens in new tab)",
+          "href": "https://marketplace.microsoft.com/en-us/product/WA200010725"
+        },
+        {
+          "text": "Compliance API (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/13015708-access-the-compliance-api"
+        },
+        {
+          "text": "OpenTelemetry collector (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/14447276-configure-a-custom-opentelemetry-collector-for-office-agents"
+        },
+        {
+          "text": "Microsoft Purview, (opens in new tab)",
+          "href": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+        },
+        {
+          "text": "talk to sales (opens in new tab)",
+          "href": "https://claude.com/contact-sales"
+        },
+        {
+          "text": "Enterprise Admin Console (opens in new tab)",
+          "href": "https://claude.com/docs/office-agents/admin-console"
+        }
+      ],
+      "word_count": 364,
+      "duration": 218.817846,
+      "bytes": 2492888,
+      "episode": 203,
+      "created": "2026-12-16T23:06:45+00:00",
+      "hero": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-16-connect-plugins-with-claude-account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "source": "claude-blog",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "subtitle": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "link their billing",
+          "href": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+        },
+        {
+          "text": "auto-connect",
+          "href": "https://claude.com/docs/connectors/building/enterprise-managed-auth"
+        },
+        {
+          "text": "Claude Console",
+          "href": "https://platform.claude.com/customers/oauth-apps"
+        },
+        {
+          "text": "docs",
+          "href": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
+        }
+      ],
+      "word_count": 378,
+      "duration": 200.143424,
+      "bytes": 2402706,
+      "episode": 205,
+      "created": "2026-12-16T23:16:14+00:00",
+      "hero": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-16-how-the-claude-code-team-uses-artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "source": "claude-blog",
+      "title": "How the Claude Code team uses Artifacts",
+      "subtitle": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "artifact (opens in new tab)",
+          "href": "https://claude.com/features/artifacts"
+        },
+        {
+          "text": "Each published update (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/artifacts"
+        },
+        {
+          "text": "call connectors (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/artifacts#pull-live-data-with-mcp-connectors"
+        },
+        {
+          "text": "save information between visits (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+        },
+        {
+          "text": "scheduled task (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/routines"
+        },
+        {
+          "text": "the cloud (opens in new tab)",
+          "href": "https://code.claude.com/docs/en/claude-code-on-the-web"
+        }
+      ],
+      "word_count": 1417,
+      "duration": 729.993469,
+      "bytes": 6600976,
+      "episode": 209,
+      "created": "2026-12-17T00:25:25+00:00",
+      "hero": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 201,
+  "next_episode": 211,
   "baseline_date": "2026-08-14"
 }

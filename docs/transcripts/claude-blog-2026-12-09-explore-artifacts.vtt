@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.528
+This is Anthropic, Read Aloud. Today: Find and build on artifacts your coworkers share.
+
+2
+00:00:08.828 --> 00:00:11.610
+Find and build on artifacts your coworkers share.
+
+3
+00:00:12.060 --> 00:00:21.575
+Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
+
+4
+00:00:22.025 --> 00:00:25.950
+From Claude Blog, published December 9, 2026.
+
+5
+00:00:26.950 --> 00:00:47.045
+Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab), you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop.
+
+6
+00:00:47.165 --> 00:00:52.974
+It’s off by default on Enterprise, and the public page isn’t available in the E U or U K.
+
+7
+00:00:53.424 --> 00:01:14.136
+An artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab). The Anthropic team that builds artifacts runs its weekly meeting in an artifact.
+
+8
+00:01:14.936 --> 00:01:16.571
+See what your coworkers have shared.
+
+9
+00:01:17.021 --> 00:01:30.582
+When someone at work makes something with Claude, it tends to stay with them and whoever they shared it with directly. Someone on another team may end up making the same thing. Now, they can look on Explore first and build on the original.
+
+10
+00:01:31.032 --> 00:01:48.466
+For example, if someone makes a task tracker, their team can use it as is, but another team may need different stages or approvals. Someone on that team can choose “Make your own” to get a private copy, then tell Claude what’s different. If you like what someone made, you can also see what else they’ve shared.
+
+11
+00:01:48.916 --> 00:01:59.455
+As your team makes more artifacts, it can get harder to find the most useful ones. Ask an admin to feature those at the top of the page, like the ones new hires should see first.
+
+12
+00:01:59.905 --> 00:02:12.417
+Klaviyo’s teams have made more than 7000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks for handling customer escalations.
+
+13
+00:02:12.867 --> 00:02:21.785
+Figure 1: The Explore page in Claude, with Klaviyo’s BFCM 2026 Interface Usage Tracking featured under Picked for you.
+
+14
+00:02:22.235 --> 00:02:26.060
+Kyle Jiang Lead A I Architect, A I Apps and Platform, Klaviyo
+
+15
+00:02:26.510 --> 00:02:40.180
+Your company’s Explore page only shows you artifacts you can already open. If a coworker makes their own version of yours, it may include the original’s files and any saved data they can see, so check what’s there before you share.
+
+16
+00:02:40.980 --> 00:02:44.137
+Get ideas from people at Anthropic and other creators.
+
+17
+00:02:44.587 --> 00:03:05.614
+At Anthropic, we share what we’re working on, including artifacts, all the time. Someone posts something in Slack, often before it’s done, and says why they made it. People try it and ask how it works, and some of them go off and make their own. A lot of our projects get started this way. Claude Code was first a short demo that an engineer posted to get feedback.
+
+18
+00:03:05.734 --> 00:03:10.244
+Seeing what someone in a similar job has made can give you an idea for your own.
+
+19
+00:03:10.694 --> 00:03:22.578
+We wanted the public Explore page to feel like a small exhibition, so we chose each featured artifact ourselves. We’re starting with work from people at Anthropic and a few creators we invited.
+
+20
+00:03:23.028 --> 00:03:28.410
+Figure 2: The public Explore page on a laptop, with the heading “I'm in the mood for anything”.
+
+21
+00:03:28.860 --> 00:03:31.214
+Here are two artifacts you can explore first:
+
+22
+00:03:31.664 --> 00:03:42.183
+A card your whole team can sign (opens in new tab), by Felix Rieseberg at Anthropic. “It’s a simple idea, but every team needs one at some point,” Felix says.
+
+23
+00:03:42.423 --> 00:03:56.204
+Kudos Garden (opens in new tab), by creator Kevin Ngo. When a teammate gets a shout-out in Slack, Claude plants flowers on their plot. “Many teams today have a ‘kudos’ system, but they don’t feel rewarding,” Kevin says.
+
+24
+00:03:56.654 --> 00:04:07.467
+You can browse the Explore page without logging in. When something gives you an idea, choose “Make your own” and describe what you’d change. You’ll need a Claude account, but you don’t need to code.
+
+25
+00:04:07.917 --> 00:04:21.826
+The original still belongs to the person who made it, and copies from the public page don’t include saved data. We haven’t verified everything these artifacts do, so check what an artifact can access before you connect your accounts.
+
+26
+00:04:22.626 --> 00:04:23.662
+Share your own work.
+
+27
+00:04:24.112 --> 00:04:39.812
+When you are ready to share an artifact with your company, make sure “Show on Explore” is on. On Ultra, you can claim a username and make your profile public. Pick a username you like, because you can’t change it later. Team and Enterprise profiles can’t be made public.
+
+28
+00:04:39.932 --> 00:04:47.759
+In the E U and U K, the public page and public profiles aren’t available, but you can claim a username with an Ultra plan.
+
+29
+00:04:48.209 --> 00:04:56.410
+Figure 3: A public profile page for June with three artifacts: a pricing calculator, a shift schedule and a stock tracker.
+
+30
+00:04:57.210 --> 00:04:58.222
+Getting started.
+
+31
+00:04:58.672 --> 00:05:12.078
+Go to claude.ai/explore and try an artifact. On Team and Enterprise, select Explore in the sidebar to find your company’s page. If you don’t see it, ask an owner to turn it on in organization settings.
+
+32
+00:05:12.528 --> 00:05:35.473
+For admins: Explore is on by default for Team. On Enterprise, it’s off until an owner turns it on. It isn’t available to HIPAA-ready organizations yet. Owners, admins, and people they choose can feature work its creator didn’t add, unless the creator turned off “Show on Explore.” Anyone can take their own work off, and owners can remove anything. Learn more (opens in new tab).
+
+33
+00:05:36.473 --> 00:05:53.135
+That was Find and build on artifacts your coworkers share, from Claude Blog, published December 9, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

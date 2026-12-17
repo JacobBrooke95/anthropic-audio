@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.508
+This is Anthropic, Read Aloud. Today: Advancing the Model Hardware Standard with Arm.
+
+2
+00:00:08.808 --> 00:00:11.448
+Advancing the Model Hardware Standard with Arm.
+
+3
+00:00:11.898 --> 00:00:21.277
+We’re working with Arm and HHMI Janelia to expand the range of physical devices A I agents can operate through the Model Hardware Standard.
+
+4
+00:00:21.727 --> 00:00:26.281
+From Anthropic Newsroom, published December 16, 2026.
+
+5
+00:00:27.281 --> 00:00:48.057
+For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows A I agents to safely operate physical devices.
+
+6
+00:00:48.177 --> 00:00:59.121
+As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.
+
+7
+00:00:59.921 --> 00:01:03.286
+Making physical devices accessible to A I agents.
+
+8
+00:01:03.736 --> 00:01:22.655
+MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let A I agents connect to and operate their equipment.
+
+9
+00:01:23.105 --> 00:01:43.879
+Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power.
+
+10
+00:01:43.999 --> 00:01:52.865
+For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them.
+
+11
+00:01:53.665 --> 00:01:56.525
+Expanding the types of devices agents can operate.
+
+12
+00:01:56.975 --> 00:02:07.379
+Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples:
+
+13
+00:02:07.829 --> 00:02:19.370
+Chips: Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the A I software it provides to device makers.
+
+14
+00:02:19.610 --> 00:02:38.808
+Robots: Universal Robots, a maker of collaborative robot arms used in factories, has used MHS to let A I agents program its robots, with each robot’s own safety limits in place. It is working toward making MHS available in the software its customers use to run their robots.
+
+15
+00:02:39.048 --> 00:02:59.997
+Cloud computing: A W S is adding MHS support to Strands Agents, its open-source toolkit for building A I agents, so businesses can connect their agents to robots and factory machines. Oracle is exploring how MHS could let agents running on its cloud platform coordinate robots in data centers and automated labs.
+
+16
+00:03:00.447 --> 00:03:18.042
+To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.
+
+17
+00:03:18.842 --> 00:03:19.793
+Going forward.
+
+18
+00:03:20.243 --> 00:03:37.537
+During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to A I agents. We’ll have more to share soon.
+
+19
+00:03:38.537 --> 00:03:56.079
+That was Advancing the Model Hardware Standard with Arm, from Anthropic Newsroom, published December 16, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

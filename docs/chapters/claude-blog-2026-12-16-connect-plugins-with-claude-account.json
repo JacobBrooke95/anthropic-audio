@@ -1,0 +1,25 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 51.97,
+   "title": "For plugin developers: reach more Claude users"
+  },
+  {
+   "startTime": 119.77,
+   "title": "For Claude users: manage fewer logins"
+  },
+  {
+   "startTime": 155.77,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 178.58,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-16-claude-for-microsoft-365-enterprise",
+ "title": "Advancing Claude for Microsoft 365",
+ "subtitle": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.",
+ "date": "2026-12-16T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab) .",
+   "html": "<a href=\"https://marketplace.microsoft.com/en-us/product/WA200010724?tab=Overview\">Claude for Outlook (opens in new tab)</a> is now generally available on all paid plans, joining <a href=\"https://marketplace.microsoft.com/en-us/product/WA200010725\">Claude for Excel, PowerPoint, and Word (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint.",
+   "html": "We&#x27;ve also redesigned redlining in Word and improved how Claude builds decks in PowerPoint."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "New in Outlook, Word, and PowerPoint",
+   "html": "New in Outlook, Word, and PowerPoint"
+  },
+  {
+   "type": "paragraph",
+   "text": "Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well.",
+   "html": "<strong>Email and meetings in Outlook.</strong> Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn&#x27;t match your writing style, for example, if it&#x27;s too formal or too long, and save that feedback for future email drafts. We&#x27;ve added support for recurring meetings as well."
+  },
+  {
+   "type": "paragraph",
+   "text": "Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts. Its tracked changes are now listed in one place for you to accept or reject. There's also an expanded sidebar that shows the edits next to your chat, in case you have questions about any of them.",
+   "html": "<strong>Redlining in Word.</strong> We wanted to make Claude&#x27;s edits easier to follow, especially for legal teams working on contracts. Its tracked changes are now listed in one place for you to accept or reject. There&#x27;s also an expanded sidebar that shows the edits next to your chat, in case you have questions about any of them."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/5e911ef188dcd5372ad34a3fab6a625252e2e868.png",
+   "alt": "A screenshot showing tracked changes",
+   "caption": "Claude now list all tracked changes in one place and shows edits in an expanded sidebar next to your chat. This screenshot was generated with demo information, for illustrative purposes only.",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Deck building in PowerPoint. Claude is now better at following your company's templates and choosing charts that make sense for your data. It can also work on several slides at the same time, using the first one it builds as a style guide for the rest of the deck.",
+   "html": "<strong>Deck building in PowerPoint.</strong> Claude is now better at following your company&#x27;s templates and choosing charts that make sense for your data. It can also work on several slides at the same time, using the first one it builds as a style guide for the rest of the deck."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/64fc467f059229331bce9025e993c389d5c23b60.png",
+   "alt": "A screenshot showing Claude working in PowerPoint",
+   "caption": "An illustrative screenshot shows Claude working on a PowerPoint deck.",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Abhirath Sharma Manager, TSG Product Management, Bain & Company",
+   "html": "Abhirath Sharma Manager, TSG Product Management, Bain &amp; Company"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sanjay Subramanian Anthropic Alliance Leader and Principal, PwC US",
+   "html": "Sanjay Subramanian Anthropic Alliance Leader and Principal, PwC US"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Controls for your security team",
+   "html": "Controls for your security team"
+  },
+  {
+   "type": "paragraph",
+   "text": "On Enterprise plans, your security team can review add-in sessions through the Compliance API (opens in new tab) or stream activity to your own OpenTelemetry collector (opens in new tab) . They can also encrypt add-in data with customer-managed keys. If you use Microsoft Purview, (opens in new tab) you can choose which sensitivity labels are off limits.",
+   "html": "On Enterprise plans, your security team can review add-in sessions through the <a href=\"https://support.claude.com/en/articles/13015708-access-the-compliance-api\">Compliance API (opens in new tab)</a> or stream activity to your own <a href=\"https://support.claude.com/en/articles/14447276-configure-a-custom-opentelemetry-collector-for-office-agents\">OpenTelemetry collector (opens in new tab)</a>. They can also encrypt add-in data with customer-managed keys. If you use <a href=\"https://claude.com/resources/articles/microsoft-purview-sensitivity-labels\">Microsoft Purview, (opens in new tab)</a> you can choose which sensitivity labels are off limits."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Admins can install the add-ins from the Microsoft 365 admin center. There's one listing for Excel, PowerPoint, and Word (opens in new tab) and another for Outlook . For help planning a rollout, talk to sales (opens in new tab) .",
+   "html": "Admins can install the add-ins from the Microsoft 365 admin center. There&#x27;s one listing for <a href=\"https://marketplace.microsoft.com/en-us/product/WA200010725\">Excel, PowerPoint, and Word (opens in new tab)</a> and another for <a href=\"https://marketplace.microsoft.com/en-us/product/WA200010724?tab=Overview\">Outlook</a>. For help planning a rollout, <a href=\"https://claude.com/contact-sales\">talk to sales (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "Customers who run Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry, or their own gateway can now manage the add-ins from the Enterprise Admin Console (opens in new tab) (beta).",
+   "html": "Customers who run Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry, or their own gateway can now manage the add-ins from the <a href=\"https://claude.com/docs/office-agents/admin-console\">Enterprise Admin Console (opens in new tab)</a> (beta)."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude for Outlook (opens in new tab)",
+   "href": "https://marketplace.microsoft.com/en-us/product/WA200010724?tab=Overview"
+  },
+  {
+   "text": "Claude for Excel, PowerPoint, and Word (opens in new tab)",
+   "href": "https://marketplace.microsoft.com/en-us/product/WA200010725"
+  },
+  {
+   "text": "Compliance API (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/13015708-access-the-compliance-api"
+  },
+  {
+   "text": "OpenTelemetry collector (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/14447276-configure-a-custom-opentelemetry-collector-for-office-agents"
+  },
+  {
+   "text": "Microsoft Purview, (opens in new tab)",
+   "href": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+  },
+  {
+   "text": "talk to sales (opens in new tab)",
+   "href": "https://claude.com/contact-sales"
+  },
+  {
+   "text": "Enterprise Admin Console (opens in new tab)",
+   "href": "https://claude.com/docs/office-agents/admin-console"
+  }
+ ],
+ "word_count": 364,
+ "fetched_at": "2026-12-16T23:02:14+00:00"
+}

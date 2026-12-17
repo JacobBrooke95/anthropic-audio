@@ -1,0 +1,97 @@
+{
+ "url": "https://claude.com/resources/articles/introducing-reseller-program",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-14-introducing-reseller-program",
+ "title": "Introducing the reseller program for the Claude Partner Network",
+ "subtitle": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
+ "date": "2026-12-14T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.",
+   "html": "Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them."
+  },
+  {
+   "type": "paragraph",
+   "text": "Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab) . We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.",
+   "html": "Today, we’re announcing a reseller program for the <a href=\"http://claude.com/partners\">Claude Partner Network (opens in new tab)</a>. We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea."
+  },
+  {
+   "type": "paragraph",
+   "text": "Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.",
+   "html": "Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with."
+  },
+  {
+   "type": "paragraph",
+   "text": "In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.",
+   "html": "In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch <a href=\"https://claude.com/customers/lg-cns\">partners (opens in new tab)</a> rebuilt a 20-year-old project management system for a construction company in seven months."
+  },
+  {
+   "type": "paragraph",
+   "text": "“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”",
+   "html": "“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”"
+  },
+  {
+   "type": "paragraph",
+   "text": "“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”",
+   "html": "“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What this means for partners and businesses",
+   "html": "What this means for partners and businesses"
+  },
+  {
+   "type": "paragraph",
+   "text": "The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.",
+   "html": "The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Certification : A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab) . Certification gives customers confidence in a partner’s ability to make Claude work for them.",
+     "html": "<strong>Certification</strong>: A partner’s employees can build real expertise with Claude and earn certification through <a href=\"https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request\">Anthropic Partner Academy (opens in new tab)</a>. Certification gives customers confidence in a partner’s ability to make Claude work for them."
+    },
+    {
+     "text": "Structured support: Partners provide technical support to their customers, backed by Anthropic.",
+     "html": "<strong>Structured support: </strong>Partners provide technical support to their customers, backed by Anthropic."
+    },
+    {
+     "text": "Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.",
+     "html": "<strong>Simple invoicing: </strong>Partners sell Claude directly to their customers through one contract and one invoice, in their local currency."
+    },
+    {
+     "text": "Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.",
+     "html": "<strong>Unified architecture: </strong>Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.",
+   "html": "Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Partner Network (opens in new tab)",
+   "href": "http://claude.com/partners"
+  },
+  {
+   "text": "partners (opens in new tab)",
+   "href": "https://claude.com/customers/lg-cns"
+  },
+  {
+   "text": "Anthropic Partner Academy (opens in new tab)",
+   "href": "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request"
+  }
+ ],
+ "word_count": 486,
+ "fetched_at": "2026-12-17T00:25:25+00:00"
+}

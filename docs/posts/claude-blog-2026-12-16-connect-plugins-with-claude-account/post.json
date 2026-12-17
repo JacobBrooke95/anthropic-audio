@@ -1,0 +1,119 @@
+{
+ "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-16-connect-plugins-with-claude-account",
+ "title": "Let users sign up and connect to your plugin with their Claude account",
+ "subtitle": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+ "date": "2026-12-16T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage.",
+   "html": "Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/351e749e390db86636d0175755defecfe2260e55.gif",
+   "alt": "Sign in with Claude for plugins",
+   "caption": "",
+   "local": "img/01.gif"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "For plugin developers: reach more Claude users",
+   "html": "For plugin developers: reach more Claude users"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.",
+   "html": "Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server."
+  },
+  {
+   "type": "paragraph",
+   "text": "This helps developers:",
+   "html": "This helps developers:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Acquire new users. Reduce drop-offs at sign up by making it easier for Claude users to try a product for the first time.",
+     "html": "<strong>Acquire new users.</strong> Reduce drop-offs at sign up by making it easier for Claude users to try a product for the first time."
+    },
+    {
+     "text": "Get more existing users connected. Users who already have an account with a plugin can link to it with their Claude account.",
+     "html": "<strong>Get more existing users connected.</strong> Users who already have an account with a plugin can link to it with their Claude account."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "In addition to plugins, developers can add Claude as a sign in option on the login page of their own app or website. If their customers use Claude Platform, developers can also let eligible organizations link their billing .",
+   "html": "In addition to plugins, developers can add Claude as a sign in option on the login page of their own app or website. If their customers use Claude Platform, developers can also let eligible organizations <a href=\"https://claude.com/resources/articles/linked-billing-on-claude-platform\">link their billing</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "Signing in with Claude works alongside auto-connect , which lets Team and Enterprise admins connect plugins for everyone in their organization. Supporting both gives a plugin more reach by making it easier for individuals and organizations to connect.",
+   "html": "Signing in with Claude works alongside <a href=\"https://claude.com/docs/connectors/building/enterprise-managed-auth\">auto-connect</a>, which lets Team and Enterprise admins connect plugins for everyone in their organization. Supporting both gives a plugin more reach by making it easier for individuals and organizations to connect."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "For Claude users: manage fewer logins",
+   "html": "For Claude users: manage fewer logins"
+  },
+  {
+   "type": "paragraph",
+   "text": "Whether users are signing up for a new app or connecting a plugin, signing in with Claude gives them one less login to manage. Users can now sign in with Claude to plugins from Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest, HyperFrames, Lucid, monday.com, Netlify, Runway, Sentry, Supabase, Supermetrics, Vercel, vidIQ, Webflow, Wix, WordPress.com, Zapier and Zoho, with HubSpot and Plaud coming soon.",
+   "html": "Whether users are signing up for a new app or connecting a plugin, signing in with Claude gives them one less login to manage. Users can now sign in with Claude to plugins from Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest, HyperFrames, Lucid, monday.com, Netlify, Runway, Sentry, Supabase, Supermetrics, Vercel, vidIQ, Webflow, Wix, WordPress.com, Zapier and Zoho, with HubSpot and Plaud coming soon."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/6ceee4355c1b4931cfa1f454cb6d7041ee9f2efc.png",
+   "alt": "Sign in with Claude is available on supported plugins",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "The beta is available on Free, Pro, Max, Ultra and Team plans. Signing in with Claude is for account creation and login only and doesn’t include Claude credits or usage from a Claude plan.",
+   "html": "The beta is available on Free, Pro, Max, Ultra and Team plans. Signing in with Claude is for account creation and login only and doesn’t include Claude credits or usage from a Claude plan."
+  },
+  {
+   "type": "paragraph",
+   "text": "Developers can add support for signing in with Claude by creating an app in Claude Console and following the steps in the docs .",
+   "html": "Developers can add support for signing in with Claude by creating an app in <a href=\"https://platform.claude.com/customers/oauth-apps\">Claude Console</a> and following the steps in the <a href=\"https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude\">docs</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "link their billing",
+   "href": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+  },
+  {
+   "text": "auto-connect",
+   "href": "https://claude.com/docs/connectors/building/enterprise-managed-auth"
+  },
+  {
+   "text": "Claude Console",
+   "href": "https://platform.claude.com/customers/oauth-apps"
+  },
+  {
+   "text": "docs",
+   "href": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
+  }
+ ],
+ "word_count": 378,
+ "fetched_at": "2026-12-16T23:12:03+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 98.91,
+   "title": "How we got here"
+  },
+  {
+   "startTime": 215.43,
+   "title": "Where this leads"
+  },
+  {
+   "startTime": 295.83,
+   "title": "What to do now"
+  },
+  {
+   "startTime": 322.59,
+   "title": "1. Reduce what you expose to the internet"
+  },
+  {
+   "startTime": 459.88,
+   "title": "2. Patch internet-facing systems fastest"
+  },
+  {
+   "startTime": 551.34,
+   "title": "3. Require phishing-resistant authentication, and lock down account recovery"
+  },
+  {
+   "startTime": 612.87,
+   "title": "4. Cut standing access, including for applications and keys"
+  },
+  {
+   "startTime": 693.01,
+   "title": "5. Install and properly configure endpoint detection and response (EDR) on every host that can run it, and decide in advance who can act"
+  },
+  {
+   "startTime": 757.28,
+   "title": "6. Record enough to investigate, and let agents read the logs"
+  },
+  {
+   "startTime": 881.83,
+   "title": "Outro"
+  }
+ ]
+}

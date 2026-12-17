@@ -1,0 +1,453 @@
+{
+ "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-16-how-the-claude-code-team-uses-artifacts",
+ "title": "How the Claude Code team uses Artifacts",
+ "subtitle": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+ "date": "2026-12-16T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "In October, the Claude Code team created and shared a \"Project Tracker\" artifact that held the team's overarching goals, milestones, owners, and rules. That same day, we asked Claude for another artifact, a meeting brief to help us prepare for the first phase of the project. We haven't opened the meeting brief since the meeting, but we continue to update and reference the tracker. It's a living source of truth.",
+   "html": "In October, the Claude Code team created and shared a &quot;Project Tracker&quot; artifact that held the team&#x27;s overarching goals, milestones, owners, and rules. That same day, we asked Claude for another artifact, a meeting brief to help us prepare for the first phase of the project. We haven&#x27;t opened the meeting brief since the meeting, but we continue to update and reference the tracker. It&#x27;s a living source of truth."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/e2fcc9186bdc2f2b2212997db50350b89891e7d3.png",
+   "alt": "screenshot of a project tracker artifact",
+   "caption": "A Project Tracker artifact showing the team's goals, milestones, owners, and rules.",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before Claude builds an artifact for us, we ask how long it will stay relevant. A living artifact, one a team depends on, needs an owner and upkeep, which we often delegate to Claude through a routine (a task Claude runs on a schedule). An ephemeral artifact, which nobody will open next week, doesn't need that level of attention.",
+   "html": "Before Claude builds an artifact for us, we ask how long it will stay relevant. A living artifact, one a team depends on, needs an owner and upkeep, which we often delegate to Claude through a routine (a task Claude runs on a schedule). An ephemeral artifact, which nobody will open next week, doesn&#x27;t need that level of attention."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/4fa8c10794e03b1cc40a102c50116d676accedd5.png",
+   "alt": "A screenshot of a meeting brief artifact",
+   "caption": "A meeting brief artifact for preparing a project's first phase.",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "This post covers the two kinds of artifacts our teams make, examples of each, how routines and live data keep living artifacts current, and what to save from ephemeral ones before you discard them.",
+   "html": "This post covers the two kinds of artifacts our teams make, examples of each, how routines and live data keep living artifacts current, and what to save from ephemeral ones before you discard them."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ask how long an artifact will stay relevant",
+   "html": "Ask how long an artifact will stay relevant"
+  },
+  {
+   "type": "paragraph",
+   "text": "An artifact (opens in new tab) is anything Claude makes for you. It can be a document, a dashboard, a prototype, or a small interactive tool. While there are many different types of artifacts you can create, we find that they typically fall into two buckets:",
+   "html": "An <a href=\"https://claude.com/features/artifacts\">artifact (opens in new tab)</a> is anything Claude makes for you. It can be a document, a dashboard, a prototype, or a small interactive tool. While there are many different types of artifacts you can create, we find that they typically fall into two buckets:"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "Ephemeral artifacts are useful for a short period of time, not maintained, disregarded as time marches forward.",
+     "html": "<strong>Ephemeral artifacts</strong> are useful for a short period of time, not maintained, disregarded as time marches forward."
+    },
+    {
+     "text": "Living artifacts provide lasting value over long periods of time, are frequently maintained or connected to live data, and are referenced or viewed often.",
+     "html": "<strong>Living artifacts</strong> provide lasting value over long periods of time, are frequently maintained or connected to live data, and are referenced or viewed often."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "To quickly identify which bucket an artifact falls into, simply ask \"How long will this artifact remain relevant?\"",
+   "html": "To quickly identify which bucket an artifact falls into, simply ask &quot;How long will this artifact remain relevant?&quot;"
+  },
+  {
+   "type": "paragraph",
+   "text": "We make plenty of both kinds of artifacts, and sometimes they start as one kind and drift into the other. The table below shows where they differ:",
+   "html": "We make plenty of both kinds of artifacts, and sometimes they start as one kind and drift into the other. The table below shows where they differ:"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "",
+     "Ephemeral",
+     "Living"
+    ],
+    [
+     "Job",
+     "Supports one moment, like a meeting or review",
+     "Supports ongoing work, like a project or a product launch"
+    ],
+    [
+     "Who opens it",
+     "You and a few others, for that point in time",
+     "Someone comes back on an ongoing basis, even if only you"
+    ],
+    [
+     "Data",
+     "A snapshot",
+     "Live through Claude Data or refreshed by a routine, with the last refresh time shown"
+    ],
+    [
+     "Upkeep",
+     "None",
+     "A named owner, or a routine"
+    ],
+    [
+     "Ends when",
+     "Someone has acted on it",
+     "The initiative the artifact was supporting ends"
+    ],
+    [
+     "Examples",
+     "Meeting brief or page, rollout timeline, review brief, mockup",
+     "Program or project tracker, standing dashboard, reference page"
+    ]
+   ],
+   "caption": "",
+   "html": "<table><tr><td></td><td>Ephemeral</td><td>Living</td></tr><tr><td>Job</td><td>Supports one moment, like a meeting or review</td><td>Supports ongoing work, like a project or a product launch</td></tr><tr><td>Who opens it</td><td>You and a few others, for that point in time</td><td>Someone comes back on an ongoing basis, even if only you</td></tr><tr><td>Data</td><td>A snapshot</td><td>Live through Claude Data or refreshed by a routine, with the last refresh time shown</td></tr><tr><td>Upkeep</td><td>None</td><td>A named owner, or a routine</td></tr><tr><td>Ends when</td><td>Someone has acted on it</td><td>The initiative the artifact was supporting ends</td></tr><tr><td>Examples</td><td>Meeting brief or page, rollout timeline, review brief, mockup</td><td>Program or project tracker, standing dashboard, reference page</td></tr></table>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ephemeral artifacts serve a short-term purpose",
+   "html": "Ephemeral artifacts serve a short-term purpose"
+  },
+  {
+   "type": "paragraph",
+   "text": "We create ephemeral artifacts for a single, typically short-lived purpose, like testing a hypothesis or briefing a reviewer. Here are a few examples:",
+   "html": "We create ephemeral artifacts for a single, typically short-lived purpose, like testing a hypothesis or briefing a reviewer. Here are a few examples:"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Testing a hypothesis",
+   "html": "Testing a hypothesis"
+  },
+  {
+   "type": "paragraph",
+   "text": "One engineer on our team wanted to see where time goes when products are rolling out. Claude built a timeline artifact to help them visualize that. Some bars ran much longer than others, which led the engineer to hypothesize, but when they asked Claude to check their hypothesis, it turned out to be false.",
+   "html": "One engineer on our team wanted to see where time goes when products are rolling out. Claude built a timeline artifact to help them visualize that. Some bars ran much longer than others, which led the engineer to hypothesize, but when they asked Claude to check their hypothesis, it turned out to be false."
+  },
+  {
+   "type": "paragraph",
+   "text": "The artifact got one refresh when Claude checked the hypothesis and that was it.",
+   "html": "The artifact got one refresh when Claude checked the hypothesis and that was it."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/16488e0498f9fab2ca3e1ad00c307e39734886ce.png",
+   "alt": "A screenshot of a timeline artifact",
+   "caption": "A timeline artifact showing how time is allocated during product rollouts.",
+   "local": "img/03.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "A temporary catch-all",
+   "html": "A temporary catch-all"
+  },
+  {
+   "type": "paragraph",
+   "text": "In October, we hosted some members of the Claude Code community at our office. We wanted to hear from our users directly on how they were leveraging Claude Code and in what ways that the product could improve. When the guests provided feedback, we had Claude add it to one artifact. By the end of the night, it was all in one place, organized by category, so we could identify the common themes and start acting on them.",
+   "html": "In October, we hosted some members of the Claude Code community at our office. We wanted to hear from our users directly on how they were leveraging Claude Code and in what ways that the product could improve. When the guests provided feedback, we had Claude add it to one artifact. By the end of the night, it was all in one place, organized by category, so we could identify the common themes and start acting on them."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/1de8a379ee0c74915e9c8e2837d17fe96867002a.png",
+   "alt": "A screenshot of an event feedback artifact",
+   "caption": "An artifact collecting community event feedback.",
+   "local": "img/04.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "We do the same with whiteboards in Claude Meetings (beta). When we join a call with Claude, we ask it to start a whiteboard so that we can visualize the discussion we're having and track our collective thoughts. Often the whiteboard becomes raw input for another working session, and we discard it once it's been processed.",
+   "html": "We do the same with whiteboards in Claude Meetings (beta). When we join a call with Claude, we ask it to start a whiteboard so that we can visualize the discussion we&#x27;re having and track our collective thoughts. Often the whiteboard becomes raw input for another working session, and we discard it once it&#x27;s been processed."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/f21c90d1f3eeefb1a55d530766ff18c6e48ad515.png",
+   "alt": "A screenshot of an artifact visualizing a meeting discussion",
+   "caption": "A Claude Meetings (beta) whiteboard visualizing the discussion during a call.",
+   "local": "img/05.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Review briefs",
+   "html": "Review briefs"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sometimes we have Claude build an artifact that explains a batch of changes posted for review. It introduces those changes from first principles, for a reviewer who often has little or no context. Once that batch merges, the artifact is discarded.",
+   "html": "Sometimes we have Claude build an artifact that explains a batch of changes posted for review. It introduces those changes from first principles, for a reviewer who often has little or no context. Once that batch merges, the artifact is discarded."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/c62292ee8033878b1645ee41ef7d6e30e471820d.png",
+   "alt": "A screenshot of a review brief artifact",
+   "caption": "A review brief visualizing a batch of changes.",
+   "local": "img/06.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Midputs, between an input and output",
+   "html": "Midputs, between an input and output"
+  },
+  {
+   "type": "paragraph",
+   "text": "Our user research (UXR) team calls the half-finished work Claude makes between the inputs and the outputs \"midputs.\"",
+   "html": "Our user research (UXR) team calls the half-finished work Claude makes between the inputs and the outputs &quot;midputs.&quot;"
+  },
+  {
+   "type": "paragraph",
+   "text": "In software development, the input is often an idea or hypothesis, the midput is a prototype artifact, and the output is a formal CR, assuming the prototype holds up.",
+   "html": "In software development, the input is often an idea or hypothesis, the midput is a prototype artifact, and the output is a formal CR, assuming the prototype holds up."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/7b5425dc4435ba6050e5108bf582102db2a034c0.png",
+   "alt": "A screenshot of a prototype artifact",
+   "caption": "A prototype midput that helps teams test ideas.",
+   "local": "img/07.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before building something with a lot of open design choices, an engineer on our team asked Claude to put every design decision on one artifact. Each had a description, a diagram, an example, and Claude's recommendation with supporting evidence.",
+   "html": "Before building something with a lot of open design choices, an engineer on our team asked Claude to put every design decision on one artifact. Each had a description, a diagram, an example, and Claude&#x27;s recommendation with supporting evidence."
+  },
+  {
+   "type": "paragraph",
+   "text": "The next morning that engineer submitted their picks, overruled Claude on a couple, and Claude started building it in the repo. The midput had done its job and the engineer liked the format enough to have Claude save it as a skill they could rerun later.",
+   "html": "The next morning that engineer submitted their picks, overruled Claude on a couple, and Claude started building it in the repo. The midput had done its job and the engineer liked the format enough to have Claude save it as a skill they could rerun later."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/7db1f577a6345349ad038086c92e769f23858891.png",
+   "alt": "A screenshot of a design-decisions artifact",
+   "caption": "A design-decisions artifact with Claude's recommendation for each choice, later saved as a skill.",
+   "local": "img/08.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Living artifacts give people a reason to come back",
+   "html": "Living artifacts give people a reason to come back"
+  },
+  {
+   "type": "paragraph",
+   "text": "Some artifacts remain useful for as long as the work they support. Each example below stays current through a routine or live data from connectors.",
+   "html": "Some artifacts remain useful for as long as the work they support. Each example below stays current through a routine or live data from connectors."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "An up-to-date document",
+   "html": "An up-to-date document"
+  },
+  {
+   "type": "paragraph",
+   "text": "When the team discusses where a project or program stands, they point to its tracker. They refer to action items by number and link back to it in every weekly recap. Routines in Claude Tag keep it up to date and we log each change, so we have a history of how things shift over time.",
+   "html": "When the team discusses where a project or program stands, they point to its tracker. They refer to action items by number and link back to it in every weekly recap. Routines in Claude Tag keep it up to date and we log each change, so we have a history of how things shift over time."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "A standing dashboard",
+   "html": "A standing dashboard"
+  },
+  {
+   "type": "paragraph",
+   "text": "When we launch a product, our Data Science team creates a dashboard artifact with Claude Data. The dashboard pulls live data through connectors, so we can track KPI's and trend lines. This dashboard artifact becomes the team's reference for what it knows about the product, and keep coming back to it. When we want to track another metric, we ask Claude to add it.",
+   "html": "When we launch a product, our Data Science team creates a dashboard artifact with Claude Data. The dashboard pulls live data through connectors, so we can track KPI&#x27;s and trend lines. This dashboard artifact becomes the team&#x27;s reference for what it knows about the product, and keep coming back to it. When we want to track another metric, we ask Claude to add it."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/55ab6a2765a9e474685bcdbf444ab83bc56f6436.png",
+   "alt": "A screenshot of a standing dashboard artifact",
+   "caption": "A standing dashboard artifact pulls live data through connectors.",
+   "local": "img/09.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "A personal review queue",
+   "html": "A personal review queue"
+  },
+  {
+   "type": "paragraph",
+   "text": "One of our engineers who reviews a lot of critical changes keeps an artifact that lists every change waiting for their review. The artifact shows each change's before-and-after states, including small videos of the UX flows. Claude keeps it current with scheduled tasks (formerly routines, in research preview).",
+   "html": "One of our engineers who reviews a lot of critical changes keeps an artifact that lists every change waiting for their review. The artifact shows each change&#x27;s before-and-after states, including small videos of the UX flows. Claude keeps it current with scheduled tasks (formerly routines, in research preview)."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/c672828e7f12748d0e91474c9fb1db135c35bfad.png",
+   "alt": "A screenshot of a personal review artifact",
+   "caption": "A personal review queue with each change's before-and-after states.",
+   "local": "img/10.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Keeping a living artifact current",
+   "html": "Keeping a living artifact current"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "One link. Each published update (opens in new tab) becomes a new version at the same URL, and a fresh session can update an existing artifact.",
+     "html": "<strong>One link.</strong> <a href=\"https://code.claude.com/docs/en/artifacts\">Each published update (opens in new tab)</a> becomes a new version at the same URL, and a fresh session can update an existing artifact."
+    },
+    {
+     "text": "Live data. An artifact can call connectors (opens in new tab) each time someone visits it. By default, these calls use each viewer's own connectors, not the publisher's.",
+     "html": "<strong>Live data.</strong> An artifact can <a href=\"https://code.claude.com/docs/en/artifacts#pull-live-data-with-mcp-connectors\">call connectors (opens in new tab)</a> each time someone visits it. By default, these calls use each viewer&#x27;s own connectors, not the publisher&#x27;s."
+    },
+    {
+     "text": "Stored data. Artifacts can save information between visits (opens in new tab) , either personal to each viewer or shared across teammates. Storage is capped at 100MB by default. If you need more room, we encourage you to use a separate backend and expose it through a connector.",
+     "html": "<strong>Stored data.</strong> Artifacts can <a href=\"https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them\">save information between visits (opens in new tab)</a>, either personal to each viewer or shared across teammates. Storage is capped at 100MB by default. If you need more room, we encourage you to use a separate backend and expose it through a connector."
+    },
+    {
+     "text": "A scheduled task (formerly routine). You can point a scheduled task (opens in new tab) at an artifact you've already published to keep it up to date. Run the routine in the cloud (opens in new tab) so it keeps running when the owner's laptop is closed.",
+     "html": "<strong>A scheduled task (formerly routine).</strong> You can point a <a href=\"https://code.claude.com/docs/en/routines\">scheduled task (opens in new tab)</a> at an artifact you&#x27;ve already published to keep it up to date. Run the routine in <a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\">the cloud (opens in new tab)</a> so it keeps running when the owner&#x27;s laptop is closed."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Most of these work in both Claude Code and the Claude app on web and desktop, on paid plans.",
+   "html": "Most of these work in both Claude Code and the Claude app on web and desktop, on paid plans."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Before you discard an ephemeral artifact, save the prompt or layout",
+   "html": "Before you discard an ephemeral artifact, save the prompt or layout"
+  },
+  {
+   "type": "paragraph",
+   "text": "In several of the examples we listed above, the artifacts had a limited shelf life, but we kept parts of them to reuse in the future.",
+   "html": "In several of the examples we listed above, the artifacts had a limited shelf life, but we kept parts of them to reuse in the future."
+  },
+  {
+   "type": "paragraph",
+   "text": "The engineer who had Claude put every design decision on one artifact (see \"Midputs\") kept the format as a skill they can rerun. A user researcher built an artifact to explore free-text survey answers. It started as a snapshot, but the topic list and filters were worth keeping, so the next day they moved into the team's permanent research tool.",
+   "html": "The engineer who had Claude put every design decision on one artifact (see &quot;Midputs&quot;) kept the format as a skill they can rerun. A user researcher built an artifact to explore free-text survey answers. It started as a snapshot, but the topic list and filters were worth keeping, so the next day they moved into the team&#x27;s permanent research tool."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/38486f8517bb2bebcf4c164c28c07a7aeed274e5.png",
+   "alt": "A screenshot of a survey explorer artifact",
+   "caption": "An artifact for exploring free-text survey answers by topic.",
+   "local": "img/11.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before you let an ephemeral artifact go, check whether the prompt or the layout are worth keeping.",
+   "html": "Before you let an ephemeral artifact go, check whether the prompt or the layout are worth keeping."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "To make an artifact, ask Claude for one and describe what you want to see. Once you get the first version, you can ask for changes in plain language.",
+   "html": "To make an artifact, ask Claude for one and describe what you want to see. Once you get the first version, you can ask for changes in plain language."
+  },
+  {
+   "type": "paragraph",
+   "text": "If you've never made one, start here:",
+   "html": "If you&#x27;ve never made one, start here:"
+  },
+  {
+   "type": "code",
+   "text": "Make an artifact that shows [what you want to see].",
+   "lang": "typescript"
+  },
+  {
+   "type": "paragraph",
+   "text": "Living artifacts also need upkeep. You can set that up in two ways:",
+   "html": "Living artifacts also need upkeep. You can set that up in two ways:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Connectors bring in live data (opens in new tab) each time someone opens the artifact.",
+     "html": "<strong>Connectors</strong> bring in <a href=\"https://code.claude.com/docs/en/artifacts#pull-live-data-with-mcp-connectors\">live data (opens in new tab)</a> each time someone opens the artifact."
+    },
+    {
+     "text": "Scheduled tasks have Claude update the artifact (opens in new tab) on a cadence.",
+     "html": "<strong>Scheduled tasks</strong> have Claude <a href=\"https://code.claude.com/docs/en/routines\">update the artifact (opens in new tab)</a> on a cadence."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Asking for a living artifact looks like this:",
+   "html": "Asking for a living artifact looks like this:"
+  },
+  {
+   "type": "code",
+   "text": "Make an artifact my team can use daily. Pull live data from [connector], and show when the data was last refreshed.",
+   "lang": "text"
+  },
+  {
+   "type": "paragraph",
+   "text": "If your team makes artifacts, tell us which ones you kept or threw away, and what we can do to make artifacts better for you and your team.",
+   "html": "If your team makes artifacts, tell us which ones you kept or threw away, and what we can do to make artifacts better for you and your team."
+  },
+  {
+   "type": "paragraph",
+   "text": "With thanks to Erik Olesund, Jane Leibrock, Celeste Ridlen, JB Lau, Euan Lau, and Lily Zhao for letting me describe their work, and to Aleksandra Todorova, Addy Osmani, and Lydia Hallie for their reviews.",
+   "html": "<em>With thanks to Erik Olesund, Jane Leibrock, Celeste Ridlen, JB Lau, Euan Lau, and Lily Zhao for letting me describe their work, and to Aleksandra Todorova, Addy Osmani, and Lydia Hallie for their reviews.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "All images in this blog are illustrative only and do not contain real data or information.",
+   "html": "<em>All images in this blog are illustrative only and do not contain real data or information.</em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "artifact (opens in new tab)",
+   "href": "https://claude.com/features/artifacts"
+  },
+  {
+   "text": "Each published update (opens in new tab)",
+   "href": "https://code.claude.com/docs/en/artifacts"
+  },
+  {
+   "text": "call connectors (opens in new tab)",
+   "href": "https://code.claude.com/docs/en/artifacts#pull-live-data-with-mcp-connectors"
+  },
+  {
+   "text": "save information between visits (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+  },
+  {
+   "text": "scheduled task (opens in new tab)",
+   "href": "https://code.claude.com/docs/en/routines"
+  },
+  {
+   "text": "the cloud (opens in new tab)",
+   "href": "https://code.claude.com/docs/en/claude-code-on-the-web"
+  }
+ ],
+ "word_count": 1417,
+ "fetched_at": "2026-12-17T00:10:35+00:00"
+}

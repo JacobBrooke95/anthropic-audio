@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.601
+This is Anthropic, Read Aloud. Today: Let users sign up and connect to your plugin with their Claude account.
+
+2
+00:00:09.901 --> 00:00:13.566
+Let users sign up and connect to your plugin with their Claude account.
+
+3
+00:00:14.016 --> 00:00:19.668
+Developers can now add Claude as a sign in option for their plugin. Available today in beta.
+
+4
+00:00:20.118 --> 00:00:24.275
+From Claude Blog, published December 16, 2026.
+
+5
+00:00:25.275 --> 00:00:48.072
+Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage.
+
+6
+00:00:48.522 --> 00:00:51.166
+Figure 1: Sign in with Claude for plugins.
+
+7
+00:00:51.966 --> 00:00:54.775
+For plugin developers: reach more Claude users.
+
+8
+00:00:55.225 --> 00:01:11.491
+Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s M C P server.
+
+9
+00:01:11.941 --> 00:01:13.302
+This helps developers:
+
+10
+00:01:13.752 --> 00:01:21.167
+Acquire new users. Reduce drop-offs at sign up by making it easier for Claude users to try a product for the first time.
+
+11
+00:01:21.407 --> 00:01:28.356
+Get more existing users connected. Users who already have an account with a plugin can link to it with their Claude account.
+
+12
+00:01:28.806 --> 00:01:42.842
+In addition to plugins, developers can add Claude as a sign in option on the login page of their own app or website. If their customers use Claude Platform, developers can also let eligible organizations link their billing.
+
+13
+00:01:43.292 --> 00:01:58.972
+Signing in with Claude works alongside auto-connect, which lets Team and Enterprise admins connect plugins for everyone in their organization. Supporting both gives a plugin more reach by making it easier for individuals and organizations to connect.
+
+14
+00:01:59.772 --> 00:02:02.344
+For Claude users: manage fewer logins.
+
+15
+00:02:02.794 --> 00:02:10.090
+Whether users are signing up for a new app or connecting a plugin, signing in with Claude gives them one less login to manage.
+
+16
+00:02:10.210 --> 00:02:30.458
+Users can now sign in with Claude to plugins from Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest, HyperFrames, Lucid, monday.com, Netlify, Runway, Sentry, Supabase, Supermetrics, Vercel, vidIQ, Webflow, Wix, WordPress.com, Zapier and Zoho, with HubSpot and Plaud coming soon.
+
+17
+00:02:30.908 --> 00:02:34.973
+Figure 2: Sign in with Claude is available on supported plugins.
+
+18
+00:02:35.773 --> 00:02:36.785
+Getting started.
+
+19
+00:02:37.235 --> 00:02:49.621
+The beta is available on Free, Pro, Max, Ultra and Team plans. Signing in with Claude is for account creation and login only and doesn’t include Claude credits or usage from a Claude plan.
+
+20
+00:02:50.071 --> 00:02:57.580
+Developers can add support for signing in with Claude by creating an app in Claude Console and following the steps in the docs.
+
+21
+00:02:58.580 --> 00:03:16.193
+That was Let users sign up and connect to your plugin with their Claude account, from Claude Blog, published December 16, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

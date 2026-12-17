@@ -1,0 +1,172 @@
+{
+ "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-15-claude-science-easier-to-use-and-share",
+ "title": "Making Claude Science easier to use and share",
+ "subtitle": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+ "date": "2026-12-15T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.",
+   "html": "Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there."
+  },
+  {
+   "type": "paragraph",
+   "text": "Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.",
+   "html": "Moving into Claude also makes <a href=\"https://claude.com/product/claude-science\">Claude Science (opens in new tab)</a> easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Science has been used across fields such as astrophysics, chemistry, and physics:",
+   "html": "Claude Science has been used across fields such as astrophysics, chemistry, and physics:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Astrophysics (opens in new tab) : Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.",
+     "html": "<a href=\"https://www.anthropic.com/research/the-missing-map-of-the-sky\">Astrophysics (opens in new tab)</a>: Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand."
+    },
+    {
+     "text": "Chemistry (opens in new tab) : Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.",
+     "html": "<a href=\"https://www.anthropic.com/research/Claude-accelerates-protein-design#claude-runs-the-analytical-chemistry-workflow\">Chemistry (opens in new tab)</a>: Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab&#x27;s own processing, with purity measured at 96.4% versus the lab&#x27;s 96.33%."
+    },
+    {
+     "text": "Physics (opens in new tab) : Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.",
+     "html": "<a href=\"https://www.anthropic.com/research/yes-claude-can-do-nine-loops\">Physics (opens in new tab)</a>: Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.",
+   "html": "We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "How to move existing work",
+   "html": "How to move existing work"
+  },
+  {
+   "type": "paragraph",
+   "text": "Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.",
+   "html": "Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to <a href=\"https://claude.ai/move-claude-science\">claude.ai/move-claude-science (opens in new tab)</a> on the computer where you used the app."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Pro, Max, and Ultra plans : You can move your work at any time.",
+     "html": "<strong>Pro, Max, and Ultra plans</strong>: You can move your work at any time."
+    },
+    {
+     "text": "Team and Enterprise plans : Your admin may need to allow moving your work first.",
+     "html": "<strong>Team and Enterprise plans</strong>: Your admin may need to allow moving your work first."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab) .",
+   "html": "If you connected lab machines or clusters, you’ll need to <a href=\"https://claude.com/docs/claude-science-in-claude/your-own-compute\">set them up again (opens in new tab)</a>."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Availability",
+   "html": "Availability"
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude Science is in beta and included in paid plans, with no change to pricing.",
+   "html": "Claude Science is in beta and included in paid plans, with no change to pricing."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab) .",
+     "html": "<strong>Pro, Max, and Ultra plans:</strong> Turn it on at <a href=\"https://claude.ai/science\">claude.ai/science (opens in new tab)</a>."
+    },
+    {
+     "text": "Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab) , and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab) . If it isn’t available to your organization yet, see our FAQ (opens in new tab) .",
+     "html": "<strong>Team and Enterprise plans:</strong> An owner can turn it on in <a href=\"https://claude.ai/admin-settings/claude-science\">organization settings (opens in new tab)</a>, and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at <a href=\"http://claude.ai/science\">claude.ai/science (opens in new tab)</a>. If it isn’t available to your organization yet, see <a href=\"https://claude.com/docs/claude-science/migration-faq\">our FAQ (opens in new tab)</a>."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "For life sciences research",
+   "html": "<strong>For life sciences research</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab) , which adjusts the safeguards Claude uses so their teams can do a wider range of work.",
+   "html": "Add the <a href=\"https://claude.com/docs/claude-science-in-claude/connectors-and-skills\">life sciences plugins (opens in new tab)</a> to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also <a href=\"https://claude.com/form/life-sciences-verification-program\">apply (opens in new tab)</a> to our <a href=\"https://www.anthropic.com/news/life-sciences-verification-program\">Life Sciences Verification Program (opens in new tab)</a>, which adjusts the safeguards Claude uses so their teams can do a wider range of work."
+  }
+ ],
+ "links": [
+  {
+   "text": "Claude Science (opens in new tab)",
+   "href": "https://claude.com/product/claude-science"
+  },
+  {
+   "text": "Astrophysics (opens in new tab)",
+   "href": "https://www.anthropic.com/research/the-missing-map-of-the-sky"
+  },
+  {
+   "text": "Chemistry (opens in new tab)",
+   "href": "https://www.anthropic.com/research/Claude-accelerates-protein-design#claude-runs-the-analytical-chemistry-workflow"
+  },
+  {
+   "text": "Physics (opens in new tab)",
+   "href": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops"
+  },
+  {
+   "text": "claude.ai/move-claude-science (opens in new tab)",
+   "href": "https://claude.ai/move-claude-science"
+  },
+  {
+   "text": "set them up again (opens in new tab)",
+   "href": "https://claude.com/docs/claude-science-in-claude/your-own-compute"
+  },
+  {
+   "text": "claude.ai/science (opens in new tab)",
+   "href": "https://claude.ai/science"
+  },
+  {
+   "text": "organization settings (opens in new tab)",
+   "href": "https://claude.ai/admin-settings/claude-science"
+  },
+  {
+   "text": "claude.ai/science (opens in new tab)",
+   "href": "http://claude.ai/science"
+  },
+  {
+   "text": "our FAQ (opens in new tab)",
+   "href": "https://claude.com/docs/claude-science/migration-faq"
+  },
+  {
+   "text": "life sciences plugins (opens in new tab)",
+   "href": "https://claude.com/docs/claude-science-in-claude/connectors-and-skills"
+  },
+  {
+   "text": "apply (opens in new tab)",
+   "href": "https://claude.com/form/life-sciences-verification-program"
+  },
+  {
+   "text": "Life Sciences Verification Program (opens in new tab)",
+   "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+  }
+ ],
+ "word_count": 564,
+ "fetched_at": "2026-12-16T23:06:46+00:00"
+}

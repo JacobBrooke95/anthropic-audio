@@ -1,0 +1,557 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.689
+This is Anthropic, Read Aloud. Today: Don't let infrastructure slow down your agent build.
+
+2
+00:00:08.989 --> 00:00:11.668
+Don't let infrastructure slow down your agent build.
+
+3
+00:00:12.118 --> 00:00:23.275
+What to request before you build an enterprise A I agent: backend access, test data, an M C P gateway, an agent runtime, observability, and an evaluation harness.
+
+4
+00:00:23.725 --> 00:00:27.857
+From Claude Blog, published December 14, 2026.
+
+5
+00:00:28.857 --> 00:00:38.179
+In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments.
+
+6
+00:00:38.629 --> 00:00:49.056
+An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data.
+
+7
+00:00:49.506 --> 00:01:10.299
+In our experience, the agent itself is rarely what slows a project down. The delays come from the infrastructure around it, which usually belongs to several different teams. We learned this the hard way: when we started building agents, we ran into the same coordination problems and didn't know what to ask for either. It's still the pattern we see most often.
+
+8
+00:01:10.749 --> 00:01:27.700
+When we asked 15 of our forward deployed engineers about their recent deployments, 14 said the infrastructure the agent needed wasn't in place when work began. On one project, data access took about five months; on another, production M C P servers took about two.
+
+9
+00:01:28.150 --> 00:01:46.191
+You can see this issue reflected in the types of agents that get built as well. Earlier this year we analyzed nearly a million tool calls made by agents on our public A P I. Almost half were for software engineering. Finance, sales, and customer service were each only a few percent.
+
+10
+00:01:46.641 --> 00:01:59.526
+We think part of the reason is that software teams already have what an agent needs: code it can read, a place to run, and tests that show whether the work is right. Most teams in an enterprise don't start with these.
+
+11
+00:01:59.976 --> 00:02:04.995
+Figure 1: Requesting dependencies early accelerates the development life cycle.
+
+12
+00:02:05.445 --> 00:02:10.564
+Figure 1. Requesting dependencies early accelerates the development life cycle.
+
+13
+00:02:11.014 --> 00:02:29.481
+The challenge is that often each requirement (expert knowledge, production data, access to internal systems, et cetera.) depends on another team, which creates organizational delays. This creates cumulative delays, ultimately adding months to the overall time to bring an agent to production.
+
+14
+00:02:29.931 --> 00:02:39.875
+In this post, we describe the main pieces of infrastructure an enterprise needs and how teams can gather them so they don't discover what's missing on the first eval run.
+
+15
+00:02:40.675 --> 00:02:41.876
+Sample project.
+
+16
+00:02:42.326 --> 00:02:57.287
+Throughout this post we follow a hypothetical agent helping the accounts payable team at a manufacturer. It investigates invoice exceptions, which are supplier invoices that don't match the purchase order or the goods receipt behind them.
+
+17
+00:02:57.737 --> 00:03:10.156
+For each exception, it reads all three documents, looks up the supplier's contract terms, decides on a cause (a missing receipt, a freight charge, a duplicate invoice), and proposes a resolution.
+
+18
+00:03:10.606 --> 00:03:15.788
+Figure 2: The difference between a single L L M call, a workflow, and an agent.
+
+19
+00:03:16.238 --> 00:03:35.192
+Figure 2. A single call can be tested by comparing its output with an expected one. A workflow follows a path set in code, so each step can be tested the same way. An agent acts on systems over many steps, so a test needs tools to call, data behind those tools, and a way to check what changed.
+
+20
+00:03:35.992 --> 00:03:37.356
+The production-ready stack.
+
+21
+00:03:37.806 --> 00:03:43.221
+A production-ready agent (and your evals) depends on the following pieces of infrastructure.
+
+22
+00:03:43.671 --> 00:03:50.986
+1. Backend access and capacity give the agent a way to call your systems through A P Is without overloading them.
+
+23
+00:03:51.226 --> 00:04:04.323
+2. A test case schema and data intake let experts contribute the first test cases right away. Frozen copies of real data then add realistic inputs and expected outputs in the same schema.
+
+24
+00:04:04.563 --> 00:04:13.719
+3. An M C P gateway gives the agent one governed way to reach systems, and decides whether a call goes to a frozen copy or to production.
+
+25
+00:04:13.959 --> 00:04:19.715
+4. An agent runtime runs your agent at scale, the same way in evals and in production.
+
+26
+00:04:19.955 --> 00:04:32.769
+5. An observability platform keeps every transcript, recorded with the versions that produced it, and lets experts read them and say what went wrong. This can be used during evaluations or in production.
+
+27
+00:04:33.009 --> 00:04:49.029
+6. An evaluation harness runs every task through the agent, grades the results, and reports a score. It can also gate each release and score the agent in shadow mode, where it runs alongside the human process without making real decisions.
+
+28
+00:04:49.269 --> 00:05:02.676
+7. An agent release CI/CD pipeline runs newly tagged versions of your agent against regression eval sets prior to release, only promoting agents that pass the thresholds you're comfortable with.
+
+29
+00:05:03.126 --> 00:05:15.620
+Security, governance, and compliance requirements also apply. We don't cover them in depth in this article, because most enterprises settle them when they first adopt Claude, not when they build a particular agent.
+
+30
+00:05:16.070 --> 00:05:22.050
+Figure 3: The production-ready stack runs the agent, and expert feedback goes into the next run.
+
+31
+00:05:22.500 --> 00:05:42.824
+Figure 3. The production-ready stack. Closed cases from the frozen copy load into the test case schema beside the ones experts wrote (1). The evaluation harness takes the test cases and an agent config (2) and starts trials in the runtime (3). The agent's tool calls go through the gateway to the frozen copy (4).
+
+32
+00:05:42.944 --> 00:05:58.176
+Transcripts are stored in the observability platform (5), experts review them there (6), and their new test cases and rule fixes go into the next run (7). Backend access and capacity apply to the live systems on the production route.
+
+33
+00:05:58.626 --> 00:05:59.201
+Note
+
+34
+00:06:00.001 --> 00:06:00.948
+Ways to build.
+
+35
+00:06:01.398 --> 00:06:22.284
+This guide is for teams that have chosen a custom build, usually because they want to write and run the agent loop themselves. If you use Claude Managed Agents, the loop and several of these components are run for you, with sandboxes on your own infrastructure if you self-host, but backend access, test cases and expert review are still yours to line up.
+
+36
+00:06:23.084 --> 00:06:25.881
+What each component does and what happens without it.
+
+37
+00:06:26.681 --> 00:06:29.019
+1. Backend access and capacity.
+
+38
+00:06:29.469 --> 00:06:41.706
+Without A P I access to a system, the agent has no tool to call in a production environment. Exposing that access is the system owner's work, and it can take months depending on the organization.
+
+39
+00:06:42.156 --> 00:07:01.207
+In our experience, capacity is a frequently overlooked issue. This is because most internal systems are built for humans and haven't been exposed via A P Is. The servers are rate limited, so a human clicking is usually fine, but the limit isn't set to support multiple concurrent agent tool calls.
+
+40
+00:07:01.657 --> 00:07:02.401
+Pro tip
+
+41
+00:07:02.851 --> 00:07:12.846
+We recommend talking to each system owner to understand connectivity and rate limits, estimating the agent's peak load, and running a load test before the first production run.
+
+42
+00:07:13.646 --> 00:07:16.066
+2. A test case schema and data intake.
+
+43
+00:07:16.516 --> 00:07:37.353
+Before any production launch, you need to evaluate the agent. You gain confidence in it by running evals on realistic data, through the same gateway and runtime it will use in production. Evals also give you a set of target outcomes and a bar to build against as you iterate on your agent's specification in a process known as " hillclimbing."
+
+44
+00:07:37.803 --> 00:07:50.300
+We cover many of the best practices and mechanics of agent evals in Demystifying evals for A I agents, so here we will focus on the main dependency, which in this case is expert judgment.
+
+45
+00:07:50.750 --> 00:08:05.423
+A common challenge here is that experts can rarely put years of career judgment into words on request. In our example, if we ask the accounts payable team to immediately document all of their accounts payable knowledge, they would definitely struggle.
+
+46
+00:08:05.543 --> 00:08:16.844
+What a team like this can do, though, is look at a specific exception, read what the agent concluded, and say "that's wrong, a small overage from this supplier is always the freight surcharge."
+
+47
+00:08:17.294 --> 00:08:18.039
+Pro tip
+
+48
+00:08:18.489 --> 00:08:29.793
+We've found that showing experts real examples is the most reliable way to turn what they know into rules the agent follows. Until real evals run, that process has not started.
+
+49
+00:08:30.243 --> 00:08:43.278
+When A I applications were simpler, test cases were easy to write. Demystifying evals for A I agents says that 20 to 50 simple tasks drawn from real failures is a great start. That still holds.
+
+50
+00:08:43.728 --> 00:09:04.879
+But as models have improved, production agents have become more complex, and so have their test cases. An expert can't write a strong test case without realistic data to base it on, and that data is often unavailable. A representative sample of the process is hard to assemble, and your operations team has to label cases by hand.
+
+51
+00:09:04.999 --> 00:09:11.412
+That work competes with running the business, so it gets postponed, and the agent you built waits to be evaluated.
+
+52
+00:09:11.862 --> 00:09:32.939
+When collecting data, you need to agree on a schema with your experts. A schema improvised for the first five test cases often has to be redone later. Then give the team an approved channel to submit test cases in that format. Make sure the tests from historical data and handwritten expert test cases conform to one coherent test set.
+
+53
+00:09:33.389 --> 00:09:48.402
+This often means discovering the process the business already uses to record its inputs and outputs. For example, in accounts payable, an exception arrives, a person investigates it, and the resolution they choose is saved in the same system.
+
+54
+00:09:48.522 --> 00:09:57.164
+Every closed case is a worked example, so the test set grows from a few handwritten test cases to a representative sample without a redesign.
+
+55
+00:09:57.614 --> 00:10:11.184
+This can be hard in practice, especially with large data volumes and PII. We recommend starting with only the tables your process reads and writes and agreeing with data owners on how often to copy them and who can see them.
+
+56
+00:10:11.634 --> 00:10:31.607
+Often, you must work with engineering teams to set up staging or UAT environments that automatically create time-stamped replicas of backend data needed for eval creation. On one FDE engagement, the eval data held customer PII, so we agreed to only work with it inside the customer's network.
+
+57
+00:10:32.057 --> 00:10:50.659
+The data is then labeled and transformed into eval examples according to the pre-defined schemas, often with input and feedback from subject matter experts. When you run the agent on these examples, hide each case's resolution and anything recorded after it, so the agent can't look up the answer.
+
+58
+00:10:51.109 --> 00:10:55.025
+Figure 4: A snapshot turns past decisions into ground truth.
+
+59
+00:10:55.475 --> 00:11:10.081
+Figure 4. Every closed case already holds an input and a human decision. A frozen copy captures both, so ground truth exists before the agent does. Without one, the operations team has to recreate it by hand.
+
+60
+00:11:10.881 --> 00:11:12.699
+3. An M C P gateway.
+
+61
+00:11:13.149 --> 00:11:37.416
+An agent reaches your systems through M C P servers. Without an M C P gateway, every system is a separate integration with a separate approval. This can slow processes down as agents scale. You also have no single place to control which data the agent can reach, so moving it from historical data in evals to live data in production means reconfiguring each connection separately.
+
+62
+00:11:37.866 --> 00:11:42.666
+In the worked example, our invoice agent needs to call three M C P servers:
+
+63
+00:11:43.116 --> 00:11:45.823
+Purchasing: purchase orders and goods receipts.
+
+64
+00:11:46.063 --> 00:11:49.082
+Invoices: invoice lines and payment status.
+
+65
+00:11:49.322 --> 00:11:52.832
+Supplier master: supplier details and contract terms.
+
+66
+00:11:53.282 --> 00:11:59.575
+Connected directly, each one needs its own credential, its own security review, and its own audit log.
+
+67
+00:12:00.025 --> 00:12:16.113
+A gateway puts one authenticated endpoint in front of all of them. Give the agent one U R L and a separate credential for each environment, and let the gateway check identity, authorize each tool, log every call, and pick the route based on that credential.
+
+68
+00:12:16.233 --> 00:12:24.603
+Keep each credential in your company's secrets vault, so the runtime fetches it at start and it is never written into the agent's code or config.
+
+69
+00:12:25.053 --> 00:12:43.651
+The same gateway can serve every A I tool in the company, such as Claude.ai, so the work benefits far more than this one agent. Having a gateway also gives you a single point that every tool call passes through, so you can record each call and its response there and add them to your logs and transcripts.
+
+70
+00:12:44.101 --> 00:12:50.041
+Figure 5: An M C P gateway controls access to the snapshot and to production systems.
+
+71
+00:12:50.491 --> 00:13:04.589
+Figure 5. The agent makes the same tool call in both environments. The gateway routes calls, but the tools behind it decide how well the agent works. Writing effective tools for agents covers this in detail.
+
+72
+00:13:05.389 --> 00:13:07.026
+4. An agent runtime.
+
+73
+00:13:07.476 --> 00:13:19.761
+The first version of an agent usually runs on an engineer's laptop. That works for a demo. For the invoice agent, 100 test cases with five trials each is already 500 runs.
+
+74
+00:13:20.211 --> 00:13:35.610
+Without a shared runtime, a few hundred runs in sequence are too slow, state is hard to maintain between errors, and nobody else can reproduce the result. The score also means less, because the environment you tested is not the one you deploy.
+
+75
+00:13:36.060 --> 00:13:56.461
+A runtime allows you to pin the harness, package it in a container, and set a network policy with resource limits. In most enterprises, that policy sends the runtime's outbound traffic through the company's egress proxy, which has to allow each host the agent calls. This is where your evaluation and production agent should run.
+
+76
+00:13:56.581 --> 00:14:00.877
+Claude Managed Agents is one option if you don't want to build it yourself.
+
+77
+00:14:01.677 --> 00:14:03.807
+5. An observability platform.
+
+78
+00:14:04.257 --> 00:14:11.142
+Without an observability platform, you can't explain an eval or production failure, which means you can't fix it either.
+
+79
+00:14:11.592 --> 00:14:24.883
+Every agent run produces a transcript: each tool call the agent made, what came back, and what it decided next. An observability platform provides a schema for processing agent transcripts across your business.
+
+80
+00:14:25.003 --> 00:14:41.661
+Each transcript can be written to durable and searchable storage, alongside the test case or I D associated with real data and the versions of everything that produced it. When you notice a disagreement in results, you can open the transcript and debug the agent behind it.
+
+81
+00:14:42.111 --> 00:14:51.385
+It is also where experts review the agent's work. Engineers can't judge whether an exception was resolved correctly, and experts won't read raw Jason.
+
+82
+00:14:51.835 --> 00:14:52.579
+Pro tip
+
+83
+00:14:53.029 --> 00:15:10.465
+Show an expert one test case, the agent's answer, the expected answer, and the transcript on a single page, and let them mark it right or wrong and say why. How fast an agent improves depends on how easily an expert can trace a failed test case to the business logic that caused it.
+
+84
+00:15:10.915 --> 00:15:24.419
+In many of our FDE engagements, an observability platform has helped us catch problems that would otherwise have been missed, because it lets us drill down into the specific problem the agent is facing as quickly as possible.
+
+85
+00:15:24.869 --> 00:15:41.309
+On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available. The traces showed that the tool fetching that data was failing on every call because an input key needed to be trimmed. We fixed it with one line of code.
+
+86
+00:15:41.759 --> 00:15:48.797
+Figure 6: A mock-up of a lightweight frontend for viewing and labeling eval runs, test cases, and transcripts.
+
+87
+00:15:49.247 --> 00:16:04.154
+Figure 6. A mock of an observability platform. Each run has a score. An expert opens a run, picks a failed test case, reads the transcript and the agent's reasoning down to the step that went wrong, and leaves a verdict and a comment.
+
+88
+00:16:04.604 --> 00:16:24.792
+Transcripts also make self-improving loops possible, and many of the agents we deploy use one. To accomplish this, a second agent looks for common failure modes across many transcripts and turns the most important ones into evals. It then hillclimbs on those evals by adjusting the first agent or its architecture.
+
+89
+00:16:24.912 --> 00:16:37.334
+Keep some evals out of this loop as a holdout set, so you can tell whether the agent is improving or overfitting. Automating eval design and hillclimbing with Claude shows how to set this up with Claude Code.
+
+90
+00:16:37.784 --> 00:16:41.868
+Figure 7: Stored transcripts let a second agent improve the first.
+
+91
+00:16:42.318 --> 00:16:54.619
+Figure 7. A self-improving loop. A second agent reads transcripts from the observability platform, turns common failures into evals, and uses those evals to improve the first agent.
+
+92
+00:16:55.069 --> 00:17:15.319
+The observability platform also needs approvals of its own. Transcripts contain whatever the agent read, so compliance will want to decide where they are stored, who can open them, and how long they are kept. The review page shows the same records, so it has to be hosted inside your network, with single sign-on and a deployment approval.
+
+93
+00:17:16.119 --> 00:17:17.941
+6. An evaluation harness.
+
+94
+00:17:18.391 --> 00:17:24.853
+An evaluation harness runs your test cases against the agent and scores the results in a scalable way.
+
+95
+00:17:25.303 --> 00:17:37.256
+Without it, an eval is an engineer running tasks by hand and pasting answers into a spreadsheet. That fails at scale, and runs stop being comparable because each one was done slightly differently.
+
+96
+00:17:37.706 --> 00:17:59.304
+The evaluation harness loads each test case and starts a trial on the agent runtime. When the agent finishes, the harness runs the graders and writes the results to the observability platform. During an eval, the agent's changes are saved to a log instead of your real systems, and the graders check that log. You should be able to do all of this with one command.
+
+97
+00:17:59.754 --> 00:18:11.968
+We recommend building the harness on synthetic data in parallel with work on the rest of the stack. After launch, you can reuse it as a regression test whenever you change the model, the prompt, or a tool.
+
+98
+00:18:12.418 --> 00:18:31.298
+It's also worth sampling production runs and turning new failures into test cases. This will give you new samples to grow your test set. Equally, the evals need maintenance in order to give a high-quality signal. When the business process changes, we recommend refreshing the frozen copy and the test cases.
+
+99
+00:18:31.418 --> 00:18:36.006
+Experts should also check regularly that the graders still score in the correct way.
+
+100
+00:18:36.806 --> 00:18:38.297
+What to request in week one.
+
+101
+00:18:38.747 --> 00:18:40.122
+Table with 9 rows.
+
+102
+00:18:40.362 --> 00:18:44.722
+Header: Request; What to ask for; Who usually owns it; What can slow it down.
+
+103
+00:18:44.962 --> 00:19:02.583
+Request: Production data access; What to ask for: Read-only access to workstream input and output data sources; Who usually owns it: Business unit IT or central platform infrastructure teams; What can slow it down: Approvals and sign-offs from requisite teams.
+
+104
+00:19:02.823 --> 00:19:24.162
+Request: Backend access and capacity; What to ask for: A P I access to each live system the agent will call, its connection and rate limits, and a replica to load test with bursts and retries before the first production run; Who usually owns it: System owners; What can slow it down: Exposing an A P I, provisioning the replica.
+
+105
+00:19:24.402 --> 00:19:43.636
+Request: Test case schema and data intake; What to ask for: An agreed schema for test inputs and expected answers, and 5 test cases written by experts; Who usually owns it: Business sponsor, experts, data governance, system owners; What can slow it down: Expert availability, data access sign-off.
+
+106
+00:19:43.876 --> 00:20:02.095
+Request: M C P gateway; What to ask for: One endpoint for all systems, with a separate service identity and route for evals and for production; Who usually owns it: Platform, security; What can slow it down: Designing authentication, opening a network path to private systems.
+
+107
+00:20:02.335 --> 00:20:21.748
+Request: Agent runtime; What to ask for: A place to run the agent (usually a sandboxed container), plus the agent harness and the infrastructure that starts and manages runs; Who usually owns it: Platform, security; What can slow it down: Security review of the sandbox and its outbound network access.
+
+108
+00:20:21.988 --> 00:20:41.049
+Request: Observability platform; What to ask for: Approved storage for transcripts, a policy on who can see them and how long they're kept, and a place to host the platform; Who usually owns it: Compliance, platform; What can slow it down: Deciding how sensitive the transcripts are, getting approval to deploy.
+
+109
+00:20:41.289 --> 00:20:56.112
+Request: Evaluation harness; What to ask for: A named engineer with time to build the runner and the first graders; Who usually owns it: The team building the agent; What can slow it down: Lack of dedicated engineering bandwidth.
+
+110
+00:20:56.352 --> 00:21:15.529
+Request: Security and compliance requirements; What to ask for: A written list of the information security, privacy, and audit requirements for the agent and each component, before design starts; Who usually owns it: Security, compliance, audit; What can slow it down: Requirements spread across several teams.
+
+111
+00:21:15.979 --> 00:21:19.746
+A few questions tell you quickly how far from production-ready you are:
+
+112
+00:21:20.196 --> 00:21:27.577
+Can the agent read realistic data today without touching prod (in an eval environment)? Can it retrieve production data?.
+
+113
+00:21:27.817 --> 00:21:32.622
+If you run the same test case twice, a week apart, will the inputs be identical?.
+
+114
+00:21:32.862 --> 00:21:37.593
+Does switching from eval to production require any change to the agent itself?.
+
+115
+00:21:37.833 --> 00:21:42.100
+Can someone other than the agent's author start a full run of an evaluation?.
+
+116
+00:21:42.340 --> 00:21:46.882
+Is there an approved place to deploy the agent, with its network policy reviewed?.
+
+117
+00:21:47.122 --> 00:21:53.193
+For a failed test case from last week, can you open the transcript and name the agent version that produced it?.
+
+118
+00:21:53.433 --> 00:21:57.846
+Do your experts know how many test cases to write, in what format, and by when?.
+
+119
+00:21:58.086 --> 00:22:01.423
+Do you have the security and compliance requirements in writing?.
+
+120
+00:22:01.663 --> 00:22:04.992
+Do you know how much agent traffic each live system can handle?.
+
+121
+00:22:05.442 --> 00:22:25.380
+It helps to agree on the ownership of these outcomes. We suggest a simple split: the team building the agent owns the evaluation harness and the observability platform. System owners own the M C P servers in front of their systems and the capacity behind them. Security and data governance own access and retention.
+
+122
+00:22:25.500 --> 00:22:29.426
+The business owns the test set and the expert time to review results.
+
+123
+00:22:29.876 --> 00:22:38.471
+We also recommend asking information security, privacy, and auditing teams for their requirements before you start production-grade building.
+
+124
+00:22:39.271 --> 00:22:40.673
+When you don't need all of this.
+
+125
+00:22:41.123 --> 00:22:49.092
+It won't always be critical to set up the infrastructure described above. Here are some examples of where you might not ask for everything up front.
+
+126
+00:22:49.542 --> 00:23:09.967
+You're still deciding whether the use case is worth it. Build the prototype on mock data and show it as quickly as possible. Claude is very good at working backwards from prototypes, so we generally recommend doing this in all instances. Additionally, a live demo that looks real will persuade your teams more than any architecture diagram.
+
+127
+00:23:10.207 --> 00:23:20.377
+The task is a single model call with no tools. A spreadsheet of inputs and expected outputs and a short script are enough. There is no environment to isolate.
+
+128
+00:23:20.617 --> 00:23:30.551
+The agent only reads static documents. If the agent is doing something over static data, we recommend using one of our agentic products, like Claude Code.
+
+129
+00:23:30.791 --> 00:23:45.868
+You're looking for an early win. You can achieve a lot with scheduled tasks in Claude.ai or other simple workflows/agents. You don't need all of this infrastructure if you're looking for quick results and the security and compliance risks are low.
+
+130
+00:23:46.318 --> 00:24:06.041
+We recommend prioritizing value over building a holistic system that covers all use cases. On one recent engagement, a customer asked us for help with agent platform infrastructure. We agreed with them to pick a few real agent use cases first, and to use those to decide and validate the platform work.
+
+131
+00:24:06.491 --> 00:24:08.303
+To learn more, we recommend you:
+
+132
+00:24:08.753 --> 00:24:13.979
+Read Demystifying evals for A I agents for how to design tasks and graders.
+
+133
+00:24:14.219 --> 00:24:21.086
+Read Automating eval design and hillclimbing with Claude for how to build evals and improve your agent against them.
+
+134
+00:24:21.326 --> 00:24:28.324
+Read Building agents that reach production systems with M C P for how to connect agents to internal systems.
+
+135
+00:24:28.564 --> 00:24:33.455
+Read Scaling Managed Agents if you would rather not operate the runtime yourself.
+
+136
+00:24:33.695 --> 00:24:42.590
+Read How Anthropic's engineers turn ideas into A I agents for how our forward deployed engineers take an agent from idea to production.
+
+137
+00:24:43.390 --> 00:24:44.367
+Acknowledgements.
+
+138
+00:24:44.817 --> 00:25:01.732
+Written by Alexander Bricken. I'm grateful for contributions from Alex Paris, Mikaela Grace, Tobias Harrison-Noonan, Michael Segner, and Willem Pienaar. This work reflects the collective efforts of our Applied A I and Forward Deployed Engineering teams at Anthropic.
+
+139
+00:25:02.732 --> 00:25:19.692
+That was Don't let infrastructure slow down your agent build, from Claude Blog, published December 14, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 206.84,
+   "title": "1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models"
+  },
+  {
+   "startTime": 306.06,
+   "title": "2. IVOs should review developers’ safety practices and make their own assessment of risk"
+  },
+  {
+   "startTime": 414.1,
+   "title": "3. Governments should be able to act on what IVOs find"
+  },
+  {
+   "startTime": 495.49,
+   "title": "4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information"
+  },
+  {
+   "startTime": 695.15,
+   "title": "5. IVO reports should be public, neutral, and grounded in evidence"
+  },
+  {
+   "startTime": 845.23,
+   "title": "6. IVOs should be independent from the developers they assess"
+  },
+  {
+   "startTime": 973.88,
+   "title": "7. Policy should help build a larger and more capable field of IVOs"
+  },
+  {
+   "startTime": 1107.48,
+   "title": "Looking ahead"
+  },
+  {
+   "startTime": 1167.41,
+   "title": "Outro"
+  }
+ ]
+}
