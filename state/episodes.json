@@ -6395,9 +6395,9 @@
     },
     "https://claude.com/resources/articles/rss.xml": {
       "first_seen": "2026-12-17T20:50:56+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "updated": "2026-12-17T20:50:56+00:00",
+      "updated": "2026-12-17T23:30:59+00:00",
       "error": "could not locate article body"
     },
     "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
