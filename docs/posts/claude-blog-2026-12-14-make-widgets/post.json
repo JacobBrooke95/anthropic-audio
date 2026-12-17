@@ -1,0 +1,151 @@
+{
+ "url": "https://claude.com/resources/articles/make-widgets",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-14-make-widgets",
+ "title": "Make your own phone widgets with Claude",
+ "subtitle": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+ "date": "2026-12-14T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use.",
+   "html": "You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Widgets made with Claude",
+   "html": "Widgets made with Claude"
+  },
+  {
+   "type": "paragraph",
+   "text": "Here are a few examples and the prompts we used. You can start with the same prompts, though your widgets may look different.",
+   "html": "Here are a few examples and the prompts we used. You can start with the same prompts, though your widgets may look different."
+  },
+  {
+   "type": "paragraph",
+   "text": "Meeting prep. See what you need to know before your next meeting, with a button to join.",
+   "html": "<strong>Meeting prep.</strong> See what you need to know before your next meeting, with a button to join."
+  },
+  {
+   "type": "quote",
+   "text": "Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.",
+   "html": "Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+   "alt": "Next meeting widget showing Budget review in 24:56, with a Join button, two notes and the location Cedar + video.",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Launch countdown. Count down to your team’s next launch and see what’s left to do.",
+   "html": "<strong>Launch countdown.</strong> Count down to your team’s next launch and see what’s left to do."
+  },
+  {
+   "type": "quote",
+   "text": "Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.",
+   "html": "Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+   "alt": "Launch countdown widget showing 31 days left and three remaining tasks",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Store orders. On Android, you can scroll through your store’s orders and ask Claude questions about them.",
+   "html": "<strong>Store orders.</strong> On Android, you can scroll through your store’s orders and ask Claude questions about them."
+  },
+  {
+   "type": "quote",
+   "text": "Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.",
+   "html": "Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/37594418e054657401d2ac8c3ccb1000963f6d3d.gif",
+   "alt": "Store orders widget on Android: the list scrolls, then a typed “What sold best today” gets an answer in the widget.",
+   "caption": "",
+   "local": "img/03.gif"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pickleball scoreboard. Keep track of your wins and losses on a retro scoreboard.",
+   "html": "<strong>Pickleball scoreboard.</strong> Keep track of your wins and losses on a retro scoreboard."
+  },
+  {
+   "type": "quote",
+   "text": "Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.",
+   "html": "Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/e798cfda6d2a71ef111718b7ba58912e3f03323a.png",
+   "alt": "Pickleball scoreboard widget showing 4 wins and 2 losses",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "How widgets work",
+   "html": "How widgets work"
+  },
+  {
+   "type": "paragraph",
+   "text": "Some widgets need access to your apps or other information, so Claude usually asks for your permission first. Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets can also use Claude, for example to pull out what you need to know for a meeting.",
+   "html": "Some widgets need access to your apps or other information, so Claude usually asks for your permission first. Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets can also use Claude, for example to pull out what you need to know for a meeting."
+  },
+  {
+   "type": "paragraph",
+   "text": "Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. If you don’t open the app for seven days, updates from Claude and your connected app will pause until you open it again. Creating widgets counts toward your plan’s usage limits, and so do the widgets’ requests to Claude, even when the app is closed. Past your limit, they use your usage credits if you’ve turned them on.",
+   "html": "Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. If you don’t open the app for seven days, updates from Claude and your connected app will pause until you open it again. Creating widgets counts toward your plan’s usage limits, and so do the widgets’ requests to Claude, even when the app is closed. Past your limit, they use your usage credits if you’ve turned them on."
+  },
+  {
+   "type": "paragraph",
+   "text": "On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper.",
+   "html": "On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper."
+  },
+  {
+   "type": "paragraph",
+   "text": "Widgets are in beta, so Claude may not get one right on the first try. You can’t share widgets yet, and most health and finance connectors aren’t supported.",
+   "html": "Widgets are in beta, so Claude may not get one right on the first try. You can’t share widgets yet, and most health and finance connectors aren’t supported."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Update the Claude app, then ask Claude to make a Home Screen widget. Widgets require iOS 26.4 or later, or Android 12 or later. For more information, see our Help Center articles for iOS (opens in new tab) and Android (opens in new tab) .",
+   "html": "Update the Claude app, then ask Claude to make a Home Screen widget. Widgets require iOS 26.4 or later, or Android 12 or later. For more information, see our Help Center articles for <a href=\"https://support.claude.com/en/articles/18999074\">iOS (opens in new tab)</a> and <a href=\"https://support.claude.com/en/articles/18999073\">Android (opens in new tab)</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "To add one on iPhone, touch and hold your Home Screen, then tap Edit > Add Widget > Claude. Swipe to Widgets and tap Add Widget. Then tap Choose and pick yours.",
+   "html": "To add one on iPhone, touch and hold your Home Screen, then tap Edit &gt; Add Widget &gt; Claude. Swipe to Widgets and tap Add Widget. Then tap Choose and pick yours."
+  }
+ ],
+ "links": [
+  {
+   "text": "iOS (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/18999074"
+  },
+  {
+   "text": "Android (opens in new tab)",
+   "href": "https://support.claude.com/en/articles/18999073"
+  }
+ ],
+ "word_count": 506,
+ "fetched_at": "2026-12-17T20:00:03+00:00"
+}

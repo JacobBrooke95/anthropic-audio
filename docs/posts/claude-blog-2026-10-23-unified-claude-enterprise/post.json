@@ -1,0 +1,56 @@
+{
+ "url": "https://claude.com/resources/articles/unified-claude-enterprise",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-10-23-unified-claude-enterprise",
+ "title": "Claude Cowork and chat come together for Enterprise",
+ "subtitle": "Chat and Cowork first came together for Pro and Max plans in September. The same unified experience is now generally available for Claude Enterprise plans.",
+ "date": "2026-10-23T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/unified-claude-enterprise/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Editor's note: Mentions of Max in this post from before October 30, 2026 include what are now the Max and Ultra plans.",
+   "html": "<em>Editor&#x27;s note: Mentions of Max in this post from before October 30, 2026 include what are now the Max and Ultra plans.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Chat and Cowork first came together for Pro and Max plans in September. The same unified Claude experience is now generally available for Claude Enterprise plans.",
+   "html": "Chat and Cowork first <a href=\"https://claude.com/resources/articles/cowork-is-now-claude\">came together</a> for Pro and Max plans in September. The same unified Claude experience is now generally available for Claude Enterprise plans."
+  },
+  {
+   "type": "paragraph",
+   "text": "Chat and Cowork are now one Claude on web, desktop, and mobile, so your team can ask a quick question or hand over a full project in the same conversation. Agentic work runs in a cloud environment that Anthropic manages, and Claude Enterprise admins control access by role and manage usage with a new Efficient mode.",
+   "html": "Chat and Cowork are now one Claude on web, desktop, and mobile, so your team can ask a quick question or hand over a full project in the same conversation. Agentic work runs in a cloud environment that Anthropic manages, and <a href=\"https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins\">Claude Enterprise admins</a> control access by role and manage usage with a new Efficient mode."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "One Claude for every task",
+   "html": "One Claude for every task"
+  },
+  {
+   "type": "paragraph",
+   "text": "Team members no longer choose between chat and Cowork before they start work with Claude. Conversations begin as a chat, and a simple question still gets a quick answer. When a task needs to run code or work with files, Claude continues in the cloud and returns the finished document, analysis, or deck. Because the work runs in the cloud, it keeps going after someone closes their laptop, and they can pick it up on the web, desktop, or mobile. Chats, projects, connectors, skills, and plugins carry over to the new unified experience.",
+   "html": "Team members no longer choose between chat and Cowork before they start work with Claude. Conversations begin as a chat, and a simple question still gets a quick answer. When a task needs to run code or work with files, Claude continues in the cloud and returns the finished document, analysis, or deck. Because the work runs in the cloud, it keeps going after someone closes their laptop, and they can pick it up on the web, desktop, or mobile. Chats, projects, connectors, skills, and plugins carry over to the new unified experience."
+  },
+  {
+   "type": "paragraph",
+   "text": "Organizations are already seeing value from the unified Claude experience across their teams:",
+   "html": "Organizations are already seeing value from the unified Claude experience across their teams:"
+  }
+ ],
+ "links": [
+  {
+   "text": "came together",
+   "href": "https://claude.com/resources/articles/cowork-is-now-claude"
+  },
+  {
+   "text": "Claude Enterprise admins",
+   "href": "https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins"
+  }
+ ],
+ "word_count": 215,
+ "fetched_at": "2026-12-17T20:39:01+00:00"
+}

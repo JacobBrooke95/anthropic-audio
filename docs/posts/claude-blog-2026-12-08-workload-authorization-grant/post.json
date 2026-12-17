@@ -1,0 +1,179 @@
+{
+ "url": "https://claude.com/resources/articles/workload-authorization-grant",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-08-workload-authorization-grant",
+ "title": "Workload Authorization Grant: an open standard for secure agent access",
+ "subtitle": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+ "date": "2026-12-08T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely.",
+   "html": "Today we&#x27;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely."
+  },
+  {
+   "type": "paragraph",
+   "text": "WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.",
+   "html": "WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Agents need their own credentials for scalable and secure access to systems",
+   "html": "<strong>Agents need their own credentials for scalable and secure access to systems</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Authorization today often assumes a person is behind every request. This works when an agent acts for one person and can use their sign-in, but it breaks down when agents work on behalf of teams and organizations, where they often rely on a shared API key or a service account. When credentials aren't tied to a single agent:",
+   "html": "Authorization today often assumes a person is behind every request. This works when an agent acts for one person and can use their sign-in, but it breaks down when agents work on behalf of teams and organizations, where they often rely on a shared API key or a service account. When credentials aren&#x27;t tied to a single agent:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Systems can't tell which agent is calling",
+     "html": "Systems can&#x27;t tell which agent is calling"
+    },
+    {
+     "text": "Agents often get more access than they need",
+     "html": "Agents often get more access than they need"
+    },
+    {
+     "text": "Cutting off one agent means replacing the key for all of them",
+     "html": "Cutting off one agent means replacing the key for all of them"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token. There are no shared keys, and access is scoped to the agent's permissions.",
+   "html": "With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. The agent presents it to a system&#x27;s authorization server, which checks that it came from a trusted platform and returns an access token. There are no shared keys, and access is scoped to the agent&#x27;s permissions."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/ad97449b42696d0167a462f2a3a7d2a9e41f7530.png",
+   "alt": "",
+   "caption": "",
+   "local": "img/01.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "This approach gives enterprises more visibility and control. Each agent can be traced across systems and given only the access required. With no shared key, access can easily be revoked without affecting other deployments.",
+   "html": "This approach gives enterprises more visibility and control. Each agent can be traced across systems and given only the access required. With no shared key, access can easily be revoked without affecting other deployments."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Agent platforms, MCP servers, and identity providers add support",
+   "html": "<strong>Agent platforms, MCP servers, and identity providers add support</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it:",
+   "html": "WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Agent platforms issue WAGs so agents can operate across an organization with access their security team can see and control. Claude Managed Agents issues WAGs from a credential vault, so long-running agents can reach MCP servers without stored API keys. In Claude Tag, admins use federated agent access to choose which Slack channels can reach a system.",
+     "html": "<strong>Agent platforms</strong> issue WAGs so agents can operate across an organization with access their security team can see and control. Claude Managed Agents issues WAGs from a credential vault, so long-running agents can reach MCP servers without stored API keys. In Claude Tag, admins use <a href=\"https://claude.com/docs/claude-tag/admins/federated-access/overview\">federated agent access</a> to choose which Slack channels can reach a system."
+    },
+    {
+     "text": "MCP servers accept WAGs so agents can take actions in them, with every request tied to a specific agent. Datadog and PostHog support WAG in their MCP servers. Datadog's agents, built on Claude Managed Agents, use WAG to sign in to its MCP server and complete tasks for users.",
+     "html": "<strong>MCP servers</strong> accept WAGs so agents can take actions in them, with every request tied to a specific agent. Datadog and PostHog support WAG in their MCP servers. Datadog&#x27;s agents, built on Claude Managed Agents, use WAG to sign in to its MCP server and complete tasks for users."
+    },
+    {
+     "text": "Identity providers sit between agents and MCP servers, so a server only needs to trust a company's identity provider, rather than every agent platform separately. Defakto, an agentic IdP, supports WAG today, and Okta is building support.",
+     "html": "<strong>Identity providers</strong> sit between agents and MCP servers, so a server only needs to trust a company&#x27;s identity provider, rather than every agent platform separately. Defakto, an agentic IdP, supports WAG today, and Okta is building support."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "CVS Health uses WAG to connect agents built on Claude Managed Agents to its internal MCP servers. By adding this setup to its supported reference architecture, teams across the organization can build agents without an administrator setting each one up by hand.",
+   "html": "CVS Health uses WAG to connect agents built on Claude Managed Agents to its internal MCP servers. By adding this setup to its supported reference architecture, teams across the organization can build agents without an administrator setting each one up by hand."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Built as an open standard",
+   "html": "<strong>Built as an open standard</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "WAG is proposed as an IETF draft , co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It builds on OAuth, the standard most apps already use to grant access. We encourage developers of agent platforms and MCP servers to learn more about supporting WAG.",
+   "html": "WAG is proposed as an <a href=\"https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant\">IETF draft</a>, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It builds on OAuth, the standard most apps already use to grant access. We encourage developers of agent platforms and MCP servers to learn more about supporting WAG."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Getting started",
+   "html": "<strong>Getting started</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments. To get started, explore the docs for Claude Tag or request access for Claude Managed Agents.",
+   "html": "WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for <a href=\"https://platform.claude.com/docs/en/managed-agents/overview\">hosted</a> and <a href=\"https://platform.claude.com/docs/en/managed-agents/self-hosted\">self-hosted</a> deployments. To get started, <a href=\"https://claude.com/docs/claude-tag/admins/federated-access/authorization-server\">explore the docs</a> for Claude Tag or <a href=\"https://claude.com/form/workload-authorization-grants\">request access</a> for Claude Managed Agents."
+  },
+  {
+   "type": "paragraph",
+   "text": "If you're building an MCP server, you can learn how to accept WAGs from Claude Managed Agents, or add support for any agent platform using the protocol extension .",
+   "html": "If you&#x27;re building an MCP server, you can learn how to <a href=\"https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants\">accept WAGs</a> from Claude Managed Agents, or add support for any agent platform using the <a href=\"https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx\">protocol extension</a>."
+  },
+  {
+   "type": "paragraph",
+   "text": "To adopt WAG in an agent platform or other tool, read the specification and follow its development on GitHub .",
+   "html": "To adopt WAG in an agent platform or other tool, read the <a href=\"https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/\">specification</a> and follow its development on <a href=\"https://github.com/pcarleton/draft-carleton-workload-authz-grant\">GitHub</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "federated agent access",
+   "href": "https://claude.com/docs/claude-tag/admins/federated-access/overview"
+  },
+  {
+   "text": "IETF draft",
+   "href": "https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant"
+  },
+  {
+   "text": "hosted",
+   "href": "https://platform.claude.com/docs/en/managed-agents/overview"
+  },
+  {
+   "text": "self-hosted",
+   "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+  },
+  {
+   "text": "explore the docs",
+   "href": "https://claude.com/docs/claude-tag/admins/federated-access/authorization-server"
+  },
+  {
+   "text": "request access",
+   "href": "https://claude.com/form/workload-authorization-grants"
+  },
+  {
+   "text": "accept WAGs",
+   "href": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants"
+  },
+  {
+   "text": "protocol extension",
+   "href": "https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx"
+  },
+  {
+   "text": "specification",
+   "href": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/"
+  },
+  {
+   "text": "GitHub",
+   "href": "https://github.com/pcarleton/draft-carleton-workload-authz-grant"
+  }
+ ],
+ "word_count": 604,
+ "fetched_at": "2026-12-17T20:46:09+00:00"
+}

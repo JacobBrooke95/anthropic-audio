@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:06.635
+This is Anthropic, Read Aloud. Today: Make your own phone widgets with Claude.
+
+2
+00:00:07.935 --> 00:00:09.807
+Make your own phone widgets with Claude.
+
+3
+00:00:10.257 --> 00:00:19.938
+You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.
+
+4
+00:00:20.388 --> 00:00:24.519
+From Claude Blog, published December 14, 2026.
+
+5
+00:00:25.519 --> 00:00:42.343
+You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask.
+
+6
+00:00:42.463 --> 00:00:47.275
+When you’re happy with your widget, add it to your Home Screen alongside the apps you already use.
+
+7
+00:00:48.075 --> 00:00:49.447
+Widgets made with Claude.
+
+8
+00:00:49.897 --> 00:00:56.244
+Here are a few examples and the prompts we used. You can start with the same prompts, though your widgets may look different.
+
+9
+00:00:56.694 --> 00:01:01.233
+Meeting prep. See what you need to know before your next meeting, with a button to join.
+
+10
+00:01:01.683 --> 00:01:08.364
+Quote: Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join. End quote.
+
+11
+00:01:08.814 --> 00:01:17.708
+Figure 1: Next meeting widget showing Budget review in 24:56, with a Join button, two notes and the location Cedar + video.
+
+12
+00:01:18.158 --> 00:01:22.597
+Launch countdown. Count down to your team’s next launch and see what’s left to do.
+
+13
+00:01:23.047 --> 00:01:32.769
+Quote: Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: Q A, the pricing page, and the press kit. End quote.
+
+14
+00:01:33.219 --> 00:01:38.456
+Figure 2: Launch countdown widget showing 31 days left and three remaining tasks.
+
+15
+00:01:38.906 --> 00:01:44.887
+Store orders. On Android, you can scroll through your store’s orders and ask Claude questions about them.
+
+16
+00:01:45.337 --> 00:01:52.241
+Quote: Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them. End quote.
+
+17
+00:01:52.691 --> 00:02:00.453
+Figure 3: Store orders widget on Android: the list scrolls, then a typed “What sold best today” gets an answer in the widget.
+
+18
+00:02:00.903 --> 00:02:05.354
+Pickleball scoreboard. Keep track of your wins and losses on a retro scoreboard.
+
+19
+00:02:05.804 --> 00:02:12.345
+Quote: Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses. End quote.
+
+20
+00:02:12.795 --> 00:02:17.209
+Figure 4: Pickleball scoreboard widget showing 4 wins and 2 losses.
+
+21
+00:02:18.009 --> 00:02:19.169
+How widgets work.
+
+22
+00:02:19.619 --> 00:02:36.054
+Some widgets need access to your apps or other information, so Claude usually asks for your permission first. Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets can also use Claude, for example to pull out what you need to know for a meeting.
+
+23
+00:02:36.504 --> 00:02:56.984
+Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. If you don’t open the app for seven days, updates from Claude and your connected app will pause until you open it again. Creating widgets counts toward your plan’s usage limits, and so do the widgets’ requests to Claude, even when the app is closed.
+
+24
+00:02:57.104 --> 00:03:00.573
+Past your limit, they use your usage credits if you’ve turned them on.
+
+25
+00:03:01.023 --> 00:03:07.154
+On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper.
+
+26
+00:03:07.604 --> 00:03:16.664
+Widgets are in beta, so Claude may not get one right on the first try. You can’t share widgets yet, and most health and finance connectors aren’t supported.
+
+27
+00:03:17.464 --> 00:03:18.476
+Getting started.
+
+28
+00:03:18.926 --> 00:03:36.221
+Update the Claude app, then ask Claude to make a Home Screen widget. Widgets require iOS 26.4 or later, or Android 12 or later. For more information, see our Help Center articles for iOS (opens in new tab) and Android (opens in new tab).
+
+29
+00:03:36.671 --> 00:03:46.740
+To add one on iPhone, touch and hold your Home Screen, then tap Edit > Add Widget > Claude. Swipe to Widgets and tap Add Widget. Then tap Choose and pick yours.
+
+30
+00:03:47.740 --> 00:04:04.053
+That was Make your own phone widgets with Claude, from Claude Blog, published December 14, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

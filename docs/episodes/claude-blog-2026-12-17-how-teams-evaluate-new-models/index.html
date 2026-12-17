@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to evaluate new models: four best practices from six teams — Anthropic, Read Aloud</title>
+<meta name="description" content="Real teams share best practices on building evals from real work and finding the right balance between quality and cost.">
+<meta property="og:title" content="How to evaluate new models: four best practices from six teams — Anthropic, Read Aloud">
+<meta property="og:description" content="Real teams share best practices on building evals from real work and finding the right balance between quality and cost.">
+<meta property="og:image" content="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-17-how-teams-evaluate-new-models.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (podcast)" href="https://jacobbrooke95.github.io/anthropic-audio/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Anthropic, Read Aloud (full-text posts)" href="https://jacobbrooke95.github.io/anthropic-audio/posts.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" sizes="64x64" href="../../favicon.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+</head><body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+<a class="brand" href="../../"><img src="../../cover.jpg" alt="">Anthropic, Read Aloud</a>
+<a class="back" href="../../">← All episodes</a>
+</div></nav>
+<main class="wrap">
+<article>
+<header class="ep-head">
+<img class="ep-art" src="../../art/claude-blog-2026-12-17-how-teams-evaluate-new-models.jpg" alt="Episode artwork for “How to evaluate new models: four best practices from six teams”">
+<div class="ep-info">
+<div class="row"><span class="badge claude-blog">Claude Blog</span><span class="meta">Episode 212 · December 17, 2026 · 1,847 words</span></div>
+<h1 class="ep-title">How to evaluate new models: four best practices from six teams</h1>
+<p class="ep-sub">Real teams share best practices on building evals from real work and finding the right balance between quality and cost.</p>
+<div class="player" id="player" data-slug="claude-blog-2026-12-17-how-teams-evaluate-new-models" data-dur="834.8">
+<p class="plabel"><span>Listen to this episode</span><span class="dur">13:55</span></p>
+<audio controls preload="none" src="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-17-how-teams-evaluate-new-models.mp3"></audio>
+<div class="pui" hidden>
+<div class="p-main">
+<button type="button" class="p-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+<div class="p-right">
+<div class="p-bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="835" aria-valuenow="0" aria-valuetext="0:00">
+<div class="p-buf"></div><div class="p-fill"></div><div class="p-knob"></div>
+</div>
+<div class="p-times"><span class="p-cur">0:00</span><span class="p-chap"></span><span class="p-dur">13:55</span></div>
+</div>
+</div>
+<div class="p-ctl">
+<button type="button" data-skip="-30" title="Back 30 seconds" aria-label="Back 30 seconds">−30s</button>
+<button type="button" data-skip="-15" title="Back 15 seconds" aria-label="Back 15 seconds">−15s</button>
+<button type="button" class="p-rate" title="Playback speed" aria-label="Playback speed">1×</button>
+<button type="button" data-skip="15" title="Forward 15 seconds" aria-label="Forward 15 seconds">+15s</button>
+<button type="button" data-skip="30" title="Forward 30 seconds" aria-label="Forward 30 seconds">+30s</button>
+</div>
+<p class="p-resume" hidden>Resumed at <span class="p-resume-t"></span> — <button type="button" class="p-restart">start over</button></p>
+</div>
+</div>
+<nav class="chapters" id="chapters" hidden aria-label="Chapters" data-src="../../chapters/claude-blog-2026-12-17-how-teams-evaluate-new-models.json"></nav>
+<div class="actions">
+<a class="chip" href="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-17-how-teams-evaluate-new-models.mp3" download>Download MP3</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.vtt">Transcript (VTT)</a>
+<a class="chip" href="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.txt">Transcript (text)</a>
+<a class="chip" href="../../posts/claude-blog-2026-12-17-how-teams-evaluate-new-models/post.md">Markdown</a>
+<a class="chip" href="../../posts/claude-blog-2026-12-17-how-teams-evaluate-new-models/post.json">JSON</a>
+<a class="chip" href="https://claude.com/resources/articles/how-teams-evaluate-new-models">Original post ↗</a>
+</div>
+</div>
+</header>
+<details class="panel notes">
+<summary>Show notes &amp; every link in the post</summary>
+<div class="inner"><p>Real teams share best practices on building evals from real work and finding the right balance between quality and cost.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/how-teams-evaluate-new-models">https://claude.com/resources/articles/how-teams-evaluate-new-models</a><br/><strong>Published:</strong> December 17, 2026 · Claude Blog<br/><strong>Length:</strong> 1,847 words · 13 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/claude-opus-5-5">Claude Opus 5.5 (opens in new tab)</a></li><li><a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf">Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/infrastructure-noise">infrastructure noise (opens in new tab)</a></li><li><a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">evals for AI agents (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code">choose model and effort settings (opens in new tab)</a></li><li><a href="https://claude.com/resources/webinars/evals-for-ai-agents-how-product-builders-get-the-most-out-of-every-new-model">Evals for AI agents (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-17-how-teams-evaluate-new-models/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p></div>
+</details>
+<details class="panel" id="transcript" data-vtt="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.vtt" data-txt="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.txt">
+<summary>Transcript</summary>
+<div class="inner"><p class="meta">Click any line to jump the audio there. Also available as <a href="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.vtt">WebVTT (timed)</a> or <a href="../../transcripts/claude-blog-2026-12-17-how-teams-evaluate-new-models.txt">plain text</a>.</p>
+<div class="tr-body"><pre class="tr-out"></pre></div>
+<noscript><p class="meta">JavaScript is off — read the transcript via the links above.</p></noscript></div>
+</details>
+<details class="panel" open>
+<summary>Full text of the post</summary>
+<div class="inner"><article class="post">
+<p class="meta">Copied from <a href="https://claude.com/resources/articles/how-teams-evaluate-new-models">https://claude.com/resources/articles/how-teams-evaluate-new-models</a> on 2026-12-17 for the audio edition. © Anthropic, PBC.</p>
+<p>Public benchmarks are a useful starting place for understanding model capabilities. But as we noted when introducing <a href="https://www.anthropic.com/claude-opus-5-5">Claude Opus 5.5 (opens in new tab)</a>, at today’s capability levels, benchmark margins alone can’t tell the whole story. Advanced models are starting to saturate many benchmarks. On a subset of SWE-bench Pro, for example, <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf">Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab)</a> And sometimes these small gaps are due to <a href="https://www.anthropic.com/engineering/infrastructure-noise">infrastructure noise (opens in new tab)</a>, not performance.</p>
+<p>Our guide to <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">evals for AI agents (opens in new tab)</a> covers the mechanics of graders, trials, and pass rates. But to learn what evals look like in practice, we looked at how six teams (a trading firm, a hedge fund, a consultancy, and three software companies) test new models against the work they actually do.</p>
+<p>These teams build evals from real work, run every effort setting, score speed, cost, and consistency next to accuracy, and keep checking the eval itself. Here&#x27;s how they do it, and what you can borrow.</p>
+<h2>1. Build your eval from real work</h2>
+<p>To understand how a model will perform on your work, build your eval with real-world tasks and grade against the standard your own people are expected to meet. Rogo and Walleye Capital design their evals this way by creating tasks, reference answers, and rubrics with domain experts who actually do the work.</p>
+<h3>Rogo: hold the model to the same bar as analysts</h3>
+<p>Rogo operates an AI platform for investment banks, private equity firms, and other financial firms.</p>
+<p>Public finance benchmarks usually test a sub-skill or a final number with the source text handed to the model. “Finance holds its people to a higher bar,” said Alex Wang, Applied AI at Rogo. “Judgment in finance is exercised even before the core analysis begins, from determining the appropriate sources, whether filings, transcripts or market data, to reconciling the nuances specific to each company or transaction.”</p>
+<p>To replicate financial work, Rogo built BigFinance Bench, with 928 open-ended research tasks written by finance professionals. The tasks cover valuation, comparables, M&amp;A, earnings quality, and screening. In Rogo’s evals, models work open-book with tools, just like someone in finance would.</p>
+<p>Across the benchmark, Rogo developed 15,656 individual grading criteria, authored by 52 finance professionals and independently audited by 12 senior reviewers. Each task has an average of 17 weighted criteria that assess the quality of the underlying research, the application of financial concepts, and the rigor of the analysis, rather than simply the accuracy of the final answer. By scoring each step, Rogo gets a clearer picture of a model’s actual performance.</p>
+<p>&quot;A wrong answer with a clean derivation gets fixed in a minute, while a right answer with no derivation cannot be trusted and so cannot be used,&quot; Wang said.</p>
+<h3>Walleye Capital: test where the work happens</h3>
+<p>Hedge fund Walleye Capital builds its evals on the same kind of tasks its researchers work on, in the same environment they use. &quot;Public benchmarks can&#x27;t tell us much here, because they don&#x27;t run against our data, our code, or our conventions,&quot; said Frank Corrao, Head of Central Equity Quant Research Engineering at Walleye Capital.</p>
+<p>Tasks range from routine data analysis to alpha modeling and portfolio optimization. The agent works in a real checkout of Walleye&#x27;s code, with access to real market data.</p>
+<p>The evals help Walleye’s team understand where in the workflow they can rely on a model, and where a person still needs to be more closely involved. They also help Walleye determine how the instructions, tools, and harness around the model should improve.</p>
+<h2>2. Re-test every effort level when a new model lands</h2>
+<p>When a new model lands, you’ll want to revisit your effort settings, which determine how much a model reasons, checks, and explores before it answers. More effort often equals more tokens, so finding the right default setting for your work is how you balance quality and cost.</p>
+<p>Optiver, Deloitte, and Factory each found that a new model at a lower effort setting matched or beat an earlier model at a higher effort. (We’ve written extensively on how to <a href="https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code">choose model and effort settings (opens in new tab)</a>).</p>
+<h3>Optiver: same accuracy, half the reasoning budget</h3>
+<p>Among other evals, global trading firm Optiver tests new models on the exam it gives trading interns: 88 questions covering market mechanics, derivatives pricing, and risk and hedging. Optiver gave each model the full exam five times at each effort level, from low to extra-high, without tools.</p>
+<figure><table><tr><td>Effort</td><td>Claude Opus 5.5</td><td>Claude Opus 5</td></tr><tr><td>Low</td><td>74.3%</td><td>68.4%</td></tr><tr><td>Medium</td><td>75.7%</td><td>72.0%</td></tr><tr><td>High</td><td>75.9%</td><td>73.4%</td></tr><tr><td>Extra-high</td><td>76.8%</td><td>75.0%</td></tr></table></figure>
+<p>Results from Optiver’s internal testing on Opus models, September 2026</p>
+<p>When comparing Opus models, Optiver found that Opus 5.5 at medium effort scored 75.7%, against 75.0% for Opus 5 at extra-high effort, and Opus 5.5 used 53% fewer output tokens. The new model matched the old model’s extra-high score at a lower effort setting, for about half the reasoning budget.</p>
+<p>On Optiver’s agentic coding suite, where results vary more from run to run, Opus 5.5 also did more with less at the same setting. Both models ran at high effort, and Opus 5.5 matched Opus 5’s judged quality with 31% fewer agent turns and 21% fewer output tokens.</p>
+<h3>Deloitte: find the lowest setting that holds up</h3>
+<p>Deloitte tests Opus 5.5 on two kinds of work its consultants do regularly. One is reviewing code for bugs. The other is analyzing a business problem and recommending what to do. For each task, Deloitte sets a quality standard and finds the lowest effort setting that consistently meets it. “We look at the average, but we also look at what the model got wrong. One missed bug or one bad calculation can matter,” said Carl Bennett, CIO of Deloitte Consulting LLP.</p>
+<p>In code review, Opus 5.5 caught 72% of known bugs at its lowest effort setting, compared with 56% for Opus 5 at high effort. For business analysis, Deloitte asks three questions:</p>
+<ul><li>Are the calculations right?</li><li>Is it clear what the evidence shows and what the model assumed?</li><li>Does the analysis support the recommendation?</li></ul>
+<p>Opus 5.5 met that standard at low effort on many of the tasks Deloitte tested. Deloitte runs the evaluation again for each new type of work.</p>
+<p>Deloitte also counts the time people spend reviewing and correcting the work. “If we pay less for an answer but have to run it again or spend more time fixing it, the job can still cost us more,” Bennett said.</p>
+<h3>Factory: the payoff is a new default</h3>
+<p>For Factory, which builds AI coding agents for the enterprise, the effort setting affects what customers pay and how long they wait. &quot;We default to the reasoning level that best balances cost and results,&quot; said Zimu Li, Member of Technical Staff at Factory.</p>
+<p>While that’s historically been a high effort setting, Factory found that Opus 5.5 on medium matched Opus 5 at high on internal evals, while using 20 to 25% fewer output tokens, making it the first Anthropic model Factory would default to at medium effort.</p>
+<h2>3. Score more than pass or fail</h2>
+<p>Choosing the right effort level means finding the right balance between quality and cost, so scoring has to go beyond simple pass or fail rates. Box and Deloitte measure factors like how long models take, what their work cost, the repeatability of their results, and what went wrong along the way.</p>
+<h3>Box: repeated runs reveal consistency</h3>
+<p>In its model evaluations, Box, an Intelligent Content Management platform, grades the deliverables produced by AI agents using expert-built test cases, not actual customer content.</p>
+<p>An expert writes a rubric of weighted criteria for each task, including traps that penalize a model for confidently stating something the documents don’t support. On the same run, Box tracks tokens, cost, time to finish, and tools called. Box also measures consistency across repeated runs, because customers tend to run the same task across every contract or invoice.</p>
+<p>&quot;One run tells you what a model can do, repeated runs tell you what it will do,&quot; said Yashodha Bhavnani, VP of AI Products at Box. &quot;Inconsistency doesn&#x27;t just cost you the bad deliverable; it costs you the ability to trust the good ones.&quot;</p>
+<p>In Box&#x27;s evaluations, Opus 5.5 used a third of the tokens Opus 5 did to achieve the same level of quality.</p>
+<h3>Deloitte: count misses and false alarms together</h3>
+<p>When evaluating code review, Deloitte builds cases with known defects so it can see which bugs a model catches, which it misses, and how often it flags an issue that doesn’t really exist.</p>
+<p>&quot;If you measure only bugs caught, you can reward a model for raising every possible concern. If you measure only false alarms, a model that says very little can look good while missing important defects,&quot; Bennett said.</p>
+<p>Deloitte found that Opus 5.5 caught more of the known bugs while giving reviewers less noise to work through.</p>
+<h2>4. Check the eval, not just the model</h2>
+<p>An eval needs upkeep like any other tool. Reading how models handle your hardest tasks shows whether the eval still measures what you built it to measure, and when it’s time to raise the bar.</p>
+<h3>Optiver: a pitfall no earlier model caught</h3>
+<p>Optiver’s market-data evaluation gives models trade messages from several data feeds and asks which are worth combining. The messages carry nanosecond timestamps that must be analyzed without losing precision. Humans and models alike often convert those timestamps to standard floating-point data types, which rounds them and distorts the downstream analysis with a timing pattern that isn’t real.</p>
+<p>Opus 5.5 noticed that its first calculation produced an unusually regular pattern. It checked the original timestamps, found the rounding, and reran the comparison at full precision. It earned 96.3% of available marks against 93.2% for Opus 5, using 39% fewer output tokens, and ranked first of the eight models Optiver tested.</p>
+<p>“We knew that it was a specific item that no prior model had picked up on during any eval, so it was interesting and exciting to see a model find it and handle it correctly,” said Rohan Mirchandani, Senior AI Engineer at Optiver.</p>
+<p>That pitfall was one of the last things models consistently failed in its analysis eval, so that benchmark is now near saturation. Optiver plans to build a harder eval in the same domain.</p>
+<h3>Rogo: retire what every model passes</h3>
+<p>Rogo works the same way, adding tasks that prove each new capability its product gains and retiring the ones every model now passes. &quot;Treat the eval as a product, not a one-time report,&quot; Wang said.</p>
+<h2>A checklist for your next model eval</h2>
+<p>Looking across these teams, the same best practices keep showing up:</p>
+<ol><li><strong>Start from the inputs and standards of the real work.</strong></li><li><strong>Sweep every effort level, set a default, and revisit with each new model.</strong></li><li><strong>Score more than the task pass rate, including latency, cost, and variance.</strong></li><li><strong>Retire tasks and build harder ones as your eval nears saturation.</strong></li></ol>
+<p>&quot;Evals should be an obsession for any company that builds AI,&quot; said Rogo’s Alex Wang.</p>
+<p>To build your first eval suite, watch our on-demand session, <a href="https://claude.com/resources/webinars/evals-for-ai-agents-how-product-builders-get-the-most-out-of-every-new-model">Evals for AI agents (opens in new tab)</a>.</p>
+</article></div>
+</details>
+</article>
+<script src="../../player.js" defer></script></main>
+<footer><div class="wrap">Unofficial. Post content © Anthropic, PBC — copied here for the audio edition with links back to the originals. Audio generated automatically with Kokoro TTS. Not affiliated with or endorsed by Anthropic. <a href="https://github.com/JacobBrooke95/anthropic-audio">Source &amp; pipeline on GitHub</a>.</div></footer>
+</body></html>

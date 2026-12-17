@@ -6212,9 +6212,9 @@
     },
     "https://www.anthropic.com/news/physical-ai": {
       "first_seen": "2026-12-15T21:18:39+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "updated": "2026-12-16T23:02:14+00:00",
+      "updated": "2026-12-17T19:39:55+00:00",
       "error": "article body too short (9 chars) — extraction probably failed"
     },
     "https://claude.com/resources/articles/async-tools": {
@@ -6320,6 +6320,93 @@
       "updated": "2026-12-17T00:30:28+00:00",
       "slug": "claude-blog-2026-12-14-introducing-reseller-program",
       "episode": 210
+    },
+    "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+      "first_seen": "2026-12-17T19:47:31+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T19:47:31+00:00",
+      "slug": "claude-blog-2026-12-17-how-t-mobile-uses-claude",
+      "episode": 211
+    },
+    "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+      "first_seen": "2026-12-17T20:00:03+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:00:03+00:00",
+      "slug": "claude-blog-2026-12-17-how-teams-evaluate-new-models",
+      "episode": 212
+    },
+    "https://claude.com/resources/articles/make-widgets": {
+      "first_seen": "2026-12-17T20:04:00+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:04:00+00:00",
+      "slug": "claude-blog-2026-12-14-make-widgets",
+      "episode": 213
+    },
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+      "first_seen": "2026-12-17T20:08:52+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:08:52+00:00",
+      "slug": "claude-blog-2026-12-09-microsoft-purview-sensitivity-labels",
+      "episode": 214
+    },
+    "https://claude.com/resources/articles/talk-instead-of-type": {
+      "first_seen": "2026-12-17T20:13:18+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:13:18+00:00",
+      "slug": "claude-blog-2026-12-17-talk-instead-of-type",
+      "episode": 215
+    },
+    "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+      "first_seen": "2026-12-17T20:39:00+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:39:00+00:00",
+      "slug": "claude-blog-2026-12-17-the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "episode": 216
+    },
+    "https://claude.com/resources/articles/unified-claude-enterprise": {
+      "first_seen": "2026-12-17T20:41:03+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:41:03+00:00",
+      "slug": "claude-blog-2026-10-23-unified-claude-enterprise",
+      "episode": 217
+    },
+    "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build": {
+      "first_seen": "2026-12-17T20:46:08+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:46:08+00:00",
+      "slug": "claude-blog-2026-10-06-were-expanding-the-claude-startups-program-to-help-founders",
+      "episode": 218
+    },
+    "https://claude.com/resources/articles/workload-authorization-grant": {
+      "first_seen": "2026-12-17T20:50:56+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:50:56+00:00",
+      "slug": "claude-blog-2026-12-08-workload-authorization-grant",
+      "episode": 219
+    },
+    "https://claude.com/resources/articles/rss.xml": {
+      "first_seen": "2026-12-17T20:50:56+00:00",
+      "attempts": 1,
+      "status": "failed",
+      "updated": "2026-12-17T20:50:56+00:00",
+      "error": "could not locate article body"
+    },
+    "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+      "first_seen": "2026-12-17T20:53:11+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-17T20:53:11+00:00",
+      "slug": "claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard",
+      "episode": 220
     }
   },
   "episodes": [
@@ -10916,6 +11003,37 @@
       "audio_release": "audio-2026-10"
     },
     {
+      "slug": "claude-blog-2026-10-06-were-expanding-the-claude-startups-program-to-help-founders",
+      "url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
+      "source": "claude-blog",
+      "title": "We’re expanding the Claude Startups program to help founders build",
+      "subtitle": "A year of the Claude Team plan, API credits, special offers on tools that help with running an AI-native company, and more.",
+      "date": "2026-10-06T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Startups page",
+          "href": "https://claude.com/programs/startups"
+        },
+        {
+          "text": "The Claude Code guide for startups",
+          "href": "https://claude.com/resources/articles/claude-code-guide-for-startups"
+        },
+        {
+          "text": "Supplemental Credit Terms",
+          "href": "https://www.anthropic.com/legal/credit-terms"
+        }
+      ],
+      "word_count": 762,
+      "duration": 330.756599,
+      "bytes": 3439700,
+      "episode": 218,
+      "created": "2026-12-17T20:46:08+00:00",
+      "hero": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build/opengraph-image/og",
+      "audio_release": "audio-2026-10"
+    },
+    {
       "slug": "news-2026-10-06-cyber-verification-program",
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "source": "news",
@@ -13046,6 +13164,33 @@
       "episode": 151,
       "created": "2026-12-03T19:12:57+00:00",
       "hero": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security/opengraph-image/og",
+      "audio_release": "audio-2026-10"
+    },
+    {
+      "slug": "claude-blog-2026-10-23-unified-claude-enterprise",
+      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
+      "source": "claude-blog",
+      "title": "Claude Cowork and chat come together for Enterprise",
+      "subtitle": "Chat and Cowork first came together for Pro and Max plans in September. The same unified experience is now generally available for Claude Enterprise plans.",
+      "date": "2026-10-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "came together",
+          "href": "https://claude.com/resources/articles/cowork-is-now-claude"
+        },
+        {
+          "text": "Claude Enterprise admins",
+          "href": "https://claude.com/resources/webinars/unified-claude-what-it-means-for-admins"
+        }
+      ],
+      "word_count": 215,
+      "duration": 123.0378,
+      "bytes": 1765119,
+      "episode": 217,
+      "created": "2026-12-17T20:41:03+00:00",
+      "hero": "https://claude.com/resources/articles/unified-claude-enterprise/opengraph-image/og",
       "audio_release": "audio-2026-10"
     },
     {
@@ -17105,6 +17250,65 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "claude-blog-2026-12-08-workload-authorization-grant",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "claude-blog",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "subtitle": "WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.",
+      "date": "2026-12-08T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "federated agent access",
+          "href": "https://claude.com/docs/claude-tag/admins/federated-access/overview"
+        },
+        {
+          "text": "IETF draft",
+          "href": "https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant"
+        },
+        {
+          "text": "hosted",
+          "href": "https://platform.claude.com/docs/en/managed-agents/overview"
+        },
+        {
+          "text": "self-hosted",
+          "href": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+        },
+        {
+          "text": "explore the docs",
+          "href": "https://claude.com/docs/claude-tag/admins/federated-access/authorization-server"
+        },
+        {
+          "text": "request access",
+          "href": "https://claude.com/form/workload-authorization-grants"
+        },
+        {
+          "text": "accept WAGs",
+          "href": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants"
+        },
+        {
+          "text": "protocol extension",
+          "href": "https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx"
+        },
+        {
+          "text": "specification",
+          "href": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/"
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/pcarleton/draft-carleton-workload-authz-grant"
+        }
+      ],
+      "word_count": 604,
+      "duration": 311.641882,
+      "bytes": 3275285,
+      "episode": 219,
+      "created": "2026-12-17T20:50:56+00:00",
+      "hero": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "research-2026-12-09-multi-agent-governance",
       "url": "https://www.anthropic.com/research/multi-agent-governance",
       "source": "research",
@@ -17293,6 +17497,53 @@
       "episode": 207,
       "created": "2026-12-16T23:53:23+00:00",
       "hero": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-09-microsoft-purview-sensitivity-labels",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "source": "claude-blog",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "subtitle": "Apply the classification your company uses for files and email to how your employees use Claude.",
+      "date": "2026-12-09T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Help Center",
+          "href": "https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label"
+        },
+        {
+          "text": "Inference hooks",
+          "href": "https://support.claude.com/en/articles/16059458-inference-hooks-overview"
+        },
+        {
+          "text": "documentation",
+          "href": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center"
+        },
+        {
+          "text": "file checks",
+          "href": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration"
+        },
+        {
+          "text": "Compliance API",
+          "href": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels"
+        },
+        {
+          "text": "connector visibility",
+          "href": "https://platform.claude.com/docs/en/api/beta/organization/connectors"
+        }
+      ],
+      "word_count": 638,
+      "duration": 316.363469,
+      "bytes": 3318043,
+      "episode": 214,
+      "created": "2026-12-17T20:08:52+00:00",
+      "hero": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og",
       "audio_release": "audio-2026-12"
     },
     {
@@ -17747,6 +17998,33 @@
       "episode": 210,
       "created": "2026-12-17T00:30:28+00:00",
       "hero": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-14-make-widgets",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "source": "claude-blog",
+      "title": "Make your own phone widgets with Claude",
+      "subtitle": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+      "date": "2026-12-14T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "iOS (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18999074"
+        },
+        {
+          "text": "Android (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18999073"
+        }
+      ],
+      "word_count": 506,
+      "duration": 248.002925,
+      "bytes": 2735665,
+      "episode": 213,
+      "created": "2026-12-17T20:04:00+00:00",
+      "hero": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
       "audio_release": "audio-2026-12"
     },
     {
@@ -18700,8 +18978,263 @@
       "created": "2026-12-17T00:25:25+00:00",
       "hero": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-17-how-t-mobile-uses-claude",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "source": "claude-blog",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "subtitle": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "T-Mobile (opens in new tab)",
+          "href": "https://claude.com/customers/t-mobile"
+        }
+      ],
+      "word_count": 1111,
+      "duration": 516.87585,
+      "bytes": 4920923,
+      "episode": 211,
+      "created": "2026-12-17T19:47:31+00:00",
+      "hero": "https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-17-how-teams-evaluate-new-models",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "source": "claude-blog",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "subtitle": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude Opus 5.5 (opens in new tab)",
+          "href": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "text": "Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab)",
+          "href": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+        },
+        {
+          "text": "infrastructure noise (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/infrastructure-noise"
+        },
+        {
+          "text": "evals for AI agents (opens in new tab)",
+          "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+        },
+        {
+          "text": "choose model and effort settings (opens in new tab)",
+          "href": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code"
+        },
+        {
+          "text": "Evals for AI agents (opens in new tab)",
+          "href": "https://claude.com/resources/webinars/evals-for-ai-agents-how-product-builders-get-the-most-out-of-every-new-model"
+        }
+      ],
+      "word_count": 1847,
+      "duration": 834.830794,
+      "bytes": 7459736,
+      "episode": 212,
+      "created": "2026-12-17T20:00:03+00:00",
+      "hero": "https://claude.com/resources/articles/how-teams-evaluate-new-models/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-17-talk-instead-of-type",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "source": "claude-blog",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "subtitle": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "voice conversations in Claude Code (opens in new tab)",
+          "href": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        },
+        {
+          "text": "saved as text (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18981055"
+        },
+        {
+          "text": "60 languages (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
+        },
+        {
+          "text": "50 languages (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+        },
+        {
+          "text": "Apple Watch (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        }
+      ],
+      "word_count": 657,
+      "duration": 293.257007,
+      "bytes": 3130312,
+      "episode": 215,
+      "created": "2026-12-17T20:13:18+00:00",
+      "hero": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-17-the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "source": "claude-blog",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "subtitle": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "AI-native SDLC playbook",
+          "href": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+        },
+        {
+          "text": "our experience at Anthropic",
+          "href": "https://claude.dev/blog/solving-code-review-at-anthropic/"
+        },
+        {
+          "text": "Claude Ship",
+          "href": "https://claude.com/product/claude-ship"
+        },
+        {
+          "text": "Claude Security",
+          "href": "https://claude.com/product/claude-security"
+        },
+        {
+          "text": "Claude Academy course",
+          "href": "https://academy.claude.com/courses/ai-native-sdlc-playbook"
+        },
+        {
+          "text": "Stripe deployed Claude Code to 1,370 engineers",
+          "href": "https://claude.com/customers/stripe"
+        },
+        {
+          "text": "Code Review",
+          "href": "https://claude.com/resources/articles/code-review-is-now-generally-available"
+        },
+        {
+          "text": "depend on the provider",
+          "href": "https://code.claude.com/docs/en/feature-availability"
+        },
+        {
+          "text": "export telemetry",
+          "href": "https://code.claude.com/docs/en/monitoring-usage"
+        },
+        {
+          "text": "cut permission prompts by 84%",
+          "href": "https://www.anthropic.com/engineering/how-we-contain-claude"
+        },
+        {
+          "text": "only an approved list of destinations",
+          "href": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle"
+        },
+        {
+          "text": "The enterprise guide to securing coding agents",
+          "href": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
+        },
+        {
+          "text": "verification skill",
+          "href": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills"
+        },
+        {
+          "text": "MCP server",
+          "href": "https://code.claude.com/docs/en/mcp"
+        },
+        {
+          "text": "Intercom",
+          "href": "https://www.intercom.com/blog/ai-is-approving-our-pull-requests-heres-how-we-made-it-safe"
+        },
+        {
+          "text": "effective output",
+          "href": "https://www.salesforce.com/news/stories/agentic-shift-for-salesforce-engineers/"
+        },
+        {
+          "text": "Our PRs doubled every 45 days. Here's how code review kept up",
+          "href": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+        },
+        {
+          "text": "Claude Approvals",
+          "href": "https://code.claude.com/docs/en/approvals-classifiers"
+        },
+        {
+          "text": "\"We always leave merges to main and deploys to production up to people.\"",
+          "href": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests"
+        },
+        {
+          "text": "built our reviewer's eval set",
+          "href": "https://claude.dev/blog/solving-code-review-at-anthropic/#how-we-make-the-reviewer-better"
+        },
+        {
+          "text": "/eval-builder",
+          "href": "https://code.claude.com/docs/en/eval-builder"
+        },
+        {
+          "text": "security tools",
+          "href": "https://code.claude.com/docs/en/claude-security"
+        },
+        {
+          "text": "Claude Approvals",
+          "href": "https://code.claude.com/docs/en/claude-ship"
+        },
+        {
+          "text": "give one person authority over settings and plugins",
+          "href": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start"
+        },
+        {
+          "text": "Managed settings",
+          "href": "https://code.claude.com/docs/en/plugins/org"
+        },
+        {
+          "text": "preparing for AI-driven code modernization",
+          "href": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects"
+        },
+        {
+          "text": "large codebase guide",
+          "href": "https://code.claude.com/docs/en/large-codebases"
+        }
+      ],
+      "word_count": 2859,
+      "duration": 1683.895714,
+      "bytes": 14241703,
+      "episode": 216,
+      "created": "2026-12-17T20:39:00+00:00",
+      "hero": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source": "claude-blog",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "subtitle": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Enterprise Frontier Safeguards (EFS)",
+          "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 138,
+      "duration": 114.142925,
+      "bytes": 1709370,
+      "episode": 220,
+      "created": "2026-12-17T20:53:11+00:00",
+      "hero": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 211,
+  "next_episode": 221,
   "baseline_date": "2026-08-14"
 }

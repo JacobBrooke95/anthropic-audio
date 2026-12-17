@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.129
+This is Anthropic, Read Aloud. Today: How T-Mobile uses Claude to reimagine the customer experience.
+
+2
+00:00:10.429 --> 00:00:14.494
+How T-Mobile uses Claude to reimagine the customer experience.
+
+3
+00:00:14.944 --> 00:00:23.936
+T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.
+
+4
+00:00:24.386 --> 00:00:28.694
+From Claude Blog, published December 17, 2026.
+
+5
+00:00:29.694 --> 00:00:44.881
+T-Mobile (opens in new tab) has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on.
+
+6
+00:00:45.001 --> 00:00:57.838
+With Claude playing a growing role across the software development lifecycle, the company is finding new ways to tackle complex engineering challenges, accelerate innovation, and put more choice in customers' hands.
+
+7
+00:00:58.288 --> 00:01:17.758
+One of the clearest examples is T-Mix. Launched nationwide on November 5, T-Mix gives customers more freedom to personalize their wireless plans and choose the benefits that matter most to them. It represents a significant evolution in how T-Mobile delivers wireless plans and benefits to its customers.
+
+8
+00:01:17.878 --> 00:01:32.534
+But delivering that kind of flexibility requires much more than changing what's included in a plan. Behind every customer interaction are thousands of interconnected systems, from commerce and orders to partner integrations and provisioning.
+
+9
+00:01:32.654 --> 00:01:42.702
+Making those systems work together is complex, especially when introducing new experiences that change how customers shop for and manage wireless service.
+
+10
+00:01:43.152 --> 00:02:04.245
+T-Mobile, which serves more than 140 million customers, is modernizing its technology, bringing more engineering in-house, and asking Claude to help its teams design, build, test, and improve. With Claude helping engineers work across complex systems and accelerate development, T-Mobile brought T-Mix to life in just a few months.
+
+11
+00:02:04.695 --> 00:02:19.140
+"One of the most exciting ways that we're using Claude is to deliver new value propositions to our customers faster and easier than ever before," said Jeff Simon, Executive Vice President and Chief Information Officer at T-Mobile.
+
+12
+00:02:19.940 --> 00:02:23.606
+Building better customer experiences starts behind the scenes.
+
+13
+00:02:24.056 --> 00:02:38.573
+For customers, the technology behind a wireless transaction should be invisible. Whether they're adding a line, upgrading a device or choosing benefits, they should be able to get what they need without thinking about all the systems making it possible.
+
+14
+00:02:38.693 --> 00:02:53.128
+For T-Mobile's engineers, that means understanding how thousands of systems interact, many built at different times and for different purposes. Even a seemingly simple change can have implications across multiple applications.
+
+15
+00:02:53.578 --> 00:03:14.634
+Claude is helping manage that complexity. Instead of relying solely on engineers' knowledge of individual systems, teams start by asking Claude to build a knowledge graph, a map of how a system works and what it connects to. Before changing any code, they use that map to understand how neighboring applications behave and identify dependencies.
+
+16
+00:03:14.754 --> 00:03:37.209
+Most of this work happens in Claude Code, directly in the terminal where engineers already work. In one case, T-Mobile used Claude to map one of its most complex systems over a single weekend and propose fixes for problems customers had recently experienced. That capability is increasingly important as T-Mobile introduces more personalized experiences.
+
+17
+00:03:37.329 --> 00:03:47.718
+With T-Mix, teams had to rethink how plans and benefits are configured, how orders are processed, and how different systems work together across digital channels and stores.
+
+18
+00:03:48.168 --> 00:04:06.931
+For T-Mix, Claude helped product and design teams review requirements and shape the experience, and helped engineers write, change, test, and refine the code. Combined with T-Mobile's modernized technology and engineering expertise, these capabilities helped make an ambitious launch possible in months.
+
+19
+00:04:07.051 --> 00:04:17.931
+And the same approach is changing how T-Mobile develops and improves experiences throughout T-Life, the app customers use to manage their wireless service and access benefits.
+
+20
+00:04:18.731 --> 00:04:22.051
+Building app experiences three times faster with NexCode.
+
+21
+00:04:22.501 --> 00:04:41.201
+With NexCode, T-Mobile's in-house A I development platform, engineers use Claude to move from product requirements and designs to working software more quickly. Claude helps turn those requirements into code that follows T-Mobile's standards, along with unit tests that check each piece works as intended.
+
+22
+00:04:41.321 --> 00:04:55.375
+It also reviews new code as it's written to catch problems before customers see them. That allows teams to spend less time on repetitive tasks and more time solving complex problems and improving customer experiences.
+
+23
+00:04:55.825 --> 00:05:17.470
+Since rolling out NexCode, T-Mobile has doubled the speed at which it delivers new features in T-Life, and 70 percent of critical issues are now caught at the first level of review, before customers see them. With NexCode, engineers have accelerated screen and analytics development by 3 x, so work that previously took about three days now takes about one.
+
+24
+00:05:17.590 --> 00:05:26.529
+NexCode has also helped T-Mobile double its app software release cadence, creating more opportunities to bring new features and improvements to customers.
+
+25
+00:05:26.979 --> 00:05:36.287
+"At T-Mobile, we keep the customer at the center of absolutely everything we do. We start with their experience and then we work backwards from there," Simon said.
+
+26
+00:05:37.087 --> 00:05:41.103
+Cutting the time to identify software issues by more than half with MIRA.
+
+27
+00:05:41.553 --> 00:06:05.312
+Delivering a great customer experience doesn't end when new software launches. It's just as important to make sure the technology customers rely on every day works the way it should. With MIRA, T-Mobile's A I-powered system for investigating customer issues, engineers can trace problems across complex applications, identify potential root causes and propose fixes for review.
+
+28
+00:06:05.762 --> 00:06:22.957
+Previously, investigating an issue could mean manually searching through logs and tracing a customer's transaction across multiple systems. That process could take hours or even days for especially complex problems, particularly when multiple applications were involved.
+
+29
+00:06:23.077 --> 00:06:43.791
+Powered by Claude, MIRA agents search T-Mobile's systems and code for the root cause, find the error, and write a proposed fix. They send the fix to the developer who owns that code, and an engineer reviews and approves it before it ships. For straightforward A P I failures, MIRA has cut the time it takes to find the root cause by more than half.
+
+30
+00:06:44.241 --> 00:07:00.584
+"Before we started working with Claude, tracing issues through a transaction flow would commonly take hours, if not days," Simon said. "They would have to manually go through logs, trace systems, transactions, but now using Claude and A I, we're able to do that in minutes."
+
+31
+00:07:01.034 --> 00:07:18.591
+Some issues affect only a small number of people and can be particularly difficult to track down. By reducing the time and effort required to investigate them, MIRA helps engineers address more issues, including problems that might otherwise be difficult to prioritize or diagnose.
+
+32
+00:07:19.391 --> 00:07:22.101
+Transforming how T-Mobile builds technology.
+
+33
+00:07:22.551 --> 00:07:45.247
+As A I becomes more deeply integrated into T-Mobile's engineering processes, human expertise remains central. Engineers review and validate A I-generated code, assess proposed fixes and make decisions about what moves into production. T-Mobile also completed security and governance reviews before expanding Claude's use across its software engineering teams.
+
+34
+00:07:45.697 --> 00:07:56.342
+With Claude, engineers can take on work that used to be too slow or too complicated to attempt, which leaves them more time to build better products and experiences for customers.
+
+35
+00:07:56.792 --> 00:08:08.973
+By investing in its technology, engineering talent and A I-powered capabilities, T-Mobile is building the foundation to deliver more choice, greater flexibility and better customer experiences.
+
+36
+00:08:09.423 --> 00:08:13.515
+Learn more by reading T-Mobile's customer story (opens in new tab).
+
+37
+00:08:14.515 --> 00:08:32.926
+That was How T-Mobile uses Claude to reimagine the customer experience, from Claude Blog, published December 17, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

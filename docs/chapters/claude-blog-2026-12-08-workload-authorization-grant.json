@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 57.9,
+   "title": "Agents need their own credentials for scalable and secure access to systems"
+  },
+  {
+   "startTime": 128.98,
+   "title": "Agent platforms, M C P servers, and identity providers add support"
+  },
+  {
+   "startTime": 226.12,
+   "title": "Built as an open standard"
+  },
+  {
+   "startTime": 251.01,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 289.08,
+   "title": "Outro"
+  }
+ ]
+}

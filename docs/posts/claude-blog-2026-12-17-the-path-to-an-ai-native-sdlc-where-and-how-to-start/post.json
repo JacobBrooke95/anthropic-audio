@@ -1,0 +1,973 @@
+{
+ "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-17-the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+ "title": "The path to an AI-native SDLC: where and how to start",
+ "subtitle": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+ "date": "2026-12-17T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "The most popular article on Claude.com, the AI-native SDLC playbook , lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by AI. The goal is to ensure acceleration at one stage isn't bottlenecked by another.",
+   "html": "The most popular article on Claude.com, the <a href=\"https://claude.com/resources/articles/the-ai-native-sdlc-playbook\">AI-native SDLC playbook</a>, lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by AI. The goal is to ensure acceleration at one stage isn&#x27;t bottlenecked by another."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/e06aa338c47e34675821feb136bfa08c9494c038.gif",
+   "alt": "Animated diagram of work flowing through the six SDLC stages. Code is written in minutes at Build, then waits for days at Deploy, held up by review queues, change boards, and release windows.",
+   "caption": "",
+   "local": "img/01.gif"
+  },
+  {
+   "type": "paragraph",
+   "text": "Speeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence.",
+   "html": "<em><strong>Speeding up one stage isn&#x27;t enough.</strong> AI-assisted coding gets more work moving, but it backs up at code review and release evidence.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "It was written based on our experience at Anthropic , which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step.",
+   "html": "It was written based on <a href=\"https://claude.dev/blog/solving-code-review-at-anthropic/\">our experience at Anthropic</a>, which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step."
+  },
+  {
+   "type": "paragraph",
+   "text": "Since its publication two things have prompted us to expand on its guidance:",
+   "html": "Since its publication two things have prompted us to expand on its guidance:"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "We've worked with more teams with different levels of maturity, tech debt, budget, and organizational structures.",
+     "html": "We&#x27;ve worked with more teams with different levels of maturity, tech debt, budget, and organizational structures."
+    },
+    {
+     "text": "We've launched Claude Ship and made significant updates to Claude Security , which provide additional options that teams can adopt to streamline their processes from build to maintain.",
+     "html": "We&#x27;ve launched <a href=\"https://claude.com/product/claude-ship\">Claude Ship</a> and made significant updates to <a href=\"https://claude.com/product/claude-security\">Claude Security</a>, which provide additional options that teams can adopt to streamline their processes from build to maintain."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "The original article and free Claude Academy course remain the best place to understand the final state—this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, \"how do we get started?\"",
+   "html": "The original article and free <a href=\"https://academy.claude.com/courses/ai-native-sdlc-playbook\">Claude Academy course</a> remain the best place to understand the final state—this article will go deeper into the question we&#x27;ve heard most frequently from technical and business leaders on this topic, &quot;how do we get started?&quot;"
+  },
+  {
+   "type": "paragraph",
+   "text": "We'll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).",
+   "html": "We&#x27;ll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress)."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/b4b0f7cccf71c3fe4de56d7b8e7e831746480565.png",
+   "alt": "Diagram of three steps from first use of Claude Code to an AI-native SDLC. Before you begin: make it a team habit. Step 1: agree on your target. Step 2: find your bottleneck. Step 3: fix the bottleneck you picked. After the first change ships, clear one bottleneck, then find the next.",
+   "caption": "",
+   "local": "img/02.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "You don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.",
+   "html": "You don&#x27;t have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let&#x27;s start with the prerequisites."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Before you begin: the pre-requisites",
+   "html": "Before you begin: the pre-requisites"
+  },
+  {
+   "type": "paragraph",
+   "text": "You are ready for Step 1 when these statements are true for at least one team:",
+   "html": "You are ready for Step 1 when these statements are true for at least one team:"
+  },
+  {
+   "type": "paragraph",
+   "text": "1. The team uses Claude Code on real work every week . In other words the build phase starts first. If you are rolling Claude Code out for the first time, make setup easy. Stripe deployed Claude Code to 1,370 engineers with a zero-configuration setup that worked immediately on every developer's machine.",
+   "html": "<strong>1. The team uses Claude Code on real work every week</strong>. <strong>In other words the build phase starts first.</strong> If you are rolling Claude Code out for the first time, make setup easy. <a href=\"https://claude.com/customers/stripe\">Stripe deployed Claude Code to 1,370 engineers</a> with a zero-configuration setup that worked immediately on every developer&#x27;s machine."
+  },
+  {
+   "type": "paragraph",
+   "text": "2. Agents can read and check your codebase and ticket systems. Start with a repo where it's easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared CLAUDE.md . Make sure you can track all sessions there so you can produce evals to iterate downstream. Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins.",
+   "html": "<strong>2. Agents can read and check your codebase and ticket systems.</strong> Start with a repo where it&#x27;s easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared <code>CLAUDE.md</code>. Make sure you can track all sessions there so you can produce evals to iterate downstream. Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins."
+  },
+  {
+   "type": "paragraph",
+   "text": "You'll also want to review how different features work with your stack. For example, Code Review is part of Claude Ship , which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn't available with Zero Data Retention, the HIPAA configuration or customer-managed encryption keys. Find out if your teams use Claude directly or through a cloud provider. Identify what must stay in your network. Some features depend on the provider , so decide this before you choose tools.",
+   "html": "You&#x27;ll also want to review how different features work with your stack. For example, <a href=\"https://claude.com/resources/articles/code-review-is-now-generally-available\">Code Review</a> is part of <a href=\"https://claude.com/product/claude-ship\">Claude Ship</a>, which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn&#x27;t available with Zero Data Retention, the HIPAA configuration or customer-managed encryption keys. Find out if your teams use Claude directly or through a cloud provider. Identify what must stay in your network. Some features <a href=\"https://code.claude.com/docs/en/feature-availability\">depend on the provider</a>, so decide this before you choose tools."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/661fd2a607b0192047ecec819716174113fd5443.gif",
+   "alt": "Animated diagram of Claude Ship. Code Review finds issues on a PR, PR Steward (beta) pushes fixes, and Claude Approvals (beta) approves under team policy until the PR is ready to merge.",
+   "caption": "",
+   "local": "img/03.gif"
+  },
+  {
+   "type": "paragraph",
+   "text": "3. Claude Code sessions export telemetry to a system you already monitor. You can see usage, cost and tool failures for each team. This data helps you identify bottlenecks, build the business case, and quickly catch technical issues.",
+   "html": "<strong>3. Claude Code sessions</strong> <a href=\"https://code.claude.com/docs/en/monitoring-usage\"><strong>export telemetry</strong></a> <strong>to a system you already monitor.</strong> You can see usage, cost and tool failures for each team. This data helps you identify bottlenecks, build the business case, and quickly catch technical issues."
+  },
+  {
+   "type": "paragraph",
+   "text": "4. Set limits on what agents can reach before you give them more autonomy . Claude Code's sandbox limits where shell commands can write and which sites they can reach. In our internal use, the sandbox cut permission prompts by 84% . Anthropic's engineers code on remote virtual machines (VMs), where agents can reach only an approved list of destinations . The enterprise guide to securing coding agents provides detailed best practice guidance.",
+   "html": "<strong>4. Set limits on what agents can reach before you give them more autonomy</strong>. Claude Code&#x27;s sandbox limits where shell commands can write and which sites they can reach. In our internal use, the sandbox <a href=\"https://www.anthropic.com/engineering/how-we-contain-claude\">cut permission prompts by 84%</a>. Anthropic&#x27;s engineers code on remote virtual machines (VMs), where agents can reach <a href=\"https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle\">only an approved list of destinations</a>. <a href=\"https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents\">The enterprise guide to securing coding agents</a> provides detailed best practice guidance."
+  },
+  {
+   "type": "paragraph",
+   "text": "5. You are set up technically for success. Tests and the build run with one command, so Claude can check its own work. If you repeat a code check by hand, make it a verification skill . Claude can query at least one internal system through a tool your team designed, such as an MCP server . This gives Claude the internal knowledge of your stack, company, and domain.",
+   "html": "<strong>5. You are set up technically for success.</strong> Tests and the build run with one command, so Claude can check its own work. If you repeat a code check by hand, make it a <a href=\"https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills\">verification skill</a>. Claude can query at least one internal system through a tool your team designed, such as an <a href=\"https://code.claude.com/docs/en/mcp\">MCP server</a>. This gives Claude the internal knowledge of your stack, company, and domain."
+  },
+  {
+   "type": "paragraph",
+   "text": "6. A directly responsible individual (DRI) or a specific team owns the rollout and a senior leader has agreed to serve as champion of the overall initiative.",
+   "html": "<strong>6. A directly responsible individual</strong> (DRI) or a specific team owns the rollout and a senior leader has agreed to serve as champion of the overall initiative."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Step 1: Agree on your overall targets",
+   "html": "Step 1: Agree on your overall targets"
+  },
+  {
+   "type": "paragraph",
+   "text": "Engineering, security, product and release must be aligned on the same targets and desired outcomes or teams can start working at cross purposes. While you can also have stage specific goals, overall targets help focus efforts and scope.",
+   "html": "Engineering, security, product and release must be aligned on the same targets and desired outcomes or teams can start working at cross purposes. While you can also have stage specific goals, overall targets help focus efforts and scope."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Set goals you can measure",
+   "html": "Set goals you can measure"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pick one number for speed and one for quality. The first identifies the bottleneck and the second ensures additional speed doesn't come from reducing the integrity of the final output.",
+   "html": "Pick one number for speed and one for quality. The first identifies the bottleneck and the second ensures additional speed doesn&#x27;t come from reducing the integrity of the final output."
+  },
+  {
+   "type": "paragraph",
+   "text": "Example",
+   "html": "Example"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "An example of effective target setting",
+   "html": "An example of effective target setting"
+  },
+  {
+   "type": "paragraph",
+   "text": "In the next 30 days, median days from ticket to deploy will be decreased from 20 to 15 with no increase in regression rate (reverted PRs divided by total merged PRs).",
+   "html": "In the next 30 days, median days from ticket to deploy will be decreased from 20 to 15 with no increase in regression rate (reverted PRs divided by total merged PRs)."
+  },
+  {
+   "type": "paragraph",
+   "text": "The target for the Claude Code team was for most PRs to merge with at most one person involved (inclusive of the author) without an increase in reverts or incidents.",
+   "html": "The target for the Claude Code team was for <a href=\"https://claude.dev/blog/solving-code-review-at-anthropic/\">most PRs to merge with at most one person involved</a> (inclusive of the author) without an increase in reverts or incidents."
+  },
+  {
+   "type": "paragraph",
+   "text": "From June to September, merged PRs to the Claude Code codebase more than doubled while the share we had to revert fell by more than 40%.",
+   "html": "From June to September, merged PRs to the Claude Code codebase more than doubled while the share we had to revert fell by more than 40%."
+  },
+  {
+   "type": "paragraph",
+   "text": "Intercom used slightly different speed and quality metrics: averaged PRs merged for everyone in R&D and downtime from breaking code changes.",
+   "html": "<a href=\"https://www.intercom.com/blog/ai-is-approving-our-pull-requests-heres-how-we-made-it-safe\">Intercom</a> used slightly different speed and quality metrics: averaged PRs merged for everyone in R&amp;D and downtime from breaking code changes."
+  },
+  {
+   "type": "paragraph",
+   "text": "Note",
+   "html": "Note"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Using PRs as a metric: pros and cons",
+   "html": "Using PRs as a metric: pros and cons"
+  },
+  {
+   "type": "paragraph",
+   "text": "PRs are an easily available metric for most teams and can provide a directional sense of productivity, but it is imperfect. For speed we're seeing more organizations start to focus on metrics like effective output that aim to better measure the value of the code delivered. For example, the effective output metric Salesforce created with Stanford looks at each commit's quality, complexity, and effort.",
+   "html": "PRs are an easily available metric for most teams and can provide a directional sense of productivity, but it is imperfect. For speed we&#x27;re seeing more organizations start to focus on metrics like effective output that aim to better measure the value of the code delivered. For example, the <a href=\"https://www.salesforce.com/news/stories/agentic-shift-for-salesforce-engineers/\">effective output</a> metric Salesforce created with Stanford looks at each commit&#x27;s quality, complexity, and effort."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Set your risk levels",
+   "html": "Set your risk levels"
+  },
+  {
+   "type": "paragraph",
+   "text": "Each organization will have different approaches to measuring and tolerating risk. This is an essential step because, like a quality target, it creates a necessary constraint on what bottlenecks you can remove.",
+   "html": "Each organization will have different approaches to measuring and tolerating risk. This is an essential step because, like a quality target, it creates a necessary constraint on what bottlenecks you can remove."
+  },
+  {
+   "type": "paragraph",
+   "text": "Ask a senior engineer and your control owner to sort recent changes into three lists with rationale: exploration, routine, and critical. These ideally should be decisions driven from a review of industry regulations and the scope of the impact as well as from data on past incidents, issues, reverts, and fix forwards.",
+   "html": "Ask a senior engineer and your control owner to sort recent changes into three lists with rationale: exploration, routine, and critical. These ideally should be decisions driven from a review of industry regulations and the scope of the impact as well as from data on past incidents, issues, reverts, and fix forwards."
+  },
+  {
+   "type": "paragraph",
+   "text": "At the risk of stating the obvious, if the team doesn't work to move more changes toward requiring fewer human approvals then the bottlenecks will remain. This should be the stated goal. The common misconception, however, is that this means having the enterprise take on more risk.",
+   "html": "At the risk of stating the obvious, if the team doesn&#x27;t work to move more changes toward requiring fewer human approvals then the bottlenecks will remain. This should be the stated goal. The common misconception, however, is that this means having the enterprise take on more risk."
+  },
+  {
+   "type": "paragraph",
+   "text": "If every change gets the same level of review, the bottleneck will remain. The goal is to focus reviewers on the changes that carry the most risk, and to lighten review on lower-risk changes as your data supports it.",
+   "html": "If every change gets the same level of review, the bottleneck will remain. The goal is to focus reviewers on the changes that carry the most risk, and to lighten review on lower-risk changes as your data supports it."
+  },
+  {
+   "type": "paragraph",
+   "text": "Getting there starts with stronger safeguards. Put guardrails in place to monitor changes, and use AI to reduce the burden on reviewers (e.g. with code review) before you reduce approvals.",
+   "html": "Getting there starts with stronger safeguards. Put guardrails in place to monitor changes, and use AI to reduce the burden on reviewers (e.g. with code review) before you reduce approvals."
+  },
+  {
+   "type": "paragraph",
+   "text": "As described in Our PRs doubled every 45 days. Here's how code review kept up , the Claude Code team used a classifier to identify risky changes based on their description of the product and risks (you can use Claude Approvals for this currently in beta). They also made design choices like starting to reduce the Claude Code CLI's startup path to isolate risk in smaller components.",
+   "html": "As described in <a href=\"https://claude.dev/blog/our-prs-doubled-every-45-days/\">Our PRs doubled every 45 days. Here&#x27;s how code review kept up</a>, the Claude Code team used a classifier to identify risky changes based on their description of the product and risks (you can use <a href=\"https://code.claude.com/docs/en/approvals-classifiers\">Claude Approvals</a> for this currently in beta). They also made design choices like starting to reduce the Claude Code CLI&#x27;s startup path to isolate risk in smaller components."
+  },
+  {
+   "type": "paragraph",
+   "text": "Note",
+   "html": "Note"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "A person can still approve every change",
+   "html": "A person can still approve every change"
+  },
+  {
+   "type": "paragraph",
+   "text": "The lists tell that person how closely to look. The same migration can be low risk in one codebase and high risk in another. In Step 3, you can test whether low risk changes can safely use fewer approvals.",
+   "html": "The lists tell that person how closely to look. The same migration can be low risk in one codebase and high risk in another. In Step 3, you can test whether low risk changes can safely use fewer approvals."
+  },
+  {
+   "type": "paragraph",
+   "text": "For example, Block might merge a thousand agent-orchestrated pull requests (PRs) in one migration. However their head of AI capabilities says: \"We always leave merges to main and deploys to production up to people.\"",
+   "html": "For example, Block might merge a thousand agent-orchestrated pull requests (PRs) in one migration. However their head of AI capabilities says: <a href=\"https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests\">&quot;We always leave merges to main and deploys to production up to people.&quot;</a>"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/e1f48a39ea7300e27e9cc7cde17a246f550807f7.png",
+   "alt": "Diagram of three risk tiers for a team's code, from lower to higher risk. Exploration, such as prototypes and throwaway scripts: people review the output. Routine, such as small, well-tested changes: people review test results and findings. Critical, such as payments and authentication: people review every step, spec to release.",
+   "caption": "",
+   "local": "img/04.png"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Build a small eval set",
+   "html": "Build a small eval set"
+  },
+  {
+   "type": "paragraph",
+   "text": "Evals are test cases that define correct results for your team. Look for them in your repos. We built our reviewer's eval set from past PRs that caused incidents, with their reverts and fix-forwards. Engineers who knew the code confirmed each bug. /eval-builder (beta) can help you build one from your own PRs. Start with:",
+   "html": "Evals are test cases that define correct results for your team. Look for them in your repos. We <a href=\"https://claude.dev/blog/solving-code-review-at-anthropic/#how-we-make-the-reviewer-better\">built our reviewer&#x27;s eval set</a> from past PRs that caused incidents, with their reverts and fix-forwards. Engineers who knew the code confirmed each bug. <a href=\"https://code.claude.com/docs/en/eval-builder\"><code>/eval-builder</code></a> (beta) can help you build one from your own PRs. Start with:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Incidents, reverts and fix-forwards",
+     "html": "Incidents, reverts and fix-forwards"
+    },
+    {
+     "text": "Bugs that review missed",
+     "html": "Bugs that review missed"
+    },
+    {
+     "text": "Review comments that found real problems",
+     "html": "Review comments that found real problems"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "If you save session transcripts, point Claude at them and ask how engineers actually used the skill or workflow you want to evaluate. It can pull out the tasks people gave it, where they corrected it, and which models, settings, and costs were involved. The corrections make good test cases.",
+   "html": "If you save session transcripts, point Claude at them and ask how engineers actually used the skill or workflow you want to evaluate. It can pull out the tasks people gave it, where they corrected it, and which models, settings, and costs were involved. The corrections make good test cases."
+  },
+  {
+   "type": "paragraph",
+   "text": "Use a small sample as your first eval set. Test Claude's work against your own code and reviewers. Keep this step short.",
+   "html": "Use a small sample as your first eval set. Test Claude&#x27;s work against your own code and reviewers. Keep this step short."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Assign your owners",
+   "html": "Assign your owners"
+  },
+  {
+   "type": "paragraph",
+   "text": "Most organizations need:",
+   "html": "Most organizations need:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "An executive sponsor for engineering, security and assurance. This person is the DRI for priorities and agrees to one approach for all teams.",
+     "html": "<strong>An executive sponsor</strong> for engineering, security and assurance. This person is the DRI for priorities and agrees to one approach for all teams."
+    },
+    {
+     "text": "A product owner for the specs and the intent. The intent states what to build.",
+     "html": "<strong>A product owner</strong> for the specs and the intent. The intent states what to build."
+    },
+    {
+     "text": "A tech lead who writes the review policy.",
+     "html": "<strong>A tech lead</strong> who writes the review policy."
+    },
+    {
+     "text": "A security lead, from the start. Claude Code's security tools run in addition to your current scanners. If you can't use our managed products, the practices still apply. You can run /security-review and the open-source security review GitHub Action yourself.",
+     "html": "<strong>A security lead,</strong> from the start. Claude Code&#x27;s <a href=\"https://code.claude.com/docs/en/claude-security\">security tools</a> run in addition to your current scanners. If you can&#x27;t use our managed products, the practices still apply. You can run /security-review and the open-source security review GitHub Action yourself."
+    },
+    {
+     "text": "A platform engineer and a release or change manager who build and run the approval gates.",
+     "html": "<strong>A platform engineer and a release or change manager</strong> who build and run the approval gates."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Step 2: Find your bottleneck",
+   "html": "Step 2: Find your bottleneck"
+  },
+  {
+   "type": "paragraph",
+   "text": "At the end of this step, you should have identified one bottleneck with an owner and a baseline.",
+   "html": "At the end of this step, you should have identified one bottleneck with an owner and a baseline."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Map your current state and find your longest wait",
+   "html": "Map your current state and find your longest wait"
+  },
+  {
+   "type": "paragraph",
+   "text": "Identify the path from idea to production for the work produced by the team. Gather data from the last month to three months at each stage.",
+   "html": "Identify the path from idea to production for the work produced by the team. Gather data from the last month to three months at each stage."
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Stage",
+     "Measure the time from…",
+     "Data source"
+    ],
+    [
+     "Plan",
+     "Request created → requirements approved",
+     "Tracker"
+    ],
+    [
+     "Design",
+     "Requirements approved → spec approved",
+     "Tracker or design docs"
+    ],
+    [
+     "Build and test",
+     "Ready to build → PR ready for review",
+     "Tracker and PR history"
+    ],
+    [
+     "Deploy: CI",
+     "CI triggered → final result, including queue time and reruns",
+     "CI history"
+    ],
+    [
+     "Deploy: review",
+     "PR ready for review → required approvals complete",
+     "PR history"
+    ],
+    [
+     "Deploy: release",
+     "PR merged → live in production",
+     "PR history and deployment logs"
+    ],
+    [
+     "Maintain",
+     "Problem detected → fix live in production",
+     "Incident tracker and deployment logs"
+    ]
+   ],
+   "caption": "",
+   "html": "<table><tr><td>Stage</td><td>Measure the time from…</td><td>Data source</td></tr><tr><td>Plan</td><td>Request created → requirements approved</td><td>Tracker</td></tr><tr><td>Design</td><td>Requirements approved → spec approved</td><td>Tracker or design docs</td></tr><tr><td>Build and test</td><td>Ready to build → PR ready for review</td><td>Tracker and PR history</td></tr><tr><td>Deploy: CI</td><td>CI triggered → final result, including queue time and reruns</td><td>CI history</td></tr><tr><td>Deploy: review</td><td>PR ready for review → required approvals complete</td><td>PR history</td></tr><tr><td>Deploy: release</td><td>PR merged → live in production</td><td>PR history and deployment logs</td></tr><tr><td>Maintain</td><td>Problem detected → fix live in production</td><td>Incident tracker and deployment logs</td></tr></table>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Identify the stage with the longest wait. Make sure it has a willing owner with time reserved each week.",
+   "html": "Identify the stage with the longest wait. Make sure it has a willing owner with time reserved each week."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/6e87fe684a0d638014ae2a7f9205b4af408c9d37.png",
+   "alt": "Chart asking which stage to fix first. Of one change's 20 days, 15 were spent waiting: Plan 2 days, Design 2 days, Build no wait, Test 1 day, Deploy review 7 days (the longest wait), and Deploy release 3 days. A second column shows how much agents do at each stage on a crawl, walk, run scale, with Deploy review moving up one level.",
+   "caption": "",
+   "local": "img/05.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Then determine what maturity stage you are at currently and your desired end state. Generally:",
+   "html": "Then determine what maturity stage you are at currently and your desired end state. Generally:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Crawl : People prompt",
+     "html": "<strong>Crawl</strong>: People prompt"
+    },
+    {
+     "text": "Walk : People approve",
+     "html": "<strong>Walk</strong>: People approve"
+    },
+    {
+     "text": "Run : People set limits and/or policies",
+     "html": "<strong>Run</strong>: People set limits and/or policies"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Diagnose the issue and plan your AI native solution",
+   "html": "Diagnose the issue and plan your AI native solution"
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/518503145eb631ee8c3c81c423694f0600216e79.png",
+   "alt": "Diagram of who does what in an AI-native SDLC. Claude drafts the intent, writes the spec, plans then writes code, runs tests and fixes failures, reviews every PR, and diagnoses incidents. A person accepts the intent, signs off the spec, approves the plan, checks the results, approves the PR and release, and decides what to fix. Production issues feed back into planning.",
+   "caption": "",
+   "local": "img/06.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "The implementation details of each stage and solution can be found in the AI-native SDLC playbook , but at a high level:",
+   "html": "The implementation details of each stage and solution can be found in the <a href=\"https://claude.com/resources/articles/the-ai-native-sdlc-playbook\">AI-native SDLC playbook</a>, but at a high level:"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "Stage",
+     "Common issues",
+     "Suggested progression"
+    ],
+    [
+     "Plan",
+     "Ideas, including those from customers and the field, lose context or stall before product owners can decide on them.",
+     "Crawl : A product owner works with Claude to draft a PRD. Walk : A person asks Claude to draft intent.md using a governed skill. Accepted or closed by the product owner. Run : Your product organization defines what an intent looks like, and distributes the definition as a plugin. The intent.md is automatically drafted by Claude as the product owner brings in business context and requirements, and is merged into the feature branch of the git repository for Claude Code to reference as a source of truth."
+    ],
+    [
+     "Design",
+     "Time and detail is lost between the plan and design stages. Security, compliance, brand or UX assessments are lengthy and issues still arise later in the process. Teams spend too long debating how something should work before they have anything to try.",
+     "Crawl : An engineer works with Claude to produce a design doc. Security, compliance, and privacy impact assessments are separate. Walk : Claude uses the accepted intent.md as a trigger to write one spec.md covering requirements and design. Claude applies policies maintained by security, compliance and privacy teams as it writes the spec. Run : For Claude Code, we now plan more in PRs and prototypes and less in design docs. Many internal users try the prototypes, and we act on their feedback. If Claude rates a launch low risk, the team can approve its own project security review."
+    ],
+    [
+     "Build",
+     "Engineers have to guide and approve each step, so they can only manage a few tasks at once. Code quality and consistency vary.",
+     "Crawl: An engineer agrees the approach with Claude before any code is written, including which files will change and which tests to run. They review each edit and command as Claude works. Walk: Claude builds from spec.md in auto mode using shared skills, hooks, and a well-maintained CLAUDE.md Run: Engineers run several sessions at once , each in its own environment within the limits you set , with a clear definition of done."
+    ],
+    [
+     "Test",
+     "Defects are found late so people have to check Claude's work multiple times.",
+     "Crawl : Engineers run some checks before opening a PR but it's not consistent or systemic. Walk : CLAUDE.md tells Claude to run the build, tests and lint before saying the work is done. Claude fixes any problems and shows the results. Engineers step in if Claude gets stuck or needs a decision. Run : Before a PR opens, Claude also uses verification loops with skills like /code-review to find bugs and /verify to check that the change works in the app. Evals use real tasks to show whether changes to Claude's setup make its work better or worse."
+    ],
+    [
+     "Deploy",
+     "CI takes long because it runs more tests than necessary or jobs wait for available machines. There are more PRs than people can review.",
+     "Crawl: CI runs the same tests on every PR. An engineer reviews their peer's PR manually and with Claude. Authors revise, then ask for another review. Walk: Claude helps diagnose CI failures and reviews every PR using the team's REVIEW.md . Engineers run a slash command like /ship to open a PR and have Claude work on review comments and failed checks. A code owner approves every PR. A hook blocks Claude’s Bash deploy commands until a release manager approves. Run: Teams use test impact analysis to choose which tests to run on each PR. PR Steward (beta) works on review feedback and failed CI checks. Claude Approvals (beta) uses rules and risk levels set by the team to decide who needs to approve each change and when Claude can approve it."
+    ],
+    [
+     "Maintain",
+     "Urgent incidents wait for someone to respond. New vulnerabilities are found between scans.",
+     "Crawl: People respond to alerts and incidents as they come in. Security scans run before releases or audits. Walk: When a metric goes outside its normal range, a script starts Claude with read-only access. Claude investigates and writes an intent.md , then the service owner or on-call engineer decides whether to fix the problem now, schedule it or dismiss it. Claude Security (beta) scans code regularly, checks its findings and suggests patches for people to review. Run: For serious problems, Claude can open a PR for review or start a pre-approved runbook. Claude Tag is the first to respond to incidents in Slack. People guide it and authorize its actions. Teams add an eval for each incident they fix and each type of vulnerability they find."
+    ]
+   ],
+   "caption": "",
+   "html": "<table><tr><td>Stage</td><td>Common issues</td><td>Suggested progression</td></tr><tr><td>Plan</td><td>Ideas, including those from customers and the field, lose context or stall before product owners can decide on them.</td><td>Crawl : A product owner works with Claude to draft a PRD. Walk : A person asks Claude to draft intent.md using a governed skill. Accepted or closed by the product owner. Run : Your product organization defines what an intent looks like, and distributes the definition as a plugin. The intent.md is automatically drafted by Claude as the product owner brings in business context and requirements, and is merged into the feature branch of the git repository for Claude Code to reference as a source of truth.</td></tr><tr><td>Design</td><td>Time and detail is lost between the plan and design stages. Security, compliance, brand or UX assessments are lengthy and issues still arise later in the process. Teams spend too long debating how something should work before they have anything to try.</td><td>Crawl : An engineer works with Claude to produce a design doc. Security, compliance, and privacy impact assessments are separate. Walk : Claude uses the accepted intent.md as a trigger to write one spec.md covering requirements and design. Claude applies policies maintained by security, compliance and privacy teams as it writes the spec. Run : For Claude Code, we now plan more in PRs and prototypes and less in design docs. Many internal users try the prototypes, and we act on their feedback. If Claude rates a launch low risk, the team can approve its own project security review.</td></tr><tr><td>Build</td><td>Engineers have to guide and approve each step, so they can only manage a few tasks at once. Code quality and consistency vary.</td><td>Crawl: An engineer agrees the approach with Claude before any code is written, including which files will change and which tests to run. They review each edit and command as Claude works. Walk: Claude builds from spec.md in auto mode using shared skills, hooks, and a well-maintained CLAUDE.md Run: Engineers run several sessions at once , each in its own environment within the limits you set , with a clear definition of done.</td></tr><tr><td>Test</td><td>Defects are found late so people have to check Claude&#x27;s work multiple times.</td><td>Crawl : Engineers run some checks before opening a PR but it&#x27;s not consistent or systemic. Walk : CLAUDE.md tells Claude to run the build, tests and lint before saying the work is done. Claude fixes any problems and shows the results. Engineers step in if Claude gets stuck or needs a decision. Run : Before a PR opens, Claude also uses verification loops with skills like /code-review to find bugs and /verify to check that the change works in the app. Evals use real tasks to show whether changes to Claude&#x27;s setup make its work better or worse.</td></tr><tr><td>Deploy</td><td>CI takes long because it runs more tests than necessary or jobs wait for available machines. There are more PRs than people can review.</td><td>Crawl: CI runs the same tests on every PR. An engineer reviews their peer&#x27;s PR manually and with Claude. Authors revise, then ask for another review. Walk: Claude helps diagnose CI failures and reviews every PR using the team&#x27;s REVIEW.md . Engineers run a slash command like /ship to open a PR and have Claude work on review comments and failed checks. A code owner approves every PR. A hook blocks Claude’s Bash deploy commands until a release manager approves. Run: Teams use test impact analysis to choose which tests to run on each PR. PR Steward (beta) works on review feedback and failed CI checks. Claude Approvals (beta) uses rules and risk levels set by the team to decide who needs to approve each change and when Claude can approve it.</td></tr><tr><td>Maintain</td><td>Urgent incidents wait for someone to respond. New vulnerabilities are found between scans.</td><td>Crawl: People respond to alerts and incidents as they come in. Security scans run before releases or audits. Walk: When a metric goes outside its normal range, a script starts Claude with read-only access. Claude investigates and writes an intent.md , then the service owner or on-call engineer decides whether to fix the problem now, schedule it or dismiss it. Claude Security (beta) scans code regularly, checks its findings and suggests patches for people to review. Run: For serious problems, Claude can open a PR for review or start a pre-approved runbook. Claude Tag is the first to respond to incidents in Slack. People guide it and authorize its actions. Teams add an eval for each incident they fix and each type of vulnerability they find.</td></tr></table>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Step 3: Fix the bottleneck you picked",
+   "html": "Step 3: Fix the bottleneck you picked"
+  },
+  {
+   "type": "paragraph",
+   "text": "Apply the solution you chose to one real change using your own code and controls. At the end of this step, the change is in production and you can compare results to your baseline.",
+   "html": "Apply the solution you chose to one real change using your own code and controls. At the end of this step, the change is in production and you can compare results to your baseline."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Prepare for the new process",
+   "html": "Prepare for the new process"
+  },
+  {
+   "type": "paragraph",
+   "text": "One option is a workshop where your team builds a feature together. Start these items early, because some take longer than the workshop:",
+   "html": "One option is a workshop where your team builds a feature together. Start these items early, because some take longer than the workshop:"
+  },
+  {
+   "type": "paragraph",
+   "text": "One core feature on an existing repo, with its product owner present. A product requirements document (PRD) with eight features is too big. A one-person change is too small for a pod, which is a group of four to six people.",
+   "html": "One core feature on an existing repo, with its product owner present. A product requirements document (PRD) with eight features is too big. A one-person change is too small for a pod, which is a group of four to six people."
+  },
+  {
+   "type": "paragraph",
+   "text": "Real, masked examples of system inputs, and at least 10 acceptance cases with expected results",
+   "html": "Real, masked examples of system inputs, and at least 10 acceptance cases with expected results"
+  },
+  {
+   "type": "paragraph",
+   "text": "Your policies and standards in the repo, each with a named owner",
+   "html": "Your policies and standards in the repo, each with a named owner"
+  },
+  {
+   "type": "paragraph",
+   "text": "Repo and CI access for all participants, and a way to deploy to production",
+   "html": "Repo and CI access for all participants, and a way to deploy to production"
+  },
+  {
+   "type": "paragraph",
+   "text": "Security, single sign-on and connector approvals for your tools and systems",
+   "html": "Security, single sign-on and connector approvals for your tools and systems"
+  },
+  {
+   "type": "paragraph",
+   "text": "Everyone on site. When people are remote, one person shares a screen and parallel work stops.",
+   "html": "Everyone on site. When people are remote, one person shares a screen and parallel work stops."
+  },
+  {
+   "type": "paragraph",
+   "text": "Check this list together two days before the workshop. If documents or test cases are missing, change the use case. You won't have time to create them during the workshop.",
+   "html": "Check this list together two days before the workshop. If documents or test cases are missing, change the use case. You won&#x27;t have time to create them during the workshop."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Run the change",
+   "html": "Run the change"
+  },
+  {
+   "type": "paragraph",
+   "text": "Follow the progression in Step 2 for the stage you picked. Prompt each step by hand, then automate the steps that work reliably. Write a policy as a skill before you enforce it. Use a hook for each rule that has no exceptions.",
+   "html": "Follow the progression in Step 2 for the stage you picked. Prompt each step by hand, then automate the steps that work reliably. Write a policy as a skill before you enforce it. Use a hook for each rule that has no exceptions."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/5203a5b59b0831064286980f2756027c94051433.png",
+   "alt": "Diagram of three ways to test an agent before you automate. By hand: you prompt each step, until it catches your past bugs. In shadow: Claude reviews without acting, until it misses nothing serious your reviewers catch. Automated: Claude reviews before you approve, and you pause if reverts rise.",
+   "caption": "",
+   "local": "img/07.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Run a new agent in shadow mode first:",
+   "html": "<strong>Run a new agent in shadow mode first:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "Grade it on your eval set.",
+     "html": "Grade it on your eval set."
+    },
+    {
+     "text": "Let it assess live changes without taking action.",
+     "html": "Let it assess live changes without taking action."
+    },
+    {
+     "text": "Compare its output with your team's decisions.",
+     "html": "Compare its output with your team&#x27;s decisions."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "At Anthropic, new AI reviewers start in shadow mode , and people approve their comments until they trust the reviewer. Claude Approvals (beta) has an observe-only mode for the same purpose. Shadow mode can continue after your first change ships. Run the eval set again when you change a rule, a skill or the model.",
+   "html": "At Anthropic, new AI reviewers <a href=\"https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle\">start in shadow mode</a>, and people approve their comments until they trust the reviewer. <a href=\"https://code.claude.com/docs/en/claude-ship\">Claude Approvals</a> (beta) has an observe-only mode for the same purpose. Shadow mode can continue after your first change ships. Run the eval set again when you change a rule, a skill or the model."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Compare and expand",
+   "html": "Compare and expand"
+  },
+  {
+   "type": "paragraph",
+   "text": "Compare your results to the baseline and record the gaps. Then add more teams if you hit your speed target while keeping reverts flat.",
+   "html": "Compare your results to the baseline and record the gaps. Then add more teams if you hit your speed target while keeping reverts flat."
+  },
+  {
+   "type": "image",
+   "src": "https://assets.claude.com/0cfe6b77599c42167eff7cd77a8772832b014395.png",
+   "alt": "Two-by-two grid for checking whether the pilot worked after 30 days live. Ships in 15 days with revert rate not up: roll out to more teams. Ships in 15 days with revert rate up: add tests for missed bugs. Takes longer with revert rate not up: recheck the bottleneck. Takes longer with revert rate up: back to shadow mode.",
+   "caption": "",
+   "local": "img/08.png"
+  },
+  {
+   "type": "paragraph",
+   "text": "Share the standard from your first teams. When they agree on a framework, leaders should support it and help new teams adopt it. Without one standard, teams use different methods.",
+   "html": "<strong>Share the standard from your first teams.</strong> When they agree on a framework, leaders should support it and help new teams adopt it. Without one standard, teams use different methods."
+  },
+  {
+   "type": "paragraph",
+   "text": "Use the same intent format, review policy and approval gates for all teams. Inside those limits, teams choose how they work and propose changes to the standard.",
+   "html": "Use the same intent format, review policy and approval gates for all teams. Inside those limits, teams choose how they work and propose changes to the standard."
+  },
+  {
+   "type": "paragraph",
+   "text": "Record what you learned where the whole company can use it. To do this, move private laptop setups into shared skills, plugins and managed settings.",
+   "html": "Record what you learned where the whole company can use it. To do this, move private laptop setups into shared skills, plugins and managed settings."
+  },
+  {
+   "type": "paragraph",
+   "text": "Give shared plugins clear owners. We suggest two or three engineers from different teams, who approve the content and keep it current. At minimum, give one person authority over settings and plugins . Managed settings can install the plugins for everyone.",
+   "html": "Give shared plugins clear owners. We suggest two or three engineers from different teams, who approve the content and keep it current. At minimum, <a href=\"https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start\">give one person authority over settings and plugins</a>. <a href=\"https://code.claude.com/docs/en/plugins/org\">Managed settings</a> can install the plugins for everyone."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Your reward for all this hard work? A new bottleneck.",
+   "html": "Your reward for all this hard work? A new bottleneck."
+  },
+  {
+   "type": "paragraph",
+   "text": "After you fix one bottleneck, a new one often appears. Our Deputy CISO writes that, in his experience, test and CI is the most painful bottleneck for engineering teams that make this change.",
+   "html": "After you fix one bottleneck, a new one often appears. Our Deputy CISO <a href=\"https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle\">writes</a> that, in his experience, test and CI is the most painful bottleneck for engineering teams that make this change."
+  },
+  {
+   "type": "paragraph",
+   "text": "That doesn't mean your work was for naught. Each bottleneck is one step closer to completing your evolution to an AI-native SDLC.",
+   "html": "That doesn&#x27;t mean your work was for naught. Each bottleneck is one step closer to completing your evolution to an AI-native SDLC."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Acknowledgements",
+   "html": "Acknowledgements"
+  },
+  {
+   "type": "paragraph",
+   "text": "Thanks to Andrei Korchagin, Bernard Park, Morgan Westlee Lunt, Tom Deaney and Akshay Surve for reviewing and contributing to this guide.",
+   "html": "<em>Thanks to Andrei Korchagin, Bernard Park, Morgan Westlee Lunt, Tom Deaney and Akshay Surve for reviewing and contributing to this guide.</em>"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Addendum: frequent questions",
+   "html": "Addendum: frequent questions"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "We already track work in other tools. Do we have to move everything to markdown in git?",
+   "html": "We already track work in other tools. Do we have to move everything to markdown in git?"
+  },
+  {
+   "type": "paragraph",
+   "text": "No. You can use your current tools and markdown together. For each artifact, such as a spec or a ticket, choose one source of truth and link the two copies. Start with a link from each record to its commit.",
+   "html": "No. You can use your current tools and markdown together. For each artifact, such as a spec or a ticket, choose one source of truth and link the two copies. Start with a link from each record to its commit."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Will we ever stop reading code?",
+   "html": "Will we ever stop reading code?"
+  },
+  {
+   "type": "paragraph",
+   "text": "For some code, probably. Few engineers read assembly today, and some source code can go the same way. There is no one size fits all—each organization and team should decide based on its needs.",
+   "html": "For some code, probably. Few engineers read assembly today, and some source code can go the same way. There is no one size fits all—each organization and team should decide based on its needs."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "How do we make our codebase easy for agents to read and check?",
+   "html": "How do we make our codebase easy for agents to read and check?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Agents need two things. They need context about your code, and they need deterministic checks, such as tests and lint rules, that show if their work is correct. Pick the approach for your type of codebase.",
+   "html": "Agents need two things. They need context about your code, and they need deterministic checks, such as tests and lint rules, that show if their work is correct. Pick the approach for your type of codebase."
+  },
+  {
+   "type": "paragraph",
+   "text": "For modern apps that your team changes often, ask Claude to read the repo and draft the map. The repo owner corrects and merges it for use in later steps. The map should include:",
+   "html": "For modern apps that your team changes often, ask Claude to read the repo and draft the map. The repo owner corrects and merges it for use in later steps. The map should include:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "The main areas of the code",
+     "html": "The main areas of the code"
+    },
+    {
+     "text": "How to build and test each area",
+     "html": "How to build and test each area"
+    },
+    {
+     "text": "The team's conventions",
+     "html": "The team&#x27;s conventions"
+    },
+    {
+     "text": "Common problems for new engineers",
+     "html": "Common problems for new engineers"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "A map may not be enough for legacy apps and monorepos. Keep current technical and non-technical documentation where Claude can access it, such as a wiki. This can include:",
+   "html": "A map may not be enough for legacy apps and monorepos. Keep current technical and non-technical documentation where Claude can access it, such as a wiki. This can include:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "API documentation",
+     "html": "API documentation"
+    },
+    {
+     "text": "Business rules and logic",
+     "html": "Business rules and logic"
+    },
+    {
+     "text": "How key workflows run",
+     "html": "How key workflows run"
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Also measure how long your test command takes. If yours takes more than about two minutes, find a faster subset for the area you plan to change.",
+   "html": "Also measure how long your test command takes. If yours takes more than about two minutes, find a faster subset for the area you plan to change."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Our codebase is decades old. Where do we start?",
+   "html": "Our codebase is decades old. Where do we start?"
+  },
+  {
+   "type": "paragraph",
+   "text": "This is the hardest case we see. Don't start on your most fragile system. Start with a small task, such as test coverage, on-call triage or one migration. Our guide to preparing for AI-driven code modernization covers the larger job.",
+   "html": "This is the hardest case we see. Don&#x27;t start on your most fragile system. Start with a small task, such as test coverage, on-call triage or one migration. Our guide to <a href=\"https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects\">preparing for AI-driven code modernization</a> covers the larger job."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "We have one very large monorepo. Will Claude Code work on it?",
+   "html": "We have one very large monorepo. Will Claude Code work on it?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Yes, but a larger repo needs more careful setup:",
+   "html": "Yes, but a larger repo needs more careful setup:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "text": "Start with one package or subsystem. Launch Claude from that directory, so it loads the local CLAUDE.md and the shared root file.",
+     "html": "Start with one package or subsystem. Launch Claude from that directory, so it loads the local <code>CLAUDE.md</code> and the shared root file."
+    },
+    {
+     "text": "Give each area its own test and lint commands.",
+     "html": "Give each area its own test and lint commands."
+    },
+    {
+     "text": "Prevent reads of generated and vendored code.",
+     "html": "Prevent reads of generated and vendored code."
+    },
+    {
+     "text": "Add a code intelligence plugin, so Claude can find symbols without a file scan.",
+     "html": "Add a code intelligence plugin, so Claude can find symbols without a file scan."
+    },
+    {
+     "text": "If a change crosses packages, plan it first and keep it in one session.",
+     "html": "If a change crosses packages, plan it first and keep it in one session."
+    },
+    {
+     "text": "Give the shared setup one owner.",
+     "html": "Give the shared setup one owner."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "The large codebase guide has the settings. Our post on large codebases covers rollout and ownership.",
+   "html": "The <a href=\"https://code.claude.com/docs/en/large-codebases\">large codebase guide</a> has the settings. <a href=\"https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start\">Our post on large codebases</a> covers rollout and ownership."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Our work is in many repos and tools. How does Claude find what it needs?",
+   "html": "Our work is in many repos and tools. How does Claude find what it needs?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Before you adjust review, connect Claude to the systems that a change uses:",
+   "html": "Before you adjust review, connect Claude to the systems that a change uses:"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    {
+     "text": "Take one real change. List each place that has information about it, such as repos, the tracker and design documents.",
+     "html": "Take one real change. List each place that has information about it, such as repos, the tracker and design documents."
+    },
+    {
+     "text": "Let Claude query each place under your current access rules.",
+     "html": "Let Claude query each place under your current access rules."
+    },
+    {
+     "text": "Test Claude with questions your senior engineers can answer. If an answer is wrong, fix the tool or remove the old document.",
+     "html": "Test Claude with questions your senior engineers can answer. If an answer is wrong, fix the tool or remove the old document."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "What if one change spans several services and teams?",
+   "html": "What if one change spans several services and teams?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Give the spec one owner. Each team writes a sub-spec that links to the spec and states the team's responsibility. Compare the sub-specs for gaps and overlaps before the build starts. The playbook suggests a dedicated intent repo only when intent spans many repos.",
+   "html": "Give the spec one owner. Each team writes a sub-spec that links to the spec and states the team&#x27;s responsibility. Compare the sub-specs for gaps and overlaps before the build starts. The <a href=\"https://claude.com/resources/articles/the-ai-native-sdlc-playbook\">playbook</a> suggests a dedicated intent repo only when intent spans many repos."
+  }
+ ],
+ "links": [
+  {
+   "text": "AI-native SDLC playbook",
+   "href": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook"
+  },
+  {
+   "text": "our experience at Anthropic",
+   "href": "https://claude.dev/blog/solving-code-review-at-anthropic/"
+  },
+  {
+   "text": "Claude Ship",
+   "href": "https://claude.com/product/claude-ship"
+  },
+  {
+   "text": "Claude Security",
+   "href": "https://claude.com/product/claude-security"
+  },
+  {
+   "text": "Claude Academy course",
+   "href": "https://academy.claude.com/courses/ai-native-sdlc-playbook"
+  },
+  {
+   "text": "Stripe deployed Claude Code to 1,370 engineers",
+   "href": "https://claude.com/customers/stripe"
+  },
+  {
+   "text": "Code Review",
+   "href": "https://claude.com/resources/articles/code-review-is-now-generally-available"
+  },
+  {
+   "text": "depend on the provider",
+   "href": "https://code.claude.com/docs/en/feature-availability"
+  },
+  {
+   "text": "export telemetry",
+   "href": "https://code.claude.com/docs/en/monitoring-usage"
+  },
+  {
+   "text": "cut permission prompts by 84%",
+   "href": "https://www.anthropic.com/engineering/how-we-contain-claude"
+  },
+  {
+   "text": "only an approved list of destinations",
+   "href": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle"
+  },
+  {
+   "text": "The enterprise guide to securing coding agents",
+   "href": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
+  },
+  {
+   "text": "verification skill",
+   "href": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills"
+  },
+  {
+   "text": "MCP server",
+   "href": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+   "text": "Intercom",
+   "href": "https://www.intercom.com/blog/ai-is-approving-our-pull-requests-heres-how-we-made-it-safe"
+  },
+  {
+   "text": "effective output",
+   "href": "https://www.salesforce.com/news/stories/agentic-shift-for-salesforce-engineers/"
+  },
+  {
+   "text": "Our PRs doubled every 45 days. Here's how code review kept up",
+   "href": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+  },
+  {
+   "text": "Claude Approvals",
+   "href": "https://code.claude.com/docs/en/approvals-classifiers"
+  },
+  {
+   "text": "\"We always leave merges to main and deploys to production up to people.\"",
+   "href": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests"
+  },
+  {
+   "text": "built our reviewer's eval set",
+   "href": "https://claude.dev/blog/solving-code-review-at-anthropic/#how-we-make-the-reviewer-better"
+  },
+  {
+   "text": "/eval-builder",
+   "href": "https://code.claude.com/docs/en/eval-builder"
+  },
+  {
+   "text": "security tools",
+   "href": "https://code.claude.com/docs/en/claude-security"
+  },
+  {
+   "text": "Claude Approvals",
+   "href": "https://code.claude.com/docs/en/claude-ship"
+  },
+  {
+   "text": "give one person authority over settings and plugins",
+   "href": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start"
+  },
+  {
+   "text": "Managed settings",
+   "href": "https://code.claude.com/docs/en/plugins/org"
+  },
+  {
+   "text": "preparing for AI-driven code modernization",
+   "href": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects"
+  },
+  {
+   "text": "large codebase guide",
+   "href": "https://code.claude.com/docs/en/large-codebases"
+  }
+ ],
+ "word_count": 2859,
+ "fetched_at": "2026-12-17T20:13:18+00:00"
+}

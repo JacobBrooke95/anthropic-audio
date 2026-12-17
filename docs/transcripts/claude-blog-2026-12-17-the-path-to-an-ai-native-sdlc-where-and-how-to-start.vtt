@@ -1,0 +1,705 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.423
+This is Anthropic, Read Aloud. Today: The path to an A I-native SDLC: where and how to start.
+
+2
+00:00:09.723 --> 00:00:13.409
+The path to an A I-native SDLC: where and how to start.
+
+3
+00:00:13.859 --> 00:00:24.306
+How to start building an A I-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.
+
+4
+00:00:24.756 --> 00:00:29.064
+From Claude Blog, published December 17, 2026.
+
+5
+00:00:30.064 --> 00:00:52.901
+The most popular article on Claude.com, the A I-native SDLC playbook, lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by A I. The goal is to ensure acceleration at one stage isn't bottlenecked by another.
+
+6
+00:00:53.351 --> 00:01:06.704
+Figure 1: Animated diagram of work flowing through the six SDLC stages. Code is written in minutes at Build, then waits for days at Deploy, held up by review queues, change boards, and release windows.
+
+7
+00:01:07.154 --> 00:01:15.109
+Speeding up one stage isn't enough. A I-assisted coding gets more work moving, but it backs up at code review and release evidence.
+
+8
+00:01:15.559 --> 00:01:30.403
+It was written based on our experience at Anthropic, which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step.
+
+9
+00:01:30.853 --> 00:01:35.076
+Since its publication two things have prompted us to expand on its guidance:
+
+10
+00:01:35.526 --> 00:01:42.599
+1. We've worked with more teams with different levels of maturity, tech debt, budget, and organizational structures.
+
+11
+00:01:42.839 --> 00:01:53.902
+2. We've launched Claude Ship and made significant updates to Claude Security, which provide additional options that teams can adopt to streamline their processes from build to maintain.
+
+12
+00:01:54.352 --> 00:02:08.851
+The original article and free Claude Academy course remain the best place to understand the final state, this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, "how do we get started?"
+
+13
+00:02:09.301 --> 00:02:19.443
+We'll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).
+
+14
+00:02:19.893 --> 00:02:39.549
+Figure 2: Diagram of three steps from first use of Claude Code to an A I-native SDLC. Before you begin: make it a team habit. Step 1: agree on your target. Step 2: find your bottleneck. Step 3: fix the bottleneck you picked. After the first change ships, clear one bottleneck, then find the next.
+
+15
+00:02:39.999 --> 00:02:50.026
+You don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.
+
+16
+00:02:50.826 --> 00:02:52.946
+Before you begin: the pre-requisites.
+
+17
+00:02:53.396 --> 00:02:57.538
+You are ready for Step 1 when these statements are true for at least one team:
+
+18
+00:02:57.988 --> 00:03:18.076
+1. The team uses Claude Code on real work every week. In other words the build phase starts first. If you are rolling Claude Code out for the first time, make setup easy. Stripe deployed Claude Code to 1370 engineers with a zero-configuration setup that worked immediately on every developer's machine.
+
+19
+00:03:18.526 --> 00:03:37.836
+2. Agents can read and check your codebase and ticket systems. Start with a repo where it's easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared CLAUDE.md. Make sure you can track all sessions there so you can produce evals to iterate downstream.
+
+20
+00:03:37.956 --> 00:03:45.295
+Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins.
+
+21
+00:03:45.745 --> 00:04:08.565
+You'll also want to review how different features work with your stack. For example, Code Review is part of Claude Ship, which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn't available with Zero Data Retention, the HIPAA configuration or customer-managed encryption keys. Find out if your teams use Claude directly or through a cloud provider.
+
+22
+00:04:08.685 --> 00:04:15.512
+Identify what must stay in your network. Some features depend on the provider, so decide this before you choose tools.
+
+23
+00:04:15.962 --> 00:04:30.509
+Figure 3: Animated diagram of Claude Ship. Code Review finds issues on a P R, P R Steward (beta) pushes fixes, and Claude Approvals (beta) approves under team policy until the P R is ready to merge.
+
+24
+00:04:30.959 --> 00:04:46.180
+3. Claude Code sessions export telemetry to a system you already monitor. You can see usage, cost and tool failures for each team. This data helps you identify bottlenecks, build the business case, and quickly catch technical issues.
+
+25
+00:04:46.630 --> 00:05:08.987
+4. Set limits on what agents can reach before you give them more autonomy. Claude Code's sandbox limits where shell commands can write and which sites they can reach. In our internal use, the sandbox cut permission prompts by 84 percent. Anthropic's engineers code on remote virtual machines (VMs), where agents can reach only an approved list of destinations.
+
+26
+00:05:09.107 --> 00:05:14.718
+The enterprise guide to securing coding agents provides detailed best practice guidance.
+
+27
+00:05:15.168 --> 00:05:37.331
+5. You are set up technically for success. Tests and the build run with one command, so Claude can check its own work. If you repeat a code check by hand, make it a verification skill. Claude can query at least one internal system through a tool your team designed, such as an M C P server. This gives Claude the internal knowledge of your stack, company, and domain.
+
+28
+00:05:37.781 --> 00:05:48.759
+6. A directly responsible individual (DRI) or a specific team owns the rollout and a senior leader has agreed to serve as champion of the overall initiative.
+
+29
+00:05:49.559 --> 00:05:51.967
+Step 1: Agree on your overall targets.
+
+30
+00:05:52.417 --> 00:06:08.006
+Engineering, security, product and release must be aligned on the same targets and desired outcomes or teams can start working at cross purposes. While you can also have stage specific goals, overall targets help focus efforts and scope.
+
+31
+00:06:08.806 --> 00:06:10.161
+Set goals you can measure.
+
+32
+00:06:10.611 --> 00:06:21.977
+Pick one number for speed and one for quality. The first identifies the bottleneck and the second ensures additional speed doesn't come from reducing the integrity of the final output.
+
+33
+00:06:22.427 --> 00:06:23.146
+Example
+
+34
+00:06:23.946 --> 00:06:26.184
+An example of effective target setting.
+
+35
+00:06:26.634 --> 00:06:39.071
+In the next 30 days, median days from ticket to deploy will be decreased from 20 to 15 with no increase in regression rate (reverted P Rs divided by total merged P Rs).
+
+36
+00:06:39.521 --> 00:06:49.947
+The target for the Claude Code team was for most P Rs to merge with at most one person involved (inclusive of the author) without an increase in reverts or incidents.
+
+37
+00:06:50.397 --> 00:06:59.250
+From June to September, merged P Rs to the Claude Code codebase more than doubled while the share we had to revert fell by more than 40 percent.
+
+38
+00:06:59.700 --> 00:07:09.655
+Intercom used slightly different speed and quality metrics: averaged P Rs merged for everyone in R and D and downtime from breaking code changes.
+
+39
+00:07:10.105 --> 00:07:10.680
+Note
+
+40
+00:07:11.480 --> 00:07:14.610
+Using P Rs as a metric: pros and cons.
+
+41
+00:07:15.060 --> 00:07:32.369
+P Rs are an easily available metric for most teams and can provide a directional sense of productivity, but it is imperfect. For speed we're seeing more organizations start to focus on metrics like effective output that aim to better measure the value of the code delivered.
+
+42
+00:07:32.489 --> 00:07:40.168
+For example, the effective output metric Salesforce created with Stanford looks at each commit's quality, complexity, and effort.
+
+43
+00:07:40.968 --> 00:07:42.204
+Set your risk levels.
+
+44
+00:07:42.654 --> 00:07:55.454
+Each organization will have different approaches to measuring and tolerating risk. This is an essential step because, like a quality target, it creates a necessary constraint on what bottlenecks you can remove.
+
+45
+00:07:55.904 --> 00:08:16.363
+Ask a senior engineer and your control owner to sort recent changes into three lists with rationale: exploration, routine, and critical. These ideally should be decisions driven from a review of industry regulations and the scope of the impact as well as from data on past incidents, issues, reverts, and fix forwards.
+
+46
+00:08:16.813 --> 00:08:33.410
+At the risk of stating the obvious, if the team doesn't work to move more changes toward requiring fewer human approvals then the bottlenecks will remain. This should be the stated goal. The common misconception, however, is that this means having the enterprise take on more risk.
+
+47
+00:08:33.860 --> 00:08:47.244
+If every change gets the same level of review, the bottleneck will remain. The goal is to focus reviewers on the changes that carry the most risk, and to lighten review on lower-risk changes as your data supports it.
+
+48
+00:08:47.694 --> 00:08:59.699
+Getting there starts with stronger safeguards. Put guardrails in place to monitor changes, and use A I to reduce the burden on reviewers (for example, with code review) before you reduce approvals.
+
+49
+00:09:00.149 --> 00:09:16.359
+As described in Our P Rs doubled every 45 days. Here's how code review kept up, the Claude Code team used a classifier to identify risky changes based on their description of the product and risks (you can use Claude Approvals for this currently in beta).
+
+50
+00:09:16.479 --> 00:09:25.146
+They also made design choices like starting to reduce the Claude Code C L I's startup path to isolate risk in smaller components.
+
+51
+00:09:25.596 --> 00:09:26.172
+Note
+
+52
+00:09:26.972 --> 00:09:29.209
+A person can still approve every change.
+
+53
+00:09:29.659 --> 00:09:42.736
+The lists tell that person how closely to look. The same migration can be low risk in one codebase and high risk in another. In Step 3, you can test whether low risk changes can safely use fewer approvals.
+
+54
+00:09:43.186 --> 00:09:57.358
+For example, Block might merge a thousand agent-orchestrated pull requests (P Rs) in one migration. However their head of A I capabilities says: "We always leave merges to main and deploys to production up to people."
+
+55
+00:09:57.808 --> 00:10:19.547
+Figure 4: Diagram of three risk tiers for a team's code, from lower to higher risk. Exploration, such as prototypes and throwaway scripts: people review the output. Routine, such as small, well-tested changes: people review test results and findings. Critical, such as payments and authentication: people review every step, spec to release.
+
+56
+00:10:20.347 --> 00:10:21.830
+Build a small eval set.
+
+57
+00:10:22.280 --> 00:10:42.809
+Evals are test cases that define correct results for your team. Look for them in your repos. We built our reviewer's eval set from past P Rs that caused incidents, with their reverts and fix-forwards. Engineers who knew the code confirmed each bug. /eval-builder (beta) can help you build one from your own P Rs. Start with:
+
+58
+00:10:43.259 --> 00:10:45.311
+Incidents, reverts and fix-forwards.
+
+59
+00:10:45.551 --> 00:10:46.974
+Bugs that review missed.
+
+60
+00:10:47.214 --> 00:10:49.591
+Review comments that found real problems.
+
+61
+00:10:50.041 --> 00:11:07.251
+If you save session transcripts, point Claude at them and ask how engineers actually used the skill or workflow you want to evaluate. It can pull out the tasks people gave it, where they corrected it, and which models, settings, and costs were involved. The corrections make good test cases.
+
+62
+00:11:07.701 --> 00:11:14.893
+Use a small sample as your first eval set. Test Claude's work against your own code and reviewers. Keep this step short.
+
+63
+00:11:15.693 --> 00:11:16.770
+Assign your owners.
+
+64
+00:11:17.220 --> 00:11:18.792
+Most organizations need:
+
+65
+00:11:19.242 --> 00:11:28.842
+An executive sponsor for engineering, security and assurance. This person is the DRI for priorities and agrees to one approach for all teams.
+
+66
+00:11:29.082 --> 00:11:33.392
+A product owner for the specs and the intent. The intent states what to build.
+
+67
+00:11:33.632 --> 00:11:35.973
+A tech lead who writes the review policy.
+
+68
+00:11:36.213 --> 00:11:52.780
+A security lead, from the start. Claude Code's security tools run in addition to your current scanners. If you can't use our managed products, the practices still apply. You can run /security-review and the open-source security review GitHub Action yourself.
+
+69
+00:11:53.020 --> 00:11:58.412
+A platform engineer and a release or change manager who build and run the approval gates.
+
+70
+00:11:59.212 --> 00:12:01.119
+Step 2: Find your bottleneck.
+
+71
+00:12:01.569 --> 00:12:06.457
+At the end of this step, you should have identified one bottleneck with an owner and a baseline.
+
+72
+00:12:07.257 --> 00:12:10.030
+Map your current state and find your longest wait.
+
+73
+00:12:10.480 --> 00:12:18.956
+Identify the path from idea to production for the work produced by the team. Gather data from the last month to three months at each stage.
+
+74
+00:12:19.406 --> 00:12:20.735
+Table with 8 rows.
+
+75
+00:12:20.975 --> 00:12:24.033
+Header: Stage; Measure the time from...; Data source.
+
+76
+00:12:24.273 --> 00:12:30.647
+Stage: Plan; Measure the time from...: Request created to requirements approved; Data source: Tracker.
+
+77
+00:12:30.887 --> 00:12:38.311
+Stage: Design; Measure the time from...: Requirements approved to spec approved; Data source: Tracker or design docs.
+
+78
+00:12:38.551 --> 00:12:46.794
+Stage: Build and test; Measure the time from...: Ready to build to P R ready for review; Data source: Tracker and P R history.
+
+79
+00:12:47.034 --> 00:12:56.140
+Stage: Deploy: CI; Measure the time from...: CI triggered to final result, including queue time and reruns; Data source: CI history.
+
+80
+00:12:56.380 --> 00:13:04.723
+Stage: Deploy: review; Measure the time from...: P R ready for review to required approvals complete; Data source: P R history.
+
+81
+00:13:04.963 --> 00:13:13.603
+Stage: Deploy: release; Measure the time from...: P R merged to live in production; Data source: P R history and deployment logs.
+
+82
+00:13:13.843 --> 00:13:22.415
+Stage: Maintain; Measure the time from...: Problem detected to fix live in production; Data source: Incident tracker and deployment logs.
+
+83
+00:13:22.865 --> 00:13:29.137
+Identify the stage with the longest wait. Make sure it has a willing owner with time reserved each week.
+
+84
+00:13:29.587 --> 00:13:52.604
+Figure 5: Chart asking which stage to fix first. Of one change's 20 days, 15 were spent waiting: Plan 2 days, Design 2 days, Build no wait, Test 1 day, Deploy review 7 days (the longest wait), and Deploy release 3 days. A second column shows how much agents do at each stage on a crawl, walk, run scale, with Deploy review moving up one level.
+
+85
+00:13:53.054 --> 00:13:58.558
+Then determine what maturity stage you are at currently and your desired end state. Generally:
+
+86
+00:13:59.008 --> 00:14:00.444
+Crawl: People prompt.
+
+87
+00:14:00.684 --> 00:14:02.088
+Walk: People approve.
+
+88
+00:14:02.328 --> 00:14:05.141
+Run: People set limits and/or policies.
+
+89
+00:14:05.941 --> 00:14:09.183
+Diagnose the issue and plan your A I native solution.
+
+90
+00:14:09.633 --> 00:14:32.320
+Figure 6: Diagram of who does what in an A I-native SDLC. Claude drafts the intent, writes the spec, plans then writes code, runs tests and fixes failures, reviews every P R, and diagnoses incidents. A person accepts the intent, signs off the spec, approves the plan, checks the results, approves the P R and release, and decides what to fix.
+
+91
+00:14:32.440 --> 00:14:34.585
+Production issues feed back into planning.
+
+92
+00:14:35.035 --> 00:14:42.935
+The implementation details of each stage and solution can be found in the A I-native SDLC playbook, but at a high level:
+
+93
+00:14:43.385 --> 00:14:44.820
+Table with 7 rows.
+
+94
+00:14:45.060 --> 00:14:48.196
+Header: Stage; Common issues; Suggested progression.
+
+95
+00:14:48.436 --> 00:15:11.091
+Stage: Plan; Common issues: Ideas, including those from customers and the field, lose context or stall before product owners can decide on them.; Suggested progression: Crawl: A product owner works with Claude to draft a PRD. Walk: A person asks Claude to draft intent.md using a governed skill. Accepted or closed by the product owner.
+
+96
+00:15:11.211 --> 00:15:32.250
+Run: Your product organization defines what an intent looks like, and distributes the definition as a plugin. The intent.md is automatically drafted by Claude as the product owner brings in business context and requirements, and is merged into the feature branch of the git repository for Claude Code to reference as a source of truth..
+
+97
+00:15:32.490 --> 00:15:55.800
+Stage: Design; Common issues: Time and detail is lost between the plan and design stages. Security, compliance, brand or UX assessments are lengthy and issues still arise later in the process. Teams spend too long debating how something should work before they have anything to try.; Suggested progression: Crawl: An engineer works with Claude to produce a design doc.
+
+98
+00:15:55.920 --> 00:16:19.941
+Security, compliance, and privacy impact assessments are separate. Walk: Claude uses the accepted intent.md as a trigger to write one spec.md covering requirements and design. Claude applies policies maintained by security, compliance and privacy teams as it writes the spec. Run: For Claude Code, we now plan more in P Rs and prototypes and less in design docs.
+
+99
+00:16:20.061 --> 00:16:29.841
+Many internal users try the prototypes, and we act on their feedback. If Claude rates a launch low risk, the team can approve its own project security review..
+
+100
+00:16:30.081 --> 00:16:52.609
+Stage: Build; Common issues: Engineers have to guide and approve each step, so they can only manage a few tasks at once. Code quality and consistency vary.; Suggested progression: Crawl: An engineer agrees the approach with Claude before any code is written, including which files will change and which tests to run. They review each edit and command as Claude works.
+
+101
+00:16:52.729 --> 00:17:08.719
+Walk: Claude builds from spec.md in auto mode using shared skills, hooks, and a well-maintained CLAUDE.md Run: Engineers run several sessions at once, each in its own environment within the limits you set, with a clear definition of done..
+
+102
+00:17:08.959 --> 00:17:32.106
+Stage: Test; Common issues: Defects are found late so people have to check Claude's work multiple times.; Suggested progression: Crawl: Engineers run some checks before opening a P R but it's not consistent or systemic. Walk: CLAUDE.md tells Claude to run the build, tests and lint before saying the work is done. Claude fixes any problems and shows the results.
+
+103
+00:17:32.226 --> 00:17:53.175
+Engineers step in if Claude gets stuck or needs a decision. Run: Before a P R opens, Claude also uses verification loops with skills like /code-review to find bugs and /verify to check that the change works in the app. Evals use real tasks to show whether changes to Claude's setup make its work better or worse..
+
+104
+00:17:53.415 --> 00:18:16.068
+Stage: Deploy; Common issues: CI takes long because it runs more tests than necessary or jobs wait for available machines. There are more P Rs than people can review.; Suggested progression: Crawl: CI runs the same tests on every P R. An engineer reviews their peer's P R manually and with Claude. Authors revise, then ask for another review.
+
+105
+00:18:16.188 --> 00:18:38.157
+Walk: Claude helps diagnose CI failures and reviews every P R using the team's REVIEW.md. Engineers run a slash command like /ship to open a P R and have Claude work on review comments and failed checks. A code owner approves every P R. A hook blocks Claude’s Bash deploy commands until a release manager approves.
+
+106
+00:18:38.277 --> 00:18:57.319
+Run: Teams use test impact analysis to choose which tests to run on each P R. P R Steward (beta) works on review feedback and failed CI checks. Claude Approvals (beta) uses rules and risk levels set by the team to decide who needs to approve each change and when Claude can approve it..
+
+107
+00:18:57.559 --> 00:19:20.150
+Stage: Maintain; Common issues: Urgent incidents wait for someone to respond. New vulnerabilities are found between scans.; Suggested progression: Crawl: People respond to alerts and incidents as they come in. Security scans run before releases or audits. Walk: When a metric goes outside its normal range, a script starts Claude with read-only access.
+
+108
+00:19:20.270 --> 00:19:42.944
+Claude investigates and writes an intent.md, then the service owner or on-call engineer decides whether to fix the problem now, schedule it or dismiss it. Claude Security (beta) scans code regularly, checks its findings and suggests patches for people to review. Run: For serious problems, Claude can open a P R for review or start a pre-approved runbook.
+
+109
+00:19:43.064 --> 00:19:55.012
+Claude Tag is the first to respond to incidents in Slack. People guide it and authorize its actions. Teams add an eval for each incident they fix and each type of vulnerability they find..
+
+110
+00:19:55.812 --> 00:19:58.131
+Step 3: Fix the bottleneck you picked.
+
+111
+00:19:58.581 --> 00:20:09.390
+Apply the solution you chose to one real change using your own code and controls. At the end of this step, the change is in production and you can compare results to your baseline.
+
+112
+00:20:10.190 --> 00:20:11.663
+Prepare for the new process.
+
+113
+00:20:12.113 --> 00:20:19.750
+One option is a workshop where your team builds a feature together. Start these items early, because some take longer than the workshop:
+
+114
+00:20:20.200 --> 00:20:34.663
+One core feature on an existing repo, with its product owner present. A product requirements document (PRD) with eight features is too big. A one-person change is too small for a pod, which is a group of four to six people.
+
+115
+00:20:35.113 --> 00:20:41.172
+Real, masked examples of system inputs, and at least 10 acceptance cases with expected results
+
+116
+00:20:41.622 --> 00:20:45.283
+Your policies and standards in the repo, each with a named owner
+
+117
+00:20:45.733 --> 00:20:50.622
+Repo and CI access for all participants, and a way to deploy to production
+
+118
+00:20:51.072 --> 00:20:55.466
+Security, single sign-on and connector approvals for your tools and systems
+
+119
+00:20:55.916 --> 00:21:01.667
+Everyone on site. When people are remote, one person shares a screen and parallel work stops.
+
+120
+00:21:02.117 --> 00:21:11.927
+Check this list together two days before the workshop. If documents or test cases are missing, change the use case. You won't have time to create them during the workshop.
+
+121
+00:21:12.727 --> 00:21:13.685
+Run the change.
+
+122
+00:21:14.135 --> 00:21:28.428
+Follow the progression in Step 2 for the stage you picked. Prompt each step by hand, then automate the steps that work reliably. Write a policy as a skill before you enforce it. Use a hook for each rule that has no exceptions.
+
+123
+00:21:28.878 --> 00:21:48.011
+Figure 7: Diagram of three ways to test an agent before you automate. By hand: you prompt each step, until it catches your past bugs. In shadow: Claude reviews without acting, until it misses nothing serious your reviewers catch. Automated: Claude reviews before you approve, and you pause if reverts rise.
+
+124
+00:21:48.461 --> 00:21:50.598
+Run a new agent in shadow mode first:
+
+125
+00:21:51.048 --> 00:21:52.867
+1. Grade it on your eval set.
+
+126
+00:21:53.107 --> 00:21:56.369
+2. Let it assess live changes without taking action.
+
+127
+00:21:56.609 --> 00:21:59.414
+3. Compare its output with your team's decisions.
+
+128
+00:21:59.864 --> 00:22:19.031
+At Anthropic, new A I reviewers start in shadow mode, and people approve their comments until they trust the reviewer. Claude Approvals (beta) has an observe-only mode for the same purpose. Shadow mode can continue after your first change ships. Run the eval set again when you change a rule, a skill or the model.
+
+129
+00:22:19.831 --> 00:22:21.082
+Compare and expand.
+
+130
+00:22:21.532 --> 00:22:29.517
+Compare your results to the baseline and record the gaps. Then add more teams if you hit your speed target while keeping reverts flat.
+
+131
+00:22:29.967 --> 00:22:50.898
+Figure 8: Two-by-two grid for checking whether the pilot worked after 30 days live. Ships in 15 days with revert rate not up: roll out to more teams. Ships in 15 days with revert rate up: add tests for missed bugs. Takes longer with revert rate not up: recheck the bottleneck. Takes longer with revert rate up: back to shadow mode.
+
+132
+00:22:51.348 --> 00:23:01.673
+Share the standard from your first teams. When they agree on a framework, leaders should support it and help new teams adopt it. Without one standard, teams use different methods.
+
+133
+00:23:02.123 --> 00:23:12.376
+Use the same intent format, review policy and approval gates for all teams. Inside those limits, teams choose how they work and propose changes to the standard.
+
+134
+00:23:12.826 --> 00:23:21.530
+Record what you learned where the whole company can use it. To do this, move private laptop setups into shared skills, plugins and managed settings.
+
+135
+00:23:21.980 --> 00:23:37.251
+Give shared plugins clear owners. We suggest two or three engineers from different teams, who approve the content and keep it current. At minimum, give one person authority over settings and plugins. Managed settings can install the plugins for everyone.
+
+136
+00:23:38.051 --> 00:23:41.029
+Your reward for all this hard work? A new bottleneck.
+
+137
+00:23:41.479 --> 00:23:53.746
+After you fix one bottleneck, a new one often appears. Our Deputy CISO writes that, in his experience, test and CI is the most painful bottleneck for engineering teams that make this change.
+
+138
+00:23:54.196 --> 00:24:02.167
+That doesn't mean your work was for naught. Each bottleneck is one step closer to completing your evolution to an A I-native SDLC.
+
+139
+00:24:02.967 --> 00:24:03.944
+Acknowledgements.
+
+140
+00:24:04.394 --> 00:24:12.732
+Thanks to Andrei Korchagin, Bernard Park, Morgan Westlee Lunt, Tom Deaney and Akshay Surve for reviewing and contributing to this guide.
+
+141
+00:24:13.532 --> 00:24:15.339
+Addendum: frequent questions.
+
+142
+00:24:16.139 --> 00:24:20.740
+We already track work in other tools. Do we have to move everything to markdown in git?
+
+143
+00:24:21.190 --> 00:24:33.366
+No. You can use your current tools and markdown together. For each artifact, such as a spec or a ticket, choose one source of truth and link the two copies. Start with a link from each record to its commit.
+
+144
+00:24:34.166 --> 00:24:35.848
+Will we ever stop reading code?
+
+145
+00:24:36.298 --> 00:24:48.585
+For some code, probably. Few engineers read assembly today, and some source code can go the same way. There is no one size fits all, each organization and team should decide based on its needs.
+
+146
+00:24:49.385 --> 00:24:52.844
+How do we make our codebase easy for agents to read and check?
+
+147
+00:24:53.294 --> 00:25:05.377
+Agents need two things. They need context about your code, and they need deterministic checks, such as tests and lint rules, that show if their work is correct. Pick the approach for your type of codebase.
+
+148
+00:25:05.827 --> 00:25:16.700
+For modern apps that your team changes often, ask Claude to read the repo and draft the map. The repo owner corrects and merges it for use in later steps. The map should include:
+
+149
+00:25:17.150 --> 00:25:18.613
+The main areas of the code.
+
+150
+00:25:18.853 --> 00:25:20.630
+How to build and test each area.
+
+151
+00:25:20.870 --> 00:25:22.176
+The team's conventions.
+
+152
+00:25:22.416 --> 00:25:24.273
+Common problems for new engineers.
+
+153
+00:25:24.723 --> 00:25:35.486
+A map may not be enough for legacy apps and monorepos. Keep current technical and non-technical documentation where Claude can access it, such as a wiki. This can include:
+
+154
+00:25:35.936 --> 00:25:37.495
+A P I documentation.
+
+155
+00:25:37.735 --> 00:25:39.313
+Business rules and logic.
+
+156
+00:25:39.553 --> 00:25:40.962
+How key workflows run.
+
+157
+00:25:41.412 --> 00:25:49.678
+Also measure how long your test command takes. If yours takes more than about two minutes, find a faster subset for the area you plan to change.
+
+158
+00:25:50.478 --> 00:25:53.284
+Our codebase is decades old. Where do we start?
+
+159
+00:25:53.734 --> 00:26:09.168
+This is the hardest case we see. Don't start on your most fragile system. Start with a small task, such as test coverage, on-call triage or one migration. Our guide to preparing for A I-driven code modernization covers the larger job.
+
+160
+00:26:09.968 --> 00:26:13.846
+We have one very large monorepo. Will Claude Code work on it?
+
+161
+00:26:14.296 --> 00:26:17.338
+Yes, but a larger repo needs more careful setup:
+
+162
+00:26:17.788 --> 00:26:25.994
+Start with one package or subsystem. Launch Claude from that directory, so it loads the local CLAUDE.md and the shared root file.
+
+163
+00:26:26.234 --> 00:26:28.942
+Give each area its own test and lint commands.
+
+164
+00:26:29.182 --> 00:26:31.756
+Prevent reads of generated and vendored code.
+
+165
+00:26:31.996 --> 00:26:36.488
+Add a code intelligence plugin, so Claude can find symbols without a file scan.
+
+166
+00:26:36.728 --> 00:26:40.891
+If a change crosses packages, plan it first and keep it in one session.
+
+167
+00:26:41.131 --> 00:26:42.794
+Give the shared setup one owner.
+
+168
+00:26:43.244 --> 00:26:49.653
+The large codebase guide has the settings. Our post on large codebases covers rollout and ownership.
+
+169
+00:26:50.453 --> 00:26:54.549
+Our work is in many repos and tools. How does Claude find what it needs?
+
+170
+00:26:54.999 --> 00:26:59.130
+Before you adjust review, connect Claude to the systems that a change uses:
+
+171
+00:26:59.580 --> 00:27:07.388
+1. Take one real change. List each place that has information about it, such as repos, the tracker and design documents.
+
+172
+00:27:07.628 --> 00:27:11.169
+2. Let Claude query each place under your current access rules.
+
+173
+00:27:11.409 --> 00:27:19.485
+3. Test Claude with questions your senior engineers can answer. If an answer is wrong, fix the tool or remove the old document.
+
+174
+00:27:20.285 --> 00:27:23.317
+What if one change spans several services and teams?
+
+175
+00:27:23.767 --> 00:27:40.620
+Give the spec one owner. Each team writes a sub-spec that links to the spec and states the team's responsibility. Compare the sub-specs for gaps and overlaps before the build starts. The playbook suggests a dedicated intent repo only when intent spans many repos.
+
+176
+00:27:41.620 --> 00:27:59.946
+That was The path to an A I-native SDLC: where and how to start, from Claude Blog, published December 17, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

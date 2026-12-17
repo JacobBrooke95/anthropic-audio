@@ -1,0 +1,31 @@
+{
+ "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard",
+ "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+ "subtitle": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
+ "date": "2026-12-17T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) , available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products with ZDR and automated safety monitoring to help detect sophisticated misuse.",
+   "html": "Companies building products on Claude can now offer their eligible customers zero data retention (ZDR) with <a href=\"https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards\">Enterprise Frontier Safeguards (EFS)</a>, available today in public beta. Your customers can get access to our most capable models, like Claude Fable 5.2, in your products <em>with ZDR</em> and automated safety monitoring to help detect sophisticated misuse."
+  },
+  {
+   "type": "paragraph",
+   "text": "We've been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company's internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to their customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that's a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams.",
+   "html": "We&#x27;ve been developing EFS with over 100 customers, including a quarter of the Fortune 100. Previously, EFS ZDR only covered a company&#x27;s internal use of Claude. Customers like Blitzy, Grok Build, and Harvey have been working to bring it to <em>their</em> customers in private beta. Now you can offer it to your customers in the products you build on the Claude Platform, whether that&#x27;s a coding agent, an analytics tool, a contract review tool for legal teams, or a research tool for financial teams."
+  }
+ ],
+ "links": [
+  {
+   "text": "Enterprise Frontier Safeguards (EFS)",
+   "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+  }
+ ],
+ "word_count": 138,
+ "fetched_at": "2026-12-17T20:50:56+00:00"
+}

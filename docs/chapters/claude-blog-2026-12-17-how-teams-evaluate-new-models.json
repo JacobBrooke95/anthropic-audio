@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 101.05,
+   "title": "1. Build your eval from real work"
+  },
+  {
+   "startTime": 123.22,
+   "title": "Rogo: hold the model to the same bar as analysts"
+  },
+  {
+   "startTime": 225.89,
+   "title": "Walleye Capital: test where the work happens"
+  },
+  {
+   "startTime": 277.21,
+   "title": "2. Re-test every effort level when a new model lands"
+  },
+  {
+   "startTime": 311.4,
+   "title": "Optiver: same accuracy, half the reasoning budget"
+  },
+  {
+   "startTime": 425.22,
+   "title": "Deloitte: find the lowest setting that holds up"
+  },
+  {
+   "startTime": 503.11,
+   "title": "Factory: the payoff is a new default"
+  },
+  {
+   "startTime": 540.27,
+   "title": "3. Score more than pass or fail"
+  },
+  {
+   "startTime": 561.39,
+   "title": "Box: repeated runs reveal consistency"
+  },
+  {
+   "startTime": 625.26,
+   "title": "Deloitte: count misses and false alarms together"
+  },
+  {
+   "startTime": 661.04,
+   "title": "4. Check the eval, not just the model"
+  },
+  {
+   "startTime": 675.73,
+   "title": "Optiver: a pitfall no earlier model caught"
+  },
+  {
+   "startTime": 757.05,
+   "title": "Rogo: retire what every model passes"
+  },
+  {
+   "startTime": 774.31,
+   "title": "A checklist for your next model eval"
+  },
+  {
+   "startTime": 812.39,
+   "title": "Outro"
+  }
+ ]
+}

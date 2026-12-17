@@ -1,0 +1,135 @@
+{
+ "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-17-how-t-mobile-uses-claude",
+ "title": "How T-Mobile uses Claude to reimagine the customer experience",
+ "subtitle": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.",
+ "date": "2026-12-17T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "T-Mobile (opens in new tab) has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on. With Claude playing a growing role across the software development lifecycle, the company is finding new ways to tackle complex engineering challenges, accelerate innovation, and put more choice in customers' hands.",
+   "html": "<a href=\"https://claude.com/customers/t-mobile\">T-Mobile (opens in new tab)</a> has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on. With Claude playing a growing role across the software development lifecycle, the company is finding new ways to tackle complex engineering challenges, accelerate innovation, and put more choice in customers&#x27; hands."
+  },
+  {
+   "type": "paragraph",
+   "text": "One of the clearest examples is T-Mix. Launched nationwide on November 5, T-Mix gives customers more freedom to personalize their wireless plans and choose the benefits that matter most to them. It represents a significant evolution in how T-Mobile delivers wireless plans and benefits to its customers. But delivering that kind of flexibility requires much more than changing what's included in a plan. Behind every customer interaction are thousands of interconnected systems, from commerce and orders to partner integrations and provisioning. Making those systems work together is complex, especially when introducing new experiences that change how customers shop for and manage wireless service.",
+   "html": "One of the clearest examples is T-Mix. Launched nationwide on November 5, T-Mix gives customers more freedom to personalize their wireless plans and choose the benefits that matter most to them. It represents a significant evolution in how T-Mobile delivers wireless plans and benefits to its customers. But delivering that kind of flexibility requires much more than changing what&#x27;s included in a plan. Behind every customer interaction are thousands of interconnected systems, from commerce and orders to partner integrations and provisioning. Making those systems work together is complex, especially when introducing new experiences that change how customers shop for and manage wireless service."
+  },
+  {
+   "type": "paragraph",
+   "text": "T-Mobile, which serves more than 140 million customers, is modernizing its technology, bringing more engineering in-house, and asking Claude to help its teams design, build, test, and improve. With Claude helping engineers work across complex systems and accelerate development, T-Mobile brought T-Mix to life in just a few months.",
+   "html": "T-Mobile, which serves more than 140 million customers, is modernizing its technology, bringing more engineering in-house, and asking Claude to help its teams design, build, test, and improve. With Claude helping engineers work across complex systems and accelerate development, T-Mobile brought T-Mix to life in just a few months."
+  },
+  {
+   "type": "paragraph",
+   "text": "\"One of the most exciting ways that we're using Claude is to deliver new value propositions to our customers faster and easier than ever before,\" said Jeff Simon, Executive Vice President and Chief Information Officer at T-Mobile.",
+   "html": "&quot;One of the most exciting ways that we&#x27;re using Claude is to deliver new value propositions to our customers faster and easier than ever before,&quot; said Jeff Simon, Executive Vice President and Chief Information Officer at T-Mobile."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Building better customer experiences starts behind the scenes",
+   "html": "Building better customer experiences starts behind the scenes"
+  },
+  {
+   "type": "paragraph",
+   "text": "For customers, the technology behind a wireless transaction should be invisible. Whether they're adding a line, upgrading a device or choosing benefits, they should be able to get what they need without thinking about all the systems making it possible. For T-Mobile's engineers, that means understanding how thousands of systems interact, many built at different times and for different purposes. Even a seemingly simple change can have implications across multiple applications.",
+   "html": "For customers, the technology behind a wireless transaction should be invisible. Whether they&#x27;re adding a line, upgrading a device or choosing benefits, they should be able to get what they need without thinking about all the systems making it possible. For T-Mobile&#x27;s engineers, that means understanding how thousands of systems interact, many built at different times and for different purposes. Even a seemingly simple change can have implications across multiple applications."
+  },
+  {
+   "type": "paragraph",
+   "text": "Claude is helping manage that complexity. Instead of relying solely on engineers' knowledge of individual systems, teams start by asking Claude to build a knowledge graph, a map of how a system works and what it connects to. Before changing any code, they use that map to understand how neighboring applications behave and identify dependencies. Most of this work happens in Claude Code, directly in the terminal where engineers already work. In one case, T-Mobile used Claude to map one of its most complex systems over a single weekend and propose fixes for problems customers had recently experienced. That capability is increasingly important as T-Mobile introduces more personalized experiences. With T-Mix, teams had to rethink how plans and benefits are configured, how orders are processed, and how different systems work together across digital channels and stores.",
+   "html": "Claude is helping manage that complexity. Instead of relying solely on engineers&#x27; knowledge of individual systems, teams start by asking Claude to build a knowledge graph, a map of how a system works and what it connects to. Before changing any code, they use that map to understand how neighboring applications behave and identify dependencies. Most of this work happens in Claude Code, directly in the terminal where engineers already work. In one case, T-Mobile used Claude to map one of its most complex systems over a single weekend and propose fixes for problems customers had recently experienced. That capability is increasingly important as T-Mobile introduces more personalized experiences. With T-Mix, teams had to rethink how plans and benefits are configured, how orders are processed, and how different systems work together across digital channels and stores."
+  },
+  {
+   "type": "paragraph",
+   "text": "For T-Mix, Claude helped product and design teams review requirements and shape the experience, and helped engineers write, change, test, and refine the code. Combined with T-Mobile's modernized technology and engineering expertise, these capabilities helped make an ambitious launch possible in months. And the same approach is changing how T-Mobile develops and improves experiences throughout T-Life, the app customers use to manage their wireless service and access benefits.",
+   "html": "For T-Mix, Claude helped product and design teams review requirements and shape the experience, and helped engineers write, change, test, and refine the code. Combined with T-Mobile&#x27;s modernized technology and engineering expertise, these capabilities helped make an ambitious launch possible in months. And the same approach is changing how T-Mobile develops and improves experiences throughout T-Life, the app customers use to manage their wireless service and access benefits."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Building app experiences three times faster with NexCode",
+   "html": "Building app experiences three times faster with NexCode"
+  },
+  {
+   "type": "paragraph",
+   "text": "With NexCode, T-Mobile's in-house AI development platform, engineers use Claude to move from product requirements and designs to working software more quickly. Claude helps turn those requirements into code that follows T-Mobile's standards, along with unit tests that check each piece works as intended. It also reviews new code as it's written to catch problems before customers see them. That allows teams to spend less time on repetitive tasks and more time solving complex problems and improving customer experiences.",
+   "html": "With NexCode, T-Mobile&#x27;s in-house AI development platform, engineers use Claude to move from product requirements and designs to working software more quickly. Claude helps turn those requirements into code that follows T-Mobile&#x27;s standards, along with unit tests that check each piece works as intended. It also reviews new code as it&#x27;s written to catch problems before customers see them. That allows teams to spend less time on repetitive tasks and more time solving complex problems and improving customer experiences."
+  },
+  {
+   "type": "paragraph",
+   "text": "Since rolling out NexCode, T-Mobile has doubled the speed at which it delivers new features in T-Life, and 70% of critical issues are now caught at the first level of review, before customers see them. With NexCode, engineers have accelerated screen and analytics development by 3x, so work that previously took about three days now takes about one. NexCode has also helped T-Mobile double its app software release cadence, creating more opportunities to bring new features and improvements to customers.",
+   "html": "Since rolling out NexCode, T-Mobile has doubled the speed at which it delivers new features in T-Life, and 70% of critical issues are now caught at the first level of review, before customers see them. With NexCode, engineers have accelerated screen and analytics development by 3x, so work that previously took about three days now takes about one. NexCode has also helped T-Mobile double its app software release cadence, creating more opportunities to bring new features and improvements to customers."
+  },
+  {
+   "type": "paragraph",
+   "text": "\"At T-Mobile, we keep the customer at the center of absolutely everything we do. We start with their experience and then we work backwards from there,\" Simon said.",
+   "html": "&quot;At T-Mobile, we keep the customer at the center of absolutely everything we do. We start with their experience and then we work backwards from there,&quot; Simon said."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cutting the time to identify software issues by more than half with MIRA",
+   "html": "Cutting the time to identify software issues by more than half with MIRA"
+  },
+  {
+   "type": "paragraph",
+   "text": "Delivering a great customer experience doesn't end when new software launches. It's just as important to make sure the technology customers rely on every day works the way it should. With MIRA, T-Mobile's AI-powered system for investigating customer issues, engineers can trace problems across complex applications, identify potential root causes and propose fixes for review.",
+   "html": "Delivering a great customer experience doesn&#x27;t end when new software launches. It&#x27;s just as important to make sure the technology customers rely on every day works the way it should. With MIRA, T-Mobile&#x27;s AI-powered system for investigating customer issues, engineers can trace problems across complex applications, identify potential root causes and propose fixes for review."
+  },
+  {
+   "type": "paragraph",
+   "text": "Previously, investigating an issue could mean manually searching through logs and tracing a customer's transaction across multiple systems. That process could take hours or even days for especially complex problems, particularly when multiple applications were involved. Powered by Claude, MIRA agents search T-Mobile's systems and code for the root cause, find the error, and write a proposed fix. They send the fix to the developer who owns that code, and an engineer reviews and approves it before it ships. For straightforward API failures, MIRA has cut the time it takes to find the root cause by more than half.",
+   "html": "Previously, investigating an issue could mean manually searching through logs and tracing a customer&#x27;s transaction across multiple systems. That process could take hours or even days for especially complex problems, particularly when multiple applications were involved. Powered by Claude, MIRA agents search T-Mobile&#x27;s systems and code for the root cause, find the error, and write a proposed fix. They send the fix to the developer who owns that code, and an engineer reviews and approves it before it ships. For straightforward API failures, MIRA has cut the time it takes to find the root cause by more than half."
+  },
+  {
+   "type": "paragraph",
+   "text": "\"Before we started working with Claude, tracing issues through a transaction flow would commonly take hours, if not days,\" Simon said. \"They would have to manually go through logs, trace systems, transactions, but now using Claude and AI, we're able to do that in minutes.\"",
+   "html": "&quot;Before we started working with Claude, tracing issues through a transaction flow would commonly take hours, if not days,&quot; Simon said. &quot;They would have to manually go through logs, trace systems, transactions, but now using Claude and AI, we&#x27;re able to do that in minutes.&quot;"
+  },
+  {
+   "type": "paragraph",
+   "text": "Some issues affect only a small number of people and can be particularly difficult to track down. By reducing the time and effort required to investigate them, MIRA helps engineers address more issues, including problems that might otherwise be difficult to prioritize or diagnose.",
+   "html": "Some issues affect only a small number of people and can be particularly difficult to track down. By reducing the time and effort required to investigate them, MIRA helps engineers address more issues, including problems that might otherwise be difficult to prioritize or diagnose."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Transforming how T-Mobile builds technology",
+   "html": "Transforming how T-Mobile builds technology"
+  },
+  {
+   "type": "paragraph",
+   "text": "As AI becomes more deeply integrated into T-Mobile's engineering processes, human expertise remains central. Engineers review and validate AI-generated code, assess proposed fixes and make decisions about what moves into production. T-Mobile also completed security and governance reviews before expanding Claude's use across its software engineering teams.",
+   "html": "As AI becomes more deeply integrated into T-Mobile&#x27;s engineering processes, human expertise remains central. Engineers review and validate AI-generated code, assess proposed fixes and make decisions about what moves into production. T-Mobile also completed security and governance reviews before expanding Claude&#x27;s use across its software engineering teams."
+  },
+  {
+   "type": "paragraph",
+   "text": "With Claude, engineers can take on work that used to be too slow or too complicated to attempt, which leaves them more time to build better products and experiences for customers.",
+   "html": "With Claude, engineers can take on work that used to be too slow or too complicated to attempt, which leaves them more time to build better products and experiences for customers."
+  },
+  {
+   "type": "paragraph",
+   "text": "By investing in its technology, engineering talent and AI-powered capabilities, T-Mobile is building the foundation to deliver more choice, greater flexibility and better customer experiences.",
+   "html": "By investing in its technology, engineering talent and AI-powered capabilities, T-Mobile is building the foundation to deliver more choice, greater flexibility and better customer experiences."
+  },
+  {
+   "type": "paragraph",
+   "text": "Learn more by reading T-Mobile's customer story (opens in new tab) .",
+   "html": "<em>Learn more by reading T-Mobile&#x27;s <a href=\"https://claude.com/customers/t-mobile\">customer story (opens in new tab)</a>.</em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "T-Mobile (opens in new tab)",
+   "href": "https://claude.com/customers/t-mobile"
+  }
+ ],
+ "word_count": 1111,
+ "fetched_at": "2026-12-17T19:39:56+00:00"
+}

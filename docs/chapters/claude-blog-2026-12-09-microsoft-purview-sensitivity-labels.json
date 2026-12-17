@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 69.76,
+   "title": "Block labeled files and emails in the Microsoft 365 connector and Claude for Microsoft 365"
+  },
+  {
+   "startTime": 135.32,
+   "title": "Check files uploaded to chats and projects with inference hooks"
+  },
+  {
+   "startTime": 182.35,
+   "title": "See labels on uploaded files in the Compliance A P I"
+  },
+  {
+   "startTime": 218.73,
+   "title": "Review your security posture in the security center"
+  },
+  {
+   "startTime": 255.99,
+   "title": "View your organization's connectors in the Admin A P I and Compliance A P I"
+  },
+  {
+   "startTime": 278.44,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 293.95,
+   "title": "Outro"
+  }
+ ]
+}

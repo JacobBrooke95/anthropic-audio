@@ -1,0 +1,117 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 170.83,
+   "title": "Before you begin: the pre-requisites"
+  },
+  {
+   "startTime": 349.56,
+   "title": "Step 1: Agree on your overall targets"
+  },
+  {
+   "startTime": 368.81,
+   "title": "Set goals you can measure"
+  },
+  {
+   "startTime": 383.95,
+   "title": "An example of effective target setting"
+  },
+  {
+   "startTime": 431.48,
+   "title": "Using P Rs as a metric: pros and cons"
+  },
+  {
+   "startTime": 460.97,
+   "title": "Set your risk levels"
+  },
+  {
+   "startTime": 566.97,
+   "title": "A person can still approve every change"
+  },
+  {
+   "startTime": 620.35,
+   "title": "Build a small eval set"
+  },
+  {
+   "startTime": 675.69,
+   "title": "Assign your owners"
+  },
+  {
+   "startTime": 719.21,
+   "title": "Step 2: Find your bottleneck"
+  },
+  {
+   "startTime": 727.26,
+   "title": "Map your current state and find your longest wait"
+  },
+  {
+   "startTime": 845.94,
+   "title": "Diagnose the issue and plan your A I native solution"
+  },
+  {
+   "startTime": 1195.81,
+   "title": "Step 3: Fix the bottleneck you picked"
+  },
+  {
+   "startTime": 1210.19,
+   "title": "Prepare for the new process"
+  },
+  {
+   "startTime": 1272.73,
+   "title": "Run the change"
+  },
+  {
+   "startTime": 1339.83,
+   "title": "Compare and expand"
+  },
+  {
+   "startTime": 1418.05,
+   "title": "Your reward for all this hard work? A new bottleneck"
+  },
+  {
+   "startTime": 1442.97,
+   "title": "Acknowledgements"
+  },
+  {
+   "startTime": 1453.53,
+   "title": "Addendum: frequent questions"
+  },
+  {
+   "startTime": 1456.14,
+   "title": "We already track work in other tools. Do we have to move everything to markdown in git?"
+  },
+  {
+   "startTime": 1474.17,
+   "title": "Will we ever stop reading code?"
+  },
+  {
+   "startTime": 1489.38,
+   "title": "How do we make our codebase easy for agents to read and check?"
+  },
+  {
+   "startTime": 1550.48,
+   "title": "Our codebase is decades old. Where do we start?"
+  },
+  {
+   "startTime": 1569.97,
+   "title": "We have one very large monorepo. Will Claude Code work on it?"
+  },
+  {
+   "startTime": 1610.45,
+   "title": "Our work is in many repos and tools. How does Claude find what it needs?"
+  },
+  {
+   "startTime": 1640.29,
+   "title": "What if one change spans several services and teams?"
+  },
+  {
+   "startTime": 1661.62,
+   "title": "Outro"
+  }
+ ]
+}

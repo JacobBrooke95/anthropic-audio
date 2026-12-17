@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 139.94,
+   "title": "Building better customer experiences starts behind the scenes"
+  },
+  {
+   "startTime": 258.73,
+   "title": "Building app experiences three times faster with NexCode"
+  },
+  {
+   "startTime": 337.09,
+   "title": "Cutting the time to identify software issues by more than half with MIRA"
+  },
+  {
+   "startTime": 439.39,
+   "title": "Transforming how T-Mobile builds technology"
+  },
+  {
+   "startTime": 494.52,
+   "title": "Outro"
+  }
+ ]
+}

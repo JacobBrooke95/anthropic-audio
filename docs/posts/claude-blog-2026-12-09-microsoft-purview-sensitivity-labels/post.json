@@ -1,0 +1,136 @@
+{
+ "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-09-microsoft-purview-sensitivity-labels",
+ "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+ "subtitle": "Apply the classification your company uses for files and email to how your employees use Claude.",
+ "date": "2026-12-09T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.",
+   "html": "Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API."
+  },
+  {
+   "type": "paragraph",
+   "text": "The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.",
+   "html": "The security center is also now generally available for Claude Enterprise, and admins can view their organization&#x27;s connectors through the Admin API and Compliance API in beta."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Block labeled files and emails in the Microsoft 365 connector and Claude for Microsoft 365",
+   "html": "Block labeled files and emails in the Microsoft 365 connector and Claude for Microsoft 365"
+  },
+  {
+   "type": "paragraph",
+   "text": "Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app.",
+   "html": "Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app."
+  },
+  {
+   "type": "paragraph",
+   "text": "When Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn't change anyone's access in Microsoft 365.",
+   "html": "When Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn&#x27;t change anyone&#x27;s access in Microsoft 365."
+  },
+  {
+   "type": "paragraph",
+   "text": "Label blocking depends on the labels Microsoft reports and doesn't cover all files or surfaces, so review the Help Center to learn more about its limitations.",
+   "html": "Label blocking depends on the labels Microsoft reports and doesn&#x27;t cover all files or surfaces, so review the <a href=\"https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label\">Help Center</a> to learn more about its limitations."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Check files uploaded to chats and projects with inference hooks",
+   "html": "Check files uploaded to chats and projects with inference hooks"
+  },
+  {
+   "type": "paragraph",
+   "text": "Inference hooks connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren't stored or passed to Claude.",
+   "html": "<a href=\"https://support.claude.com/en/articles/16059458-inference-hooks-overview\">Inference hooks</a> connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren&#x27;t stored or passed to Claude."
+  },
+  {
+   "type": "paragraph",
+   "text": "You set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don't cover every file or every Claude surface. See our documentation for what is and isn't checked.",
+   "html": "You set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don&#x27;t cover every file or every Claude surface. See our <a href=\"https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks\">documentation</a> for what is and isn&#x27;t checked."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "See labels on uploaded files in the Compliance API",
+   "html": "See labels on uploaded files in the Compliance API"
+  },
+  {
+   "type": "paragraph",
+   "text": "Your team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API's Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new endpoint. For example, you can set an alert for the ID of your Highly Confidential label.",
+   "html": "Your team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API&#x27;s Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new endpoint. For example, you can set an alert for the ID of your Highly Confidential label."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Review your security posture in the security center",
+   "html": "Review your security posture in the security center"
+  },
+  {
+   "type": "paragraph",
+   "text": "Beyond sensitivity labels, the security center is now generally available for Claude Enterprise customers. It compares your organization's settings for Claude Enterprise with Anthropic's configuration best practices. You can see each control's status, record attestations for controls Claude can't check, and download a PDF report. With role-based access controls, you can now create a custom role, such as a security auditor, that lets people view the security center without making them an Owner. Learn more about the security center.",
+   "html": "Beyond sensitivity labels, the security center is now generally available for Claude Enterprise customers. It compares your organization&#x27;s settings for Claude Enterprise with Anthropic&#x27;s configuration best practices. You can see each control&#x27;s status, record attestations for controls Claude can&#x27;t check, and download a PDF report. With role-based access controls, you can now create a custom role, such as a security auditor, that lets people view the security center without making them an Owner. <a href=\"https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center\">Learn more</a> about the security center."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "View your organization's connectors in the Admin API and Compliance API",
+   "html": "View your organization&#x27;s connectors in the Admin API and Compliance API"
+  },
+  {
+   "type": "paragraph",
+   "text": "Admins can now use the Admin API and Compliance API to see how each connector in their organization is configured, who created it, and who last updated it. This is available in beta for Claude Enterprise, excluding HIPAA-ready organizations.",
+   "html": "Admins can now use the Admin API and Compliance API to see how each connector in their organization is configured, who created it, and who last updated it. This is available in beta for Claude Enterprise, excluding HIPAA-ready organizations."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Getting started",
+   "html": "Getting started"
+  },
+  {
+   "type": "paragraph",
+   "text": "Label blocking is generally available for Claude Enterprise, while file checks , label IDs in the Compliance API , and connector visibility are in beta, with availability varying by organization.",
+   "html": "Label blocking is generally available for Claude Enterprise, while <a href=\"https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration\">file checks</a>, label IDs in the <a href=\"https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels\">Compliance API</a>, and <a href=\"https://platform.claude.com/docs/en/api/beta/organization/connectors\">connector visibility</a> are in beta, with availability varying by organization."
+  }
+ ],
+ "links": [
+  {
+   "text": "Help Center",
+   "href": "https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label"
+  },
+  {
+   "text": "Inference hooks",
+   "href": "https://support.claude.com/en/articles/16059458-inference-hooks-overview"
+  },
+  {
+   "text": "documentation",
+   "href": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+  },
+  {
+   "text": "Learn more",
+   "href": "https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center"
+  },
+  {
+   "text": "file checks",
+   "href": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration"
+  },
+  {
+   "text": "Compliance API",
+   "href": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels"
+  },
+  {
+   "text": "connector visibility",
+   "href": "https://platform.claude.com/docs/en/api/beta/organization/connectors"
+  }
+ ],
+ "word_count": 638,
+ "fetched_at": "2026-12-17T20:04:00+00:00"
+}

@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.830
+This is Anthropic, Read Aloud. Today: Workload Authorization Grant: an open standard for secure agent access.
+
+2
+00:00:11.130 --> 00:00:15.845
+Workload Authorization Grant: an open standard for secure agent access.
+
+3
+00:00:16.295 --> 00:00:25.328
+WAG is an open standard built on OAuth that gives each agent its own traceable identity and scoped access to tools and systems.
+
+4
+00:00:25.778 --> 00:00:29.589
+From Claude Blog, published December 8, 2026.
+
+5
+00:00:30.589 --> 00:00:49.862
+Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely.
+
+6
+00:00:50.312 --> 00:00:57.096
+WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.
+
+7
+00:00:57.896 --> 00:01:02.551
+Agents need their own credentials for scalable and secure access to systems.
+
+8
+00:01:03.001 --> 00:01:23.730
+Authorization today often assumes a person is behind every request. This works when an agent acts for one person and can use their sign-in, but it breaks down when agents work on behalf of teams and organizations, where they often rely on a shared A P I key or a service account. When credentials aren't tied to a single agent:
+
+9
+00:01:24.180 --> 00:01:26.401
+Systems can't tell which agent is calling.
+
+10
+00:01:26.641 --> 00:01:28.994
+Agents often get more access than they need.
+
+11
+00:01:29.234 --> 00:01:32.657
+Cutting off one agent means replacing the key for all of them.
+
+12
+00:01:33.107 --> 00:01:53.596
+With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token. There are no shared keys, and access is scoped to the agent's permissions.
+
+13
+00:01:54.046 --> 00:02:08.183
+This approach gives enterprises more visibility and control. Each agent can be traced across systems and given only the access required. With no shared key, access can easily be revoked without affecting other deployments.
+
+14
+00:02:08.983 --> 00:02:13.924
+Agent platforms, M C P servers, and identity providers add support.
+
+15
+00:02:14.374 --> 00:02:21.770
+WAG is an open standard, so any agent platform, M C P server or identity provider can adopt it:
+
+16
+00:02:22.220 --> 00:02:46.669
+Agent platforms issue WAGs so agents can operate across an organization with access their security team can see and control. Claude Managed Agents issues WAGs from a credential vault, so long-running agents can reach M C P servers without stored A P I keys. In Claude Tag, admins use federated agent access to choose which Slack channels can reach a system.
+
+17
+00:02:46.909 --> 00:03:08.837
+M C P servers accept WAGs so agents can take actions in them, with every request tied to a specific agent. Datadog and PostHog support WAG in their M C P servers. Datadog's agents, built on Claude Managed Agents, use WAG to sign in to its M C P server and complete tasks for users.
+
+18
+00:03:09.077 --> 00:03:26.643
+Identity providers sit between agents and M C P servers, so a server only needs to trust a company's identity provider, rather than every agent platform separately. Defakto, an agentic IdP, supports WAG today, and Okta is building support.
+
+19
+00:03:27.093 --> 00:03:45.316
+CVS Health uses WAG to connect agents built on Claude Managed Agents to its internal M C P servers. By adding this setup to its supported reference architecture, teams across the organization can build agents without an administrator setting each one up by hand.
+
+20
+00:03:46.116 --> 00:03:47.741
+Built as an open standard.
+
+21
+00:03:48.191 --> 00:04:10.208
+WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It builds on OAuth, the standard most apps already use to grant access. We encourage developers of agent platforms and M C P servers to learn more about supporting WAG.
+
+22
+00:04:11.008 --> 00:04:12.020
+Getting started.
+
+23
+00:04:12.470 --> 00:04:28.242
+WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments. To get started, explore the docs for Claude Tag or request access for Claude Managed Agents.
+
+24
+00:04:28.692 --> 00:04:39.980
+If you're building an M C P server, you can learn how to accept WAGs from Claude Managed Agents, or add support for any agent platform using the protocol extension.
+
+25
+00:04:40.430 --> 00:04:48.079
+To adopt WAG in an agent platform or other tool, read the specification and follow its development on GitHub.
+
+26
+00:04:49.079 --> 00:05:07.692
+That was Workload Authorization Grant: an open standard for secure agent access, from Claude Blog, published December 8, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
