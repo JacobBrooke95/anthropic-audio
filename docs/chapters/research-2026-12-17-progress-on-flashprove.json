@@ -1,0 +1,109 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 352.85,
+   "title": "1. System overview"
+  },
+  {
+   "startTime": 369.73,
+   "title": "Setup"
+  },
+  {
+   "startTime": 512.68,
+   "title": "Guarantees"
+  },
+  {
+   "startTime": 637.82,
+   "title": "2. Performance"
+  },
+  {
+   "startTime": 654.7,
+   "title": "Protocol variants"
+  },
+  {
+   "startTime": 728.91,
+   "title": "Efficiency"
+  },
+  {
+   "startTime": 851.77,
+   "title": "Context windows"
+  },
+  {
+   "startTime": 1079.73,
+   "title": "Comparison with the previous release"
+  },
+  {
+   "startTime": 1132.64,
+   "title": "3. Native inference versus proved inference"
+  },
+  {
+   "startTime": 1185.31,
+   "title": "Nondeterminism in inference"
+  },
+  {
+   "startTime": 1271.51,
+   "title": "Choosing which computation to prove"
+  },
+  {
+   "startTime": 1384.86,
+   "title": "Measuring the deviation"
+  },
+  {
+   "startTime": 1609.12,
+   "title": "Guarantees of a cryptographic proof"
+  },
+  {
+   "startTime": 1710.28,
+   "title": "Toward exact agreement"
+  },
+  {
+   "startTime": 1758.93,
+   "title": "4. Architecture hiding"
+  },
+  {
+   "startTime": 1972.87,
+   "title": "How we achieve architecture hiding"
+  },
+  {
+   "startTime": 2109.45,
+   "title": "Technique"
+  },
+  {
+   "startTime": 2172.17,
+   "title": "Cost"
+  },
+  {
+   "startTime": 2205.31,
+   "title": "5. Proof of safeguards"
+  },
+  {
+   "startTime": 2343.82,
+   "title": "6. Techniques for a more efficient protocol"
+  },
+  {
+   "startTime": 2831.12,
+   "title": "7. Techniques for floating-point computations"
+  },
+  {
+   "startTime": 3051.72,
+   "title": "8. Trusting Claude’s work"
+  },
+  {
+   "startTime": 3306.3,
+   "title": "9. Limitations and open problems"
+  },
+  {
+   "startTime": 3490.72,
+   "title": "Footnotes"
+  },
+  {
+   "startTime": 3496.4,
+   "title": "Outro"
+  }
+ ]
+}

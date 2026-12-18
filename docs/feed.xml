@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 20:53:21 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:49:09 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,184 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
+      <itunes:title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-morgan-stanley-works-with-claude/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/morgan-stanley-works-with-claude</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.
+
+Source: https://claude.com/resources/articles/morgan-stanley-works-with-claude
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• Morgan Stanley (opens in new tab): https://www.morganstanley.com/
+• Claude-powered agents (opens in new tab): https://claude.com/solutions/agents
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-morgan-stanley-works-with-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/morgan-stanley-works-with-claude">https://claude.com/resources/articles/morgan-stanley-works-with-claude</a><br/><strong>Published:</strong> December 18, 2026 · Claude Blog<br/><strong>Length:</strong> 507 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.morganstanley.com/">Morgan Stanley (opens in new tab)</a></li><li><a href="https://claude.com/solutions/agents">Claude-powered agents (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-morgan-stanley-works-with-claude/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-18-morgan-stanley-works-with-claude.mp3" length="3031398" type="audio/mpeg"/>
+      <itunes:duration>280</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-18-morgan-stanley-works-with-claude.jpg?v=3eca1cb9"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-morgan-stanley-works-with-claude.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-18-morgan-stanley-works-with-claude.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</itunes:subtitle>
+      <itunes:summary>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.
+
+Source: https://claude.com/resources/articles/morgan-stanley-works-with-claude
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• Morgan Stanley (opens in new tab): https://www.morganstanley.com/
+• Claude-powered agents (opens in new tab): https://claude.com/solutions/agents
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-morgan-stanley-works-with-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>222</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-morgan-stanley-works-with-claude.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-morgan-stanley-works-with-claude.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
+      <itunes:title>Claude Blog: Salesforce’s Meir Amiel on why safeguards belong in architecture</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.
+
+Source: https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• Enterprise Frontier Safeguards (opens in new tab): https://www.anthropic.com/news/enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Salesforce&#x27;s Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture">https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</a><br/><strong>Published:</strong> December 18, 2026 · Claude Blog<br/><strong>Length:</strong> 763 words · 5 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/news/enterprise-frontier-safeguards">Enterprise Frontier Safeguards (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.mp3" length="3590652" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.jpg?v=8949dab5"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.</itunes:subtitle>
+      <itunes:summary>Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.
+
+Source: https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• Enterprise Frontier Safeguards (opens in new tab): https://www.anthropic.com/news/enterprise-frontier-safeguards
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>223</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Seven security projects for defenders to start now</title>
+      <itunes:title>Claude Blog: Seven security projects for defenders to start now</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-seven-security-projects-defenders-start-now/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/seven-security-projects-defenders-start-now</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Source: https://claude.com/resources/articles/seven-security-projects-defenders-start-now
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• first post (opens in new tab): https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition
+• threat intelligence report (opens in new tab): https://www.anthropic.com/threat-intelligence-report-september-2026
+• deliberately target (opens in new tab): https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026
+• OCSF (opens in new tab): https://ocsf.io/
+• all security-critical logs (opens in new tab): https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity
+• asset inventory guidance (opens in new tab): https://www.ic3.gov/CSA/2025/250813.pdf
+• actively targeting (opens in new tab): https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf
+• recommend (opens in new tab): https://claude.com/blog/preparing-your-security-program-for-ai-accelerated-offense
+• worth considering again (opens in new tab): https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects
+• Data Breach Investigations Report (opens in new tab): https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf
+• Project Glasswing (opens in new tab): https://www.anthropic.com/research/glasswing-initial-update
+• Source (opens in new tab): https://red.anthropic.com/2026/cvd/
+• EPSS (opens in new tab): https://www.first.org/epss/
+• SSVC (opens in new tab): https://www.cisa.gov/resources-tools/resources/stakeholder-specific-vulnerability-categorization-ssvc
+• CVSS (opens in new tab): https://www.first.org/cvss/
+• Source (opens in new tab): https://claude.com/resources/articles/using-llms-to-secure-source-code
+• nearly 29% (opens in new tab): https://www.vulncheck.com/blog/state-of-exploitation-2026
+• Claude Security plugin (opens in new tab): https://claude.com/marketplace/plugins/claude-security
+• fastest quarter of cases (opens in new tab): https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report
+• 29 minutes on average (opens in new tab): https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/
+• Defense Access (opens in new tab): https://www.anthropic.com/news/cyber-verification-program
+• CISA's tabletop packages (opens in new tab): https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages
+• NIST SP 800-61 Rev. 3 (opens in new tab): https://csrc.nist.gov/pubs/sp/800/61/r3/final
+• strongly supporting (opens in new tab): https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+• joint statement with OpenAI (opens in new tab): https://www.anthropic.com/news/joint-statement-cryptography
+• NSA's guidance (opens in new tab): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+• crypto agility (opens in new tab): https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final
+• favor defense (opens in new tab): https://www.anthropic.com/news/anthropic-cyber-mission
+• cyber-defenders@anthropic.com: mailto:cyber-defenders@anthropic.com
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-seven-security-projects-defenders-start-now/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/seven-security-projects-defenders-start-now">https://claude.com/resources/articles/seven-security-projects-defenders-start-now</a><br/><strong>Published:</strong> December 18, 2026 · Claude Blog<br/><strong>Length:</strong> 2,900 words · 20 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition">first post (opens in new tab)</a></li><li><a href="https://www.anthropic.com/threat-intelligence-report-september-2026">threat intelligence report (opens in new tab)</a></li><li><a href="https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026">deliberately target (opens in new tab)</a></li><li><a href="https://ocsf.io/">OCSF (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity">all security-critical logs (opens in new tab)</a></li><li><a href="https://www.ic3.gov/CSA/2025/250813.pdf">asset inventory guidance (opens in new tab)</a></li><li><a href="https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf">actively targeting (opens in new tab)</a></li><li><a href="https://claude.com/blog/preparing-your-security-program-for-ai-accelerated-offense">recommend (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects">worth considering again (opens in new tab)</a></li><li><a href="https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf">Data Breach Investigations Report (opens in new tab)</a></li><li><a href="https://www.anthropic.com/research/glasswing-initial-update">Project Glasswing (opens in new tab)</a></li><li><a href="https://red.anthropic.com/2026/cvd/">Source (opens in new tab)</a></li><li><a href="https://www.first.org/epss/">EPSS (opens in new tab)</a></li><li><a href="https://www.cisa.gov/resources-tools/resources/stakeholder-specific-vulnerability-categorization-ssvc">SSVC (opens in new tab)</a></li><li><a href="https://www.first.org/cvss/">CVSS (opens in new tab)</a></li><li><a href="https://claude.com/resources/articles/using-llms-to-secure-source-code">Source (opens in new tab)</a></li><li><a href="https://www.vulncheck.com/blog/state-of-exploitation-2026">nearly 29% (opens in new tab)</a></li><li><a href="https://claude.com/marketplace/plugins/claude-security">Claude Security plugin (opens in new tab)</a></li><li><a href="https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report">fastest quarter of cases (opens in new tab)</a></li><li><a href="https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/">29 minutes on average (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Defense Access (opens in new tab)</a></li><li><a href="https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages">CISA&#x27;s tabletop packages (opens in new tab)</a></li><li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST SP 800-61 Rev. 3 (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">strongly supporting (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/joint-statement-cryptography">joint statement with OpenAI (opens in new tab)</a></li><li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA&#x27;s guidance (opens in new tab)</a></li><li><a href="https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final">crypto agility (opens in new tab)</a></li><li><a href="https://www.anthropic.com/news/anthropic-cyber-mission">favor defense (opens in new tab)</a></li><li><a href="mailto:cyber-defenders@anthropic.com">cyber-defenders@anthropic.com</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-seven-security-projects-defenders-start-now/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.mp3" length="10414886" type="audio/mpeg"/>
+      <itunes:duration>1202</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.jpg?v=19f54966"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.</itunes:subtitle>
+      <itunes:summary>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.
+
+Source: https://claude.com/resources/articles/seven-security-projects-defenders-start-now
+Published December 18, 2026 · Claude Blog
+
+Links referenced in the post:
+• first post (opens in new tab): https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition
+• threat intelligence report (opens in new tab): https://www.anthropic.com/threat-intelligence-report-september-2026
+• deliberately target (opens in new tab): https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026
+• OCSF (opens in new tab): https://ocsf.io/
+• all security-critical logs (opens in new tab): https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity
+• asset inventory guidance (opens in new tab): https://www.ic3.gov/CSA/2025/250813.pdf
+• actively targeting (opens in new tab): https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf
+• recommend (opens in new tab): https://claude.com/blog/preparing-your-security-program-for-ai-accelerated-offense
+• worth considering again (opens in new tab): https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects
+• Data Breach Investigations Report (opens in new tab): https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf
+• Project Glasswing (opens in new tab): https://www.anthropic.com/research/glasswing-initial-update
+• Source (opens in new tab): https://red.anthropic.com/2026/cvd/
+• EPSS (opens in new tab): https://www.first.org/epss/
+• SSVC (opens in new tab): https://www.cisa.gov/resources-tools/resources/stakeholder-specific-vulnerability-categorization-ssvc
+• CVSS (opens in new tab): https://www.first.org/cvss/
+• Source (opens in new tab): https://claude.com/resources/articles/using-llms-to-secure-source-code
+• nearly 29% (opens in new tab): https://www.vulncheck.com/blog/state-of-exploitation-2026
+• Claude Security plugin (opens in new tab): https://claude.com/marketplace/plugins/claude-security
+• fastest quarter of cases (opens in new tab): https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report
+• 29 minutes on average (opens in new tab): https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/
+• Defense Access (opens in new tab): https://www.anthropic.com/news/cyber-verification-program
+• CISA's tabletop packages (opens in new tab): https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages
+• NIST SP 800-61 Rev. 3 (opens in new tab): https://csrc.nist.gov/pubs/sp/800/61/r3/final
+• strongly supporting (opens in new tab): https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+• joint statement with OpenAI (opens in new tab): https://www.anthropic.com/news/joint-statement-cryptography
+• NSA's guidance (opens in new tab): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+• crypto agility (opens in new tab): https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final
+• favor defense (opens in new tab): https://www.anthropic.com/news/anthropic-cyber-mission
+• cyber-defenders@anthropic.com: mailto:cyber-defenders@anthropic.com
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-18-seven-security-projects-defenders-start-now/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>224</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Claude Blog: How T-Mobile uses Claude to reimagine the customer experience</title>
       <itunes:title>Claude Blog: How T-Mobile uses Claude to reimagine the customer experience</itunes:title>
@@ -297,6 +475,124 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>220</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Progress on FlashProve : New features and improved efficiency</title>
+      <itunes:title>Research: Progress on FlashProve : New features and improved efficiency</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-17-progress-on-flashprove/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/progress-on-flashprove</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
+
+Source: https://www.anthropic.com/research/progress-on-flashprove
+Published December 17, 2026 · Anthropic Research · by Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
+
+Links referenced in the post:
+• FlashProve: https://www.anthropic.com/research/provable-inference
+• FlashProve: https://github.com/anthropics/FlashProve
+• swaps the model: https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution
+• data can be exfiltrated in replies: https://arxiv.org/abs/2511.02620
+• Aeneas: https://github.com/AeneasVerif/aeneas
+• random oracle: https://en.wikipedia.org/wiki/Random_oracle
+• earlier experiments: https://arxiv.org/abs/2511.20621
+• Section 3: https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference
+• Section 4: https://www.anthropic.com/research/progress-on-flashprove#4-architecture-hiding
+• zkLLM: https://arxiv.org/abs/2404.16109
+• zkGPT: https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf
+• order is not fixed: https://arxiv.org/abs/2506.09501
+• bit-exact reproducibility with small overhead: https://arxiv.org/abs/2606.00279
+• 3-bit models do not: https://arxiv.org/abs/2403.15447
+• even to 8 bits: https://arxiv.org/abs/2405.18137
+• Section 7: https://www.anthropic.com/research/progress-on-flashprove#7-techniques-for-floating-point-computations
+• Section 5: https://www.anthropic.com/research/progress-on-flashprove#5-proof-of-safeguards
+• IUCR23: https://arxiv.org/pdf/2312.06674
+• STMW25: https://arxiv.org/pdf/2501.18837
+• AB16: https://arxiv.org/pdf/1610.01644
+• CWWP26: https://arxiv.org/pdf/2601.04603
+• KEWC26: https://arxiv.org/pdf/2601.11516
+• PHHP23: https://arxiv.org/pdf/2308.07308
+• Section 2: https://www.anthropic.com/research/progress-on-flashprove#2-performance
+• LFKN92: https://lance.fortnow.com/papers/files/ip.pdf
+• CFW26: https://eprint.iacr.org/2026/391.pdf
+• RRR16: https://eccc.weizmann.ac.il/report/2016/061/revision/2/download
+• BFLS91: https://www.cs.bu.edu/fac/lnd/pdf/bfls.pdf
+• S19: https://eprint.iacr.org/2019/550.pdf
+• CHMMVW20: https://eprint.iacr.org/2019/1047
+• COS20: https://eprint.iacr.org/2019/1076.pdf
+• CY24: https://snargsbook.org/
+• bf16: https://en.wikipedia.org/wiki/Bfloat16_floating-point_format
+• Section 6: https://www.anthropic.com/research/progress-on-flashprove#6-techniques-for-a-more-efficient-protocol
+• CH24: https://eprint.iacr.org/2024/1548
+• GWHD25: https://eprint.iacr.org/2025/316
+• is also a bound on each of them: https://eprint.iacr.org/2026/1356
+• audit tool: https://github.com/anthropics/FlashProve/blob/main/readable/spec/STATEMENTS.html
+• Bar01: https://www.boazbarak.org/Papers/nonbb.pdf
+• GK03: https://eprint.iacr.org/2003/034
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-17-progress-on-flashprove/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>FlashProve is our open-source research prototype for proving that an AI provider&#x27;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/progress-on-flashprove">https://www.anthropic.com/research/progress-on-flashprove</a><br/><strong>Published:</strong> December 17, 2026 · Anthropic Research<br/><strong>Authors:</strong> Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)<br/><strong>Length:</strong> 7,887 words · 58 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/provable-inference">FlashProve</a></li><li><a href="https://github.com/anthropics/FlashProve">FlashProve</a></li><li><a href="https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution">swaps the model</a></li><li><a href="https://arxiv.org/abs/2511.02620">data can be exfiltrated in replies</a></li><li><a href="https://github.com/AeneasVerif/aeneas">Aeneas</a></li><li><a href="https://en.wikipedia.org/wiki/Random_oracle">random oracle</a></li><li><a href="https://arxiv.org/abs/2511.20621">earlier experiments</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference">Section 3</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#4-architecture-hiding">Section 4</a></li><li><a href="https://arxiv.org/abs/2404.16109">zkLLM</a></li><li><a href="https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf">zkGPT</a></li><li><a href="https://arxiv.org/abs/2506.09501">order is not fixed</a></li><li><a href="https://arxiv.org/abs/2606.00279">bit-exact reproducibility with small overhead</a></li><li><a href="https://arxiv.org/abs/2403.15447">3-bit models do not</a></li><li><a href="https://arxiv.org/abs/2405.18137">even to 8 bits</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#7-techniques-for-floating-point-computations">Section 7</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#5-proof-of-safeguards">Section 5</a></li><li><a href="https://arxiv.org/pdf/2312.06674">IUCR23</a></li><li><a href="https://arxiv.org/pdf/2501.18837">STMW25</a></li><li><a href="https://arxiv.org/pdf/1610.01644">AB16</a></li><li><a href="https://arxiv.org/pdf/2601.04603">CWWP26</a></li><li><a href="https://arxiv.org/pdf/2601.11516">KEWC26</a></li><li><a href="https://arxiv.org/pdf/2308.07308">PHHP23</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#2-performance">Section 2</a></li><li><a href="https://lance.fortnow.com/papers/files/ip.pdf">LFKN92</a></li><li><a href="https://eprint.iacr.org/2026/391.pdf">CFW26</a></li><li><a href="https://eccc.weizmann.ac.il/report/2016/061/revision/2/download">RRR16</a></li><li><a href="https://www.cs.bu.edu/fac/lnd/pdf/bfls.pdf">BFLS91</a></li><li><a href="https://eprint.iacr.org/2019/550.pdf">S19</a></li><li><a href="https://eprint.iacr.org/2019/1047">CHMMVW20</a></li><li><a href="https://eprint.iacr.org/2019/1076.pdf">COS20</a></li><li><a href="https://snargsbook.org/">CY24</a></li><li><a href="https://en.wikipedia.org/wiki/Bfloat16_floating-point_format">bf16</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#6-techniques-for-a-more-efficient-protocol">Section 6</a></li><li><a href="https://eprint.iacr.org/2024/1548">CH24</a></li><li><a href="https://eprint.iacr.org/2025/316">GWHD25</a></li><li><a href="https://eprint.iacr.org/2026/1356">is also a bound on each of them</a></li><li><a href="https://github.com/anthropics/FlashProve/blob/main/readable/spec/STATEMENTS.html">audit tool</a></li><li><a href="https://www.boazbarak.org/Papers/nonbb.pdf">Bar01</a></li><li><a href="https://eprint.iacr.org/2003/034">GK03</a></li><li><a href="https://eprint.iacr.org/2003/150">CGH04</a></li><li><a href="https://eprint.iacr.org/2019/997">BBHMR19</a></li><li><a href="https://research.aalto.fi/files/219448954/Simple_Attacks_against_Extended_Fiat-Shamir.pdf">BHK26</a></li><li><a href="https://eprint.iacr.org/2025/118">KRS25</a></li><li><a href="https://eprint.iacr.org/2026/1838.pdf">Fen26</a></li><li><a href="https://www.anthropic.com/research/progress-on-flashprove#8-trusting-claudes-work">Section 8</a></li><li><a href="https://www.lesswrong.com/posts/uWYk7MM9hAf9GEbGe/auditor-in-a-box-tools-for-third-party-auditing">earlier proposal</a></li><li><a href="https://eprint.iacr.org/2017/203">BRSV17</a></li><li><a href="https://arxiv.org/abs/2504.09971">KSW25</a></li><li><a href="https://amododesign.com/notes/2026-11-24-memory-accounting/">memory accounting</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-17-progress-on-flashprove/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-17-progress-on-flashprove.mp3" length="28896637" type="audio/mpeg"/>
+      <itunes:duration>3519</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-17-progress-on-flashprove.jpg?v=f101d9da"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-17-progress-on-flashprove.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-17-progress-on-flashprove.json" type="application/json+chapters"/>
+      <itunes:author>Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)</itunes:author>
+      <itunes:subtitle>FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.</itunes:subtitle>
+      <itunes:summary>FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
+
+Source: https://www.anthropic.com/research/progress-on-flashprove
+Published December 17, 2026 · Anthropic Research · by Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
+
+Links referenced in the post:
+• FlashProve: https://www.anthropic.com/research/provable-inference
+• FlashProve: https://github.com/anthropics/FlashProve
+• swaps the model: https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution
+• data can be exfiltrated in replies: https://arxiv.org/abs/2511.02620
+• Aeneas: https://github.com/AeneasVerif/aeneas
+• random oracle: https://en.wikipedia.org/wiki/Random_oracle
+• earlier experiments: https://arxiv.org/abs/2511.20621
+• Section 3: https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference
+• Section 4: https://www.anthropic.com/research/progress-on-flashprove#4-architecture-hiding
+• zkLLM: https://arxiv.org/abs/2404.16109
+• zkGPT: https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf
+• order is not fixed: https://arxiv.org/abs/2506.09501
+• bit-exact reproducibility with small overhead: https://arxiv.org/abs/2606.00279
+• 3-bit models do not: https://arxiv.org/abs/2403.15447
+• even to 8 bits: https://arxiv.org/abs/2405.18137
+• Section 7: https://www.anthropic.com/research/progress-on-flashprove#7-techniques-for-floating-point-computations
+• Section 5: https://www.anthropic.com/research/progress-on-flashprove#5-proof-of-safeguards
+• IUCR23: https://arxiv.org/pdf/2312.06674
+• STMW25: https://arxiv.org/pdf/2501.18837
+• AB16: https://arxiv.org/pdf/1610.01644
+• CWWP26: https://arxiv.org/pdf/2601.04603
+• KEWC26: https://arxiv.org/pdf/2601.11516
+• PHHP23: https://arxiv.org/pdf/2308.07308
+• Section 2: https://www.anthropic.com/research/progress-on-flashprove#2-performance
+• LFKN92: https://lance.fortnow.com/papers/files/ip.pdf
+• CFW26: https://eprint.iacr.org/2026/391.pdf
+• RRR16: https://eccc.weizmann.ac.il/report/2016/061/revision/2/download
+• BFLS91: https://www.cs.bu.edu/fac/lnd/pdf/bfls.pdf
+• S19: https://eprint.iacr.org/2019/550.pdf
+• CHMMVW20: https://eprint.iacr.org/2019/1047
+• COS20: https://eprint.iacr.org/2019/1076.pdf
+• CY24: https://snargsbook.org/
+• bf16: https://en.wikipedia.org/wiki/Bfloat16_floating-point_format
+• Section 6: https://www.anthropic.com/research/progress-on-flashprove#6-techniques-for-a-more-efficient-protocol
+• CH24: https://eprint.iacr.org/2024/1548
+• GWHD25: https://eprint.iacr.org/2025/316
+• is also a bound on each of them: https://eprint.iacr.org/2026/1356
+• audit tool: https://github.com/anthropics/FlashProve/blob/main/readable/spec/STATEMENTS.html
+• Bar01: https://www.boazbarak.org/Papers/nonbb.pdf
+• GK03: https://eprint.iacr.org/2003/034
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-17-progress-on-flashprove/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>221</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-17-progress-on-flashprove.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-17-progress-on-flashprove.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Advancing the Model Hardware Standard with Arm</title>

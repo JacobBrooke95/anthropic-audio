@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 95.24,
+   "title": "Investigating breaks in finance"
+  },
+  {
+   "startTime": 163.62,
+   "title": "Applying agents across fund administration"
+  },
+  {
+   "startTime": 255.88,
+   "title": "Outro"
+  }
+ ]
+}

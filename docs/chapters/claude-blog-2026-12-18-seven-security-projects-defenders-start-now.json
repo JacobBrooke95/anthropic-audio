@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 95.18,
+   "title": "1. Build observability that agents can use"
+  },
+  {
+   "startTime": 228.32,
+   "title": "2. Build an evergreen estate map"
+  },
+  {
+   "startTime": 345.23,
+   "title": "3. Design infrastructure for resilience and flexibility"
+  },
+  {
+   "startTime": 476.65,
+   "title": "4. Shorten vulnerability and patch timelines"
+  },
+  {
+   "startTime": 736.05,
+   "title": "5. Require A I security review and threat modeling on every change"
+  },
+  {
+   "startTime": 824.74,
+   "title": "6. Plan for faster, overlapping incidents"
+  },
+  {
+   "startTime": 987.8,
+   "title": "7. Accelerate the move to post-quantum cryptography"
+  },
+  {
+   "startTime": 1090.54,
+   "title": "Kick these off now"
+  },
+  {
+   "startTime": 1180.91,
+   "title": "Outro"
+  }
+ ]
+}

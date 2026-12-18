@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:11.159
+This is Anthropic, Read Aloud. Today: Morgan Stanley works with Claude to investigate financial differences and help fund administration.
+
+2
+00:00:12.459 --> 00:00:18.329
+Morgan Stanley works with Claude to investigate financial differences and help fund administration.
+
+3
+00:00:18.779 --> 00:00:30.574
+Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.
+
+4
+00:00:31.024 --> 00:00:35.109
+From Claude Blog, published December 18, 2026.
+
+5
+00:00:36.109 --> 00:00:53.892
+When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an A I agent that helps them investigate.
+
+6
+00:00:54.012 --> 00:01:05.317
+The first month it was used, the agent processed 18000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
+
+7
+00:01:05.767 --> 00:01:28.394
+Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes.
+
+8
+00:01:28.514 --> 00:01:34.440
+In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
+
+9
+00:01:35.240 --> 00:01:37.142
+Investigating breaks in finance.
+
+10
+00:01:37.592 --> 00:01:57.527
+In under five months, Morgan Stanley worked with Anthropic to develop an agent using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions.
+
+11
+00:01:57.647 --> 00:02:03.508
+Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
+
+12
+00:02:03.958 --> 00:02:14.108
+Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
+
+13
+00:02:14.558 --> 00:02:27.056
+"We're no longer talking about what A I might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley.
+
+14
+00:02:27.176 --> 00:02:42.824
+"Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way, solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
+
+15
+00:02:43.624 --> 00:02:46.287
+Applying agents across fund administration.
+
+16
+00:02:46.737 --> 00:03:04.429
+Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly 1 dollarstrillion in assets under administration.
+
+17
+00:03:04.549 --> 00:03:17.318
+The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
+
+18
+00:03:17.768 --> 00:03:29.031
+As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
+
+19
+00:03:29.481 --> 00:03:45.534
+"A I agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work.
+
+20
+00:03:45.654 --> 00:03:59.521
+With Claude, we can start to break that link, absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
+
+21
+00:03:59.971 --> 00:04:14.880
+Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
+
+22
+00:04:15.880 --> 00:04:35.605
+That was Morgan Stanley works with Claude to investigate financial differences and help fund administration, from Claude Blog, published December 18, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

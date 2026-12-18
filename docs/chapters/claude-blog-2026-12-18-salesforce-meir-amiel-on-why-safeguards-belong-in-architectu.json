@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 75.61,
+   "title": "How do more capable models change what you need from the systems around them?"
+  },
+  {
+   "startTime": 94.01,
+   "title": "Why did Salesforce work with Anthropic on safeguards for frontier models?"
+  },
+  {
+   "startTime": 134.71,
+   "title": "What’s different about Enterprise Frontier Safeguards?"
+  },
+  {
+   "startTime": 187.64,
+   "title": "Why prioritize safeguards right now?"
+  },
+  {
+   "startTime": 223.41,
+   "title": "What would you tell other security leaders weighing frontier A I right now?"
+  },
+  {
+   "startTime": 265.19,
+   "title": "What do you want to make possible next?"
+  },
+  {
+   "startTime": 328.39,
+   "title": "Outro"
+  }
+ ]
+}

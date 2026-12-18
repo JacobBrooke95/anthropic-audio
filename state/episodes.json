@@ -6407,6 +6407,38 @@
       "updated": "2026-12-17T20:53:11+00:00",
       "slug": "claude-blog-2026-12-17-offer-zero-data-retention-with-enterprise-frontier-safeguard",
       "episode": 220
+    },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "first_seen": "2026-12-18T20:23:36+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-18T20:23:36+00:00",
+      "slug": "research-2026-12-17-progress-on-flashprove",
+      "episode": 221
+    },
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+      "first_seen": "2026-12-18T20:28:00+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-18T20:28:00+00:00",
+      "slug": "claude-blog-2026-12-18-morgan-stanley-works-with-claude",
+      "episode": 222
+    },
+    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
+      "first_seen": "2026-12-18T20:32:15+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-18T20:32:15+00:00",
+      "slug": "claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu",
+      "episode": 223
+    },
+    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+      "first_seen": "2026-12-18T20:48:19+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-18T20:48:19+00:00",
+      "slug": "claude-blog-2026-12-18-seven-security-projects-defenders-start-now",
+      "episode": 224
     }
   },
   "episodes": [
@@ -19233,8 +19265,424 @@
       "created": "2026-12-17T20:53:11+00:00",
       "hero": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-17-progress-on-flashprove",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "source": "research",
+      "title": "Progress on FlashProve : New features and improved efficiency",
+      "subtitle": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        "Alex Allain (Anthropic)",
+        "Alessandro Chiesa (EPFL",
+        "StarkWare)",
+        "Miranda Christ (MIT",
+        "RESI)",
+        "Rahul Dalal (Anthropic)",
+        "Giacomo Fenzi (EPFL)",
+        "Ben Mayer (Anthropic Fellows Program",
+        "MIT)",
+        "Roy Rinberg (Anthropic)",
+        "Guy Weissenberg (EPFL)"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "FlashProve",
+          "href": "https://www.anthropic.com/research/provable-inference"
+        },
+        {
+          "text": "FlashProve",
+          "href": "https://github.com/anthropics/FlashProve"
+        },
+        {
+          "text": "swaps the model",
+          "href": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
+        },
+        {
+          "text": "data can be exfiltrated in replies",
+          "href": "https://arxiv.org/abs/2511.02620"
+        },
+        {
+          "text": "Aeneas",
+          "href": "https://github.com/AeneasVerif/aeneas"
+        },
+        {
+          "text": "random oracle",
+          "href": "https://en.wikipedia.org/wiki/Random_oracle"
+        },
+        {
+          "text": "earlier experiments",
+          "href": "https://arxiv.org/abs/2511.20621"
+        },
+        {
+          "text": "Section 3",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference"
+        },
+        {
+          "text": "Section 4",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#4-architecture-hiding"
+        },
+        {
+          "text": "zkLLM",
+          "href": "https://arxiv.org/abs/2404.16109"
+        },
+        {
+          "text": "zkGPT",
+          "href": "https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf"
+        },
+        {
+          "text": "order is not fixed",
+          "href": "https://arxiv.org/abs/2506.09501"
+        },
+        {
+          "text": "bit-exact reproducibility with small overhead",
+          "href": "https://arxiv.org/abs/2606.00279"
+        },
+        {
+          "text": "3-bit models do not",
+          "href": "https://arxiv.org/abs/2403.15447"
+        },
+        {
+          "text": "even to 8 bits",
+          "href": "https://arxiv.org/abs/2405.18137"
+        },
+        {
+          "text": "Section 7",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#7-techniques-for-floating-point-computations"
+        },
+        {
+          "text": "Section 5",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#5-proof-of-safeguards"
+        },
+        {
+          "text": "IUCR23",
+          "href": "https://arxiv.org/pdf/2312.06674"
+        },
+        {
+          "text": "STMW25",
+          "href": "https://arxiv.org/pdf/2501.18837"
+        },
+        {
+          "text": "AB16",
+          "href": "https://arxiv.org/pdf/1610.01644"
+        },
+        {
+          "text": "CWWP26",
+          "href": "https://arxiv.org/pdf/2601.04603"
+        },
+        {
+          "text": "KEWC26",
+          "href": "https://arxiv.org/pdf/2601.11516"
+        },
+        {
+          "text": "PHHP23",
+          "href": "https://arxiv.org/pdf/2308.07308"
+        },
+        {
+          "text": "Section 2",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#2-performance"
+        },
+        {
+          "text": "LFKN92",
+          "href": "https://lance.fortnow.com/papers/files/ip.pdf"
+        },
+        {
+          "text": "CFW26",
+          "href": "https://eprint.iacr.org/2026/391.pdf"
+        },
+        {
+          "text": "RRR16",
+          "href": "https://eccc.weizmann.ac.il/report/2016/061/revision/2/download"
+        },
+        {
+          "text": "BFLS91",
+          "href": "https://www.cs.bu.edu/fac/lnd/pdf/bfls.pdf"
+        },
+        {
+          "text": "S19",
+          "href": "https://eprint.iacr.org/2019/550.pdf"
+        },
+        {
+          "text": "CHMMVW20",
+          "href": "https://eprint.iacr.org/2019/1047"
+        },
+        {
+          "text": "COS20",
+          "href": "https://eprint.iacr.org/2019/1076.pdf"
+        },
+        {
+          "text": "CY24",
+          "href": "https://snargsbook.org/"
+        },
+        {
+          "text": "bf16",
+          "href": "https://en.wikipedia.org/wiki/Bfloat16_floating-point_format"
+        },
+        {
+          "text": "Section 6",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#6-techniques-for-a-more-efficient-protocol"
+        },
+        {
+          "text": "CH24",
+          "href": "https://eprint.iacr.org/2024/1548"
+        },
+        {
+          "text": "GWHD25",
+          "href": "https://eprint.iacr.org/2025/316"
+        },
+        {
+          "text": "is also a bound on each of them",
+          "href": "https://eprint.iacr.org/2026/1356"
+        },
+        {
+          "text": "audit tool",
+          "href": "https://github.com/anthropics/FlashProve/blob/main/readable/spec/STATEMENTS.html"
+        },
+        {
+          "text": "Bar01",
+          "href": "https://www.boazbarak.org/Papers/nonbb.pdf"
+        },
+        {
+          "text": "GK03",
+          "href": "https://eprint.iacr.org/2003/034"
+        },
+        {
+          "text": "CGH04",
+          "href": "https://eprint.iacr.org/2003/150"
+        },
+        {
+          "text": "BBHMR19",
+          "href": "https://eprint.iacr.org/2019/997"
+        },
+        {
+          "text": "BHK26",
+          "href": "https://research.aalto.fi/files/219448954/Simple_Attacks_against_Extended_Fiat-Shamir.pdf"
+        },
+        {
+          "text": "KRS25",
+          "href": "https://eprint.iacr.org/2025/118"
+        },
+        {
+          "text": "Fen26",
+          "href": "https://eprint.iacr.org/2026/1838.pdf"
+        },
+        {
+          "text": "Section 8",
+          "href": "https://www.anthropic.com/research/progress-on-flashprove#8-trusting-claudes-work"
+        },
+        {
+          "text": "earlier proposal",
+          "href": "https://www.lesswrong.com/posts/uWYk7MM9hAf9GEbGe/auditor-in-a-box-tools-for-third-party-auditing"
+        },
+        {
+          "text": "BRSV17",
+          "href": "https://eprint.iacr.org/2017/203"
+        },
+        {
+          "text": "KSW25",
+          "href": "https://arxiv.org/abs/2504.09971"
+        },
+        {
+          "text": "memory accounting",
+          "href": "https://amododesign.com/notes/2026-11-24-memory-accounting/"
+        }
+      ],
+      "word_count": 7887,
+      "duration": 3519.334263,
+      "bytes": 28896637,
+      "episode": 221,
+      "created": "2026-12-18T20:23:36+00:00",
+      "hero": "https://assets.claude.com/1d2f095815c4d25fa91047a862811bba97339ab6.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-18-morgan-stanley-works-with-claude",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "source": "claude-blog",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "subtitle": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "date": "2026-12-18T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Morgan Stanley (opens in new tab)",
+          "href": "https://www.morganstanley.com/"
+        },
+        {
+          "text": "Claude-powered agents (opens in new tab)",
+          "href": "https://claude.com/solutions/agents"
+        }
+      ],
+      "word_count": 507,
+      "duration": 279.554626,
+      "bytes": 3031398,
+      "episode": 222,
+      "created": "2026-12-18T20:28:00+00:00",
+      "hero": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "source": "claude-blog",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "subtitle": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.",
+      "date": "2026-12-18T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Enterprise Frontier Safeguards (opens in new tab)",
+          "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+        }
+      ],
+      "word_count": 763,
+      "duration": 350.429297,
+      "bytes": 3590652,
+      "episode": 223,
+      "created": "2026-12-18T20:32:15+00:00",
+      "hero": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-18-seven-security-projects-defenders-start-now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "source": "claude-blog",
+      "title": "Seven security projects for defenders to start now",
+      "subtitle": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "date": "2026-12-18T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "first post (opens in new tab)",
+          "href": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+        },
+        {
+          "text": "threat intelligence report (opens in new tab)",
+          "href": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+        },
+        {
+          "text": "deliberately target (opens in new tab)",
+          "href": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026"
+        },
+        {
+          "text": "OCSF (opens in new tab)",
+          "href": "https://ocsf.io/"
+        },
+        {
+          "text": "all security-critical logs (opens in new tab)",
+          "href": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity"
+        },
+        {
+          "text": "asset inventory guidance (opens in new tab)",
+          "href": "https://www.ic3.gov/CSA/2025/250813.pdf"
+        },
+        {
+          "text": "actively targeting (opens in new tab)",
+          "href": "https://services.google.com/fh/files/misc/m-trends-2026-executive-edition-en.pdf"
+        },
+        {
+          "text": "recommend (opens in new tab)",
+          "href": "https://claude.com/blog/preparing-your-security-program-for-ai-accelerated-offense"
+        },
+        {
+          "text": "worth considering again (opens in new tab)",
+          "href": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects"
+        },
+        {
+          "text": "Data Breach Investigations Report (opens in new tab)",
+          "href": "https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf"
+        },
+        {
+          "text": "Project Glasswing (opens in new tab)",
+          "href": "https://www.anthropic.com/research/glasswing-initial-update"
+        },
+        {
+          "text": "Source (opens in new tab)",
+          "href": "https://red.anthropic.com/2026/cvd/"
+        },
+        {
+          "text": "EPSS (opens in new tab)",
+          "href": "https://www.first.org/epss/"
+        },
+        {
+          "text": "SSVC (opens in new tab)",
+          "href": "https://www.cisa.gov/resources-tools/resources/stakeholder-specific-vulnerability-categorization-ssvc"
+        },
+        {
+          "text": "CVSS (opens in new tab)",
+          "href": "https://www.first.org/cvss/"
+        },
+        {
+          "text": "Source (opens in new tab)",
+          "href": "https://claude.com/resources/articles/using-llms-to-secure-source-code"
+        },
+        {
+          "text": "nearly 29% (opens in new tab)",
+          "href": "https://www.vulncheck.com/blog/state-of-exploitation-2026"
+        },
+        {
+          "text": "Claude Security plugin (opens in new tab)",
+          "href": "https://claude.com/marketplace/plugins/claude-security"
+        },
+        {
+          "text": "fastest quarter of cases (opens in new tab)",
+          "href": "https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report"
+        },
+        {
+          "text": "29 minutes on average (opens in new tab)",
+          "href": "https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/"
+        },
+        {
+          "text": "Defense Access (opens in new tab)",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "CISA's tabletop packages (opens in new tab)",
+          "href": "https://www.cisa.gov/resources-tools/services/cisa-tabletop-exercise-packages"
+        },
+        {
+          "text": "NIST SP 800-61 Rev. 3 (opens in new tab)",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+        },
+        {
+          "text": "strongly supporting (opens in new tab)",
+          "href": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "text": "joint statement with OpenAI (opens in new tab)",
+          "href": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "text": "NSA's guidance (opens in new tab)",
+          "href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "text": "crypto agility (opens in new tab)",
+          "href": "https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final"
+        },
+        {
+          "text": "favor defense (opens in new tab)",
+          "href": "https://www.anthropic.com/news/anthropic-cyber-mission"
+        },
+        {
+          "text": "cyber-defenders@anthropic.com",
+          "href": "mailto:cyber-defenders@anthropic.com"
+        }
+      ],
+      "word_count": 2900,
+      "duration": 1202.020635,
+      "bytes": 10414886,
+      "episode": 224,
+      "created": "2026-12-18T20:48:19+00:00",
+      "hero": "https://assets.claude.com/33ca8eb9d7ffd361248245df8bc037e85461a0ed.png?w=1200&h=630&fit=crop",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 221,
+  "next_episode": 225,
   "baseline_date": "2026-08-14"
 }

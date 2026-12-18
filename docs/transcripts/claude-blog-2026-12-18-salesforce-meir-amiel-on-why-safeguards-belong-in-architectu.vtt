@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:09.203
+This is Anthropic, Read Aloud. Today: Salesforce’s Meir Amiel on why safeguards belong in architecture.
+
+2
+00:00:10.503 --> 00:00:14.787
+Salesforce’s Meir Amiel on why safeguards belong in architecture.
+
+3
+00:00:15.237 --> 00:00:22.747
+Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier A I.
+
+4
+00:00:23.197 --> 00:00:27.283
+From Claude Blog, published December 18, 2026.
+
+5
+00:00:28.283 --> 00:00:48.516
+Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance.
+
+6
+00:00:48.636 --> 00:00:59.494
+Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier A I more practical for enterprise use.
+
+7
+00:00:59.944 --> 00:01:14.808
+We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any A I provider.
+
+8
+00:01:15.608 --> 00:01:19.700
+How do more capable models change what you need from the systems around them?
+
+9
+00:01:20.150 --> 00:01:33.214
+These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
+
+10
+00:01:34.014 --> 00:01:38.488
+Why did Salesforce work with Anthropic on safeguards for frontier models?
+
+11
+00:01:38.938 --> 00:01:49.925
+Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
+
+12
+00:01:50.375 --> 00:02:10.641
+We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another.
+
+13
+00:02:10.761 --> 00:02:13.912
+The architecture has to deliver both at equal weight.
+
+14
+00:02:14.712 --> 00:02:17.482
+What’s different about Enterprise Frontier Safeguards?
+
+15
+00:02:17.932 --> 00:02:30.426
+We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
+
+16
+00:02:30.876 --> 00:02:49.948
+One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
+
+17
+00:02:50.398 --> 00:03:06.839
+That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
+
+18
+00:03:07.639 --> 00:03:09.780
+Why prioritize safeguards right now?
+
+19
+00:03:10.230 --> 00:03:27.781
+Everyone sees the generational potential of A I and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
+
+20
+00:03:28.231 --> 00:03:42.609
+That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use A I from the start, so they can capture the upside without introducing unnecessary risk.
+
+21
+00:03:43.409 --> 00:03:47.206
+What would you tell other security leaders weighing frontier A I right now?
+
+22
+00:03:47.656 --> 00:04:04.339
+Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
+
+23
+00:04:04.789 --> 00:04:24.394
+Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
+
+24
+00:04:25.194 --> 00:04:27.050
+What do you want to make possible next?
+
+25
+00:04:27.500 --> 00:04:43.738
+What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier A I because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high.
+
+26
+00:04:43.858 --> 00:04:55.822
+The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
+
+27
+00:04:56.272 --> 00:05:17.689
+There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
+
+28
+00:05:18.139 --> 00:05:24.007
+Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
+
+29
+00:05:24.457 --> 00:05:27.389
+Salesforce Ventures is an investor in Anthropic.
+
+30
+00:05:28.389 --> 00:05:46.479
+That was Salesforce’s Meir Amiel on why safeguards belong in architecture, from Claude Blog, published December 18, 2026. Read the original at claude dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

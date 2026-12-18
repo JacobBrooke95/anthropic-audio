@@ -1,0 +1,137 @@
+{
+ "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+ "source": "claude-blog",
+ "slug": "claude-blog-2026-12-18-salesforce-meir-amiel-on-why-safeguards-belong-in-architectu",
+ "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+ "subtitle": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.",
+ "date": "2026-12-18T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.",
+   "html": "Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use."
+  },
+  {
+   "type": "paragraph",
+   "text": "We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.",
+   "html": "We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s <a href=\"https://www.anthropic.com/news/enterprise-frontier-safeguards\">Enterprise Frontier Safeguards (opens in new tab)</a> will handle customer data, and the questions he&#x27;d ask any AI provider."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "How do more capable models change what you need from the systems around them?",
+   "html": "<strong>How do more capable models change what you need from the systems around them?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.",
+   "html": "These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Why did Salesforce work with Anthropic on safeguards for frontier models?",
+   "html": "<strong>Why did Salesforce work with Anthropic on safeguards for frontier models?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.",
+   "html": "Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines."
+  },
+  {
+   "type": "paragraph",
+   "text": "We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.",
+   "html": "We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn&#x27;t want to solve one problem by creating another. The architecture has to deliver both at equal weight."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What’s different about Enterprise Frontier Safeguards?",
+   "html": "<strong>What’s different about Enterprise Frontier Safeguards?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.",
+   "html": "We&#x27;re part of the Enterprise Frontier Safeguards private beta, and what&#x27;s encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level."
+  },
+  {
+   "type": "paragraph",
+   "text": "One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.",
+   "html": "One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content."
+  },
+  {
+   "type": "paragraph",
+   "text": "That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.",
+   "html": "That&#x27;s meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There&#x27;s still more work to do to meet the full trust expectations of some organizations, but this is an important step forward."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Why prioritize safeguards right now?",
+   "html": "<strong>Why prioritize safeguards right now?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.",
+   "html": "Everyone sees the generational potential of AI and the value it can create for their organizations, so they&#x27;re going to find ways to use it. If we don&#x27;t give customers a trusted path, they&#x27;ll find their own. And that&#x27;s where mistakes can introduce real security, privacy, and compliance risks."
+  },
+  {
+   "type": "paragraph",
+   "text": "That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.",
+   "html": "That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What would you tell other security leaders weighing frontier AI right now?",
+   "html": "<strong>What would you tell other security leaders weighing frontier AI right now?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.",
+   "html": "Don&#x27;t stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised."
+  },
+  {
+   "type": "paragraph",
+   "text": "Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.",
+   "html": "Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "What do you want to make possible next?",
+   "html": "<strong>What do you want to make possible next?</strong>"
+  },
+  {
+   "type": "paragraph",
+   "text": "What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.",
+   "html": "What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence."
+  },
+  {
+   "type": "paragraph",
+   "text": "There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.",
+   "html": "There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust."
+  },
+  {
+   "type": "paragraph",
+   "text": "Learn more about Enterprise Frontier Safeguards (opens in new tab) , now in public beta.",
+   "html": "<em>Learn more about <a href=\"https://www.anthropic.com/news/enterprise-frontier-safeguards\">Enterprise Frontier Safeguards (opens in new tab)</a>, now in public beta.</em>"
+  },
+  {
+   "type": "paragraph",
+   "text": "Salesforce Ventures is an investor in Anthropic.",
+   "html": "<em>Salesforce Ventures is an investor in Anthropic.</em>"
+  }
+ ],
+ "links": [
+  {
+   "text": "Enterprise Frontier Safeguards (opens in new tab)",
+   "href": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+  }
+ ],
+ "word_count": 763,
+ "fetched_at": "2026-12-18T20:28:00+00:00"
+}
