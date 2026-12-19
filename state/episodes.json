@@ -6395,9 +6395,9 @@
     },
     "https://claude.com/resources/articles/rss.xml": {
       "first_seen": "2026-12-17T20:50:56+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "updated": "2026-12-17T23:30:59+00:00",
+      "updated": "2026-12-19T01:14:38+00:00",
       "error": "could not locate article body"
     },
     "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
@@ -6439,6 +6439,14 @@
       "updated": "2026-12-18T20:48:19+00:00",
       "slug": "claude-blog-2026-12-18-seven-security-projects-defenders-start-now",
       "episode": 224
+    },
+    "https://www.anthropic.com/research/working-papers/2026-05": {
+      "first_seen": "2026-12-19T01:14:38+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-19T01:14:38+00:00",
+      "slug": "research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude",
+      "episode": 225
     }
   },
   "episodes": [
@@ -19012,6 +19020,47 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude",
+      "url": "https://www.anthropic.com/research/working-papers/2026-05",
+      "source": "research",
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "subtitle": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "authors": [
+        "Johannes Hermle",
+        "Benjamin Jones",
+        "Lukas Althoff",
+        "Ryan Heller",
+        "Thomas Lyttelton",
+        "Carolyn Stein",
+        "Nathan Wilmers",
+        "Maxim Massenkoff",
+        "Peter McCrory"
+      ],
+      "category": "Working paper",
+      "links": [
+        {
+          "text": "Download the paper (PDF)",
+          "href": "https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.pdf"
+        },
+        {
+          "text": "The report that goes with this paper",
+          "href": "https://www.anthropic.com/research/how-researchers-use-claude"
+        },
+        {
+          "text": "Markdown edition of the paper",
+          "href": "https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md"
+        }
+      ],
+      "word_count": 12279,
+      "duration": 5667.703878,
+      "bytes": 46152958,
+      "episode": 225,
+      "created": "2026-12-19T01:14:38+00:00",
+      "hero": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "claude-blog-2026-12-17-how-t-mobile-uses-claude",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
       "source": "claude-blog",
@@ -19683,6 +19732,6 @@
       "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 225,
+  "next_episode": 226,
   "baseline_date": "2026-08-14"
 }

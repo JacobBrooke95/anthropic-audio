@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 20:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:14:45 +0000</lastBuildDate>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -593,6 +593,50 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>221</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-17-progress-on-flashprove.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-17-progress-on-flashprove.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: AI for scientific discovery: How researchers use Claude</title>
+      <itunes:title>Research: AI for scientific discovery: How researchers use Claude</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-papers/2026-05</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <description>A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.
+
+Source: https://www.anthropic.com/research/working-papers/2026-05
+Published December 16, 2026 · Anthropic Research · by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.pdf
+• The report that goes with this paper: https://www.anthropic.com/research/how-researchers-use-claude
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/working-papers/2026-05">https://www.anthropic.com/research/working-papers/2026-05</a><br/><strong>Published:</strong> December 16, 2026 · Anthropic Research<br/><strong>Authors:</strong> Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory<br/><strong>Category:</strong> Working paper<br/><strong>Length:</strong> 12,279 words · 1h 34m</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.pdf">Download the paper (PDF)</a></li><li><a href="https://www.anthropic.com/research/how-researchers-use-claude">The report that goes with this paper</a></li><li><a href="https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md">Markdown edition of the paper</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.mp3" length="46152958" type="audio/mpeg"/>
+      <itunes:duration>5668</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.jpg?v=e4d9cf69"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.json" type="application/json+chapters"/>
+      <itunes:author>Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory</itunes:author>
+      <itunes:subtitle>A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.</itunes:subtitle>
+      <itunes:summary>A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.
+
+Source: https://www.anthropic.com/research/working-papers/2026-05
+Published December 16, 2026 · Anthropic Research · by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory
+
+Links referenced in the post:
+• Download the paper (PDF): https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.pdf
+• The report that goes with this paper: https://www.anthropic.com/research/how-researchers-use-claude
+• Markdown edition of the paper: https://www.anthropic.com/research/working-papers/2026-05/ai-for-scientific-discovery-how-researchers-use-claude.md
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>225</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>News: Advancing the Model Hardware Standard with Arm</title>

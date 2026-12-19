@@ -1,0 +1,1409 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:08.302
+This is Anthropic, Read Aloud. Today: A I for scientific discovery: How researchers use Claude.
+
+2
+00:00:09.602 --> 00:00:13.204
+A I for scientific discovery: How researchers use Claude.
+
+3
+00:00:13.654 --> 00:00:25.592
+A study of 207000 Claude research sessions and a survey of 528 scientists shows how A I use varies by field and task, and where it could speed up discovery.
+
+4
+00:00:26.042 --> 00:00:41.462
+From Anthropic Research, published December 16, 2026. By Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory.
+
+5
+00:00:42.462 --> 00:00:50.022
+The Anthropic Institute Working Paper 2026, number 5. December 16, 2026.
+
+6
+00:00:50.822 --> 00:00:51.594
+Abstract.
+
+7
+00:00:52.044 --> 00:01:11.174
+Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use A I, drawing on 207000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists.
+
+8
+00:01:11.294 --> 00:01:28.060
+We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences.
+
+9
+00:01:28.180 --> 00:01:36.204
+Across tasks, scientists use Claude more for data analysis and writing, while they use it less to generate ideas and gather data.
+
+10
+00:01:36.324 --> 00:01:57.244
+To explain the variation in usage, we build a new measure of how well A I can theoretically perform each research task and find that scientists’ Claude usage follows estimated performance closely: the 20 percent of tasks that A I performs best receive two to four times as much usage as researchers’ time on them predicts.
+
+11
+00:01:57.364 --> 00:02:15.827
+Likewise, Claude usage is higher for tasks that are more suitable to improvements through reinforcement learning, less physical and interpersonal, and subject to fewer restrictions on A I use. Finally, we develop a simple model to assess A I’s potential to accelerate scientific discovery.
+
+12
+00:02:15.947 --> 00:02:38.369
+The acceleration potential is highest in computer science and statistics, while fields like chemistry and biology have lower acceleration potential as physical work remains a bottleneck. In our survey of researchers who actively use A I, about 40 percent expect A I models to carry out full research projects on their own by 2030.
+
+13
+00:02:38.819 --> 00:02:44.383
+JEL Codes: O31, O33, O40, I23, J23
+
+14
+00:02:44.833 --> 00:02:45.980
+star Main authors.
+
+15
+00:02:46.430 --> 00:02:59.277
+to the power a Anthropic. to the power b Northwestern. to the power c Stanford. to the power d University of Kentucky. to the power e UC Berkeley. to the power f MIT.
+
+16
+00:02:59.727 --> 00:03:04.591
+Anthropic Institute Working Paper number 2026 to 05.
+
+17
+00:03:04.711 --> 00:03:28.221
+An earlier version of this paper was released as a research brief at anthropic dot com We thank Cristian Alamos, Bailey Bova, Tom Chivers, Lauren Cottrell, Eleanor Dorfman, Adam Farina, Deep Ganguli, Rebecca Hiscott, Chad Jones, Anneke Jong, Aisling Keenan, Anton Korinek, Eva Lyubich, Paruul Maheshwary, Miles McCain, Teddy McGuire, Ankur Rathi, Santi Ruiz, Szymon Sacher,
+
+18
+00:03:28.341 --> 00:03:33.535
+David Saunders, Monika Tuchowska, Nick Turner, Heather Whitney, Kim Withee, and Jack Clark.
+
+19
+00:03:33.655 --> 00:03:54.663
+The researcher survey was approved by MIT’s Committee on the Use of Humans as Experimental Subjects (COUHES), protocol #2607002095. The views expressed in this paper are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
+
+20
+00:03:55.463 --> 00:03:56.686
+1. Introduction.
+
+21
+00:03:57.136 --> 00:04:10.683
+Science has been described as an “endless frontier” (Bush, 1945). But how fast we explore that frontier has historically been limited by a scarce resource: the time and talent of human researchers.
+
+22
+00:04:10.803 --> 00:04:29.076
+Artificial intelligence could ease that limit by amplifying what researchers can do, transforming both the process of discovery and the pace of exploration (Wang and others, 2023; Amodei, 2024). Few applications of A I could matter more for human welfare.
+
+23
+00:04:29.196 --> 00:04:38.342
+Given the highly cognitive nature of research compared with most sectors of the economy, A I’s effects may be particularly large and early in this domain.
+
+24
+00:04:38.792 --> 00:05:09.094
+Recent examples show A I playing a growing role in scientific discovery. In structural biology, AlphaFold predicted the three-dimensional shapes of over 200 million proteins (Jumper and others, 2021; Varadi and others, 2024), and its creators shared the 2024 Nobel Prize in Chemistry. In materials science, GNoME predicted 380000 stable new crystals (Merchant and others, 2023).
+
+25
+00:05:09.214 --> 00:05:32.616
+In mathematics, researchers have used A I systems to help resolve decades-old Erdős problems, produce a potential proof for a Millennium Prize problem, and make progress on other major problems, from open conjectures to verifying landmark proofs (Anthropic, 2026a,b; OpenAI, 2026a,b; Tsoukalas and others, 2026).
+
+26
+00:05:33.066 --> 00:05:49.493
+In this paper, we use privacy-preserving infrastructure to study the scientific use of Claude, Claude Code, and Claude Science. Most scientific progress involves many specialized, interlinked research tasks, which can vary substantially across fields.
+
+27
+00:05:49.613 --> 00:06:12.967
+How much A I accelerates scientific discovery depends not only on A I’s capabilities, but also on how it is adopted across these tasks. We document how usage varies across fields and tasks, identify what explains these usage patterns, and incorporate these findings into a model of the ideas production function to evaluate scenarios for how A I could accelerate research.
+
+28
+00:06:13.417 --> 00:06:30.543
+First, we document scientists’ use of Claude by field and research task. Relative to their number of researchers, formal sciences such as computer science, mathematics, and statistics use Claude more heavily, while health and lab-based physical sciences use it less.
+
+29
+00:06:30.663 --> 00:06:46.407
+Across research tasks, scientists use Claude more for analyzing data and writing, and less for gathering data or generating ideas and hypotheses. This is consistent with self-reported A I use from an accompanying survey of scientists.
+
+30
+00:06:46.527 --> 00:07:01.750
+Researchers’ use of Claude Science, an A I tool specialized for scientific use, is more demanding than that on Claude and Claude Code, with tasks taking up almost twice as many human hours without A I, and performed with higher A I autonomy.
+
+31
+00:07:02.200 --> 00:07:24.685
+Second, to understand these differences, we develop a measure of theoretical A I capability. Claude use is higher in tasks and fields that score higher on this measure. These also tend to be more cognitive in nature and better suited to reinforcement learning, in which A I learns from feedback on repeated attempts. In short, scientists appear to use A I where it works best.
+
+32
+00:07:25.135 --> 00:07:47.873
+Third, to translate these task-level findings into aggregate estimates of acceleration, we incorporate them into a task-based ideas production function (extending Jones, 2026) and evaluate scenarios of A I capabilities. With current capabilities, research output in some fields could as much as double, primarily from task-level augmentation.
+
+33
+00:07:47.993 --> 00:08:05.102
+Researchers in our survey expect much greater capabilities to come. In a hypothetical future scenario where A I fully automates all non-physical work, highly cognitive fields such as computer science or statistics could see up to a 15-fold increase in output.
+
+34
+00:08:05.222 --> 00:08:21.329
+Because the fields with the largest potential for acceleration include those that produce A I itself, these gains could create an additional feedback loop, in which faster A I research produces more capable A I, which in turn could further accelerate research.
+
+35
+00:08:21.779 --> 00:08:35.901
+While faster scientific discovery could bring substantial benefits to humanity, A I-driven research also carries risks and uncertainties. Less human oversight could lead to the pursuit of dangerous or unethical research.
+
+36
+00:08:36.021 --> 00:08:45.887
+A I could also reshape researchers’ careers, making research work more or less rewarding, and alter the sense of purpose associated with the human pursuit of knowledge.
+
+37
+00:08:46.337 --> 00:09:07.414
+Our work provides insight into the speed of discovery in the era of A I and the nature of emerging bottlenecks. New ideas drive long-run economic growth, but finding new ideas has historically been limited by the availability of human ingenuity and research effort (Romer, 1990; Jones, 1995).
+
+38
+00:09:07.534 --> 00:09:23.998
+Over time, ideas may become harder to find, and accumulating knowledge may require longer training, larger research teams, and increasing specialization (Wuchty and others, 2007; Jones, 2009; Bloom and others, 2020).
+
+39
+00:09:24.118 --> 00:09:48.903
+A I may be able to accelerate discovery (Amodei, 2024), though bottlenecks may limit the translation of acceleration in some tasks to aggregate gains (Baumol, 1967; Kremer, 1993; Jones, 2011; Aghion and others, 2019; Trammell and Korinek, 2023; Korinek and Suh, 2024; Jones, 2026).
+
+40
+00:09:49.353 --> 00:10:13.544
+Our evidence on how general-purpose A I tools reshape scientific discovery complements work on special-purpose tools, such as AlphaFold and GNoME. Special-purpose tools help resolve narrow but impactful bottlenecks within specific fields, predicting protein structures or proposing stable crystals (Hill and Stein, 2026; Merchant and others, 2023).
+
+41
+00:10:13.664 --> 00:10:29.588
+In contrast, general-purpose tools help with a large variety of cognitive tasks across the research process. Our analysis of Claude Science provides additional evidence on the impact of connecting general- and special-purpose tools and databases.
+
+42
+00:10:29.708 --> 00:10:51.289
+Specifically, we see that scientists’ use of A I becomes more demanding, autonomous, and ideation-oriented, helping reconcile limited ideation on general-purpose interfaces with evidence that L L Ms can propose novel hypotheses (Ludwig and Mullainathan, 2024; Si and others, 2024).
+
+43
+00:10:51.409 --> 00:11:13.028
+Moreover, unlike output-based studies that infer A I adoption from published papers (Kobak and others, 2025; Liang and others, 2025; Hao and others, 2026), observing scientists’ A I use directly captures in more detail how scientists deploy these tools across tasks.
+
+44
+00:11:13.478 --> 00:11:17.994
+Finally, this paper contributes to early evidence on how scientists use A I.
+
+45
+00:11:18.114 --> 00:11:41.260
+Combined with analyses from Google (Codreanu and others, 2026) and OpenAI (Liao and others, 2026), it becomes clear that scientists across disciplines use A I for a large variety of tasks, especially for data analysis and writing, but physical and regulatory bottlenecks can limit A I’s acceleration potential.
+
+46
+00:11:42.060 --> 00:11:43.532
+2. Data and Measurement.
+
+47
+00:11:43.982 --> 00:11:54.744
+To measure how scientists use Claude while protecting the details of their work, we use privacy-preserving infrastructure to analyze the scientific use of Claude on consumer plans.
+
+48
+00:11:54.864 --> 00:12:12.763
+A language model, used here as a “classifier,” reads each session transcript and labels it with a fixed set of categories, such as the field and the research task it involves, according to a predefined taxonomy (SciNet taxonomy; Alamos and Althoff, 2026).
+
+49
+00:12:12.883 --> 00:12:23.208
+The resulting labels, such as “chemistry” or “data cleaning,” are the only information from these conversations retained and analyzed by the research team for this paper.
+
+50
+00:12:23.328 --> 00:12:44.021
+No classifier employed in this study extracts and stores open-ended information or details on research content, such as research datasets, hypotheses, experimental methods, early findings, or unpublished papers. Results are reported only in aggregate and only for cells that meet a minimum number of distinct accounts.
+
+51
+00:12:44.141 --> 00:12:48.100
+All classifiers introduced in this study are listed in the Appendix.
+
+52
+00:12:48.550 --> 00:13:11.226
+Our measurement involves two steps. A first classifier identifies whether a session transcript involves scientific work. A second classifier then assigns each of these transcripts to a field, subfield, and task in the SciNet taxonomy. SciNet contains 7262 tasks, spanning 34 fields and 318 subfields.
+
+53
+00:13:11.346 --> 00:13:33.954
+Some tasks in the taxonomy, such as drafting manuscripts, are universal to all fields. Others are specific to individual fields or subfields. For instance, in the taxonomy, the task of predicting optical absorption and emission spectra is specific to materials science. Together, the tasks cover the full process of producing a new research finding.
+
+54
+00:13:34.404 --> 00:14:00.072
+Our main sample consists of 207049 sessions on consumer plans from August 2 to September 30, 2026, which were assigned a scientific field and a research task: 128914 from Chat and Cowork, two general-purpose interfaces for conversation and knowledge work, hereafter referred to as “Claude,” and 78135 from Claude Code,
+
+55
+00:14:00.192 --> 00:14:05.416
+an agentic coding tool that works directly with a user’s files, writing and running code.
+
+56
+00:14:05.536 --> 00:14:13.003
+We also study a supplemental sample of Claude Science sessions. For details on sample construction, see the Appendix.
+
+57
+00:14:13.453 --> 00:14:35.616
+We validate our field and task classifier in two ways. First, using 5000 synthetic session transcripts with known labels, it achieves 83 percent accuracy at the field level, 74 percent at the subfield level, and 69 percent at the task level (versus 3 percent, 0.3 percent, and 0.5 percent at random).
+
+58
+00:14:35.736 --> 00:14:58.711
+Second, on sessions where user memory is available, transcript-based field shares show a 0.92 log-log correlation with memory-inferred researcher fields (Appendix Figure C.1). Our findings are also robust to restricting the sample to sessions that our classifier assigns to a field and research task with high confidence (see the Appendix).
+
+59
+00:14:59.161 --> 00:15:24.599
+Complementing the Claude usage data, we also conducted a survey of 528 scientists in September 2026. Respondents were recruited from Anthropic’s A I for Science grant programs, primarily including researchers in the life and health sciences in the U S and Canada. Relative to the average scientist, the survey participants are therefore more likely to be active adopters of A I.
+
+60
+00:15:24.719 --> 00:15:37.532
+The survey collects self-reported A I use across research task categories, ratings of which tasks matter most for discovery, and expectations of future A I capabilities (see the Appendix for details).
+
+61
+00:15:37.982 --> 00:15:48.883
+Combining usage data, survey evidence, and a structured taxonomy of research tasks allows us to study which fields adopt Claude and for which parts of the research process.
+
+62
+00:15:49.003 --> 00:16:08.343
+This research contributes to a growing body of work attempting to measure the adoption of A I technology for scientific discovery (Kobak and others, 2025; Liang and others, 2025; Hao and others, 2026; Codreanu and others, 2026).
+
+63
+00:16:09.143 --> 00:16:11.585
+3. A I Use Across Scientific Fields.
+
+64
+00:16:12.035 --> 00:16:26.460
+We begin by describing how Claude use varies across scientific fields. Figure 1 compares a field’s share of sessions against the share of global researchers in that field, giving us a sense of relative use per scientific field.
+
+65
+00:16:26.580 --> 00:16:51.801
+On Claude, the three largest fields by session share are computer science (11.9 percent), engineering (8.4 percent), and medicine (7.7 percent), which are also among the largest fields by global researcher counts. Overall, fields with a larger share of researchers also tend to account for a larger share of Claude sessions (log-log correlation of 0.79).
+
+66
+00:16:52.251 --> 00:17:16.184
+However, Claude use per field cannot be explained by the number of researchers alone. In Figure 1, fields above the 45-degree line show higher usage relative to their size, while fields below the line show lower usage. Relative usage is especially high for the formal sciences, including computer science, mathematics, and statistics. Usage is also high for the social sciences.
+
+67
+00:17:16.304 --> 00:17:31.430
+By contrast, physical sciences such as chemistry, where work often happens in a lab, tend to show lower relative usage. So does medicine, the third-largest field by session volume, where researchers spend much of their time with patients.
+
+68
+00:17:31.880 --> 00:17:52.591
+On Claude Code, usage is less strongly related to field size (log-log correlation with researcher counts of 0.62) and concentrates in more quantitative fields. Despite making up only 4.3 percent of the world’s researchers, computer science alone accounts for 32.7 percent of Claude Code sessions.
+
+69
+00:17:52.711 --> 00:18:08.362
+Other formal sciences, such as mathematics and statistics, also show high relative usage. Relative usage is low in the arts and humanities and in the social sciences, with the exception of economics, a comparatively quantitative field.
+
+70
+00:18:08.812 --> 00:18:32.440
+We observe similar patterns when comparing usage across 318 subfields within those 34 fields (Figure 2). This more granular subfield view reveals that artificial intelligence and machine learning stands out, with session shares of 5.0 percent for Claude and 15.2 percent for Claude Code, despite making up only 1.2 percent of the world’s researchers.
+
+71
+00:18:32.560 --> 00:18:56.297
+More generally, regardless of the broad scientific domain, computational subfields are among the strongest adopters. These subfields include computational biology, computational linguistics, and computational neuroscience. Robotics also shows high relative usage, likely because it builds heavily on computational methods despite its focus on physical systems.
+
+72
+00:18:56.747 --> 00:18:59.699
+Figure 1. Claude use across scientific fields
+
+73
+00:19:00.149 --> 00:19:17.075
+Notes: Each dot represents a field. The horizontal axis shows the field’s share of researchers, and the vertical axis shows the field’s share of research sessions, both on log scales. The top panel shows sessions from Claude; the bottom panel shows sessions from Claude Code.
+
+74
+00:19:17.525 --> 00:19:35.023
+Figure description: Two scatter plots on log-log axes, one dot per field (34), colored by scientific domain, each with a dashed 45-degree parity line and a shaded area above it, and beside each a bar chart of the top 10 fields by session volume.
+
+75
+00:19:35.143 --> 00:20:07.753
+Top (Claude, both axes 0.1 to 30 percent): log-log correlation +0.79; bars are computer science 11.9, engineering 8.4, medicine and clinical sciences 7.7, biomedical sciences 7.2, economics 5.7, physics and astronomy 5.2, biology 5.1, public health and epidemiology 4.7, business and management 4.2, education 3.8 percent.
+
+76
+00:20:07.873 --> 00:20:42.866
+Bottom (Claude Code, x-axis 0.03 to about 50, y-axis 0.03 to about 50 percent): log-log correlation +0.62; bars are computer science 32.7, physics and astronomy 9.9, biology 7.6, economics 7.4, engineering 6.8, biomedical sciences 5.3, mathematics 3.8, medicine and clinical sciences 2.7, neuroscience 2.5, materials science 2.3 percent.
+
+77
+00:20:42.986 --> 00:20:55.463
+In both plots computer science, mathematics, statistics and economics lie above the line, and medicine and clinical sciences, nutrition and dietetics and veterinary medicine lie below it.
+
+78
+00:20:55.913 --> 00:20:58.979
+Figure 2. Claude use across scientific subfields
+
+79
+00:20:59.429 --> 00:21:20.859
+Notes: Each dot represents a subfield. The horizontal axis shows the subfield’s share of researchers, and the vertical axis shows the subfield’s share of research sessions, both on log scales. The top panel shows sessions from Claude; the bottom panel shows sessions from Claude Code. Subfields with too few accounts are not shown for privacy reasons.
+
+80
+00:21:21.309 --> 00:21:37.179
+Figure description: Two scatter plots on log-log axes, one dot per subfield, colored by scientific domain, each with a dashed parity line and a shaded area above it, and beside each a bar chart of the top 10 subfields by session volume.
+
+81
+00:21:37.299 --> 00:22:12.526
+Top (Claude, both axes 0.003 to 10 percent): log-log correlation +0.61; bars are A I and machine learning 5.0, bioinformatics and computational biology 3.1, epidemiologic methods and study design 1.9, biomedical engineering and imaging 1.9, energy systems and power engineering 1.7, computer vision 1.5, finance and financial economics 1.4, cybersecurity and cryptography 1.2,
+
+82
+00:22:12.646 --> 00:22:19.480
+civil and structural engineering 1.1, health systems, services and policy 1.0 percent.
+
+83
+00:22:19.600 --> 00:22:54.662
+Bottom (Claude Code, axes from 0.01 to about 20 percent): log-log correlation +0.43; bars are A I and machine learning 15.2, bioinformatics and computational biology 6.5, computer vision 4.1, software engineering 2.7, robotics 2.6, biomedical engineering and imaging 2.2, natural language processing 2.2, astrophysics and cosmology 2.1, finance and financial economics 2.0,
+
+84
+00:22:54.782 --> 00:22:58.130
+cybersecurity and cryptography 1.7 percent.
+
+85
+00:22:58.930 --> 00:23:01.325
+4. A I Use Across Research Tasks.
+
+86
+00:23:01.775 --> 00:23:23.122
+Beyond understanding which fields use Claude, we also want to understand what scientists use it for. Research involves many different tasks, from generating hypotheses and analyzing data to writing up findings in a research paper. To better discern how Claude supports scientific discovery, we study how usage varies across these tasks.
+
+87
+00:23:23.242 --> 00:23:45.080
+To do so, we assign each session to one of the 7262 tasks in SciNet. These tasks can be universal to all fields, such as drafting manuscripts, or specific to fields or subfields, such as performing differential gene expression analysis to compare tumor subtypes, which is associated with cancer biology.
+
+88
+00:23:45.200 --> 00:23:57.923
+The taxonomy distinguishes between research tasks, which researchers perform to produce new scientific findings, and non-research tasks, such as teaching, peer review, and service to the department or field.
+
+89
+00:23:58.043 --> 00:24:21.542
+We limit our analysis to research tasks spanning eight categories: (1) data analysis, (2) writing and communication, (3) data gathering, (4) reading and knowledge acquisition, (5) theoretical analysis, (6) design and development (of software, materials, and creative works), (7) ideation and hypothesis generation, and (8) other, such as administering research.
+
+90
+00:24:21.992 --> 00:24:37.693
+For each task category, we calculate its share of Claude and Claude Code sessions separately. To assess whether usage in a category is high or low, we consider the share of their time that researchers typically spend on that category, as estimated by SciNet.
+
+91
+00:24:37.813 --> 00:24:53.298
+These time estimates are based on an L L M classifier, validated using both wet-lab research protocols that record researcher time spent per task and the frequency of tasks across thousands of academic papers (see the Appendix).
+
+92
+00:24:53.418 --> 00:25:02.760
+This provides a benchmark to assess whether the share of Claude use across different task categories follows or deviates from how researchers spend their time.
+
+93
+00:25:03.560 --> 00:25:06.364
+4.1. Usage by task category.
+
+94
+00:25:06.814 --> 00:25:26.894
+Data analysis tasks have the highest usage in absolute terms and are overrepresented relative to researcher time (see Figure 3). Data analysis accounts for 33.7 percent of sessions on Claude and 48.1 percent on Claude Code, compared with 27.6 percent of researcher time.
+
+95
+00:25:27.014 --> 00:25:50.516
+Writing and communication tasks also show high usage, especially on Claude (32.0 percent, compared with 16.0 percent of researcher time). Data gathering tasks have low relative usage, accounting for 28.6 percent of researcher time but only 11.5 percent of sessions on Claude and 11.9 percent on Claude Code.
+
+96
+00:25:50.636 --> 00:25:59.992
+The underrepresentation of data gathering is particularly strong for tasks with physical barriers, such as the collection of clinical or biochemical data.
+
+97
+00:26:00.112 --> 00:26:15.056
+Data gathering tasks that can rely on more digital processes, such as retrieving archival documents or text, are less underrepresented, while purely digital data collection tasks, such as collecting online data, can be overrepresented.
+
+98
+00:26:15.176 --> 00:26:29.170
+Ideation and hypothesis generation tasks also have low usage, accounting for 4.2 percent of sessions on Claude and 2.1 percent on Claude Code, compared with 7.1 percent of researcher time.
+
+99
+00:26:29.620 --> 00:26:32.989
+Figure 3. Claude use by scientific task category
+
+100
+00:26:33.439 --> 00:26:53.663
+Notes: Each row represents one of the eight task categories. Orange bars represent the share of Claude research sessions dedicated to each category; blue bars represent the same for Claude Code research sessions. The black lines represent the estimated share of research time calculated from SciNet (see the Appendix).
+
+101
+00:26:54.113 --> 00:27:07.094
+Figure description: Horizontal bar chart, x-axis 0 to 50 percent of research sessions, eight task categories, two bars each (Claude, Claude Code) and a black line for the share of research time.
+
+102
+00:27:07.214 --> 00:27:41.606
+Claude and Claude Code in percent: data analysis 33.7 and 48.1; writing and communication 32.0 and 17.6; data gathering 11.5 and 11.9; reading and knowledge acquisition 7.6 and 3.7; theoretical analysis 5.0 and 4.7; design and development 4.7 and 7.7; ideation and hypothesis generation 4.2 and 2.1; other 1.3 and 4.2.
+
+103
+00:27:41.726 --> 00:27:57.534
+The research-time line lies to the right of both bars for data gathering, ideation and hypothesis generation, and other, and to the left of both bars for data analysis, writing and communication, theoretical analysis, and design and development.
+
+104
+00:27:58.334 --> 00:28:02.131
+4.2. Comparing observed usage to survey evidence.
+
+105
+00:28:02.581 --> 00:28:27.087
+Self-reported A I usage from our survey of 528 scientists lines up closely with the patterns we observe in Claude and Claude Code sessions. Consistent with the Claude usage patterns shown in Figure 3, survey participants’ self-reported A I usage is highest for data analysis and writing and communication, and lower for ideation and hypothesis generation and data gathering.
+
+106
+00:28:27.207 --> 00:28:35.664
+Participants also report more shared or delegated use of A I for data analysis and writing and communication (Figure 4).
+
+107
+00:28:36.114 --> 00:28:57.831
+The survey also asked which categories matter most for producing important research results. Respondents rank ideation and hypothesis generation first and data gathering second. Notably, these categories are underrepresented in self-reported usage as well as in Claude sessions. The reasons for this underrepresentation likely differ.
+
+108
+00:28:57.951 --> 00:29:17.740
+Much of data gathering is physical, while ideation is not. For ideation, scientists may prefer generating ideas themselves, or they may perceive A I’s capabilities as limited. Our data may also undercount ideation, since it tends to be woven into many other research tasks and is difficult to classify.
+
+109
+00:29:17.860 --> 00:29:27.171
+But A I may also be genuinely weaker at high-level ideation, such as choosing which research question to pursue and designing a study to answer it.
+
+110
+00:29:27.621 --> 00:29:30.523
+Figure 4. Researchers’ reported use of A I
+
+111
+00:29:30.973 --> 00:29:51.303
+Notes: The left panel shows the percentage of survey respondents at each level of A I use, from none to autonomous, for four research task categories. The right panel shows how the respondents rate the importance of each category for producing an important research result (allocating 100 points across the four categories).
+
+112
+00:29:51.753 --> 00:29:55.279
+Figure description: Two panels over four task categories.
+
+113
+00:29:55.399 --> 00:30:21.997
+Left: stacked bars of respondents, 0 to 100 percent, in the order none, assistive, shared, delegated, autonomous; labeled shares are ideation and hypothesis generation 17 none, 53 assistive, 24 shared; data gathering 20 none, 31 assistive, 30 shared, 14 delegated; data analysis 20 assistive, 44 shared, 28 delegated; writing and communication 40 assistive, 41 shared,
+
+114
+00:30:22.117 --> 00:30:25.402
+13 delegated; smaller segments are unlabeled.
+
+115
+00:30:25.522 --> 00:30:42.191
+Right: bars of mean points out of 100, axis 0 to 40: ideation and hypothesis generation 35.6, data gathering 23.6, data analysis 23.3, writing and communication 17.5.
+
+116
+00:30:42.991 --> 00:30:47.471
+4.3. Biological and biomedical use of Claude Science.
+
+117
+00:30:47.921 --> 00:31:09.694
+While Claude and Claude Code are general-purpose interfaces, specialized A I tools for the sciences are increasingly available. To study whether such tools support more specialized and demanding research, we use the privacy-preserving analysis infrastructure to compare biology and biomedical work on Claude Science with that on Claude and Claude Code.
+
+118
+00:31:10.144 --> 00:31:29.022
+Claude Science connects Claude to many research tools and databases that are otherwise fragmented, integrating them into a single workflow. Scientists must often use different platforms, each with unique data structures or query languages, to combine distinct tools and databases in their research.
+
+119
+00:31:29.142 --> 00:31:48.140
+For example, biologists studying whether existing drugs can act on a specific protein must typically consult separate databases regarding the protein’s function, its structure, compounds already tested against it, and related drug trials or papers. Claude Science combines these into one workflow.
+
+120
+00:31:48.590 --> 00:32:06.347
+Use of Claude Science is concentrated in the life sciences. The top two fields are biomedical sciences and biology, which together comprise over 50 percent of sessions. Within these fields, we assess which tasks are most overrepresented relative to tasks performed by Claude.
+
+121
+00:32:06.797 --> 00:32:24.343
+We find that researchers use Claude Science for more specialized tasks than Claude (Figure 5). For example, the task “Propose mechanistic models for protein to protein or protein to ligand interactions” is 5.6 x more likely to appear on Claude Science than on Claude.
+
+122
+00:32:24.463 --> 00:32:46.038
+This task involves explaining, at the level of individual molecular contacts, how a protein binds to another protein or to a small molecule such as a drug. Claude Science facilitates this task, as it can gather protein structures and binding data from multiple connected databases and combine them into a testable model of the interaction.
+
+123
+00:32:46.158 --> 00:32:54.832
+By contrast, Claude Science is used relatively less for general tasks such as drafting manuscripts or coordinating with collaborators.
+
+124
+00:32:54.952 --> 00:33:12.367
+Moreover, we find that ideation and hypothesis generation accounts for 8 percent of Claude Science sessions, roughly on par with the share of researcher time these tasks take, suggesting that specialized A I tools for science can facilitate more complex and creative work.
+
+125
+00:33:12.817 --> 00:33:33.462
+Focusing on biomedical sciences and biology, and using measures from the economic primitives framework introduced in prior work (Appel and others, 2026), we find that tasks on Claude Science are longer, more sophisticated, and performed more autonomously than those on Claude and Claude Code (Figure 6).
+
+126
+00:33:33.582 --> 00:33:51.645
+This is consistent with specialized A I tools being used for more demanding tasks. Sessions on Claude Science contain work that would take nearly twice as many human hours to complete without A I as work on Claude and Claude Code. The content of these sessions is also more advanced.
+
+127
+00:33:51.765 --> 00:34:15.845
+Over 80 percent of Claude Science use is estimated to require doctoral-level training (20 years of education), compared with about 50 to 70 percent on other interfaces. Over 70 percent of Claude Science sessions are performed with a high degree of A I autonomy, far higher than on Claude (23.7 percent) and somewhat higher than on Claude Code (64.1 percent).
+
+128
+00:34:16.295 --> 00:34:19.718
+Figure 5. Claude Science use across fields and tasks
+
+129
+00:34:20.168 --> 00:34:26.291
+Notes: The top panel shows the top 10 fields by their share of all Claude Science research sessions.
+
+130
+00:34:26.411 --> 00:34:44.687
+The bottom panel shows the most and least typical tasks on Claude Science relative to Claude within biology and biomedical sciences specifically, calculated as follows: (task’s share of Claude Science research sessions in these fields) / (its share of Claude research sessions in these fields).
+
+131
+00:34:45.137 --> 00:35:18.640
+Figure description: Two panels. Top: bar chart of the top 10 fields, x-axis 0 to 35 percent of research sessions, colored by domain: biomedical sciences 31.1, biology 24.1, medicine and clinical sciences 8.7, computer science 4.6, physics and astronomy 4.5, neuroscience 4.4, public health and epidemiology 3.9, chemistry 2.4, engineering 2.1, materials science 1.6.
+
+132
+00:35:18.760 --> 00:35:30.278
+Bottom: ratio of a task's share on Claude Science to its share on Claude, log axis from 0.125 times to 8 times, with lines starting at 1 times.
+
+133
+00:35:30.398 --> 00:35:57.256
+Above 1 times: hypotheses on protein structure and function 6.0 times, models of protein to protein and protein to ligand interaction 5.6 times, hypotheses on drug to target interactions 5.6 times, sequencing data: cancer-associated mutations 5.4 times, design mutagenesis experiments 4.3 times, statistical comparisons of protein expression 3.4 times.
+
+134
+00:35:57.376 --> 00:36:21.629
+Below 1 times: clean and preprocess raw data 0.46 times, draft manuscripts 0.43 times, develop tools to analyze genomic or imaging data 0.27 times, analyze species abundance and diversity data 0.23 times, present findings at conferences 0.2 times, coordinate with collaborators 0.15 times.
+
+135
+00:36:22.429 --> 00:36:24.813
+4.4. Outputs of Claude use.
+
+136
+00:36:25.263 --> 00:36:42.088
+Finally, the artifacts produced with Claude show clear differences across fields (Figure 7). Written artifacts such as documents, reports, or academic papers are more common in the social sciences and humanities, relative to the natural and formal sciences.
+
+137
+00:36:42.208 --> 00:37:05.262
+Conversely, technical artifacts such as code, software outputs, and data are more frequent in the natural and formal sciences. The health sciences overall are more similar to the social sciences in terms of artifacts produced. Technical artifacts are about twice as common on Claude Code as on Claude, but the broad pattern across fields is similar (see the Appendix).
+
+138
+00:37:05.712 --> 00:37:10.489
+Figure 6. Use characteristics in biology and biomedical sciences
+
+139
+00:37:10.939 --> 00:37:31.974
+Notes: Comparing human task time, doctoral-level content, and level of autonomy for tasks completed on Claude, Claude Code, and Claude Science in biology and biomedical sciences. The hatched orange and blue bars reweight the subfields and tasks performed by Claude and Claude Code to match those performed by Claude Science.
+
+140
+00:37:32.424 --> 00:37:55.583
+Figure description: Three bar-chart panels comparing Claude, Claude Code and Claude Science, with solid bars for all use and hatched bars for use reweighted to the subfields and tasks of Claude Science. Time for human alone (hours, axis 0 to 12): Claude 4.9, reweighted 5.1; Claude Code 5.9, reweighted 5.5; Claude Science 10.3.
+
+141
+00:37:55.703 --> 00:38:26.986
+Doctoral-level content (education = 20 years, percent of research sessions): Claude 48.0, reweighted 55.1; Claude Code 67.7, reweighted 71.8; Claude Science 82.7. High A I autonomy (4 or 5 of 5, percent of research sessions): Claude 23.7, reweighted 25.2; Claude Code 64.1, reweighted 61.4; Claude Science 73.3.
+
+142
+00:38:27.436 --> 00:38:30.155
+Figure 7. Artifacts produced by Claude
+
+143
+00:38:30.605 --> 00:38:42.701
+Notes: The share of sessions on Claude that produce written artifacts and technical artifacts by field. Fields are ordered by the difference between the share of written artifacts and technical artifacts.
+
+144
+00:38:43.151 --> 00:39:05.955
+Figure description: Dot plot with one row for all research and one for each of 34 fields, x-axis 0 to 80 percent of the field's research sessions, an open dot for written artifacts and a filled dot for technical artifacts joined by a line, and a square colored by domain beside each field name. All research: technical 21, written 52 percent.
+
+145
+00:39:06.075 --> 00:39:21.045
+Biology, in the first field row, is the only field whose technical share (about 42) is above its written share (about 33). The gap widens down the rows, to about 4 technical and 66 written for law in the last row.
+
+146
+00:39:21.845 --> 00:39:24.985
+5. A I Use and Theoretical A I Capability.
+
+147
+00:39:25.435 --> 00:39:47.024
+Does A I usage track A I capabilities? Field size explains some of the variation in Claude use, but not all of it. For example, researchers in computer science use Claude far more than the field’s size predicts, while those in nutrition use Claude far less. Similarly, where researchers spend their own time does not fully predict where they use Claude the most.
+
+148
+00:39:47.144 --> 00:40:06.482
+Some broad task categories, such as data analysis and writing, have a much larger share of usage than of research time, while others, such as data gathering and ideation and hypothesis generation, have a much smaller share. Here, we test whether these differences in usage reflect what A I can actually do.
+
+149
+00:40:06.932 --> 00:40:30.604
+To measure task-specific A I capabilities, we first construct capability scores using an L L M classifier. For each task, SciNet provides a list of individual steps that a scientist needs to perform to complete the task. For instance, in chemistry, one task involves purifying reaction mixtures, and one of that task’s steps involves packing a chromatography column.
+
+150
+00:40:30.724 --> 00:40:51.394
+The classifier is shown pairs of steps across the taxonomy and asked which one A I can perform better. We aggregate these comparisons using a Bradley to Terry model, the same model behind the Elo ratings that rank chess players based on head-to-head results. A step’s score rises when it wins comparisons and falls when it loses them.
+
+151
+00:40:51.514 --> 00:41:04.801
+We then average each task’s steps to obtain a task-level score (see the Appendix for details). We label this measure theoretical A I capability. We refer to a task’s specific score as its A I capability score.
+
+152
+00:41:05.251 --> 00:41:25.103
+To compare usage across tasks, we ask whether Claude use is higher or lower for a task, relative to the time researchers spend on that task. For example, a task that takes 5 percent of researchers’ time but accounts for 10 percent of Claude sessions would represent twice as much use as expected, a ratio of 2.
+
+153
+00:41:25.223 --> 00:41:39.474
+A ratio of 1 indicates that Claude use is in line with researcher time spent on the task. A ratio below 1 indicates that Claude is used less than expected based on the amount of researcher time the task takes.
+
+154
+00:41:39.924 --> 00:42:02.157
+Figure 8 shows that this use ratio rises sharply with a task’s A I capability score. For tasks in the lowest 20 percent of capability scores, like purifying reaction mixtures and conducting participant observation, Claude is barely used. At median capability scores, the ratio is roughly 1, so usage is in line with researcher time.
+
+155
+00:42:02.277 --> 00:42:24.093
+For tasks in the top 20 percent of capability scores, like visualizing data and applying statistical tests, usage is about twice as high on Claude and about four times as high on Claude Code, compared with the typical time researchers spend on those tasks. These patterns suggest that scientists’ use of Claude closely tracks A I capability scores.
+
+156
+00:42:24.213 --> 00:42:31.253
+The steeper gradient for Claude Code reflects its focus on computational work, which has higher capability scores.
+
+157
+00:42:31.703 --> 00:42:35.296
+Figure 8. Claude use and theoretical A I capability
+
+158
+00:42:35.746 --> 00:42:55.696
+Notes: The vertical axis represents the use ratio for the tasks in each capability quintile, calculated as the share of research sessions devoted to those tasks divided by their share of research time estimated from SciNet. The horizontal axis represents the task’s A I capability score (percentile).
+
+159
+00:42:55.816 --> 00:43:05.316
+The orange dots represent the average use ratio for tasks in each A I capability quintile for Claude; the blue dots represent the same for Claude Code.
+
+160
+00:43:05.766 --> 00:43:40.661
+Figure description: Line chart with five points per series, x-axis task capability percentile 0 to 100, y-axis use ratio 0 to 4, and a dashed line at 1 where use share equals time share. Claude rises from about 0.2 at percentile 10 to 0.8 at 30, 1.0 at 50, 1.7 at 70 and 2.1 at 90. Claude Code rises from about 0.2 to 0.35, 0.9, 1.7 and 3.9 at the same points. No error bands.
+
+161
+00:43:41.111 --> 00:43:45.451
+Theoretical A I capabilities can differ across tasks for many reasons.
+
+162
+00:43:45.571 --> 00:44:08.974
+To understand these differences, we relate each task’s A I capability score to three groups of L L M-derived task characteristics: its suitability for reinforcement learning (R L); whether the work is predominantly cognitive, interpersonal, or physical; and whether regulatory restrictions limit A I use (Figure 9; see the Appendix for definitions and data sources).
+
+163
+00:44:09.424 --> 00:44:20.273
+Consider R L suitability. In R L, an A I model tries a task repeatedly and is rewarded when it succeeds, allowing the model to learn how to perform that task.
+
+164
+00:44:20.393 --> 00:44:44.073
+Tasks are particularly suitable for R L when success is easy to verify, when many examples can be simulated in a computing environment, and when feedback can be delivered quickly (Lambert and others, 2024; Guo and others, 2025). We use task-specific measures from SciNet for these three R L-related components and summarize them in a single index.
+
+165
+00:44:44.193 --> 00:44:59.806
+A task’s capability score is highly correlated with its R L index score, which was classified separately (correlation of 0.78). This suggests that A I is most capable at the research tasks where R L is easiest to apply.
+
+166
+00:45:00.256 --> 00:45:20.965
+Other important task characteristics concern the nature of the work. Some research tasks are fundamentally cognitive, while others require physical actions or interpersonal contact. Physical tasks in general are beyond the reach of purely cognitive machines. There can also be regulatory restrictions that limit A I use.
+
+167
+00:45:21.085 --> 00:45:48.197
+A I capability scores are higher for tasks characterized by cognitive work (correlation of 0.69). By contrast, research tasks that involve more physical work have lower A I capability scores (-0.57). Scores also tend to be lower for research activities that include interpersonal work (-0.31) or that involve regulatory restrictions on A I use (-0.38).
+
+168
+00:45:48.647 --> 00:46:10.015
+The same task characteristics also predict how much researchers use Claude for a given task (Figure 10). Claude is barely used for tasks in the bottom fifth of R L suitability. For tasks in the top fifth, Claude use is disproportionately high relative to the time researchers spend on them: twice as high on Claude, and four times as high on Claude Code.
+
+169
+00:46:10.135 --> 00:46:20.947
+This is similar to the association between Claude use and A I capability scores overall, where the top 20 percent of tasks also draw two to four times the expected use.
+
+170
+00:46:21.397 --> 00:46:44.546
+Claude use is also disproportionately high in predominantly cognitive tasks. By contrast, Claude use is low for physical and interpersonal tasks. Claude use is also lower for tasks where regulatory barriers limit A I assistance. Overall, across the spectrum of highly specialized research tasks, usage and capability measures are strongly related.
+
+171
+00:46:44.996 --> 00:46:58.164
+Different scientific fields rely on different mixes of research activities. Does the correlation between usage and capability scores for narrow research tasks help explain why some fields use Claude more than others?
+
+172
+00:46:58.284 --> 00:47:14.956
+Our data shows it does: a subfield’s Claude use per researcher tends to rise with the average A I capability score across its tasks (correlations of 0.45 for Claude and 0.57 for Claude Code), as shown in Figure 11.
+
+173
+00:47:15.406 --> 00:47:19.928
+Figure 9. Theoretical A I capability and other task characteristics
+
+174
+00:47:20.378 --> 00:47:27.590
+Notes: Correlations between a research task’s A I capability score percentile and other characteristics of the task.
+
+175
+00:47:28.040 --> 00:47:49.971
+Figure description: Horizontal bar chart of five correlations, x-axis -1.0 to 1.0: R L index +0.78, cognitive +0.69, physical -0.57, interpersonal -0.31, regulatory restriction -0.38.
+
+176
+00:47:50.421 --> 00:47:53.406
+Figure 10. Claude use and task characteristics
+
+177
+00:47:53.856 --> 00:48:17.484
+Notes: Each panel considers a different task characteristic. The vertical axes represent the use ratio for groups of tasks (“bins”) with different scores on that characteristic. The horizontal axes represent a measure of the characteristic’s intensity. Orange dots represent the average use ratio for tasks in each bin on Claude; blue dots represent the same for Claude Code.
+
+178
+00:48:17.604 --> 00:48:23.748
+Dots at zero represent bins hidden for privacy because too few accounts are responsible for that use.
+
+179
+00:48:24.198 --> 00:48:44.665
+Figure description: Five line-chart panels, each with a Claude and a Claude Code series and a dashed line at a use ratio of 1; no error bands. R L index (y-axis 0 to 5): both series are below 0.3 in the two lowest bins and end at about 2.2 (Claude) and 4.2 (Claude Code).
+
+180
+00:48:44.785 --> 00:49:15.497
+Cognitive (y-axis 0 to 2): both are below 0.2 in the two lowest bins and end at about 1.4 (Claude) and 1.55 (Claude Code). Physical, interpersonal and regulatory restriction (y-axes 0 to 1.4): both series start between about 1.1 and 1.25 in the lowest bin and fall to below 0.2 in the highest; the highest bin is at zero for interpersonal and regulatory restriction.
+
+181
+00:49:15.947 --> 00:49:38.157
+There is also substantial variation across domains, which suggests that Claude use is affected by factors beyond what A I can do. Health sciences researchers use Claude relatively little compared with the A I capability scores of their tasks, possibly because regulation of medical data and research limits the use of A I or makes it harder to integrate.
+
+182
+00:49:38.277 --> 00:49:54.000
+Researchers in the formal sciences, social sciences, and the arts and humanities use Claude more than the A I capability scores would predict. Much of the work in these fields is done through text and code, which likely facilitates the adoption of A I tools.
+
+183
+00:49:54.120 --> 00:50:03.207
+Claude use in the physical sciences and life sciences generally tracks A I capability scores more closely, though individual subfields can deviate.
+
+184
+00:50:03.657 --> 00:50:25.370
+Theoretical A I capability also predicts how much researchers allow Claude to work autonomously. Figure 12 shows that autonomous use correlates with the theoretical A I capability of the subfield. In other words, not only do subfields with more theoretical A I capability use A I more, but they also use it in a more autonomous manner.
+
+185
+00:50:25.820 --> 00:50:30.723
+Figure 11. Claude use and theoretical A I capability across subfields
+
+186
+00:50:31.173 --> 00:50:50.174
+Notes: Both panels show each subfield as a dot, sized by the number of researchers in the subfield. The vertical axis shows usage per researcher on a log scale. Usage per researcher is computed as the subfield’s share of research sessions divided by the subfield’s share of total researchers.
+
+187
+00:50:50.294 --> 00:51:06.993
+The horizontal axis shows the subfield’s A I capability score, computed by aggregating across all of the subfield’s research tasks weighted by researcher hours. The black line shows the best fit, and each panel reports the correlation weighted by subfield size.
+
+188
+00:51:07.113 --> 00:51:14.836
+The left panel shows the results for research sessions on Claude; the right panel shows the results for research sessions on Claude Code.
+
+189
+00:51:15.286 --> 00:51:40.366
+Figure description: Two bubble charts, one bubble per subfield, sized by number of researchers (legend 5000 to 250000) and colored by domain, x-axis theoretical A I capability 20 to 80, y-axis use per researcher on a log scale from about 0.02 to 100, with a dashed line at 1, a shaded area above it and an upward-sloping fitted line.
+
+190
+00:51:40.486 --> 00:52:03.358
+Left (Claude): weighted correlation +0.45; the fitted line runs from about 0.3 to about 2. Right (Claude Code): weighted correlation +0.57; the fitted line runs from about 0.05 to about 3. Formal sciences lie mostly at the upper right, and most large health sciences bubbles lie below 1.
+
+191
+00:52:03.808 --> 00:52:08.834
+Figure 12. A I autonomy and theoretical A I capability across subfields
+
+192
+00:52:09.284 --> 00:52:29.361
+Notes: Both panels show each subfield as a dot, sized by the number of researchers in the subfield. The left panel represents research sessions on Claude; the right panel represents research sessions on Claude Code. The vertical axis shows the mean autonomy score for sessions in the subfield, weighted by session volume.
+
+193
+00:52:29.481 --> 00:52:51.324
+The horizontal axis shows the mean theoretical capability of the subfield’s tasks, also weighted by usage. Tasks that are not covered by any session are excluded from the analysis, since they cannot be scored on autonomy. For legibility, outlier subfields have been dropped, but they are included in the line of best fit and the correlation calculation.
+
+194
+00:52:51.444 --> 00:52:54.102
+Correlations are weighted by subfield size.
+
+195
+00:52:54.552 --> 00:53:15.737
+Figure description: Two bubble charts, one bubble per subfield, sized by number of researchers (legend 5000 to 250000) and colored by domain, x-axis theoretical A I capability 20 to 90 with tasks weighted by use, y-axis mean A I autonomy, each with an upward-sloping fitted line.
+
+196
+00:53:15.857 --> 00:53:37.653
+Left (Claude, y-axis 2.7 to 3.3): weighted correlation +0.47; the fitted line runs from about 2.88 to 3.13. Right (Claude Code, y-axis 2.8 to 4.2): weighted correlation +0.31; the fitted line runs from about 3.26 to 3.62.
+
+197
+00:53:38.453 --> 00:53:41.638
+6. A Model of A I-Driven Research Acceleration.
+
+198
+00:53:42.088 --> 00:54:04.303
+To estimate potential accelerations for each research subfield and field, we incorporate the empirical findings into an ideas production function. The framework follows Jones (2026) with extensions to allow (i) different research steps to take different amounts of time and (ii) researchers and A I to work together on a given step.
+
+199
+00:54:04.753 --> 00:54:24.017
+The ideas production function. Let Z dot be a subfield’s rate of research output, such as papers per year or a quality-weighted rate of papers, and let Z be the total prior output, representing the subfield’s state of knowledge. Research is a set of steps, indexed by j, whose outputs r j combine as
+
+200
+00:54:24.467 --> 00:54:37.657
+Equation 1. Z dot equals zeta times Z to the power phi, times the sum over j of alpha j times r j to the power theta to the power 1 over theta, theta is less than 0.
+
+201
+00:54:38.107 --> 00:55:01.360
+where r j is the output of research step j, zeta is greater than 0 is a productivity parameter, phi determines how output depends on the cumulative stock of prior work Z, and the step weights alpha j is greater than 0 sum to 1. Because theta is less than 0, steps are complements, and greater output in one step cannot fully make up for low output in another.
+
+202
+00:55:01.480 --> 00:55:22.042
+Steps can also be grouped into broader research tasks, following the structure of SciNet. If steps combine within each task and tasks combine within a research project with the same theta, then the result is again (1). We assume a common theta in the analysis, so none of the results below depend on how steps are grouped into tasks.
+
+203
+00:55:22.492 --> 00:55:43.417
+Production for each step. Each step’s output can be produced in different ways: by researchers alone, by researchers and A I working together in some combination, or by A I alone if the step becomes fully automated. A step’s output is measured in completed instances of that step, such as a dataset cleaned or a section drafted.
+
+204
+00:55:43.537 --> 00:55:53.222
+Working alone, a researcher completes an instance of step j in T L 0 j hours. If L j researcher-hours are applied, then output is
+
+205
+00:55:53.672 --> 00:56:01.160
+Equation 2. r j equals H j times L j, H j is defined as 1, over T L 0 j.
+
+206
+00:56:01.610 --> 00:56:25.688
+where H j is the researcher productivity at the step. With A I, an instance requires T L 1 j is less than T L 0 j researcher-hours, which may include instructing, checking, and fixing the A I’s work, plus T A I 1 j hours of A I running time. An A I-assisted instance may also have greater value, producing q j instances of researcher output.
+
+207
+00:56:25.808 --> 00:56:38.480
+Setting q j equals 1 means working with A I produces work of the same quality as researchers working alone. Combining L j researcher-hours and K j A I-hours, the step output is
+
+208
+00:56:38.930 --> 00:56:47.492
+Equation 3. r j equals q j times the minimum of L j, over T L 1 j, K j, over T A I 1 j.
+
+209
+00:56:47.942 --> 00:56:58.875
+If A I fully automates the step, T L 1 j equals 0 and output depends on A I time alone, r j equals q j times K j over T A I 1 j.
+
+210
+00:56:59.325 --> 00:57:15.983
+The cost advantage. A researcher-hour costs w (the wage, common across steps) and an A I-hour costs mu. By (2), a unit of a step’s output produced by researchers alone costs w over H j equals w times T L 0 j.
+
+211
+00:57:16.103 --> 00:57:33.191
+By (3), a unit produced with A I costs p A I j equals the quantity w times T L 1 j plus mu times T A I 1 j, over q j, which includes any researcher time the step still needs. The cost advantage of A I at step j is then
+
+212
+00:57:33.641 --> 00:57:39.104
+Equation 4. c j is defined as w over H j, over p A I j.
+
+213
+00:57:39.554 --> 00:57:53.893
+Researchers pick the cheaper method, so a human alone performs the step when c j is less than 1. The cost for producing one unit of the step’s output is p j equals the minimum of w over H j, p A I j.
+
+214
+00:57:54.343 --> 00:58:03.126
+The research problem. Given an R and D budget D, researchers choose step outputs to maximize their research output. Researchers solve
+
+215
+00:58:03.576 --> 00:58:18.233
+Equation 5. the maximum of r j of the sum over j of alpha j times r j to the power theta to the power 1 over theta, subject to the sum over j of p j times r j equals D.
+
+216
+00:58:18.683 --> 00:58:32.715
+Let b is defined as theta over the quantity theta minus 1 and note that b is positive and in the 0, 1 interval. Let omega j be step j ’s share of the budget at the optimum. Solving (5) gives
+
+217
+00:58:33.165 --> 00:58:46.635
+Equation 6. omega j equals alpha j to the power 1 minus b, times p j to the power b, over the sum over k of alpha k to the power 1 minus b, times p k to the power b.
+
+218
+00:58:47.085 --> 00:58:54.615
+Before A I, researchers perform every step, so p j equals w over H j, and the common wage cancels:
+
+219
+00:58:55.065 --> 00:59:09.754
+Equation 7. omega j equals alpha j to the power 1 minus b, times H j to the power minus b, over the sum over k of alpha k to the power 1 minus b, times H k to the power minus b.
+
+220
+00:59:10.204 --> 00:59:30.931
+Therefore, a step takes a larger share of the initial budget, and of researcher time, when it matters more for output (higher alpha j) or when researchers are less productive at it (lower H j). The effect of H j reflects “bottlenecks.” Because each step is needed, researchers cannot avoid steps where their productivity is low.
+
+221
+00:59:31.051 --> 00:59:39.500
+Rather, a lower H j (a harder step) raises the researcher time devoted to that step and consequently that step’s share of the budget.
+
+222
+00:59:39.950 --> 00:59:49.358
+Time freed and A I running time. It is convenient to express the times in (2) and (3) relative to the researcher’s original time. Define
+
+223
+00:59:49.808 --> 01:00:01.382
+Equation 8. sigma j is defined as 1 minus T L 1 j, over T L 0 j, tau j is defined as T A I 1 j, over T L 0 j.
+
+224
+01:00:01.832 --> 01:00:10.164
+Here sigma j is the share of researcher time freed, and tau j is the A I’s running time relative to the researcher’s original time.
+
+225
+01:00:10.614 --> 01:00:24.009
+The A I share. The first of the two measures we report is the A I share: the fraction of baseline researcher time that A I could free. This is the time freed at each step, weighted by that step’s share of researcher time,
+
+226
+01:00:24.459 --> 01:00:29.748
+Equation 9. S equals the sum over j of omega j times sigma j.
+
+227
+01:00:30.198 --> 01:00:33.846
+The A I share is a direct accounting of researcher time freed.
+
+228
+01:00:34.296 --> 01:00:49.357
+The research acceleration. The second measure, the research acceleration, is the resulting gain in research output for a fixed budget, after researchers rebalance their effort and pay for A I. We derive this acceleration result next.
+
+229
+01:00:49.807 --> 01:01:12.973
+Proposition 1 (acceleration). (i) At the optimum, Z dot equals zeta times Z to the power phi, times D over P, where P is the cost of a unit of combined research output. (ii) If A I multiplies each step’s unit cost by p hat j, then, holding Z fixed, the rate of research output (Z dot) per R and D dollar increases by a factor
+
+230
+01:01:13.423 --> 01:01:22.187
+Equation 10. A equals the sum over j of omega j times p hat j to the power b to the power minus 1 over b.
+
+231
+01:01:22.637 --> 01:01:36.495
+where omega j are the budget shares before the change. (iii) Because researchers are paid the same wage w across research steps, omega j is also step j ’s initial share of research time.
+
+232
+01:01:36.945 --> 01:01:59.535
+Proof. Let P is defined as the sum over j of alpha j to the power 1 minus b, times p j to the power b to the power 1 over b. By (6), at the optimum r j star equals D times omega j over p j equals D times P to the power minus b, times the quantity alpha j over p j to the power 1 minus b.
+
+233
+01:01:59.655 --> 01:02:21.290
+Substituting into (1) and using theta times the quantity 1 minus b, equals minus b gives Z dot equals zeta times Z to the power phi, times D over P. Thus, P is the cost of the composite in (5), proving (i). Let P 0 and P 1 denote this cost before and after the introduction of A I, respectively.
+
+234
+01:02:21.410 --> 01:02:29.286
+Since p 1 j equals p 0 j times p hat j, output at fixed Z rises for each dollar by a factor of
+
+235
+01:02:29.736 --> 01:02:31.787
+An equation appears here in the paper.
+
+236
+01:02:32.237 --> 01:02:52.511
+using (6) at initial prices, proving (ii). Before A I, each step is performed by human researchers at a common wage w, so omega j equals w times L j over the sum over k of w times L k equals L j over the sum over k of L k, proving (iii). blacksquare
+
+237
+01:02:52.961 --> 01:03:12.003
+We call A the research acceleration. This is how many times as much research output can be produced per unit of research expenditure. This is the immediate acceleration, given the current state of knowledge, Z. Over the longer run, the knowledge stock Z will increase, which can further change the rate of progress.
+
+238
+01:03:12.123 --> 01:03:21.403
+For example, if there is a “fishing out” effect, where the good or easy ideas are found earlier, then the research acceleration would decline with time.
+
+239
+01:03:21.853 --> 01:03:41.300
+Part (iii) of the proposition is what makes the theory measurable. Given the degree of complementarity theta, the proposition reduces the empirical estimation to two central objects. The first is how researchers spend their time across steps. These are the baseline time shares omega j.
+
+240
+01:03:41.420 --> 01:04:05.299
+These time shares absorb the step weights alpha j and productivities H j, so neither needs to be measured separately. The second is how much A I cuts the cost of each step, p hat j. Where A I is used, p hat j equals 1 over c j, which depends on the researcher time A I frees, the time A I itself runs, the price of A I relative to the wage, and any gain in quality.
+
+241
+01:04:05.749 --> 01:04:14.105
+Cost changes in measurable terms. Substituting (2), (3), and (8) into (4), the cost advantage of A I at step j is
+
+242
+01:04:14.555 --> 01:04:23.467
+Equation 11. c j equals q j, over the quantity 1 minus sigma j, plus the quantity mu over w, times tau j.
+
+243
+01:04:23.917 --> 01:04:30.024
+Researchers use A I where c j is at least 1, so A I changes step j ’s unit cost by
+
+244
+01:04:30.474 --> 01:04:40.964
+Equation 12. p hat j equals the minimum of 1, the quantity 1 minus sigma j, plus the quantity mu over w, times tau j, over q j.
+
+245
+01:04:41.414 --> 01:05:05.552
+Substituting (12) into (10) gives the research acceleration in terms of measurable quantities: the baseline time shares omega j, the share of researcher time freed sigma j, A I running time tau j, the relative price of A I mu over w, and quality q j. The empirical exercise therefore needs these quantities for every research step, applying (12) to each one.
+
+246
+01:05:05.672 --> 01:05:12.648
+Where researchers still do a step alone, (12) gives p hat j equals 1, so that step’s cost is unchanged.
+
+247
+01:05:13.098 --> 01:05:35.623
+The acceleration as cost per paper. By Proposition 1(i), the research acceleration has a direct interpretation. With A I, a paper of a given value costs 1 over A as much to produce as before. Equivalently, a fixed research budget produces A times as much research output. This gain reflects a change in how researchers work.
+
+248
+01:05:35.743 --> 01:05:47.676
+They shift effort toward the steps A I does not make cheaper, which become the bottlenecks. The ratio 1 over A therefore compares the cost of the best mix of steps with A I to the best mix without it.
+
+249
+01:05:48.476 --> 01:05:51.062
+7. Quantifying Research Acceleration.
+
+250
+01:05:51.512 --> 01:06:09.063
+By Proposition 1, the research acceleration depends on how researchers spend their time across steps, how much A I reduces the cost of each step, and the degree of complementarity between steps. We calibrate each in turn and then compute the acceleration by subfield and field.
+
+251
+01:06:09.513 --> 01:06:27.382
+We calculate baseline time shares using SciNet, which estimates the hours per year that researchers across subfields spend on each core research task. We split a task’s hours across its steps using per-step hours estimated by a language model (Claude Opus 5.5).
+
+252
+01:06:27.502 --> 01:06:40.353
+A step’s baseline time weight omega j is its share of the subfield’s core research hours (its task’s share of those hours times the step’s share of the task’s hours) so weights sum to one within each subfield.
+
+253
+01:06:40.803 --> 01:06:53.364
+The change in costs for each step depends on how much researcher time A I frees and on the cost of A I. To estimate researcher time freed (sigma j), we draw on our survey of researchers.
+
+254
+01:06:53.484 --> 01:07:08.567
+For each of four kinds of research work (ideation, data gathering, data analysis, and writing), respondents reported a distribution of how they used A I on their past few papers: none, assistive, shared, delegated, or autonomous.
+
+255
+01:07:08.687 --> 01:07:25.497
+We treat these descriptors as saving 0 percent, 25 percent, 50 percent, 75 percent, and 100 percent of researcher time, respectively: sigma j in 0, 0.25, 0.5, 0.75, 1.
+
+256
+01:07:25.617 --> 01:07:42.225
+Within each task group, we assume researchers use A I most on the steps A I performs best: we rank steps by their A I capability score and assign levels of A I use from the bottom up so that the share of steps at each level matches the share of respondents reporting it.
+
+257
+01:07:42.345 --> 01:07:56.459
+Because respondents are likely to be heavy A I adopters, we treat their reported use as a proxy for what A I can do today. Full details on the task-to-survey mapping and step-level aggregation are provided in the Appendix.
+
+258
+01:07:56.909 --> 01:08:11.395
+Turning to the cost of A I, no data source measures A I running time by step, so we make an assumption that tau j equals 0.2 times sigma j, meaning that it takes 0.2 A I-hours for each researcher-hour saved.
+
+259
+01:08:11.515 --> 01:08:42.869
+A researcher-hour is assumed to cost w equals dollars 95, which is taken as the median salary in the 2023 Survey of Doctorate Recipients (155000 dollarsin 2026 dollars) plus 28 percent benefits, over 2080 hours. For A I, we assume one agent actively working for an hour costs mu equals dollars 30, an illustrative value based on public A P I list prices for Claude Opus 5.5.
+
+260
+01:08:42.989 --> 01:09:07.565
+It is not a measured average cost of Claude use or of Anthropic’s costs. We therefore have mu over w equals 0.32, and A I’s running time costs are the quantity mu over w, times tau j equals 0.063 times sigma j. In other words, A I costs about one-third as much per hour as a researcher, and it runs for only a fifth of the researcher time it saves.
+
+261
+01:09:08.015 --> 01:09:28.861
+Finally, we set the complementarity parameter theta equals minus 1, so b equals 1 over 2, which is the approximate median ideas production function parameter across fields from Ahmadpoor and Jones (2019). We also set q j equals 1, so work done with A I is of the same quality as researchers’ work alone.
+
+262
+01:09:29.311 --> 01:09:52.287
+We combine these calibration assumptions with Proposition 1 to compute the acceleration for each subfield. With these values, c j equals 1 over the quantity 1 minus 0.937 times sigma j, is at least 1. Notably, A I lowers the cost of every step where it frees researcher time. The acceleration (10) for a given subfield becomes
+
+263
+01:09:52.737 --> 01:10:05.735
+Equation 13. A s equals the sum over j of omega j times the quantity 1 minus 0.937 sigma j to the power 1 over 2 to the power minus 2.
+
+264
+01:10:06.185 --> 01:10:20.045
+We compute the A I share and the research acceleration under three scenarios. Scenario 1 reflects current A I capabilities, using the time freed sigma j estimated from our survey and A I capability scores.
+
+265
+01:10:20.165 --> 01:10:44.997
+Scenarios 2 and 3 are hypothetical futures in which A I fully automates 75 percent or 100 percent of non-physical (cognitive and interpersonal) research steps, counted equally and starting with the steps with the highest A I capability scores. Automated steps have sigma j equals 1 and tau j equals 0.2. The added automation never applies to physical steps.
+
+266
+01:10:45.447 --> 01:11:03.072
+We hold A I costs fixed across scenarios: A I extends what it can do, but it does not become cheaper at its research tasks on average. To the extent that A I inference costs fall per unit of time, or A I completes steps in less time, the constant cost assumption is conservative.
+
+267
+01:11:03.192 --> 01:11:21.219
+On the other hand, harder tasks that A I does not yet perform, and more autonomous work on current tasks, may require more tokens, more expensive models, or longer running times, raising the cost of using A I. The overall A I cost trajectory in research will be a balance of these forces.
+
+268
+01:11:22.019 --> 01:11:25.475
+7.1. Scenario 1: Current capabilities.
+
+269
+01:11:25.925 --> 01:11:40.001
+With current capabilities, if adopted widely, A I could take on 27 to 52 percent of the researcher time needed to produce a new study, with a median of 38 percent across fields (Figure 13, left panel).
+
+270
+01:11:40.121 --> 01:12:08.043
+These shares imply research accelerations ranging from 1.35 x in the arts, 1.36 x in anthropology, and 1.41 x in chemistry to 1.96 x in computer science and 2.02 x in statistics (Figure 13, right panel). Accelerations remain limited because A I work today is mostly assistive or shared rather than autonomous, so researchers still spend substantial time on nearly every step.
+
+271
+01:12:08.163 --> 01:12:22.903
+Even the most A I-ready fields, whose work is almost entirely cognitive, reach only about a 2 x acceleration. These estimates assume that A I diffuses widely and that researchers apply it to every step where it is useful today.
+
+272
+01:12:23.353 --> 01:12:47.383
+Two factors explain most of the differences across fields. The first is physical work, which A I cannot take on without physical integrations. In lab and field sciences such as the agricultural sciences, biomedical sciences, chemistry, and materials science, 38 to 41 percent of researcher time goes to physical steps, compared with 4 percent in the median field.
+
+273
+01:12:47.503 --> 01:12:58.479
+The physical share alone explains about one-third of the variation in the A I share. The second factor is the distribution of A I capability scores within cognitive work.
+
+274
+01:12:58.599 --> 01:13:15.331
+For example, history and the arts spend little time on physical steps (4 percent and 10 percent, respectively), yet their cognitive steps have low A I capability scores, perhaps because qualitative and interpretive work is less amenable to reinforcement learning.
+
+275
+01:13:15.451 --> 01:13:27.163
+Computer science and statistics, by contrast, have high scores and large A I shares, driven by data analysis, the type of work with the highest A I capability scores across fields.
+
+276
+01:13:27.613 --> 01:13:32.203
+Figure 13. Research time freed up by A I and research acceleration
+
+277
+01:13:32.653 --> 01:13:40.594
+Notes: Every row is a field. The left panel shows fields ranked by the estimated share of researcher time that A I could take on.
+
+278
+01:13:40.714 --> 01:14:02.389
+Circles show estimates for current capabilities; diamonds show the estimated share of time freed up if 75 percent of non-physical steps are automated; triangles show the estimated share of time freed up if 100 percent of non-physical steps are automated. The right panel shows the research acceleration given the research budget of a field.
+
+279
+01:14:02.509 --> 01:14:12.109
+Its horizontal axis shows research output with A I as a multiple of the output without A I (1 x = no change) under our three scenarios.
+
+280
+01:14:12.559 --> 01:14:31.601
+Figure description: Two dot-plot panels with 34 fields as rows, colored by domain and ordered from statistics at the top to arts at the bottom, with a circle for current A I, a diamond for 75 percent of non-physical steps automated and a triangle for all non-physical steps automated.
+
+281
+01:14:31.721 --> 01:14:47.597
+Left, percent of research time freed through A I, axis 0 to 100: circles run from about 52 (statistics) to 27 (arts), diamonds from about 86 to 42, triangles from 100 to about 63.
+
+282
+01:14:47.717 --> 01:15:13.654
+Right, research output relative to research without A I, log axis 1 times to 15 times: circles run from about 2 times to 1.35 times, diamonds from about 7.5 times to 1.9 times, triangles from about 16 times to 3.5 times. Triangles are lowest in biomedical sciences, agricultural sciences, chemistry, materials science and biology.
+
+283
+01:15:14.104 --> 01:15:29.703
+Fields with a higher use ratio on Claude also tend to have larger A I shares (Figure 14). The A I share is calculated without any Claude use data, so this relationship is further evidence that A I use tracks theoretical A I capability.
+
+284
+01:15:30.153 --> 01:15:34.927
+Figure 14. Claude use and research time freed up by A I across fields
+
+285
+01:15:35.377 --> 01:15:57.089
+Notes: The correlation between observed Claude use and the A I share for each field. Each field is a dot, sized by the number of researchers. The vertical axis shows the field’s use ratio on Claude, on a log scale. The horizontal axis shows the estimated share of human research time that could be completed by A I with current capabilities.
+
+286
+01:15:57.539 --> 01:16:23.668
+Figure description: Bubble chart of 34 fields, sized by number of researchers (legend 50000 to 2000000) and colored by domain, x-axis percent of research time freed through A I 25 to 55, y-axis use ratio on Claude on a log scale from about 0.3 to 6, with a dashed line at 1, a shaded area above it and an upward-sloping fitted line; weighted correlation +0.58.
+
+287
+01:16:23.788 --> 01:16:46.298
+Statistics (about 52 percent, ratio about 5.5) and computer science (about 50, ratio about 3) are at the upper right; chemistry, history and anthropology are at the lower left; medicine and clinical sciences, the largest bubble, is at about 36 percent and a ratio of 0.4; veterinary medicine has the lowest ratio.
+
+288
+01:16:47.098 --> 01:16:50.932
+7.2. Scenarios 2 and 3: Greater automation.
+
+289
+01:16:51.382 --> 01:17:05.245
+In these more speculative scenarios, which depend heavily on assumptions about A I’s reach and costs, greater automation raises both the A I share and the acceleration sharply, and widens the differences between fields.
+
+290
+01:17:05.695 --> 01:17:29.501
+In Scenario 2, where 75 percent of non-physical steps can be done by A I, accelerations reach about 8 x in computer science, 7 x in statistics and library and information science, and 6 x in economics. Most other social sciences, mathematics, and physics and astronomy reach 4 to 5 x, while bench and medical sciences reach about 2 to 3 x.
+
+291
+01:17:29.621 --> 01:17:48.601
+The bench sciences and the arts and humanities gain the least, but for different reasons. In the bench sciences, much of the work is physical and must still be done by researchers. In the arts and humanities, the work is mostly cognitive but has low A I capability scores, so few of its steps are among those automated.
+
+292
+01:17:48.721 --> 01:18:02.150
+Automated steps make up 82 percent of non-physical researcher time in computer science but only 28 percent in the arts. History, anthropology, and the arts accelerate by about 2 x or less.
+
+293
+01:18:02.600 --> 01:18:21.202
+In Scenario 3, the arts and humanities pull ahead, while the bench sciences remain held back. Once A I automates all non-physical steps, low A I capability scores no longer limit cognitive work, and A I can take on nearly all research work in many fields (Figure 13, left panel).
+
+294
+01:18:21.322 --> 01:18:36.161
+In this speculative scenario, fields with few physical tasks, including statistics, computer science, economics, mathematics, psychology, and most of the social sciences and the arts and humanities, reach about 15 to 16 x.
+
+295
+01:18:36.281 --> 01:18:55.245
+Fields with substantial lab or field work, such as biology, chemistry, materials science, agricultural sciences, and biomedical sciences, reach only 3 to 4 x. Absent automated labs, their physical steps, representing about 40 percent of researcher time, remain the bottleneck.
+
+296
+01:18:55.695 --> 01:19:17.448
+Two lessons follow from these scenarios. First, physical bottlenecks remain powerful. Steps that A I cannot perform without physical integrations come to dominate researcher time and budgets, capping acceleration. Second, where no such bottlenecks exist, extraordinary rates of progress become possible, and A I’s cost becomes the limit.
+
+297
+01:19:17.568 --> 01:19:38.005
+Under our assumptions, a task that is fully automated by A I still costs about one-sixteenth of what it would cost a researcher to perform, so accelerations approach about 16 x and stop there. Lower A I costs would raise this ceiling proportionately, such that halving the cost of A I, for example, would double the rate of progress.
+
+298
+01:19:38.125 --> 01:19:47.554
+If costs fall sharply, including for harder tasks that A I automates later, the fields without physical bottlenecks could accelerate far beyond these estimates.
+
+299
+01:19:48.004 --> 01:20:02.771
+These calculations have important limits that cut in both directions. We do not consider constraints at the level of a field rather than a research team. For instance, only so many experiments can run at facilities like the Large Hadron Collider.
+
+300
+01:20:02.891 --> 01:20:23.862
+We also count only the cost of researcher and A I time, not the costs of machinery or inputs for experiments, which can be substantial in the health, physical, and life sciences. Nor do we consider simulations to replace physical experiments, which could ease bottlenecks in some fields. Finally, we do not consider the quality of ideas.
+
+301
+01:20:23.982 --> 01:20:35.184
+If A I identifies better hypotheses with higher chances of success, research could accelerate further; if research taste remains uniquely human, the acceleration would be slower.
+
+302
+01:20:35.984 --> 01:20:38.778
+7.3. Researcher expectations.
+
+303
+01:20:39.228 --> 01:21:01.790
+The scenarios above characterize a range of possibilities. Researchers’ own expectations can provide a unique guide grounded in expertise. To gather their viewpoints, our survey of researchers in the life and health sciences asked when they thought A I, working on its own, would match the best researchers in their field for different categories of research work (Figure 15).
+
+304
+01:21:01.910 --> 01:21:26.298
+Respondents’ expectations are high in the near term: over half expect A I to match top researchers at data analysis by 2027, and 38 percent say that A I has already reached this level. By 2030, 94 percent expect A I will match the best researchers in data analysis, 89 percent in writing, and 72 percent each in ideation and data gathering.
+
+305
+01:21:26.418 --> 01:21:33.922
+Expectations for ideation and data gathering are lower, consistent with the lower use of Claude for these tasks today.
+
+306
+01:21:34.372 --> 01:21:56.114
+Expectations for end-to-end A I research without humans in the loop are more conservative, but researchers still expect remarkable progress. About 40 percent of respondents expect A I to carry out full research projects by 2030, and about 64 percent by 2035, although 16 percent say it will never happen.
+
+307
+01:21:56.234 --> 01:22:17.160
+Expectations that A I will autonomously produce scientific breakthroughs are more cautious still, with approximately half of researchers expecting this to occur only after 2035, if ever. Overall, many researchers expect high levels of automation in the next decade, broadly in line with our greater automation scenarios.
+
+308
+01:22:17.280 --> 01:22:30.400
+How fast and to what extent these expectations materialize will depend not only on advances in A I as a software technology, but also on efforts to build automated labs that overcome physical barriers.
+
+309
+01:22:30.850 --> 01:22:42.037
+Comparing past survey evidence to realized outcomes suggests that A I progress has often been dramatically underestimated (Rosenberg and others, 2026).
+
+310
+01:22:42.157 --> 01:23:06.342
+In a survey in mid-2022, for example, the median estimate for A I achieving gold-level performance in the International Mathematical Olympiad was 2030 among domain experts and 2035 among superforecasters (Karger and others, 2023). A I achieved this milestone in 2025, some five to 10 years ahead of those predictions.
+
+311
+01:23:06.462 --> 01:23:21.245
+While forecasters have systematically underestimated progress in A I capabilities, there are a few exceptions, primarily in domains that require execution in the physical world, such as A I-assisted laboratory tasks in biology.
+
+312
+01:23:21.695 --> 01:23:26.994
+Figure 15. When researchers expect A I to match the best researchers in their field
+
+313
+01:23:27.444 --> 01:23:39.725
+Notes: Results come from our own survey. The top four rows correspond to when researchers expect A I, working on its own, to match the best researchers in their field in different task categories.
+
+314
+01:23:39.845 --> 01:23:54.701
+The bottom two rows correspond to when researchers expect A I, without a human scientist in the loop, to go “from question to finding” and to produce “a finding your field would regard as a major advance” in their respective fields.
+
+315
+01:23:55.151 --> 01:24:32.241
+Figure description: Stacked bars, 0 to 100 percent of respondents, six rows, in the order already possible today, by 2027, by 2028, by 2030, by 2035, later than 2035, never; segments without a printed label are small. Ideation and hypothesis generation: 13, 10, 17, 32, 10, 9, 8. Data gathering: 23, 17, 16, 16, 13, 9, 6. Data analysis: 38, 18, 25, 13, then three unlabeled.
+
+316
+01:24:32.361 --> 01:24:51.728
+Writing and communication: 30, 23, 21, 15, 6, then two unlabeled. Full research cycle (no human in the loop): first unlabeled, then 5, 12, 20, 24, 19, 16. Breakthrough finding (no human in the loop): first two unlabeled, then 9, 16, 18, 30, 18.
+
+317
+01:24:52.528 --> 01:24:53.720
+8. Conclusion.
+
+318
+01:24:54.170 --> 01:25:10.468
+This paper combines an analysis of 207000 scientific Claude sessions, a survey of 528 scientists, and a task-based model of discovery to study how researchers use A I and evaluate its potential to accelerate science.
+
+319
+01:25:10.588 --> 01:25:32.495
+We find that A I usage closely tracks task-level capabilities, concentrating in cognitive tasks such as data analysis and writing while remaining limited in physical work and ideation. Our model implies that wide adoption of current capabilities could double research output in some fields, with far larger gains possible if automation expands.
+
+320
+01:25:32.945 --> 01:25:56.241
+If A I helps speed up scientific discovery, it could contribute to higher standards of living and faster progress in treating disease. Our estimates suggest the potential gains are substantial. But advancements in A I’s research capabilities do not automatically translate into rapid progress; achieving such acceleration will also depend on how we respond to several constraints.
+
+321
+01:25:56.691 --> 01:26:17.299
+First, adoption can substantially lag capabilities. Diffusion of new technologies is typically slow (Comin and Hobijn, 2010), and productivity gains tend to materialize only after organizations restructure around them (David, 1990; Brynjolfsson and others, 2021).
+
+322
+01:26:17.419 --> 01:26:26.895
+Individual learning processes, friction at the organizational or system level, and constraints on A I access or infrastructure can all slow adoption.
+
+323
+01:26:27.345 --> 01:26:47.015
+Second, research may continue to face bottlenecks that A I does not remove. Physical experimentation, which can be costly and slow, can substantially limit progress even with extremely capable A I. We see this especially in the bench sciences in the scenarios above. Choosing what to study may be another bottleneck.
+
+324
+01:26:47.135 --> 01:27:03.186
+Research questions largely determine a research project’s value, and A I’s capacity to generate good questions remains unclear. If ideation is a bottleneck, it will limit acceleration even as answering a given question becomes much cheaper.
+
+325
+01:27:03.306 --> 01:27:14.889
+Conversely, if A I outstrips humans in formulating high-quality hypotheses, acceleration could be more substantial, especially in domains where testing hypotheses is costly.
+
+326
+01:27:15.339 --> 01:27:32.541
+Third, A I-enabled research could raise the quantity or quality of research output, with different implications for science. A surge in new research papers could advance a field faster but also overwhelm scientists’ capacity to absorb or verify the results.
+
+327
+01:27:32.661 --> 01:27:56.338
+On the other hand, new technologies, from microscopes and telescopes to statistical software, have historically raised the quality of scientific insights, and A I can likewise make more comprehensive analyses and more ambitious projects feasible. And as papers become easier to produce, the research community may increasingly reward work that is especially novel or high quality.
+
+328
+01:27:56.458 --> 01:28:06.945
+Whether more efficient research leads to greater quantity or greater quality will depend on researchers’ choices and the incentives set by journals, funders, and institutions.
+
+329
+01:28:07.395 --> 01:28:25.102
+Fourth, the way research is organized may change in ways that are hard to anticipate. As A I becomes more capable and autonomous, A I systems could take the lead in verification, refereeing, and communicating important results, which would ease the absorption problem discussed above.
+
+330
+01:28:25.222 --> 01:28:45.309
+Further in the future, A I research agents might also push the frontiers of science in large communities of their own, independently of humans, using robotics and automated labs. Such autonomous A I research would raise questions about how humans keep track of new knowledge, whether they can understand it, and how it is generated.
+
+331
+01:28:45.759 --> 01:29:06.706
+Fifth, more autonomous A I systems may increase the challenge of ensuring that A I-driven research remains aligned with human goals. Keeping humans involved in key research decisions, such as which questions to pursue and how to pursue them, may matter for safety and human wellbeing as A I agents become more powerful and creative.
+
+332
+01:29:06.826 --> 01:29:28.789
+Discoveries themselves, or the byproducts of research, can also carry risks, particularly in biology, where the same capabilities that speed up medical advances could also produce dangerous knowledge or materials. In such cases, deliberate checkpoints in the research process may be warranted, requiring us to accept slower progress to reduce risk.
+
+333
+01:29:29.239 --> 01:29:53.230
+Finally, the work that researchers undertake may change substantially. One effect may be a change in researchers’ job satisfaction. If A I takes over enjoyable or rewarding tasks, satisfaction may fall and fewer people may choose research careers. If A I instead takes over tasks that researchers find tedious, satisfaction may rise. Administrative work is one potential target.
+
+334
+01:29:53.350 --> 01:30:13.968
+In the U S, principal investigators on federally funded projects report spending about 44 percent of their research time meeting administrative requirements rather than doing research (Schneider and others, 2020), and easing this burden could be a large boon, saving time and improving overall satisfaction.
+
+335
+01:30:14.088 --> 01:30:27.174
+Ultimately, the net effect is uncertain and may change as A I’s capabilities evolve. An optimistic view is that A I will expand opportunities for discovery, which is core to what makes research careers rewarding.
+
+336
+01:30:27.294 --> 01:30:38.020
+If science is a voyage into the “endless frontier,” A I may be a new vessel, allowing researchers to travel farther across a vast expanse of research questions and discoveries.
+
+337
+01:30:38.820 --> 01:30:40.504
+References and appendices.
+
+338
+01:30:40.954 --> 01:30:53.007
+A note from this audio edition: the paper also has a reference list and technical appendices, which are not read aloud here. They are in the paper’s P D F, which is linked from the original page.
+
+339
+01:30:54.007 --> 01:30:54.755
+Footnotes.
+
+340
+01:30:55.205 --> 01:31:02.899
+Footnote 1: We exclude countries in which Claude is not available when calculating the number of global researchers in each field.
+
+341
+01:31:03.349 --> 01:31:09.450
+Footnote 2: We obtain researcher counts from SciNet. For details on the measure, see the Appendix.
+
+342
+01:31:09.900 --> 01:31:21.719
+Footnote 3: Transcripts are assigned to fields by the research being pursued rather than the tools used, so coding work in other computational sciences is not counted as computer science.
+
+343
+01:31:22.169 --> 01:31:42.214
+Footnote 4: Subfield-level usage shares are estimated less precisely than field-level shares, particularly for subfields with lower session volume, because of greater sampling variation and classification noise. We therefore focus on broad patterns rather than the position of any individual low-volume subfield.
+
+344
+01:31:42.664 --> 01:32:06.723
+Footnote 5: While our analysis focuses on research tasks, non-research tasks such as teaching, service, and administration can take up a substantial share of researchers’ time budget. However, our scientific usage classifier intentionally leaves aside undergraduate teaching and does not select administrative or routine work if it is not serving research or a study directly.
+
+345
+01:32:06.843 --> 01:32:20.091
+Furthermore, our sample is not restricted to scientists in academic positions, who naturally have higher teaching and service workloads. We therefore leave the study of A I use in these workflows to future research.
+
+346
+01:32:20.541 --> 01:32:42.195
+Footnote 6: In terms of individual tasks, drafting manuscripts is the most frequent task on both Claude (18.6 percent) and Claude Code (11.1 percent). On Claude, the next most frequent tasks are reviewing and synthesizing literature (6.8 percent) and responding to peer reviewer comments (6.7 percent).
+
+347
+01:32:42.315 --> 01:32:51.777
+On Claude Code, they are designing, building, and refining artifacts (4.8 percent) and visualizing data and results (4.6 percent).
+
+348
+01:32:52.227 --> 01:33:10.526
+Footnote 7: The differences in tasks performed on Claude Science may partly reflect who uses it. Any paid user can access Claude Science, but adopters are likely those with more specialized or demanding use cases. We therefore describe the differences across products as patterns of use.
+
+349
+01:33:10.976 --> 01:33:33.035
+Footnote 8: To identify artifacts for each Claude session, we use a classifier introduced in prior work (Massenkoff and others, 2026). The classifier identifies the most prominent output Claude produced in the exchange. We categorize the more granular responses into two buckets: written artifacts and technical artifacts.
+
+350
+01:33:33.155 --> 01:33:53.922
+Written artifacts primarily include documents, reports, academic papers, or presentations. Technical artifacts primarily include software output, such as scripts, code fixes, and data and charts. Artifacts that are not written or technical artifacts include analyses or summaries and explanations or advice.
+
+351
+01:33:54.372 --> 01:34:03.991
+Footnote 9: At the field level, the share and acceleration are the average of its subfields’ values, weighted by SciNet’s researcher counts for each subfield.
+
+352
+01:34:04.991 --> 01:34:23.754
+That was A I for scientific discovery: How researchers use Claude, from Anthropic Research, published December 16, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

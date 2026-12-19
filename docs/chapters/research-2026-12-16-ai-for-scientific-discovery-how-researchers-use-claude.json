@@ -1,0 +1,85 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 50.82,
+   "title": "Abstract"
+  },
+  {
+   "startTime": 235.46,
+   "title": "1. Introduction"
+  },
+  {
+   "startTime": 702.06,
+   "title": "2. Data and Measurement"
+  },
+  {
+   "startTime": 969.14,
+   "title": "3. A I Use Across Scientific Fields"
+  },
+  {
+   "startTime": 1378.93,
+   "title": "4. A I Use Across Research Tasks"
+  },
+  {
+   "startTime": 1503.56,
+   "title": "4.1. Usage by task category"
+  },
+  {
+   "startTime": 1678.33,
+   "title": "4.2. Comparing observed usage to survey evidence"
+  },
+  {
+   "startTime": 1842.99,
+   "title": "4.3. Biological and biomedical use of Claude Science"
+  },
+  {
+   "startTime": 2182.43,
+   "title": "4.4. Outputs of Claude use"
+  },
+  {
+   "startTime": 2361.84,
+   "title": "5. A I Use and Theoretical A I Capability"
+  },
+  {
+   "startTime": 3218.45,
+   "title": "6. A Model of A I-Driven Research Acceleration"
+  },
+  {
+   "startTime": 3948.48,
+   "title": "7. Quantifying Research Acceleration"
+  },
+  {
+   "startTime": 4282.02,
+   "title": "7.1. Scenario 1: Current capabilities"
+  },
+  {
+   "startTime": 4607.1,
+   "title": "7.2. Scenarios 2 and 3: Greater automation"
+  },
+  {
+   "startTime": 4835.98,
+   "title": "7.3. Researcher expectations"
+  },
+  {
+   "startTime": 5092.53,
+   "title": "8. Conclusion"
+  },
+  {
+   "startTime": 5438.82,
+   "title": "References and appendices"
+  },
+  {
+   "startTime": 5454.01,
+   "title": "Footnotes"
+  },
+  {
+   "startTime": 5644.99,
+   "title": "Outro"
+  }
+ ]
+}
