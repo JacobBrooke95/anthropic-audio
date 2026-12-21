@@ -6447,6 +6447,30 @@
       "updated": "2026-12-19T01:14:38+00:00",
       "slug": "research-2026-12-16-ai-for-scientific-discovery-how-researchers-use-claude",
       "episode": 225
+    },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "first_seen": "2026-12-21T22:41:53+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-21T22:41:53+00:00",
+      "slug": "news-2026-12-21-updating-claudes-constitution",
+      "episode": 226
+    },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "first_seen": "2026-12-21T22:44:40+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-21T22:44:40+00:00",
+      "slug": "research-2026-12-21-aligning-claude",
+      "episode": 227
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "first_seen": "2026-12-21T22:54:03+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-21T22:54:03+00:00",
+      "slug": "news-2026-12-18-expanding-safeguards-ai-research",
+      "episode": 228
     }
   },
   "episodes": [
@@ -19730,8 +19754,165 @@
       "created": "2026-12-18T20:48:19+00:00",
       "hero": "https://assets.claude.com/33ca8eb9d7ffd361248245df8bc037e85461a0ed.png?w=1200&h=630&fit=crop",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-18-expanding-safeguards-ai-research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "news",
+      "title": "Expanding our safeguards on AI research",
+      "subtitle": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "date": "2026-12-18T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "updated it",
+          "href": "https://x.com/ClaudeDevs/status/2064949876463645026?a=T4RC8V4hwjKtzwBTvr4&s=20"
+        },
+        {
+          "text": "As I’ve written before",
+          "href": "https://x.com/Sam_McCandlish/status/2128885908955160845"
+        },
+        {
+          "text": "build themselves without human intervention",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "dangerous and ill-advised",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "make this harder",
+          "href": "https://www.anthropic.com/news/distillation-defenses"
+        },
+        {
+          "text": "pace the frontier",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        },
+        {
+          "text": "strengthen security",
+          "href": "https://www.anthropic.com/dec-2026-aird-risk-update"
+        },
+        {
+          "text": "delayed our next major pretraining run",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles"
+        },
+        {
+          "text": "employee-like access",
+          "href": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+        },
+        {
+          "text": "support laws",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation"
+        }
+      ],
+      "word_count": 1657,
+      "duration": 720.817052,
+      "bytes": 6483754,
+      "episode": 228,
+      "created": "2026-12-21T22:54:03+00:00",
+      "hero": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-21-updating-claudes-constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "news",
+      "title": "Updating Claude’s constitution",
+      "subtitle": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "new version",
+          "href": "https://www.anthropic.com/constitution"
+        },
+        {
+          "text": "version we released in January 2026",
+          "href": "https://www.anthropic.com/constitution/v1"
+        },
+        {
+          "text": "Creative Commons CC0 1.0",
+          "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "text": "our recent post on alignment training",
+          "href": "https://alignment.anthropic.com/training/interventions/"
+        },
+        {
+          "text": "As our CEO, Dario Amodei, has said",
+          "href": "https://x.com/DarioAmodei/status/2125656399392690605"
+        },
+        {
+          "text": "this form",
+          "href": "https://claude.com/form/claudes-constitution-feedback"
+        },
+        {
+          "text": "the GitHub changelog",
+          "href": "https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md"
+        },
+        {
+          "text": "inoculation prompting",
+          "href": "https://alignment.anthropic.com/2025/inoculation-prompting/"
+        }
+      ],
+      "word_count": 2152,
+      "duration": 912.93254,
+      "bytes": 8040786,
+      "episode": 226,
+      "created": "2026-12-21T22:41:53+00:00",
+      "hero": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-21-aligning-claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "source": "research",
+      "title": "Sharing our current approach to aligning Claude",
+      "subtitle": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Our first report",
+          "href": "https://alignment.anthropic.com/training/interventions/"
+        },
+        {
+          "text": "filter examples of AI misalignment",
+          "href": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        },
+        {
+          "text": "inoculation",
+          "href": "https://alignment.anthropic.com/2025/inoculation-prompting/"
+        },
+        {
+          "text": "prompting",
+          "href": "https://arxiv.org/abs/2510.04340"
+        },
+        {
+          "text": "scaled the practice back",
+          "href": "https://alignment.anthropic.com/training/removing-inoculation-prompting/"
+        },
+        {
+          "text": "Our second report",
+          "href": "https://alignment.anthropic.com/training/evaluations/"
+        },
+        {
+          "text": "technical updates",
+          "href": "https://alignment.anthropic.com/training/"
+        }
+      ],
+      "word_count": 375,
+      "duration": 204.810884,
+      "bytes": 2308802,
+      "episode": 227,
+      "created": "2026-12-21T22:44:40+00:00",
+      "hero": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 226,
+  "next_episode": 229,
   "baseline_date": "2026-08-14"
 }

@@ -1,0 +1,75 @@
+{
+ "url": "https://www.anthropic.com/research/aligning-claude",
+ "source": "research",
+ "slug": "research-2026-12-21-aligning-claude",
+ "title": "Sharing our current approach to aligning Claude",
+ "subtitle": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+ "date": "2026-12-21T00:00:00+00:00",
+ "authors": [],
+ "category": "",
+ "hero": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "We’re publishing two technical reports on our process for alignment —how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards.",
+   "html": "We’re publishing two technical reports on our process for <em>alignment</em>—how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards."
+  },
+  {
+   "type": "paragraph",
+   "text": "Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we filter examples of AI misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior.",
+   "html": "<a href=\"https://alignment.anthropic.com/training/interventions/\"><strong>Our first report</strong></a> provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we <a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\">filter examples of AI misalignment</a> out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior."
+  },
+  {
+   "type": "paragraph",
+   "text": "Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called inoculation prompting , which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently scaled the practice back after finding it had little benefit in our current training process.",
+   "html": "Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called <em><a href=\"https://alignment.anthropic.com/2025/inoculation-prompting/\">inoculation</a> <a href=\"https://arxiv.org/abs/2510.04340\">prompting</a></em>, which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently <a href=\"https://alignment.anthropic.com/training/removing-inoculation-prompting/\">scaled the practice back</a> after finding it had little benefit in our current training process."
+  },
+  {
+   "type": "paragraph",
+   "text": "Our second report describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios.",
+   "html": "<a href=\"https://alignment.anthropic.com/training/evaluations/\"><strong>Our second report</strong></a> describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios."
+  },
+  {
+   "type": "paragraph",
+   "text": "So far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures. It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested.",
+   "html": "So far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures. It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested."
+  },
+  {
+   "type": "paragraph",
+   "text": "We hope to continue posting technical updates to our alignment training process on our Alignment Blog .",
+   "html": "We hope to continue posting <a href=\"https://alignment.anthropic.com/training/\">technical updates</a> to our alignment training process on our <a href=\"https://alignment.anthropic.com/training/\">Alignment Blog</a>."
+  }
+ ],
+ "links": [
+  {
+   "text": "Our first report",
+   "href": "https://alignment.anthropic.com/training/interventions/"
+  },
+  {
+   "text": "filter examples of AI misalignment",
+   "href": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  },
+  {
+   "text": "inoculation",
+   "href": "https://alignment.anthropic.com/2025/inoculation-prompting/"
+  },
+  {
+   "text": "prompting",
+   "href": "https://arxiv.org/abs/2510.04340"
+  },
+  {
+   "text": "scaled the practice back",
+   "href": "https://alignment.anthropic.com/training/removing-inoculation-prompting/"
+  },
+  {
+   "text": "Our second report",
+   "href": "https://alignment.anthropic.com/training/evaluations/"
+  },
+  {
+   "text": "technical updates",
+   "href": "https://alignment.anthropic.com/training/"
+  }
+ ],
+ "word_count": 375,
+ "fetched_at": "2026-12-21T22:41:53+00:00"
+}

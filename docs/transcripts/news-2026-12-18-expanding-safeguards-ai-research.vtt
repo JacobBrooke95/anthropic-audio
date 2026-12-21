@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.188
+This is Anthropic, Read Aloud. Today: Expanding our safeguards on A I research.
+
+2
+00:00:08.488 --> 00:00:10.960
+Expanding our safeguards on A I research.
+
+3
+00:00:11.410 --> 00:00:24.082
+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at L L M research and development.
+
+4
+00:00:24.532 --> 00:00:29.068
+From Anthropic Newsroom, published December 18, 2026.
+
+5
+00:00:30.068 --> 00:00:34.118
+By Sam McCandlish, Co-Founder and Responsible Scaling Officer
+
+6
+00:00:34.918 --> 00:00:35.648
+Overview.
+
+7
+00:00:36.098 --> 00:00:48.535
+We’re expanding safeguards on the use of Claude for A I research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (L L Ms).
+
+8
+00:00:48.655 --> 00:01:10.644
+Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at L L M research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.
+
+9
+00:01:11.094 --> 00:01:31.531
+We aren’t blocking all A I research. Coding and machine-learning work on models other than L L Ms (for example, financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to L L M training.
+
+10
+00:01:31.651 --> 00:01:38.545
+Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.
+
+11
+00:01:38.995 --> 00:01:55.528
+A I is becoming better at finding algorithms that make A I more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control.
+
+12
+00:01:55.648 --> 00:02:01.643
+I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.
+
+13
+00:02:02.093 --> 00:02:24.107
+We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives.
+
+14
+00:02:24.227 --> 00:02:31.203
+We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.
+
+15
+00:02:31.653 --> 00:02:44.667
+Unlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.
+
+16
+00:02:45.117 --> 00:03:03.380
+We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating A I development. Our internal research models do not have these limits, for reasons I explain below.
+
+17
+00:03:04.180 --> 00:03:07.185
+Why we’re limiting Claude’s A I research capabilities.
+
+18
+00:03:07.635 --> 00:03:23.996
+One way to boost an A I model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly.
+
+19
+00:03:24.116 --> 00:03:39.220
+A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight.
+
+20
+00:03:39.340 --> 00:03:48.010
+As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume.
+
+21
+00:03:48.460 --> 00:04:09.423
+It’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas. They can be found in cheap experiments, and can spread via published papers, leaks, or shared code, or simply by researchers changing jobs. Once shared, they cannot be recalled.
+
+22
+00:04:09.873 --> 00:04:31.541
+Labs guard their compute multipliers closely. Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute. A multiplier that once took humans over a year to find might now be found by a state-of-the-art A I model in hours.
+
+23
+00:04:31.991 --> 00:04:36.568
+There would be three main risks if compute multipliers were readily discoverable:
+
+24
+00:04:37.018 --> 00:04:52.332
+Dangerous models could spread. We try to stop people from using Claude to build bioweapons or commit cyberattacks, but those controls are of limited use if people can simply use Claude to make a powerful new model that doesn’t refuse those requests.
+
+25
+00:04:52.572 --> 00:05:10.784
+Progress could outpace human control. Each compute multiplier leads to more capable models, which can themselves help find more multipliers. If this loop continues, it could soon become possible for models to build themselves without human intervention, without humans understanding what is happening.
+
+26
+00:05:10.904 --> 00:05:23.155
+My co-founder Dario Amodei has said that it would be “ dangerous and ill-advised ” for any company to do this, and I agree. The more places this loop is running, the harder it will be to control.
+
+27
+00:05:23.395 --> 00:05:44.364
+China could catch up. The most powerful A I should be built in democracies, where there are checks on government power. U S labs are rarely more than six to 12 months ahead of the best Chinese models, and that lead rests on chips and algorithms. Export controls on chips are still important, but as I mentioned, the spread of algorithms is harder to contain.
+
+28
+00:05:44.484 --> 00:05:58.144
+Chinese labs have tried to catch up by training models on Claude’s answers. We have defenses in place that make this harder. But if those labs can use Claude to find their own compute multipliers, they don’t need to copy from us at all.
+
+29
+00:05:58.594 --> 00:06:18.498
+More broadly, slowing the pace of A I development gives the industry and society time to agree on shared rules, and it gives safety work time to keep up with capabilities. It’s harder to pace the frontier if Claude allows many more developers to push it forward, especially across labs and governments with different priorities and laws.
+
+30
+00:06:19.298 --> 00:06:20.150
+What we’re doing.
+
+31
+00:06:20.600 --> 00:06:36.952
+Blocks with fallback. Starting with our next Opus model, we’ll block work on L L M pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. We’re starting here because we think these are the areas of greatest risk.
+
+32
+00:06:37.072 --> 00:06:56.419
+Most reinforcement learning (R L) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on R L work. The blocks will be visible. Blocked work will fall back to an earlier Claude model automatically in our apps, and A P I developers can opt in.
+
+33
+00:06:56.869 --> 00:07:13.682
+The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly. If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon.
+
+34
+00:07:13.802 --> 00:07:24.790
+That means some legitimate research will be blocked, and sometimes some unrelated work, as well. This isn’t a judgment on anyone’s work, and we’re working on making the blocks more accurate.
+
+35
+00:07:25.240 --> 00:07:43.459
+Training changes. We’re also limiting how much each new model improves at developing pretraining methods, A I architectures, and kernels. In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as G P U code for video games.
+
+36
+00:07:43.579 --> 00:07:51.365
+This also lets users benefit from newer models’ stronger reasoning, coding, and agentic capabilities across more areas.
+
+37
+00:07:51.485 --> 00:08:11.240
+For the highest-risk work, we’ve found that training changes on their own aren’t enough to sufficiently reduce risk, so we also use blocks as “defense in depth.” I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November, that’s partly why I’m writing this post.
+
+38
+00:08:11.690 --> 00:08:32.052
+Our training changes aren’t triggered by particular requests. They’re part of the model itself, so they’re always there. They affect capability by limiting what Claude knows; they don’t target how it acts. We’ve taken care to make sure there’s minimal impact on behaviors and capabilities outside the specific A I R and D work we discuss above.
+
+39
+00:08:32.172 --> 00:08:44.862
+Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work.
+
+40
+00:08:45.312 --> 00:09:11.349
+Figure 1: Figure 1: Honesty and hallucination scores: Fable 5.2 scores at least as high on honesty as a version trained without the changes, and within noise on hallucination. Image description: Fable 5.2 versus a version without the training changes: honesty 1137 versus 1118 Elo; no wrong fact stated 86.7 versus 87.3.
+
+41
+00:09:11.799 --> 00:09:30.581
+Figure 2: Figure 2: Coding and traditional machine-learning scores: Fable 5.2 scores within noise of a version trained without the changes. Image description: Coding and machine learning scores for Fable 5.2 with and without the training changes. All differences are within noise.
+
+42
+00:09:31.031 --> 00:09:53.303
+Claude can still behave in ways that we don’t intend. Sometimes it’s too cautious, and asks for approvals it doesn’t need or stops before it’s finished. We’re working to reduce these problems in future models, but our evidence doesn’t suggest that they’re caused by our safeguards for L L M research work, as these behaviors are also present in models without the changes.
+
+43
+00:09:54.103 --> 00:09:55.283
+What about our own work?
+
+44
+00:09:55.733 --> 00:10:08.614
+We also use A I to build A I, and the same risks apply to our own work. But our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves.
+
+45
+00:10:08.734 --> 00:10:19.476
+I understand the suspicion, but we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value.
+
+46
+00:10:19.926 --> 00:10:36.248
+The difference between released and internal models is what we can do about the risks. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.
+
+47
+00:10:36.698 --> 00:10:58.373
+Much of the danger comes from the risk of discoveries spreading, so we’ve been working hard to strengthen security around our models and algorithms. We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research.
+
+48
+00:10:58.493 --> 00:11:05.731
+We also give external evaluators employee-like access to our systems, so they can check our safety and security work.
+
+49
+00:11:06.181 --> 00:11:21.264
+These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60 to 90 days and government power to block training runs or model releases.
+
+50
+00:11:21.714 --> 00:11:38.691
+Although we can’t stop every advance from spreading, the risks of accelerating A I development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up A I research, and what it’s doing about these risks.
+
+51
+00:11:39.691 --> 00:11:56.867
+That was Expanding our safeguards on A I research, from Anthropic Newsroom, published December 18, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

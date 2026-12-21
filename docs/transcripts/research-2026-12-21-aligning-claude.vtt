@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.229
+This is Anthropic, Read Aloud. Today: Sharing our current approach to aligning Claude.
+
+2
+00:00:08.529 --> 00:00:10.774
+Sharing our current approach to aligning Claude.
+
+3
+00:00:11.224 --> 00:00:21.714
+We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+4
+00:00:22.164 --> 00:00:26.815
+From Anthropic Research, published December 21, 2026.
+
+5
+00:00:27.815 --> 00:00:49.916
+We’re publishing two technical reports on our process for alignment, how we train our A I models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards.
+
+6
+00:00:50.366 --> 00:01:07.412
+Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages.
+
+7
+00:01:07.532 --> 00:01:21.622
+For instance, we filter examples of A I misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior.
+
+8
+00:01:22.072 --> 00:01:41.264
+Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called inoculation prompting, which aims to stop models that learn to cheat in training from misbehaving more broadly.
+
+9
+00:01:41.384 --> 00:01:46.995
+We recently scaled the practice back after finding it had little benefit in our current training process.
+
+10
+00:01:47.445 --> 00:02:06.986
+Our second report describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files.
+
+11
+00:02:07.106 --> 00:02:21.933
+We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios.
+
+12
+00:02:22.383 --> 00:02:43.652
+So far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures.
+
+13
+00:02:43.772 --> 00:02:55.836
+It has also become steadily more difficult to create new alignment evaluations, since A I models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested.
+
+14
+00:02:56.286 --> 00:03:02.273
+We hope to continue posting technical updates to our alignment training process on our Alignment Blog.
+
+15
+00:03:03.273 --> 00:03:20.861
+That was Sharing our current approach to aligning Claude, from Anthropic Research, published December 21, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.

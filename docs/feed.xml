@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 01:14:45 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:54:11 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,112 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>News: Updating Claude’s constitution</title>
+      <itunes:title>News: Updating Claude’s constitution</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-updating-claudes-constitution/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
+
+Source: https://www.anthropic.com/news/updating-claudes-constitution
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• new version: https://www.anthropic.com/constitution
+• version we released in January 2026: https://www.anthropic.com/constitution/v1
+• Creative Commons CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+• our recent post on alignment training: https://alignment.anthropic.com/training/interventions/
+• As our CEO, Dario Amodei, has said: https://x.com/DarioAmodei/status/2125656399392690605
+• this form: https://claude.com/form/claudes-constitution-feedback
+• the GitHub changelog: https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md
+• inoculation prompting: https://alignment.anthropic.com/2025/inoculation-prompting/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-updating-claudes-constitution/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/news/updating-claudes-constitution">https://www.anthropic.com/news/updating-claudes-constitution</a><br/><strong>Published:</strong> December 21, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 2,152 words · 15 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/constitution">new version</a></li><li><a href="https://www.anthropic.com/constitution/v1">version we released in January 2026</a></li><li><a href="https://creativecommons.org/publicdomain/zero/1.0/">Creative Commons CC0 1.0</a></li><li><a href="https://alignment.anthropic.com/training/interventions/">our recent post on alignment training</a></li><li><a href="https://x.com/DarioAmodei/status/2125656399392690605">As our CEO, Dario Amodei, has said</a></li><li><a href="https://claude.com/form/claudes-constitution-feedback">this form</a></li><li><a href="https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md">the GitHub changelog</a></li><li><a href="https://alignment.anthropic.com/2025/inoculation-prompting/">inoculation prompting</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-updating-claudes-constitution/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-21-updating-claudes-constitution.mp3" length="8040786" type="audio/mpeg"/>
+      <itunes:duration>913</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-21-updating-claudes-constitution.jpg?v=cb236b3a"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-updating-claudes-constitution.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-21-updating-claudes-constitution.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</itunes:subtitle>
+      <itunes:summary>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
+
+Source: https://www.anthropic.com/news/updating-claudes-constitution
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• new version: https://www.anthropic.com/constitution
+• version we released in January 2026: https://www.anthropic.com/constitution/v1
+• Creative Commons CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+• our recent post on alignment training: https://alignment.anthropic.com/training/interventions/
+• As our CEO, Dario Amodei, has said: https://x.com/DarioAmodei/status/2125656399392690605
+• this form: https://claude.com/form/claudes-constitution-feedback
+• the GitHub changelog: https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md
+• inoculation prompting: https://alignment.anthropic.com/2025/inoculation-prompting/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-updating-claudes-constitution/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>226</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-updating-claudes-constitution.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-updating-claudes-constitution.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Sharing our current approach to aligning Claude</title>
+      <itunes:title>Research: Sharing our current approach to aligning Claude</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-aligning-claude/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+Source: https://www.anthropic.com/research/aligning-claude
+Published December 21, 2026 · Anthropic Research
+
+Links referenced in the post:
+• Our first report: https://alignment.anthropic.com/training/interventions/
+• filter examples of AI misalignment: https://alignment.anthropic.com/2026/pretraining-misalignment/
+• inoculation: https://alignment.anthropic.com/2025/inoculation-prompting/
+• prompting: https://arxiv.org/abs/2510.04340
+• scaled the practice back: https://alignment.anthropic.com/training/removing-inoculation-prompting/
+• Our second report: https://alignment.anthropic.com/training/evaluations/
+• technical updates: https://alignment.anthropic.com/training/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-aligning-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/aligning-claude">https://www.anthropic.com/research/aligning-claude</a><br/><strong>Published:</strong> December 21, 2026 · Anthropic Research<br/><strong>Length:</strong> 375 words · 3 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://alignment.anthropic.com/training/interventions/">Our first report</a></li><li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">filter examples of AI misalignment</a></li><li><a href="https://alignment.anthropic.com/2025/inoculation-prompting/">inoculation</a></li><li><a href="https://arxiv.org/abs/2510.04340">prompting</a></li><li><a href="https://alignment.anthropic.com/training/removing-inoculation-prompting/">scaled the practice back</a></li><li><a href="https://alignment.anthropic.com/training/evaluations/">Our second report</a></li><li><a href="https://alignment.anthropic.com/training/">technical updates</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-aligning-claude/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-21-aligning-claude.mp3" length="2308802" type="audio/mpeg"/>
+      <itunes:duration>205</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-21-aligning-claude.jpg?v=fafd5349"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-aligning-claude.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-21-aligning-claude.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</itunes:subtitle>
+      <itunes:summary>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+Source: https://www.anthropic.com/research/aligning-claude
+Published December 21, 2026 · Anthropic Research
+
+Links referenced in the post:
+• Our first report: https://alignment.anthropic.com/training/interventions/
+• filter examples of AI misalignment: https://alignment.anthropic.com/2026/pretraining-misalignment/
+• inoculation: https://alignment.anthropic.com/2025/inoculation-prompting/
+• prompting: https://arxiv.org/abs/2510.04340
+• scaled the practice back: https://alignment.anthropic.com/training/removing-inoculation-prompting/
+• Our second report: https://alignment.anthropic.com/training/evaluations/
+• technical updates: https://alignment.anthropic.com/training/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-aligning-claude/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>227</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-aligning-claude.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-aligning-claude.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
       <itunes:title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</itunes:title>
@@ -205,6 +311,64 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>224</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-18-seven-security-projects-defenders-start-now.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Expanding our safeguards on AI research</title>
+      <itunes:title>News: Expanding our safeguards on AI research</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-18-expanding-safeguards-ai-research/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+
+Source: https://www.anthropic.com/news/expanding-safeguards-ai-research
+Published December 18, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• updated it: https://x.com/ClaudeDevs/status/2064949876463645026?a=T4RC8V4hwjKtzwBTvr4&amp;s=20
+• As I’ve written before: https://x.com/Sam_McCandlish/status/2128885908955160845
+• build themselves without human intervention: https://www.anthropic.com/institute/recursive-self-improvement
+• dangerous and ill-advised: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• make this harder: https://www.anthropic.com/news/distillation-defenses
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier
+• strengthen security: https://www.anthropic.com/dec-2026-aird-risk-update
+• delayed our next major pretraining run: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• employee-like access: https://www.anthropic.com/news/an-update-on-independent-evaluators
+• support laws: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-18-expanding-safeguards-ai-research/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a><br/><strong>Published:</strong> December 18, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 1,657 words · 12 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://x.com/ClaudeDevs/status/2064949876463645026?a=T4RC8V4hwjKtzwBTvr4&amp;s=20">updated it</a></li><li><a href="https://x.com/Sam_McCandlish/status/2128885908955160845">As I’ve written before</a></li><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">build themselves without human intervention</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">dangerous and ill-advised</a></li><li><a href="https://www.anthropic.com/news/distillation-defenses">make this harder</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier">pace the frontier</a></li><li><a href="https://www.anthropic.com/dec-2026-aird-risk-update">strengthen security</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles">delayed our next major pretraining run</a></li><li><a href="https://www.anthropic.com/news/an-update-on-independent-evaluators">employee-like access</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation">support laws</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-18-expanding-safeguards-ai-research/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-18-expanding-safeguards-ai-research.mp3" length="6483754" type="audio/mpeg"/>
+      <itunes:duration>721</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-18-expanding-safeguards-ai-research.jpg?v=bfec8e93"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-18-expanding-safeguards-ai-research.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-18-expanding-safeguards-ai-research.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</itunes:subtitle>
+      <itunes:summary>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+
+Source: https://www.anthropic.com/news/expanding-safeguards-ai-research
+Published December 18, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• updated it: https://x.com/ClaudeDevs/status/2064949876463645026?a=T4RC8V4hwjKtzwBTvr4&amp;s=20
+• As I’ve written before: https://x.com/Sam_McCandlish/status/2128885908955160845
+• build themselves without human intervention: https://www.anthropic.com/institute/recursive-self-improvement
+• dangerous and ill-advised: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• make this harder: https://www.anthropic.com/news/distillation-defenses
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier
+• strengthen security: https://www.anthropic.com/dec-2026-aird-risk-update
+• delayed our next major pretraining run: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• employee-like access: https://www.anthropic.com/news/an-update-on-independent-evaluators
+• support laws: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#proposed-principles-for-ai-legislation
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-18-expanding-safeguards-ai-research/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>228</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-18-expanding-safeguards-ai-research.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-18-expanding-safeguards-ai-research.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: How T-Mobile uses Claude to reimagine the customer experience</title>

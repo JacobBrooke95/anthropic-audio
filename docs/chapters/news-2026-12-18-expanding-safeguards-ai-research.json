@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 34.92,
+   "title": "Overview"
+  },
+  {
+   "startTime": 184.18,
+   "title": "Why we’re limiting Claude’s A I research capabilities"
+  },
+  {
+   "startTime": 379.3,
+   "title": "What we’re doing"
+  },
+  {
+   "startTime": 594.1,
+   "title": "What about our own work?"
+  },
+  {
+   "startTime": 699.69,
+   "title": "Outro"
+  }
+ ]
+}
