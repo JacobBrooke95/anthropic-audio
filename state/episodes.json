@@ -6471,6 +6471,30 @@
       "updated": "2026-12-21T22:54:03+00:00",
       "slug": "news-2026-12-18-expanding-safeguards-ai-research",
       "episode": 228
+    },
+    "https://www.anthropic.com/research/oss-scanner-dec-2026": {
+      "first_seen": "2026-12-22T20:58:29+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-22T20:58:29+00:00",
+      "slug": "research-2026-12-22-oss-scanner-dec-2026",
+      "episode": 229
+    },
+    "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+      "first_seen": "2026-12-22T21:13:36+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-22T21:13:36+00:00",
+      "slug": "research-2026-12-22-will-claude-discover-dark-matter",
+      "episode": 230
+    },
+    "https://www.anthropic.com/research/ai-changing-ai-research": {
+      "first_seen": "2026-12-22T21:38:42+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-22T21:38:42+00:00",
+      "slug": "research-2026-12-21-ai-changing-ai-research",
+      "episode": 231
     }
   },
   "episodes": [
@@ -19911,8 +19935,202 @@
       "created": "2026-12-21T22:44:40+00:00",
       "hero": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-21-ai-changing-ai-research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "source": "research",
+      "title": "How AI is changing AI research",
+      "subtitle": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "recursive self-improvement",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "pace of AI development",
+          "href": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+        },
+        {
+          "text": "similar reports",
+          "href": "https://openai.com/index/research-acceleration-jagged-frontier/"
+        },
+        {
+          "text": "recent decision",
+          "href": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+        },
+        {
+          "text": "AI R&D Risk Update",
+          "href": "https://www.anthropic.com/dec-2026-aird-risk-update"
+        },
+        {
+          "text": "defined by Epoch AI",
+          "href": "https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d"
+        },
+        {
+          "text": "more technical staff",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "METR’s task-completion time horizon",
+          "href": "https://metr.org/time-horizons/"
+        }
+      ],
+      "word_count": 7224,
+      "duration": 3420.370045,
+      "bytes": 28081591,
+      "episode": 231,
+      "created": "2026-12-22T21:38:42+00:00",
+      "hero": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-22-oss-scanner-dec-2026",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "research",
+      "title": "OSS Scanner : Early results and updates",
+      "subtitle": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+      "date": "2026-12-22T00:00:00+00:00",
+      "authors": [
+        "Milad Nasr",
+        "Sam Barani",
+        "Punit Shah",
+        "Nicholas Carlini"
+      ],
+      "category": "",
+      "links": [
+        {
+          "text": "we released OSS Scanner",
+          "href": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source"
+        },
+        {
+          "text": "Cyber Verification Program",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "OSS Scanner",
+          "href": "https://red.anthropic.com/oss-scanner/"
+        },
+        {
+          "text": "Coordinated Vulnerability Disclosure (CVD) program",
+          "href": "https://red.anthropic.com/2026/cvd/"
+        },
+        {
+          "text": "OpenBSD’s fork",
+          "href": "https://www.openbsd.org/errata78.html"
+        },
+        {
+          "text": "Defender Advantage Fund",
+          "href": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders"
+        },
+        {
+          "text": "our public repository",
+          "href": "https://github.com/anthropics/oss-scanner"
+        },
+        {
+          "text": "OSS Scanner website",
+          "href": "https://red.anthropic.com/oss-scanner"
+        }
+      ],
+      "word_count": 2577,
+      "duration": 1607.454717,
+      "bytes": 13659878,
+      "episode": 229,
+      "created": "2026-12-22T20:58:29+00:00",
+      "hero": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-22-will-claude-discover-dark-matter",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "source": "research",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "subtitle": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "date": "2026-12-22T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "anthropic principle",
+          "href": "https://en.wikipedia.org/wiki/Anthropic_principle"
+        },
+        {
+          "text": "the code public",
+          "href": "https://github.com/bsafdi/axionMultiPhysics"
+        },
+        {
+          "text": "detector at Berkeley",
+          "href": "https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/"
+        },
+        {
+          "text": "at odds with each other",
+          "href": "https://www.anthropic.com/research/claude-black-hole-physics"
+        },
+        {
+          "text": "ADMX",
+          "href": "https://depts.washington.edu/admx/"
+        },
+        {
+          "text": "previous work",
+          "href": "https://doi.org/10.1103/PhysRevLett.112.131301"
+        },
+        {
+          "text": "proposed",
+          "href": "https://doi.org/10.1103/PhysRevLett.117.141801"
+        },
+        {
+          "text": "ABRACADABRA-10cm",
+          "href": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.121802"
+        },
+        {
+          "text": "axions from string theory",
+          "href": "https://arxiv.org/abs/hep-th/0605206"
+        },
+        {
+          "text": "most robust prediction",
+          "href": "https://arxiv.org/abs/2605.04142"
+        },
+        {
+          "text": "Model Context Protocol",
+          "href": "https://www.anthropic.com/news/model-context-protocol"
+        },
+        {
+          "text": "Anthropic AI for Science program",
+          "href": "https://www.anthropic.com/news/ai-for-science-program"
+        },
+        {
+          "text": "theory paper",
+          "href": "https://arxiv.org/abs/2611.23374"
+        },
+        {
+          "text": "SQUID",
+          "href": "https://en.wikipedia.org/wiki/SQUID"
+        },
+        {
+          "text": "this paper",
+          "href": "https://arxiv.org/abs/2607.01317"
+        },
+        {
+          "text": "themselves",
+          "href": "https://darioamodei.com/machines-of-loving-grace"
+        },
+        {
+          "text": "said that",
+          "href": "https://www.youtube.com/watch?v=hmtuvNfytjM"
+        }
+      ],
+      "word_count": 5170,
+      "duration": 2102.103424,
+      "bytes": 17536044,
+      "episode": 230,
+      "created": "2026-12-22T21:13:36+00:00",
+      "hero": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 229,
+  "next_episode": 232,
   "baseline_date": "2026-08-14"
 }

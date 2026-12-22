@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 22:54:11 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:38:50 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,132 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: OSS Scanner : Early results and updates</title>
+      <itunes:title>Research: OSS Scanner : Early results and updates</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-oss-scanner-dec-2026/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.
+
+Source: https://www.anthropic.com/research/oss-scanner-dec-2026
+Published December 22, 2026 · Anthropic Research · by Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
+
+Links referenced in the post:
+• we released OSS Scanner: https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• OSS Scanner: https://red.anthropic.com/oss-scanner/
+• Coordinated Vulnerability Disclosure (CVD) program: https://red.anthropic.com/2026/cvd/
+• OpenBSD’s fork: https://www.openbsd.org/errata78.html
+• Defender Advantage Fund: https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders
+• our public repository: https://github.com/anthropics/oss-scanner
+• OSS Scanner website: https://red.anthropic.com/oss-scanner
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-oss-scanner-dec-2026/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">https://www.anthropic.com/research/oss-scanner-dec-2026</a><br/><strong>Published:</strong> December 22, 2026 · Anthropic Research<br/><strong>Authors:</strong> Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini<br/><strong>Length:</strong> 2,577 words · 26 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source">we released OSS Scanner</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program</a></li><li><a href="https://red.anthropic.com/oss-scanner/">OSS Scanner</a></li><li><a href="https://red.anthropic.com/2026/cvd/">Coordinated Vulnerability Disclosure (CVD) program</a></li><li><a href="https://www.openbsd.org/errata78.html">OpenBSD’s fork</a></li><li><a href="https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders">Defender Advantage Fund</a></li><li><a href="https://github.com/anthropics/oss-scanner">our public repository</a></li><li><a href="https://red.anthropic.com/oss-scanner">OSS Scanner website</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-oss-scanner-dec-2026/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-22-oss-scanner-dec-2026.mp3" length="13659878" type="audio/mpeg"/>
+      <itunes:duration>1607</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-22-oss-scanner-dec-2026.jpg?v=6780eece"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-oss-scanner-dec-2026.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-22-oss-scanner-dec-2026.json" type="application/json+chapters"/>
+      <itunes:author>Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini</itunes:author>
+      <itunes:subtitle>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory report</itunes:subtitle>
+      <itunes:summary>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.
+
+Source: https://www.anthropic.com/research/oss-scanner-dec-2026
+Published December 22, 2026 · Anthropic Research · by Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
+
+Links referenced in the post:
+• we released OSS Scanner: https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• OSS Scanner: https://red.anthropic.com/oss-scanner/
+• Coordinated Vulnerability Disclosure (CVD) program: https://red.anthropic.com/2026/cvd/
+• OpenBSD’s fork: https://www.openbsd.org/errata78.html
+• Defender Advantage Fund: https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders
+• our public repository: https://github.com/anthropics/oss-scanner
+• OSS Scanner website: https://red.anthropic.com/oss-scanner
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-oss-scanner-dec-2026/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>229</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-oss-scanner-dec-2026.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-oss-scanner-dec-2026.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: Will Claude discover dark matter? No, but it can help (a lot)</title>
+      <itunes:title>Research: Will Claude discover dark matter? No, but it can help (a lot)</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-will-claude-discover-dark-matter/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
+
+Source: https://www.anthropic.com/research/will-claude-discover-dark-matter
+Published December 22, 2026 · Anthropic Research
+
+Links referenced in the post:
+• anthropic principle: https://en.wikipedia.org/wiki/Anthropic_principle
+• the code public: https://github.com/bsafdi/axionMultiPhysics
+• detector at Berkeley: https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/
+• at odds with each other: https://www.anthropic.com/research/claude-black-hole-physics
+• ADMX: https://depts.washington.edu/admx/
+• previous work: https://doi.org/10.1103/PhysRevLett.112.131301
+• proposed: https://doi.org/10.1103/PhysRevLett.117.141801
+• ABRACADABRA-10cm: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.121802
+• axions from string theory: https://arxiv.org/abs/hep-th/0605206
+• most robust prediction: https://arxiv.org/abs/2605.04142
+• Model Context Protocol: https://www.anthropic.com/news/model-context-protocol
+• Anthropic AI for Science program: https://www.anthropic.com/news/ai-for-science-program
+• theory paper: https://arxiv.org/abs/2611.23374
+• SQUID: https://en.wikipedia.org/wiki/SQUID
+• this paper: https://arxiv.org/abs/2607.01317
+• themselves: https://darioamodei.com/machines-of-loving-grace
+• said that: https://www.youtube.com/watch?v=hmtuvNfytjM
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-will-claude-discover-dark-matter/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/will-claude-discover-dark-matter">https://www.anthropic.com/research/will-claude-discover-dark-matter</a><br/><strong>Published:</strong> December 22, 2026 · Anthropic Research<br/><strong>Length:</strong> 5,170 words · 35 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://en.wikipedia.org/wiki/Anthropic_principle">anthropic principle</a></li><li><a href="https://github.com/bsafdi/axionMultiPhysics">the code public</a></li><li><a href="https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/">detector at Berkeley</a></li><li><a href="https://www.anthropic.com/research/claude-black-hole-physics">at odds with each other</a></li><li><a href="https://depts.washington.edu/admx/">ADMX</a></li><li><a href="https://doi.org/10.1103/PhysRevLett.112.131301">previous work</a></li><li><a href="https://doi.org/10.1103/PhysRevLett.117.141801">proposed</a></li><li><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.121802">ABRACADABRA-10cm</a></li><li><a href="https://arxiv.org/abs/hep-th/0605206">axions from string theory</a></li><li><a href="https://arxiv.org/abs/2605.04142">most robust prediction</a></li><li><a href="https://www.anthropic.com/news/model-context-protocol">Model Context Protocol</a></li><li><a href="https://www.anthropic.com/news/ai-for-science-program">Anthropic AI for Science program</a></li><li><a href="https://arxiv.org/abs/2611.23374">theory paper</a></li><li><a href="https://en.wikipedia.org/wiki/SQUID">SQUID</a></li><li><a href="https://arxiv.org/abs/2607.01317">this paper</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace">themselves</a></li><li><a href="https://www.youtube.com/watch?v=hmtuvNfytjM">said that</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-will-claude-discover-dark-matter/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-22-will-claude-discover-dark-matter.mp3" length="17536044" type="audio/mpeg"/>
+      <itunes:duration>2102</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-22-will-claude-discover-dark-matter.jpg?v=7d3defee"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-will-claude-discover-dark-matter.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-22-will-claude-discover-dark-matter.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering d</itunes:subtitle>
+      <itunes:summary>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.
+
+Source: https://www.anthropic.com/research/will-claude-discover-dark-matter
+Published December 22, 2026 · Anthropic Research
+
+Links referenced in the post:
+• anthropic principle: https://en.wikipedia.org/wiki/Anthropic_principle
+• the code public: https://github.com/bsafdi/axionMultiPhysics
+• detector at Berkeley: https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/
+• at odds with each other: https://www.anthropic.com/research/claude-black-hole-physics
+• ADMX: https://depts.washington.edu/admx/
+• previous work: https://doi.org/10.1103/PhysRevLett.112.131301
+• proposed: https://doi.org/10.1103/PhysRevLett.117.141801
+• ABRACADABRA-10cm: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.121802
+• axions from string theory: https://arxiv.org/abs/hep-th/0605206
+• most robust prediction: https://arxiv.org/abs/2605.04142
+• Model Context Protocol: https://www.anthropic.com/news/model-context-protocol
+• Anthropic AI for Science program: https://www.anthropic.com/news/ai-for-science-program
+• theory paper: https://arxiv.org/abs/2611.23374
+• SQUID: https://en.wikipedia.org/wiki/SQUID
+• this paper: https://arxiv.org/abs/2607.01317
+• themselves: https://darioamodei.com/machines-of-loving-grace
+• said that: https://www.youtube.com/watch?v=hmtuvNfytjM
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-22-will-claude-discover-dark-matter/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>230</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-will-claude-discover-dark-matter.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-22-will-claude-discover-dark-matter.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>News: Updating Claude’s constitution</title>
       <itunes:title>News: Updating Claude’s constitution</itunes:title>
@@ -133,6 +259,60 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>227</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-aligning-claude.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-aligning-claude.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Research: How AI is changing AI research</title>
+      <itunes:title>Research: How AI is changing AI research</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-ai-changing-ai-research/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/ai-changing-ai-research</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.
+
+Source: https://www.anthropic.com/research/ai-changing-ai-research
+Published December 21, 2026 · Anthropic Research
+
+Links referenced in the post:
+• recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement
+• pace of AI development: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• similar reports: https://openai.com/index/research-acceleration-jagged-frontier/
+• recent decision: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf
+• AI R&amp;D Risk Update: https://www.anthropic.com/dec-2026-aird-risk-update
+• defined by Epoch AI: https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d
+• more technical staff: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• METR’s task-completion time horizon: https://metr.org/time-horizons/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-ai-changing-ai-research/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/ai-changing-ai-research">https://www.anthropic.com/research/ai-changing-ai-research</a><br/><strong>Published:</strong> December 21, 2026 · Anthropic Research<br/><strong>Length:</strong> 7,224 words · 57 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">recursive self-improvement</a></li><li><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">pace of AI development</a></li><li><a href="https://openai.com/index/research-acceleration-jagged-frontier/">similar reports</a></li><li><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf">recent decision</a></li><li><a href="https://www.anthropic.com/dec-2026-aird-risk-update">AI R&amp;D Risk Update</a></li><li><a href="https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d">defined by Epoch AI</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">more technical staff</a></li><li><a href="https://metr.org/time-horizons/">METR’s task-completion time horizon</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-ai-changing-ai-research/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-21-ai-changing-ai-research.mp3" length="28081591" type="audio/mpeg"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-21-ai-changing-ai-research.jpg?v=0f057590"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-ai-changing-ai-research.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-21-ai-changing-ai-research.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</itunes:subtitle>
+      <itunes:summary>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.
+
+Source: https://www.anthropic.com/research/ai-changing-ai-research
+Published December 21, 2026 · Anthropic Research
+
+Links referenced in the post:
+• recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement
+• pace of AI development: https://www.anthropic.com/institute/measuring-pace-of-ai-development
+• similar reports: https://openai.com/index/research-acceleration-jagged-frontier/
+• recent decision: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf
+• AI R&amp;D Risk Update: https://www.anthropic.com/dec-2026-aird-risk-update
+• defined by Epoch AI: https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d
+• more technical staff: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• METR’s task-completion time horizon: https://metr.org/time-horizons/
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-21-ai-changing-ai-research/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>231</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-ai-changing-ai-research.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-ai-changing-ai-research.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>

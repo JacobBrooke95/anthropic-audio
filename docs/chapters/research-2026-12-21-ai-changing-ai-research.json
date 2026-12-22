@@ -1,0 +1,113 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 274.57,
+   "title": "The median researcher’s spend on A I agents grew about 100 times in 2026"
+  },
+  {
+   "startTime": 375.76,
+   "title": "Usage is concentrated in power users"
+  },
+  {
+   "startTime": 435.23,
+   "title": "Humans are increasingly acting as managers of agents, and no area is fully automated"
+  },
+  {
+   "startTime": 662.33,
+   "title": "Measuring automation from work traces"
+  },
+  {
+   "startTime": 817.38,
+   "title": "Automation by R and D task type"
+  },
+  {
+   "startTime": 1035.45,
+   "title": "Volume of research activity is growing"
+  },
+  {
+   "startTime": 1098.44,
+   "title": "System telemetry shows more code and more runs"
+  },
+  {
+   "startTime": 1180.48,
+   "title": "Work traces show more completed work"
+  },
+  {
+   "startTime": 1333.4,
+   "title": "Humans direct at a high level and are shifting away from the crispest work"
+  },
+  {
+   "startTime": 1351.4,
+   "title": "Agents have the remit for most work, but humans still start, steer, and hold authority"
+  },
+  {
+   "startTime": 1569.55,
+   "title": "Automation starts with work where the goals are clear"
+  },
+  {
+   "startTime": 1714.84,
+   "title": "Risk mitigation work is less automated, and we’re shifting more humans into it"
+  },
+  {
+   "startTime": 1867.7,
+   "title": "Risk mitigation tends to be less automated than model development"
+  },
+  {
+   "startTime": 1956.23,
+   "title": "Staff time has grown fastest in risk mitigation"
+  },
+  {
+   "startTime": 2077.07,
+   "title": "Conclusion"
+  },
+  {
+   "startTime": 2243.81,
+   "title": "Appendix A: Agents complete longer tasks on their own"
+  },
+  {
+   "startTime": 2450.64,
+   "title": "Appendix B: Definitions of work areas"
+  },
+  {
+   "startTime": 2617.48,
+   "title": "Appendix C: Fuzziness explains most of the difference in automation but not the shift in where staff spend their time"
+  },
+  {
+   "startTime": 2739.4,
+   "title": "Appendix D: Dataset construction and limitations"
+  },
+  {
+   "startTime": 2749.88,
+   "title": "How we build the dataset"
+  },
+  {
+   "startTime": 2878.24,
+   "title": "Uncertainty and limitations"
+  },
+  {
+   "startTime": 2957.54,
+   "title": "Appendix E: Methods by figure"
+  },
+  {
+   "startTime": 3271.0,
+   "title": "Types of R and D tasks"
+  },
+  {
+   "startTime": 3350.36,
+   "title": "Ingredients for automation"
+  },
+  {
+   "startTime": 3391.56,
+   "title": "Prompt for crisp and fuzzy work"
+  },
+  {
+   "startTime": 3399.14,
+   "title": "Outro"
+  }
+ ]
+}
