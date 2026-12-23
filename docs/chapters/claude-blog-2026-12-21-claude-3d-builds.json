@@ -1,0 +1,21 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 97.73,
+   "title": "Design it, try it, build it"
+  },
+  {
+   "startTime": 187.95,
+   "title": "Getting started"
+  },
+  {
+   "startTime": 258.83,
+   "title": "Outro"
+  }
+ ]
+}

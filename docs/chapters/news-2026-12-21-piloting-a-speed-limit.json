@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 23.55,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 166.96,
+   "title": "Decision"
+  },
+  {
+   "startTime": 226.67,
+   "title": "Operationalizing the waiting period into an internal policy"
+  },
+  {
+   "startTime": 430.99,
+   "title": "Implementing the policy"
+  },
+  {
+   "startTime": 555.34,
+   "title": "Results from the pilot"
+  },
+  {
+   "startTime": 654.45,
+   "title": "What we learned"
+  },
+  {
+   "startTime": 797.79,
+   "title": "Conclusion"
+  },
+  {
+   "startTime": 899.38,
+   "title": "Outro"
+  }
+ ]
+}

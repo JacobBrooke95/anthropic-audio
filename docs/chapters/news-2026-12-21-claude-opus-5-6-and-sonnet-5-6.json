@@ -1,0 +1,77 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 213.74,
+   "title": "Benchmarks"
+  },
+  {
+   "startTime": 1196.38,
+   "title": "Working with Opus 5.6 and Sonnet 5.6"
+  },
+  {
+   "startTime": 1211.59,
+   "title": "Complex work with Opus 5.6"
+  },
+  {
+   "startTime": 1333.7,
+   "title": "Vision and design"
+  },
+  {
+   "startTime": 1531.95,
+   "title": "Everyday work with Sonnet 5.6"
+  },
+  {
+   "startTime": 1628.51,
+   "title": "Reports from early testers"
+  },
+  {
+   "startTime": 2403.39,
+   "title": "Safety"
+  },
+  {
+   "startTime": 2438.03,
+   "title": "Safeguards"
+  },
+  {
+   "startTime": 2588.75,
+   "title": "Biology"
+  },
+  {
+   "startTime": 2704.3,
+   "title": "Cryptography and advanced mathematics"
+  },
+  {
+   "startTime": 2932.89,
+   "title": "L L M pretraining research"
+  },
+  {
+   "startTime": 3153.89,
+   "title": "Harmful images"
+  },
+  {
+   "startTime": 3177.6,
+   "title": "Cybersecurity"
+  },
+  {
+   "startTime": 3227.45,
+   "title": "Alignment"
+  },
+  {
+   "startTime": 3321.97,
+   "title": "Enterprise Frontier Safeguards and Opus 5.6"
+  },
+  {
+   "startTime": 3416.93,
+   "title": "Availability and features"
+  },
+  {
+   "startTime": 3589.91,
+   "title": "Outro"
+  }
+ ]
+}

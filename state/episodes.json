@@ -6495,6 +6495,30 @@
       "updated": "2026-12-22T21:38:42+00:00",
       "slug": "research-2026-12-21-ai-changing-ai-research",
       "episode": 231
+    },
+    "https://www.anthropic.com/news/piloting-a-speed-limit": {
+      "first_seen": "2026-12-23T01:29:42+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-23T01:29:42+00:00",
+      "slug": "news-2026-12-21-piloting-a-speed-limit",
+      "episode": 232
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "first_seen": "2026-12-23T02:28:46+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-23T02:28:46+00:00",
+      "slug": "news-2026-12-21-claude-opus-5-6-and-sonnet-5-6",
+      "episode": 233
+    },
+    "https://claude.com/resources/articles/claude-3d-builds": {
+      "first_seen": "2026-12-23T02:33:32+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-23T02:33:32+00:00",
+      "slug": "claude-blog-2026-12-21-claude-3d-builds",
+      "episode": 234
     }
   },
   "episodes": [
@@ -19988,6 +20012,203 @@
       "audio_release": "audio-2026-12"
     },
     {
+      "slug": "news-2026-12-21-piloting-a-speed-limit",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "news",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "subtitle": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "announced",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "recursive self-improvement",
+          "href": "https://www.anthropic.com/institute/recursive-self-improvement"
+        },
+        {
+          "text": "risk update",
+          "href": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+        },
+        {
+          "text": "a redacted version of our internal policy",
+          "href": "https://www.anthropic.com/document/model-8-waiting-period-policy"
+        }
+      ],
+      "word_count": 2297,
+      "duration": 920.838707,
+      "bytes": 8276682,
+      "episode": 232,
+      "created": "2026-12-23T01:29:42+00:00",
+      "hero": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "news-2026-12-21-claude-opus-5-6-and-sonnet-5-6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "news",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "subtitle": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "claude.ai",
+          "href": "https://claude.ai"
+        },
+        {
+          "text": "Claude Duet",
+          "href": "https://claude.com/product/claude-duet"
+        },
+        {
+          "text": "Claude 3D Builds",
+          "href": "https://claude.com/resources/articles/claude-3d-builds"
+        },
+        {
+          "text": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card",
+          "href": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+        },
+        {
+          "text": "updated Claude’s constitution",
+          "href": "https://www.anthropic.com/news/updating-claudes-constitution"
+        },
+        {
+          "text": "Cyber Verification Program",
+          "href": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "text": "enabled by developers",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models"
+        },
+        {
+          "text": "Responsible Scaling Policy",
+          "href": "https://www.anthropic.com/responsible-scaling-policy"
+        },
+        {
+          "text": "Life Sciences Verification Program",
+          "href": "https://www.anthropic.com/news/life-sciences-verification-program"
+        },
+        {
+          "text": "found weaknesses",
+          "href": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "text": "move to stronger encryption",
+          "href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "text": "used to break SIDH",
+          "href": "https://www.quantamagazine.org/post-quantum-cryptography-scheme-is-cracked-on-a-laptop-20220824/"
+        },
+        {
+          "text": "new classifier",
+          "href": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "text": "pace the frontier",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "text": "delayed our own next major pretraining run",
+          "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles"
+        },
+        {
+          "text": "voluntary internal deployment delay",
+          "href": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "text": "current approach to how we align Claude",
+          "href": "https://www.anthropic.com/research/aligning-claude"
+        },
+        {
+          "text": "constitution",
+          "href": "https://www.anthropic.com/constitution"
+        },
+        {
+          "text": "don’t train Claude",
+          "href": "https://code.claude.com/docs/en/data-usage"
+        },
+        {
+          "text": "Enterprise Frontier Safeguards",
+          "href": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+        },
+        {
+          "text": "limited cases",
+          "href": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+        },
+        {
+          "text": "Verification Portal",
+          "href": "https://portal.anthropic.com/programs/efs-application"
+        },
+        {
+          "text": "preserved thinking",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking"
+        },
+        {
+          "text": "summarized thinking",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/thinking#summarized-thinking"
+        },
+        {
+          "text": "always on",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/thinking#configuring-thinking"
+        },
+        {
+          "text": "prompting guide",
+          "href": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide"
+        },
+        {
+          "text": "Terms apply",
+          "href": "https://support.claude.com/en/articles/19096155"
+        },
+        {
+          "text": "guest passes",
+          "href": "https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes"
+        },
+        {
+          "text": "Fast mode",
+          "href": "https://platform.claude.com/docs/en/build-with-claude/fast-mode"
+        }
+      ],
+      "word_count": 5789,
+      "duration": 3612.626259,
+      "bytes": 29650811,
+      "episode": 233,
+      "created": "2026-12-23T02:28:46+00:00",
+      "hero": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+      "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "claude-blog-2026-12-21-claude-3d-builds",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "source": "claude-blog",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "subtitle": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "date": "2026-12-21T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "Claude 3D Builds (opens in new tab)",
+          "href": "https://claude.ai/new/3d-builds"
+        },
+        {
+          "text": "Help Center article (opens in new tab)",
+          "href": "https://support.claude.com/en/articles/19151300"
+        }
+      ],
+      "word_count": 583,
+      "duration": 280.647347,
+      "bytes": 3028098,
+      "episode": 234,
+      "created": "2026-12-23T02:33:32+00:00",
+      "hero": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+      "audio_release": "audio-2026-12"
+    },
+    {
       "slug": "research-2026-12-22-oss-scanner-dec-2026",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "source": "research",
@@ -20131,6 +20352,6 @@
       "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 232,
+  "next_episode": 235,
   "baseline_date": "2026-08-14"
 }

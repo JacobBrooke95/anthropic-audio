@@ -7,7 +7,7 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 21:38:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:33:39 +0000</lastBuildDate>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
@@ -313,6 +313,190 @@ Unofficial audio edition, generated automatically. Post content © Anthropic, PB
       <itunes:episode>231</itunes:episode>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-ai-changing-ai-research.vtt" type="text/vtt" language="en"/>
       <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-21-ai-changing-ai-research.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Piloting a speed limit on AI self-improvement</title>
+      <itunes:title>News: Piloting a speed limit on AI self-improvement</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-piloting-a-speed-limit/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.
+
+Source: https://www.anthropic.com/news/piloting-a-speed-limit
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• announced: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement
+• risk update: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf
+• a redacted version of our internal policy: https://www.anthropic.com/document/model-8-waiting-period-policy
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-piloting-a-speed-limit/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>What we learned from holding a new frontier model back from capabilities research for 14 days.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/news/piloting-a-speed-limit">https://www.anthropic.com/news/piloting-a-speed-limit</a><br/><strong>Published:</strong> December 21, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 2,297 words · 15 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">announced</a></li><li><a href="https://www.anthropic.com/institute/recursive-self-improvement">recursive self-improvement</a></li><li><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf">risk update</a></li><li><a href="https://www.anthropic.com/document/model-8-waiting-period-policy">a redacted version of our internal policy</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-piloting-a-speed-limit/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-21-piloting-a-speed-limit.mp3" length="8276682" type="audio/mpeg"/>
+      <itunes:duration>921</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-21-piloting-a-speed-limit.jpg?v=219e5959"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-piloting-a-speed-limit.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-21-piloting-a-speed-limit.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>What we learned from holding a new frontier model back from capabilities research for 14 days.</itunes:subtitle>
+      <itunes:summary>What we learned from holding a new frontier model back from capabilities research for 14 days.
+
+Source: https://www.anthropic.com/news/piloting-a-speed-limit
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• announced: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• recursive self-improvement: https://www.anthropic.com/institute/recursive-self-improvement
+• risk update: https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf
+• a redacted version of our internal policy: https://www.anthropic.com/document/model-8-waiting-period-policy
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-piloting-a-speed-limit/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>232</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-piloting-a-speed-limit.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-piloting-a-speed-limit.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>News: Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <itunes:title>News: Claude Opus 5.6 and Claude Sonnet 5.6</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• claude.ai: https://claude.ai
+• Claude Duet: https://claude.com/product/claude-duet
+• Claude 3D Builds: https://claude.com/resources/articles/claude-3d-builds
+• Claude Opus 5.6 and Claude Sonnet 5.6 System Card: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card
+• updated Claude’s constitution: https://www.anthropic.com/news/updating-claudes-constitution
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• enabled by developers: https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models
+• Responsible Scaling Policy: https://www.anthropic.com/responsible-scaling-policy
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• found weaknesses: https://www.anthropic.com/news/joint-statement-cryptography
+• move to stronger encryption: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+• used to break SIDH: https://www.quantamagazine.org/post-quantum-cryptography-scheme-is-cracked-on-a-laptop-20220824/
+• new classifier: https://www.anthropic.com/news/expanding-safeguards-ai-research
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• delayed our own next major pretraining run: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• voluntary internal deployment delay: https://www.anthropic.com/news/piloting-a-speed-limit
+• current approach to how we align Claude: https://www.anthropic.com/research/aligning-claude
+• constitution: https://www.anthropic.com/constitution
+• don’t train Claude: https://code.claude.com/docs/en/data-usage
+• Enterprise Frontier Safeguards: https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+• limited cases: https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
+• Verification Portal: https://portal.anthropic.com/programs/efs-application
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• summarized thinking: https://platform.claude.com/docs/en/build-with-claude/thinking#summarized-thinking
+• always on: https://platform.claude.com/docs/en/build-with-claude/thinking#configuring-thinking
+• prompting guide: https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
+• Terms apply: https://support.claude.com/en/articles/19096155
+• guest passes: https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes
+• Fast mode: https://platform.claude.com/docs/en/build-with-claude/fast-mode
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a><br/><strong>Published:</strong> December 21, 2026 · Anthropic Newsroom<br/><strong>Length:</strong> 5,789 words · 1h 00m</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.ai">claude.ai</a></li><li><a href="https://claude.com/product/claude-duet">Claude Duet</a></li><li><a href="https://claude.com/resources/articles/claude-3d-builds">Claude 3D Builds</a></li><li><a href="https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card">Claude Opus 5.6 and Claude Sonnet 5.6 System Card</a></li><li><a href="https://www.anthropic.com/news/updating-claudes-constitution">updated Claude’s constitution</a></li><li><a href="https://www.anthropic.com/news/cyber-verification-program">Cyber Verification Program</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models">enabled by developers</a></li><li><a href="https://www.anthropic.com/responsible-scaling-policy">Responsible Scaling Policy</a></li><li><a href="https://www.anthropic.com/news/life-sciences-verification-program">Life Sciences Verification Program</a></li><li><a href="https://www.anthropic.com/news/joint-statement-cryptography">found weaknesses</a></li><li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">move to stronger encryption</a></li><li><a href="https://www.quantamagazine.org/post-quantum-cryptography-scheme-is-cracked-on-a-laptop-20220824/">used to break SIDH</a></li><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">new classifier</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">pace the frontier</a></li><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles">delayed our own next major pretraining run</a></li><li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">voluntary internal deployment delay</a></li><li><a href="https://www.anthropic.com/research/aligning-claude">current approach to how we align Claude</a></li><li><a href="https://www.anthropic.com/constitution">constitution</a></li><li><a href="https://code.claude.com/docs/en/data-usage">don’t train Claude</a></li><li><a href="https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards">Enterprise Frontier Safeguards</a></li><li><a href="https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models">limited cases</a></li><li><a href="https://portal.anthropic.com/programs/efs-application">Verification Portal</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/preserved-thinking">preserved thinking</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/thinking#summarized-thinking">summarized thinking</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/thinking#configuring-thinking">always on</a></li><li><a href="https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide">prompting guide</a></li><li><a href="https://support.claude.com/en/articles/19096155">Terms apply</a></li><li><a href="https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes">guest passes</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/fast-mode">Fast mode</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.mp3" length="29650811" type="audio/mpeg"/>
+      <itunes:duration>3613</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.jpg?v=43aeae14"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</itunes:subtitle>
+      <itunes:summary>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.
+
+Source: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Published December 21, 2026 · Anthropic Newsroom
+
+Links referenced in the post:
+• claude.ai: https://claude.ai
+• Claude Duet: https://claude.com/product/claude-duet
+• Claude 3D Builds: https://claude.com/resources/articles/claude-3d-builds
+• Claude Opus 5.6 and Claude Sonnet 5.6 System Card: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card
+• updated Claude’s constitution: https://www.anthropic.com/news/updating-claudes-constitution
+• Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program
+• enabled by developers: https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models
+• Responsible Scaling Policy: https://www.anthropic.com/responsible-scaling-policy
+• Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program
+• found weaknesses: https://www.anthropic.com/news/joint-statement-cryptography
+• move to stronger encryption: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+• used to break SIDH: https://www.quantamagazine.org/post-quantum-cryptography-scheme-is-cracked-on-a-laptop-20220824/
+• new classifier: https://www.anthropic.com/news/expanding-safeguards-ai-research
+• pace the frontier: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• delayed our own next major pretraining run: https://darioamodei.com/post/we-must-pace-the-frontier-part-2#voluntary-actions-taken-by-anthropic-towards-these-principles
+• voluntary internal deployment delay: https://www.anthropic.com/news/piloting-a-speed-limit
+• current approach to how we align Claude: https://www.anthropic.com/research/aligning-claude
+• constitution: https://www.anthropic.com/constitution
+• don’t train Claude: https://code.claude.com/docs/en/data-usage
+• Enterprise Frontier Safeguards: https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards
+• limited cases: https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
+• Verification Portal: https://portal.anthropic.com/programs/efs-application
+• preserved thinking: https://platform.claude.com/docs/en/build-with-claude/preserved-thinking
+• summarized thinking: https://platform.claude.com/docs/en/build-with-claude/thinking#summarized-thinking
+• always on: https://platform.claude.com/docs/en/build-with-claude/thinking#configuring-thinking
+• prompting guide: https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
+• Terms apply: https://support.claude.com/en/articles/19096155
+• guest passes: https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes
+• Fast mode: https://platform.claude.com/docs/en/build-with-claude/fast-mode
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>233</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/news-2026-12-21-claude-opus-5-6-and-sonnet-5-6.txt" type="text/plain" language="en"/>
+    </item>
+    <item>
+      <title>Claude Blog: Turn ideas into physical objects with Claude 3D Builds</title>
+      <itunes:title>Claude Blog: Turn ideas into physical objects with Claude 3D Builds</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-21-claude-3d-builds/</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-3d-builds</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Source: https://claude.com/resources/articles/claude-3d-builds
+Published December 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude 3D Builds (opens in new tab): https://claude.ai/new/3d-builds
+• Help Center article (opens in new tab): https://support.claude.com/en/articles/19151300
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-21-claude-3d-builds/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</description>
+      <content:encoded><![CDATA[<p>Go from idea to 3D model with Claude 3D Builds, now in beta.</p><p><strong>Source:</strong> <a href="https://claude.com/resources/articles/claude-3d-builds">https://claude.com/resources/articles/claude-3d-builds</a><br/><strong>Published:</strong> December 21, 2026 · Claude Blog<br/><strong>Length:</strong> 583 words · 4 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://claude.ai/new/3d-builds">Claude 3D Builds (opens in new tab)</a></li><li><a href="https://support.claude.com/en/articles/19151300">Help Center article (opens in new tab)</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-21-claude-3d-builds/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/claude-blog-2026-12-21-claude-3d-builds.mp3" length="3028098" type="audio/mpeg"/>
+      <itunes:duration>281</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/claude-blog-2026-12-21-claude-3d-builds.jpg?v=6292eb53"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-21-claude-3d-builds.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/claude-blog-2026-12-21-claude-3d-builds.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Go from idea to 3D model with Claude 3D Builds, now in beta.</itunes:subtitle>
+      <itunes:summary>Go from idea to 3D model with Claude 3D Builds, now in beta.
+
+Source: https://claude.com/resources/articles/claude-3d-builds
+Published December 21, 2026 · Claude Blog
+
+Links referenced in the post:
+• Claude 3D Builds (opens in new tab): https://claude.ai/new/3d-builds
+• Help Center article (opens in new tab): https://support.claude.com/en/articles/19151300
+
+Full text + transcript: https://jacobbrooke95.github.io/anthropic-audio/episodes/claude-blog-2026-12-21-claude-3d-builds/
+Unofficial audio edition, generated automatically. Post content © Anthropic, PBC.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>234</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-21-claude-3d-builds.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/claude-blog-2026-12-21-claude-3d-builds.txt" type="text/plain" language="en"/>
     </item>
     <item>
       <title>Claude Blog: Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>

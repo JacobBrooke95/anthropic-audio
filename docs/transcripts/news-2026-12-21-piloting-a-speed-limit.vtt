@@ -1,0 +1,273 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:07.541
+This is Anthropic, Read Aloud. Today: Piloting a speed limit on A I self-improvement.
+
+2
+00:00:08.841 --> 00:00:11.599
+Piloting a speed limit on A I self-improvement.
+
+3
+00:00:12.049 --> 00:00:17.468
+What we learned from holding a new frontier model back from capabilities research for 14 days.
+
+4
+00:00:17.918 --> 00:00:22.547
+From Anthropic Newsroom, published December 21, 2026.
+
+5
+00:00:23.547 --> 00:00:24.391
+Introduction.
+
+6
+00:00:24.841 --> 00:00:45.531
+On November 30, we announced a small step toward a “speed limit” on using A I to build more advanced A I. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.
+
+7
+00:00:45.981 --> 00:01:03.773
+This pilot is part of a broader effort to keep humans in the loop as A I takes on more of its own development. The more capable A I models become at A I research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI.
+
+8
+00:01:03.893 --> 00:01:18.155
+Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable A I to build new models entirely without human involvement or understanding.
+
+9
+00:01:18.605 --> 00:01:38.315
+The faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as A I research speeds up.
+
+10
+00:01:38.435 --> 00:01:44.123
+Even a short delay gives us more time to study a new model before using it to improve the next.
+
+11
+00:01:44.573 --> 00:02:02.111
+Implementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a waiting period aims to make time for.
+
+12
+00:02:02.231 --> 00:02:07.777
+For this pilot, we designed a policy to separate the two and a process to put it into practice.
+
+13
+00:02:08.227 --> 00:02:26.745
+The waiting period met its core goals. Our preliminary results suggest that 0.3 percent of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12 percent for our previous frontier model in the first 14 days of its use.
+
+14
+00:02:26.865 --> 00:02:37.828
+We plan to keep improving our approach, and we hope our experience helps other A I developers considering similar waiting periods and policymakers considering writing them into law.
+
+15
+00:02:38.278 --> 00:02:46.160
+Figure 1: With a waiting period, capabilities research can’t use a new model for 14 days, while safety and other work can.
+
+16
+00:02:46.960 --> 00:02:47.684
+Decision.
+
+17
+00:02:48.134 --> 00:03:09.787
+On December 3, we finished training a new model, which we’ll call Model 8. We had committed to a waiting period for any model that “advances the frontier of capabilities,” but at first we weren’t sure Model 8 met that bar. In most early evaluations, it was no more capable overall than Model 7, an internal model described in our December risk update.
+
+18
+00:03:09.907 --> 00:03:27.429
+But it was slightly better at machine learning research and substantially better at writing kernels (the code that runs models on A I chips). Under this uncertainty, because both skills are key to building new models, we erred on the side of restraint and started the 14-day waiting period. 1
+
+19
+00:03:27.879 --> 00:03:45.871
+In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of A I research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period. 2
+
+20
+00:03:46.671 --> 00:03:50.496
+Operationalizing the waiting period into an internal policy.
+
+21
+00:03:50.946 --> 00:04:12.130
+Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research.
+
+22
+00:04:12.250 --> 00:04:32.950
+If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful.
+
+23
+00:04:33.400 --> 00:04:48.248
+After a safety and alignment review, Model 8 became broadly available to staff for safety work. For capabilities research, they had to wait or use another model. In practice, the policy delayed four main kinds of capabilities work:
+
+24
+00:04:48.698 --> 00:05:07.613
+Research on compute multipliers (CMs), which are improvements to algorithms and methods that let us train or run a more capable model with the same amount of computing power. If a new algorithm reaches the same capability with half the compute, this has a similar effect to doubling available chips.
+
+25
+00:05:07.733 --> 00:05:24.860
+These gains compound across model generations, and so are strong contributors to RSI. The new model couldn’t be used to look for CMs, whether by running automated searches, optimizing training data, conducting experiments, or developing new theory and algorithms.
+
+26
+00:05:25.100 --> 00:05:38.451
+Speeding up training. The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale. It could still fix reliability problems and improve how we serve existing models.
+
+27
+00:05:38.691 --> 00:06:00.746
+Environments and data for capabilities. The new model couldn’t be used to build reinforcement learning (R L) environments, make existing environments harder, or design datasets that would be used mainly to advance capabilities. Environments whose core objective was alignment, model behavior, interpretability, safeguards, or security were permitted.
+
+28
+00:06:00.986 --> 00:06:08.965
+Directing other models to do this work. For example, the new model couldn’t be used to manage another model’s search for compute multipliers.
+
+29
+00:06:09.415 --> 00:06:22.663
+Other work was allowed by default, including math and science research, fixing security issues, building products, and evaluating Model 8 itself. We also permitted some work that was closer to the line, such as:
+
+30
+00:06:23.113 --> 00:06:38.932
+Fixing reward hacks. The new model could fix flaws in existing R L environments that reward a model for cheating instead of doing the task. This is critical for improving model alignment, but it can sometimes indirectly make future models more capable.
+
+31
+00:06:39.172 --> 00:06:55.060
+Reviewing code. The new model could review code, including code for research. This catches bugs and security problems, but it also helps that research indirectly. The new model was not allowed to propose changes meant to make future models more capable.
+
+32
+00:06:55.300 --> 00:07:10.189
+Understanding how models work. The new model could do interpretability research, which looks at what happens inside a model as it generates responses. This helps to check a model’s safety, but a better understanding can also help improve models.
+
+33
+00:07:10.989 --> 00:07:12.377
+Implementing the policy.
+
+34
+00:07:12.827 --> 00:07:19.718
+We primarily relied on our staff to follow the policy, with A I agents and automated monitoring as a second check.
+
+35
+00:07:19.838 --> 00:07:37.749
+A I agents now assist with much of our research, which made it easier to apply the policy consistently: agents across the company read the same rules, checked the tasks they’d been given against those rules, and told researchers to switch to another model if those tasks went against the policy.
+
+36
+00:07:38.199 --> 00:07:42.549
+To enforce the policy and help people understand where it applied, we also:
+
+37
+00:07:42.999 --> 00:07:54.553
+Asked for commitment. Before employees could use the new model on a project in key internal research tools, we required them to attest that they wouldn’t use the new model for the paused kinds of work.
+
+38
+00:07:54.793 --> 00:08:07.145
+Ruled on unclear cases. People and agents could ask questions about the policy, with a small team answering over 95 percent within 24 hours and adjudicating unclear cases.
+
+39
+00:08:07.385 --> 00:08:26.379
+Looked for violations. The same team used groups of A I agents to search for any work that didn’t follow the policy, then investigated potential problems. When we found violations (generally minor and unintentional, as described below), we asked the owners to stop the work or move it to another model.
+
+40
+00:08:26.619 --> 00:08:31.879
+Revised the policy. We iterated on the policy in response to questions and issues.
+
+41
+00:08:32.329 --> 00:08:48.742
+Not every case was clear, and some required substantial deliberation. One challenge was work that advances safety and capabilities. In those gray areas, we weighed how much the work would speed up RSI against how much delaying it would set back safety.
+
+42
+00:08:48.862 --> 00:09:03.039
+We generally allowed useful safety work when any capability gain was an indirect side effect: for example, Model 8 could grade a model’s behavior during alignment training, but couldn’t judge which training changes would make it more capable.
+
+43
+00:09:03.489 --> 00:09:14.540
+Our approach wasn’t designed to stop someone determined to get around the rules, but it largely prevented Model 8 from being used for capabilities research, while allowing safety work to continue.
+
+44
+00:09:15.340 --> 00:09:16.647
+Results from the pilot.
+
+45
+00:09:17.097 --> 00:09:37.299
+The waiting period was practical to implement, requiring mainly a clear written policy, a small team to interpret it, and A I agents to check compliance. The greatest cost, as intended, was the delay itself, which disrupted normal operations and meant many of our researchers went two weeks without a model that could have sped up their work.
+
+46
+00:09:37.419 --> 00:09:41.144
+We think this approach can be replicated, at Anthropic and elsewhere.
+
+47
+00:09:41.594 --> 00:10:04.474
+We estimate 0.3 percent of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12 percent during the first 14 days of Model 7’s use, or a reduction of roughly 98 percent. 3 This estimate doesn’t account for allowed work, such as scientific research, whose results could later be used in training (discussed below).
+
+48
+00:10:04.924 --> 00:10:25.634
+The violations we found were generally minor and unintentional. Some came from gaps in the initial policy. For instance, it wasn’t clear at first whether Model 8 could work on a simulator for training environments. One team briefly used it for this, then switched to another model once we clarified the rules. Other violations were oversights.
+
+49
+00:10:25.754 --> 00:10:44.906
+When staff moved agents to Model 8, that also moved some ongoing capabilities work, so we added a reminder to keep that work on other models. In one case, a researcher started using Model 8 to build an automated search for compute multipliers, not realizing the policy applied but stopping when they found out.
+
+50
+00:10:45.356 --> 00:10:53.646
+Despite some difficulties, the waiting period largely worked as intended, and indicated what to change to make it more effective next time.
+
+51
+00:10:54.446 --> 00:10:55.264
+What we learned.
+
+52
+00:10:55.714 --> 00:11:17.282
+This process raised some hard questions. One was how to handle the results of allowed work, such as math and science research, that could also be used to improve capabilities. Results in these fields are valuable and don’t directly increase future frontier model capabilities, but they can also be used to train new models, and so can indirectly speed up progress.
+
+53
+00:11:17.402 --> 00:11:34.725
+As a middle ground, we decided to permit math and science work with Model 8, but keep the results out of training. However, this was challenging to implement: because A I agents can read and build on each other’s results, it was difficult to reliably trace which results came from Model 8.
+
+54
+00:11:35.175 --> 00:11:55.355
+A preliminary check at the end of the waiting period found no results in training data that should have been held back, but it may have missed some, and we couldn’t be sure we could keep them out over time. 4 We can’t yet enforce this rule reliably, so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products.
+
+55
+00:11:55.475 --> 00:11:58.270
+Later models can now be trained on those results.
+
+56
+00:11:58.720 --> 00:12:16.405
+For future waiting periods, we’re considering setting rules based on where work takes place to help draw a line between work likely to contribute to model training for capabilities and research done for its own sake. We already separate our teams into digital compartments to limit who can see sensitive work.
+
+57
+00:12:16.525 --> 00:12:33.869
+In compartments focused on model training, we could use a broader, simpler definition of what has to wait (for example, most capabilities-relevant data generation), which would require fewer judgment calls. Elsewhere, research done for its own sake would not be subject to these restrictions.
+
+58
+00:12:33.989 --> 00:12:43.120
+Our security policies would prohibit moving sensitive training work to another compartment to avoid the waiting period. We’re still working out the details.
+
+59
+00:12:43.570 --> 00:13:00.442
+We’re also considering red-teaming the policy by asking our own researchers to look for ways to advance A I R and D capabilities without breaking the rules. Finding any loopholes would help us improve our approach, and could help policymakers write more careful legislation.
+
+60
+00:13:00.892 --> 00:13:16.994
+Another hard question was how to tell which models merit a waiting period. The decision necessarily rests on early evaluations, which can underestimate a model. Evaluations that more closely resemble real research would make these decisions easier.
+
+61
+00:13:17.794 --> 00:13:18.606
+Conclusion.
+
+62
+00:13:19.056 --> 00:13:36.934
+We see this pilot as a proof of concept. It showed that a frontier lab can delay use of its newest model in the research that most accelerates A I development without disrupting safety and security work. It helped that our staff worked to follow the policy’s intent, and that we kept its scope narrow.
+
+63
+00:13:37.054 --> 00:13:56.538
+This meant judging work by its main purpose and effect, and allowing some safety work that can help capabilities indirectly, such as improving the model’s judgment about appropriate and aligned behaviors. We think that was the right tradeoff; a waiting period is most valuable when the time is used to make future models safer.
+
+64
+00:13:56.988 --> 00:14:19.260
+This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
+
+65
+00:14:19.710 --> 00:14:34.680
+The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented.
+
+66
+00:14:34.800 --> 00:14:49.755
+Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses.
+
+67
+00:14:49.875 --> 00:14:58.376
+To help A I labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
+
+68
+00:14:59.376 --> 00:15:16.889
+That was Piloting a speed limit on A I self-improvement, from Anthropic Newsroom, published December 21, 2026. Read the original at anthropic dot com. This unofficial audio edition was generated automatically for the podcast Anthropic, Read Aloud.
