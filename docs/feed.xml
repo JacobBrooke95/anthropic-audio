@@ -7,8 +7,8 @@
     <description>Unofficial, automatically generated audio versions of posts from Anthropic's research blog (anthropic.com/research), newsroom (anthropic.com/news), the Anthropic Institute (anthropic.com/institute) and its working papers, and the Claude blog (claude.com/blog). Each episode is a complete, faithful reading of one post, published soon after the original during Pacific business hours. A working paper is read in full when Anthropic posts a text edition of it; otherwise the episode reads its abstract. Show notes carry the source link and every link referenced in the post. Not affiliated with or endorsed by Anthropic; all post content is the property of Anthropic, PBC.</description>
     <language>en-us</language>
     <copyright>Post content © Anthropic, PBC. Audio edition assembled by Jacob Brooke.</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 02:33:39 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:05:31 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <generator>anthropic-audio (https://github.com/JacobBrooke95/anthropic-audio)</generator>
     <itunes:author>Jacob Brooke</itunes:author>
     <itunes:subtitle>Unofficial audio editions of Anthropic's research, news, Institute and Claude blog posts</itunes:subtitle>
@@ -28,6 +28,112 @@
     <podcast:medium>podcast</podcast:medium>
     <podcast:locked>no</podcast:locked>
     <podcast:txt purpose="ai-content">Audio generated automatically with Kokoro text-to-speech from Anthropic's published posts.</podcast:txt>
+    <item>
+      <title>Research: Tools for building a golden library for all of mathematics</title>
+      <itunes:title>Research: Tools for building a golden library for all of mathematics</itunes:title>
+      <link>https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-23-tools-for-a-golden-library/</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.
+
+Source: https://www.anthropic.com/research/tools-for-a-golden-library
+Published December 23, 2026 · Anthropic Research
+
+Links referenced in the post:
+• repository: https://github.com/formal-math-library/quantum-topology/tree/4934c65
+• Formal Commons: https://icarm.io/events/2026/formal-commons/
+• Tau Ceti: https://taucetiproject.org/
+• Anthropic announced: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+• gave a Lean proof: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+• 15,661 lines of Lean in 83 modules: https://assets.claude.ai/brand/artifacts/research/golden/three-statements-in-lean.html
+• accessible in the repository: https://github.com/formal-math-library/quantum-topology/tree/main/wiki
+• the original First Proof paper: https://arxiv.org/abs/2602.05192
+• Abouzaid, Srivastava, Ward and Williams: https://arxiv.org/abs/2606.18119
+• Barkallah, Bailey, Wen, Abouzaid and Ma: https://arxiv.org/abs/2605.20531
+• Kong and coauthors: https://arxiv.org/abs/2607.11849
+• Petrov and coauthors: https://arxiv.org/abs/2503.21934
+• Dekoninck and coauthors: https://arxiv.org/abs/2506.21621
+• Guo, Liu and coauthors: https://arxiv.org/abs/2506.17114
+• Sun: https://arxiv.org/abs/2606.10799
+• the bitter lesson: https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf
+• large OpenAI release: https://openai.com/index/sharing-ai-progress-in-mathematics/
+• Prove2Me: https://prove2.me/
+• AxiomMath: https://axiommath.ai/
+• How to Formalize All of Mathematics: https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/
+• What mathematicians should know about the Lean theorem prover: questions of reliability and AI: https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/
+• Palomar, a registry of Lean-verified mathematics: https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/
+• Starting a new journal: https://terrytao.wordpress.com/2026/10/17/starting-a-new-journal/
+• How might we get to a new model of mathematical publishing?: https://gowers.wordpress.com/2011/10/31/how-might-we-get-to-a-new-model-of-mathematical-publishing/
+• Elsevier: my part in its downfall: https://gowers.wordpress.com/2012/01/21/elsevier-my-part-in-its-downfall/
+• Discrete Analysis, an arXiv overlay journal: https://gowers.wordpress.com/2015/09/10/discrete-analysis-an-arxiv-overlay-journal/
+• The Equational Theories Project: https://teorth.github.io/equational_theories/
+• FLT: Anthropic has beaten me to it: https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/
+• Fair Moderation, Equitable Access, and AI: arXiv’s Updated Rate Limit Policy: https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/
+• AI Proved the Quasi-Riemann Hypothesis. What Happens Now?: https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
+• As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/
+• Machine-Assisted Proof: https://par.nsf.gov/servlets/purl/10576323
+• Formalization of Erdős problems: https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/
+• Introducing Gauss: https://www.math.inc/gauss
+• Half a year of the Liquid Tensor Experiment: https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/
+• Formal Abstracts: https://formalabstracts.github.io/
+• Mathematical reasoning and the computer: h…</description>
+      <content:encoded><![CDATA[<p>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</p><p><strong>Source:</strong> <a href="https://www.anthropic.com/research/tools-for-a-golden-library">https://www.anthropic.com/research/tools-for-a-golden-library</a><br/><strong>Published:</strong> December 23, 2026 · Anthropic Research<br/><strong>Length:</strong> 7,286 words · 50 min</p><p><strong>Links referenced in the post:</strong></p><ul><li><a href="https://github.com/formal-math-library/quantum-topology/tree/4934c65">repository</a></li><li><a href="https://icarm.io/events/2026/formal-commons/">Formal Commons</a></li><li><a href="https://taucetiproject.org/">Tau Ceti</a></li><li><a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem">Anthropic announced</a></li><li><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">gave a Lean proof</a></li><li><a href="https://assets.claude.ai/brand/artifacts/research/golden/three-statements-in-lean.html">15,661 lines of Lean in 83 modules</a></li><li><a href="https://github.com/formal-math-library/quantum-topology/tree/main/wiki">accessible in the repository</a></li><li><a href="https://arxiv.org/abs/2602.05192">the original First Proof paper</a></li><li><a href="https://arxiv.org/abs/2606.18119">Abouzaid, Srivastava, Ward and Williams</a></li><li><a href="https://arxiv.org/abs/2605.20531">Barkallah, Bailey, Wen, Abouzaid and Ma</a></li><li><a href="https://arxiv.org/abs/2607.11849">Kong and coauthors</a></li><li><a href="https://arxiv.org/abs/2503.21934">Petrov and coauthors</a></li><li><a href="https://arxiv.org/abs/2506.21621">Dekoninck and coauthors</a></li><li><a href="https://arxiv.org/abs/2506.17114">Guo, Liu and coauthors</a></li><li><a href="https://arxiv.org/abs/2606.10799">Sun</a></li><li><a href="https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf">the bitter lesson</a></li><li><a href="https://openai.com/index/sharing-ai-progress-in-mathematics/">large OpenAI release</a></li><li><a href="https://prove2.me/">Prove2Me</a></li><li><a href="https://axiommath.ai/">AxiomMath</a></li><li><a href="https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/">How to Formalize All of Mathematics</a></li><li><a href="https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/">What mathematicians should know about the Lean theorem prover: questions of reliability and AI</a></li><li><a href="https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/">Palomar, a registry of Lean-verified mathematics</a></li><li><a href="https://terrytao.wordpress.com/2026/10/17/starting-a-new-journal/">Starting a new journal</a></li><li><a href="https://gowers.wordpress.com/2011/10/31/how-might-we-get-to-a-new-model-of-mathematical-publishing/">How might we get to a new model of mathematical publishing?</a></li><li><a href="https://gowers.wordpress.com/2012/01/21/elsevier-my-part-in-its-downfall/">Elsevier: my part in its downfall</a></li><li><a href="https://gowers.wordpress.com/2015/09/10/discrete-analysis-an-arxiv-overlay-journal/">Discrete Analysis, an arXiv overlay journal</a></li><li><a href="https://teorth.github.io/equational_theories/">The Equational Theories Project</a></li><li><a href="https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/">FLT: Anthropic has beaten me to it</a></li><li><a href="https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/">Fair Moderation, Equitable Access, and AI: arXiv’s Updated Rate Limit Policy</a></li><li><a href="https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/">AI Proved the Quasi-Riemann Hypothesis. What Happens Now?</a></li><li><a href="https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/">As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines</a></li><li><a href="https://par.nsf.gov/servlets/purl/10576323">Machine-Assisted Proof</a></li><li><a href="https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/">Formalization of Erdős problems</a></li><li><a href="https://www.math.inc/gauss">Introducing Gauss</a></li><li><a href="https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/">Half a year of the Liquid Tensor Experiment</a></li><li><a href="https://formalabstracts.github.io/">Formal Abstracts</a></li><li><a href="https://arxiv.org/abs/2502.07850">Mathematical reasoning and the computer</a></li><li><a href="https://www.ias.edu/ideas/2014/voevodsky-origins">The Origins and Motivations of Univalent Foundations</a></li></ul><p><a href="https://jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-23-tools-for-a-golden-library/">Full text copy, transcript, and player</a> on the episode page.</p><p><em>Unofficial audio edition generated automatically with Kokoro text-to-speech. Post content © Anthropic, PBC; this feed is not affiliated with or endorsed by Anthropic.</em></p>]]></content:encoded>
+      <enclosure url="https://github.com/JacobBrooke95/anthropic-audio/releases/download/audio-2026-12/research-2026-12-23-tools-for-a-golden-library.mp3" length="25022147" type="audio/mpeg"/>
+      <itunes:duration>3014</itunes:duration>
+      <itunes:image href="https://jacobbrooke95.github.io/anthropic-audio/art/research-2026-12-23-tools-for-a-golden-library.jpg?v=2023b52b"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-23-tools-for-a-golden-library.vtt" type="text/vtt"/>
+      <podcast:chapters url="https://jacobbrooke95.github.io/anthropic-audio/chapters/research-2026-12-23-tools-for-a-golden-library.json" type="application/json+chapters"/>
+      <itunes:author>Anthropic</itunes:author>
+      <itunes:subtitle>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</itunes:subtitle>
+      <itunes:summary>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.
+
+Source: https://www.anthropic.com/research/tools-for-a-golden-library
+Published December 23, 2026 · Anthropic Research
+
+Links referenced in the post:
+• repository: https://github.com/formal-math-library/quantum-topology/tree/4934c65
+• Formal Commons: https://icarm.io/events/2026/formal-commons/
+• Tau Ceti: https://taucetiproject.org/
+• Anthropic announced: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+• gave a Lean proof: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+• 15,661 lines of Lean in 83 modules: https://assets.claude.ai/brand/artifacts/research/golden/three-statements-in-lean.html
+• accessible in the repository: https://github.com/formal-math-library/quantum-topology/tree/main/wiki
+• the original First Proof paper: https://arxiv.org/abs/2602.05192
+• Abouzaid, Srivastava, Ward and Williams: https://arxiv.org/abs/2606.18119
+• Barkallah, Bailey, Wen, Abouzaid and Ma: https://arxiv.org/abs/2605.20531
+• Kong and coauthors: https://arxiv.org/abs/2607.11849
+• Petrov and coauthors: https://arxiv.org/abs/2503.21934
+• Dekoninck and coauthors: https://arxiv.org/abs/2506.21621
+• Guo, Liu and coauthors: https://arxiv.org/abs/2506.17114
+• Sun: https://arxiv.org/abs/2606.10799
+• the bitter lesson: https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf
+• large OpenAI release: https://openai.com/index/sharing-ai-progress-in-mathematics/
+• Prove2Me: https://prove2.me/
+• AxiomMath: https://axiommath.ai/
+• How to Formalize All of Mathematics: https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/
+• What mathematicians should know about the Lean theorem prover: questions of reliability and AI: https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/
+• Palomar, a registry of Lean-verified mathematics: https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/
+• Starting a new journal: https://terrytao.wordpress.com/2026/10/17/starting-a-new-journal/
+• How might we get to a new model of mathematical publishing?: https://gowers.wordpress.com/2011/10/31/how-might-we-get-to-a-new-model-of-mathematical-publishing/
+• Elsevier: my part in its downfall: https://gowers.wordpress.com/2012/01/21/elsevier-my-part-in-its-downfall/
+• Discrete Analysis, an arXiv overlay journal: https://gowers.wordpress.com/2015/09/10/discrete-analysis-an-arxiv-overlay-journal/
+• The Equational Theories Project: https://teorth.github.io/equational_theories/
+• FLT: Anthropic has beaten me to it: https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/
+• Fair Moderation, Equitable Access, and AI: arXiv’s Updated Rate Limit Policy: https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/
+• AI Proved the Quasi-Riemann Hypothesis. What Happens Now?: https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
+• As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/
+• Machine-Assisted Proof: https://par.nsf.gov/servlets/purl/10576323
+• Formalization of Erdős problems: https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/
+• Introducing Gauss: https://www.math.inc/gauss
+• Half a year of the Liquid Tensor Experiment: https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/
+• Formal Abstracts: https://formalabstracts.github.io/
+• Mathematical reasoning and the computer: h…</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>235</itunes:episode>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-23-tools-for-a-golden-library.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://jacobbrooke95.github.io/anthropic-audio/transcripts/research-2026-12-23-tools-for-a-golden-library.txt" type="text/plain" language="en"/>
+    </item>
     <item>
       <title>Research: OSS Scanner : Early results and updates</title>
       <itunes:title>Research: OSS Scanner : Early results and updates</itunes:title>

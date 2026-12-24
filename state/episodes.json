@@ -6519,6 +6519,14 @@
       "updated": "2026-12-23T02:33:32+00:00",
       "slug": "claude-blog-2026-12-21-claude-3d-builds",
       "episode": 234
+    },
+    "https://www.anthropic.com/research/tools-for-a-golden-library": {
+      "first_seen": "2026-12-24T02:05:24+00:00",
+      "attempts": 0,
+      "status": "published",
+      "updated": "2026-12-24T02:05:24+00:00",
+      "slug": "research-2026-12-23-tools-for-a-golden-library",
+      "episode": 235
     }
   },
   "episodes": [
@@ -20350,8 +20358,179 @@
       "created": "2026-12-22T21:13:36+00:00",
       "hero": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
       "audio_release": "audio-2026-12"
+    },
+    {
+      "slug": "research-2026-12-23-tools-for-a-golden-library",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "source": "research",
+      "title": "Tools for building a golden library for all of mathematics",
+      "subtitle": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "date": "2026-12-23T00:00:00+00:00",
+      "authors": [],
+      "category": "",
+      "links": [
+        {
+          "text": "repository",
+          "href": "https://github.com/formal-math-library/quantum-topology/tree/4934c65"
+        },
+        {
+          "text": "Formal Commons",
+          "href": "https://icarm.io/events/2026/formal-commons/"
+        },
+        {
+          "text": "Tau Ceti",
+          "href": "https://taucetiproject.org/"
+        },
+        {
+          "text": "Anthropic announced",
+          "href": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+        },
+        {
+          "text": "gave a Lean proof",
+          "href": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "text": "15,661 lines of Lean in 83 modules",
+          "href": "https://assets.claude.ai/brand/artifacts/research/golden/three-statements-in-lean.html"
+        },
+        {
+          "text": "accessible in the repository",
+          "href": "https://github.com/formal-math-library/quantum-topology/tree/main/wiki"
+        },
+        {
+          "text": "the original First Proof paper",
+          "href": "https://arxiv.org/abs/2602.05192"
+        },
+        {
+          "text": "Abouzaid, Srivastava, Ward and Williams",
+          "href": "https://arxiv.org/abs/2606.18119"
+        },
+        {
+          "text": "Barkallah, Bailey, Wen, Abouzaid and Ma",
+          "href": "https://arxiv.org/abs/2605.20531"
+        },
+        {
+          "text": "Kong and coauthors",
+          "href": "https://arxiv.org/abs/2607.11849"
+        },
+        {
+          "text": "Petrov and coauthors",
+          "href": "https://arxiv.org/abs/2503.21934"
+        },
+        {
+          "text": "Dekoninck and coauthors",
+          "href": "https://arxiv.org/abs/2506.21621"
+        },
+        {
+          "text": "Guo, Liu and coauthors",
+          "href": "https://arxiv.org/abs/2506.17114"
+        },
+        {
+          "text": "Sun",
+          "href": "https://arxiv.org/abs/2606.10799"
+        },
+        {
+          "text": "the bitter lesson",
+          "href": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+        },
+        {
+          "text": "large OpenAI release",
+          "href": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+        },
+        {
+          "text": "Prove2Me",
+          "href": "https://prove2.me/"
+        },
+        {
+          "text": "AxiomMath",
+          "href": "https://axiommath.ai/"
+        },
+        {
+          "text": "How to Formalize All of Mathematics",
+          "href": "https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/"
+        },
+        {
+          "text": "What mathematicians should know about the Lean theorem prover: questions of reliability and AI",
+          "href": "https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/"
+        },
+        {
+          "text": "Palomar, a registry of Lean-verified mathematics",
+          "href": "https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/"
+        },
+        {
+          "text": "Starting a new journal",
+          "href": "https://terrytao.wordpress.com/2026/10/17/starting-a-new-journal/"
+        },
+        {
+          "text": "How might we get to a new model of mathematical publishing?",
+          "href": "https://gowers.wordpress.com/2011/10/31/how-might-we-get-to-a-new-model-of-mathematical-publishing/"
+        },
+        {
+          "text": "Elsevier: my part in its downfall",
+          "href": "https://gowers.wordpress.com/2012/01/21/elsevier-my-part-in-its-downfall/"
+        },
+        {
+          "text": "Discrete Analysis, an arXiv overlay journal",
+          "href": "https://gowers.wordpress.com/2015/09/10/discrete-analysis-an-arxiv-overlay-journal/"
+        },
+        {
+          "text": "The Equational Theories Project",
+          "href": "https://teorth.github.io/equational_theories/"
+        },
+        {
+          "text": "FLT: Anthropic has beaten me to it",
+          "href": "https://xenaproject.wordpress.com/2026/09/04/flt-anthropic-has-beaten-me-to-it/"
+        },
+        {
+          "text": "Fair Moderation, Equitable Access, and AI: arXiv’s Updated Rate Limit Policy",
+          "href": "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/"
+        },
+        {
+          "text": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?",
+          "href": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/"
+        },
+        {
+          "text": "As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines",
+          "href": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/"
+        },
+        {
+          "text": "Machine-Assisted Proof",
+          "href": "https://par.nsf.gov/servlets/purl/10576323"
+        },
+        {
+          "text": "Formalization of Erdős problems",
+          "href": "https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/"
+        },
+        {
+          "text": "Introducing Gauss",
+          "href": "https://www.math.inc/gauss"
+        },
+        {
+          "text": "Half a year of the Liquid Tensor Experiment",
+          "href": "https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/"
+        },
+        {
+          "text": "Formal Abstracts",
+          "href": "https://formalabstracts.github.io/"
+        },
+        {
+          "text": "Mathematical reasoning and the computer",
+          "href": "https://arxiv.org/abs/2502.07850"
+        },
+        {
+          "text": "The Origins and Motivations of Univalent Foundations",
+          "href": "https://www.ias.edu/ideas/2014/voevodsky-origins"
+        }
+      ],
+      "word_count": 7286,
+      "duration": 3014.489002,
+      "bytes": 25022147,
+      "episode": 235,
+      "created": "2026-12-24T02:05:24+00:00",
+      "hero": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "audio_release": "audio-2026-12"
     }
   ],
-  "next_episode": 235,
+  "next_episode": 236,
   "baseline_date": "2026-08-14"
 }
